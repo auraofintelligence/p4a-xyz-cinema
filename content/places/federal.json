@@ -217,6 +217,19 @@
       "acquisitionMethod": "Official announcement read through web retrieval; minimal factual extraction. Direct archival download failed certificate expiry; no certificate checks were bypassed.",
       "supports": "Will not recontest at the next federal election; intends to continue representing Capricornia until that election. This is not an immediate resignation or vacancy.",
       "checkedTimezone": "Australia/Brisbane"
+    },
+    {
+      "id": "federal-duniam-resignation-20261129",
+      "title": "Parliamentary Handbook: Jonathon Duniam service ended 25 November 2026",
+      "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+      "checked": "2026-11-29",
+      "sha256": "b738e31e1628a5555d2e59312239142bd5af4134462c775328c029a8c4029ba7",
+      "bytes": 4732,
+      "query": "PHID eq '263418'; one individual; InCurrentParliament False and ServiceHistory_End 2026-11-25. Replacement identity and present service not established.",
+      "licence": "Minimal public parliamentary name and service-status facts extracted; original parliamentary rights retained. Full API response and personal fields are not republished.",
+      "rawFile": "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+      "originalResponseSha256": "150a8d9bce576f2b998934793cb23817be78b962eb41631211b25ffda4db72f4",
+      "verificationMethod": "Minimal official service-status facts; normalized source evidence is pinned locally, while the original HTTPS response hash remains separately recorded."
     }
   ],
   "layers": [
@@ -24913,7 +24926,8 @@
         "federal-aec-senate-votes-2025",
         "federal-handbook-current",
         "federal-aec-2025-timetable",
-        "federal-aec-election-dates"
+        "federal-aec-election-dates",
+        "federal-duniam-resignation-20261129"
       ],
       "representatives": [
         {
@@ -24971,13 +24985,14 @@
           "checked": "2026-10-17"
         },
         {
-          "name": "(Jonno) DUNIAM",
-          "role": "Senator for Tasmania",
-          "party": "Liberal Party of Australia",
-          "profileUrl": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=263418",
-          "handbookUrl": "https://handbook.aph.gov.au/parliamentarians/263418",
-          "sourceId": "federal-handbook-current",
-          "checked": "2026-10-17"
+          "name": "Replacement status not yet verified",
+          "role": "Tasmanian Senate replacement status",
+          "officialUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "profileType": "official-service-status-record",
+          "party": null,
+          "status": "Duniam resignation verified; replacement selection and current service require separate verification. This is not a claim that the seat is currently empty.",
+          "sourceId": "federal-duniam-resignation-20261129",
+          "checked": "2026-11-29"
         },
         {
           "name": "Chris GATENBY",
@@ -25420,6 +25435,23 @@
           "timezone": "Australia/Hobart",
           "sourceUrl": "https://www.aec.gov.au/learn/election-timetable.htm",
           "candidates": []
+        },
+        {
+          "id": "federal-senate-tas-duniam-replacement-2026-11-25",
+          "label": "Tasmania Senate replacement following Duniam resignation",
+          "kind": "casual-vacancy-replacement",
+          "status": "Resignation verified; replacement status not yet verified",
+          "date": null,
+          "dateBasis": "Duniam resignation on 25 November 2026 is verified separately from replacement selection and present service. The 26 November official proceedings page names a joint-sitting broadcast concerning Sarah Courtney, but its title alone is not a verified resolution, party affiliation, commencement or current-office record. No House-style by-election or polling date is inferred.",
+          "timezone": "Australia/Hobart",
+          "sourceUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "sourceId": "federal-duniam-resignation-20261129",
+          "checked": "2026-11-29",
+          "resignationDate": "2026-11-25",
+          "timingStatus": "awaiting-confirmation",
+          "waitingLabel": "Replacement status requires separate verification",
+          "contestantNote": "This record concerns a Senate replacement process. The formal replacement resolution and present service are not yet verified here; no ballot, affiliation, oath or new serving member is inferred.",
+          "candidates": []
         }
       ],
       "coverageNotes": [
@@ -25427,8 +25459,11 @@
         "2025 Senate contestants include elected and unsuccessful candidates; this was a half-Senate election for states, and an election of both territory senators.",
         "A state Senate casual vacancy normally uses a replacement process, not a House-style by-election. Verify the actual vacancy process before adding an event.",
         "Current senators are independently sourced from the Parliamentary Handbook; 2022 continuing terms and subsequent replacements are not inferred from 2025 winners.",
-        "External territory representation needs AEC enrolment advice; state/territory context maps are navigation aids, not enrolment determinations."
-      ]
+        "External territory representation needs AEC enrolment advice; state/territory context maps are navigation aids, not enrolment determinations.",
+        "Scoped 29 November 2026 review: Duniam resignation on 25 November verified; formal replacement selection and present service unresolved. The replacement-status placeholder does not assert a currently empty seat. The other eleven named records keep their earlier check dates; 2025 contestants, next-election timing and geography are unchanged."
+      ],
+      "representationStatus": "replacement-status-unverified",
+      "representationReview": "Jonathon Duniam resigned from the Senate on 25 November 2026. The Parliamentary Handbook individual record now marks him outside the current Parliament and gives that service-end date. His earlier serving entry has been archived. Replacement selection and present service have not yet been verified in this collection. The status card does not assert that a Senate place is currently empty. The other eleven named entries retain their earlier source checks; they have not been freshly reconciled. A state Senate replacement is a separate process, not a House by-election; no polling date or countdown is established."
     },
     {
       "id": "federal-senate-vic",

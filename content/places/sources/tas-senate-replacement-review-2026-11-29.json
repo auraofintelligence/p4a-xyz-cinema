@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-11-29",
+  "checkTimezone": "Australia/Brisbane",
+  "placeId": "federal-senate-tas",
+  "scope": "Duniam resignation and explicit unresolved replacement status only. This is not a complete current-Senate roster, party or election review.",
+  "eventTiming": {
+    "date": null,
+    "dateTime": null,
+    "timezone": "Australia/Hobart",
+    "timezoneBasis": "Inherited Tasmania jurisdiction context only. No polling hour, offset-bearing deadline or active countdown is established."
+  },
+  "primaryIndividualSource": {
+    "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+    "method": "Ordinary native public HTTPS GET, normal TLS; no certificate or access bypass.",
+    "httpStatus": 200,
+    "observedAt": "2026-11-29T07:04:13.432196Z",
+    "responseDate": "Sun, 29 Nov 2026 07:04:14 GMT",
+    "bytes": 3195,
+    "sha256": "150a8d9bce576f2b998934793cb23817be78b962eb41631211b25ffda4db72f4",
+    "independentRootObservation": "The root reviewer independently obtained the same 3195-byte body and SHA-256 at 07:03:59 UTC.",
+    "record": {
+      "PHID": "263418",
+      "DisplayName": "DUNIAM, the Hon. Jonathon (Jonno) Roy",
+      "InCurrentParliament": "False",
+      "ServiceHistory_Start": "2016-07-02",
+      "ServiceHistory_End": "2026-11-25"
+    },
+    "meaning": "The explicit false current-Parliament status and past service end establish that the old serving entry is superseded. They do not establish the replacement or current occupancy."
+  },
+  "currentFeedObservation": {
+    "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20'True'",
+    "httpStatus": 200,
+    "observedAt": "2026-11-29T07:04:13.311869Z",
+    "responseDate": "Sun, 29 Nov 2026 07:04:13 GMT",
+    "bytes": 801021,
+    "sha256": "b670ea75353172d7d643320d2cbbcbd8efb0585f38ba898e39d0cfb302a69dbd",
+    "records": 225,
+    "nextLink": null,
+    "finding": "Neither Duniam nor Courtney appears in the current feed. This absence does not prove the replacement has not been chosen or that a seat is presently empty."
+  },
+  "corroboratingResignationSource": {
+    "url": "https://parliament.tas.gov.au/__data/assets/pdf_file/0022/115960/LC-Wednesday-25-November-2026-Draft-Morning.pdf",
+    "method": "Readable official web-source PDF copy, crawled two days before this check; native origin access was not established.",
+    "document": "Uncorrected proof, Legislative Council 25 November 2026, pages 3-4. Web title metadata incorrectly says 18 November; the body is dated 25 November.",
+    "finding": "Governor and President of the Senate correspondence records the resignation on 25 November. An agreed motion arranges a joint sitting on 26 November at 9:30 am."
+  },
+  "unresolvedJointSittingLead": {
+    "url": "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+    "method": "Readable official web-source copy, crawled two days before this check; native GET returned HTTP 403.",
+    "observedPlaylistTitle": "Joint Sitting to Elect a Senator - Sarah Courtney",
+    "meaning": "Document-title lead only. It is not imported as proof of formal choice, party, commencement, oath or present office."
+  },
+  "accessAndStageLimits": [
+    "APH individual profile and senators roster returned ordinary native HTTP 403. No access restriction was bypassed.",
+    "The 26 November ordinary Assembly and Council Votes/Hansard copies were readable but did not supply the separate joint-sitting resolution.",
+    "The official Hansard day search timed out; the Sarah Courtney query returned HTTP 503. The replacement resolution and current service remain unresolved.",
+    "Service-end values generated for current members are not treated as resignations; this individual has explicit InCurrentParliament False and a corroborating resignation notice.",
+    "The other eleven named canonical records retain their earlier dates. No complete Tasmania or Commonwealth roster, party, candidate, result or boundary audit is claimed.",
+    "The status placeholder does not certify that one Senate place is currently empty. No Sarah Courtney current-office, affiliation or commencement fact is entered."
+  ],
+  "preserved": [
+    "Other eleven representative objects and source dates",
+    "2025 half-Senate ballot and result records",
+    "Next Senate election event and unannounced date",
+    "All geographic layers and other federal place records",
+    "Existing federal summary check date and historical source records"
+  ],
+  "delivery": "Source/data preparation only; build, checks, publication, live HTTP and cloud-browser acceptance require separate root receipts."
+}

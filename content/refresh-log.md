@@ -642,3 +642,7 @@ Recorded NSWEC's detailed timetable: nominations open 7 December and close 16 De
 ## 29 November 2026 - VEC Morwell ballot-paper statement
 
 Added the VEC statement about 21 incorrectly issued papers to the Victoria election guide. It reports the incident and official response without inferring ballot treatment, a winner or an office change. [Scoped review](../docs/releases/2026-11-29-vic-morwell-notice.md).
+
+## 29 November 2026 - Tasmania Senate resignation and replacement-status gap
+
+Corrected the Tasmania Senate serving list after the Parliamentary Handbook verified that Jonathon Duniam's service ended on 25 November. His exact earlier record is archived; the other eleven named records retain their earlier check dates. An explicit replacement-status placeholder does not assert that a seat is currently empty. Formal replacement selection and present service remain unverified. No House-style by-election or countdown was created. [Scoped review](../docs/releases/2026-11-29-tas-senate-replacement.md).
