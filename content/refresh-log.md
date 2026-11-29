@@ -638,3 +638,7 @@ Recorded NSWEC's detailed timetable: nominations open 7 December and close 16 De
 ## 28 November 2026 - Tenterfield Shire Council (A Ward) by-election timetable
 
 Recorded NSWEC's detailed timetable: nominations open 7 December and close 16 December at noon; rolls close 7 December at 6 pm. Early voting and postal deadlines are shown in the event and matching state summary. Printed times retain null timezone; the existing date-only Sydney clock and earlier source dates are preserved. [Scoped review](../docs/releases/2026-11-28-tenterfield-timetable.md).
+
+## 29 November 2026 - VEC Morwell ballot-paper statement
+
+Added the VEC statement about 21 incorrectly issued papers to the Victoria election guide. It reports the incident and official response without inferring ballot treatment, a winner or an office change. [Scoped review](../docs/releases/2026-11-29-vic-morwell-notice.md).

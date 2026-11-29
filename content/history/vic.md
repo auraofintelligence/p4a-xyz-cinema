@@ -283,3 +283,7 @@ The Liberal-authorised [Our Plan directory](https://ourplan.au/find-your-candida
 ## Scoped election counting review, 28 November 2026
 
 The [VEC election hub](https://www.vec.vic.gov.au/voting/2026-state-election) confirms counting has started. Separate [Assembly](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [Council](https://www.vec.vic.gov.au/results/2026-results/region-election-page) progressive results are linked. No winner or change of office is inferred; candidates, historical results and Parliament records retain their dates. Superseded phase/timeline facts are retained in [the scoped snapshot](vic-counting-before-2026-11-28.json).
+
+## Scoped Morwell statement review, 29 November 2026
+
+The VEC reported on 29 November that 21 voters enrolled in Morwell District were issued Narracan lower-house ballot papers at one issuing point at Newborough East on 28 November. The error lasted about 45 minutes after voting opened and was corrected. The VEC said those papers could not be traced once placed in the sealed ballot box and it would continue monitoring the Morwell and Narracan counts. [Official statement](https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov). The counting status and original candidate, ballot and officeholder source dates are unchanged. This appends a notice; no earlier event or source record was removed.
