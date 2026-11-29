@@ -1,0 +1,774 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-11-29",
+  "checkTimezone": "Australia/Brisbane",
+  "sourceAuditStatus": "bounded-review-complete",
+  "reviewBlockers": [],
+  "scope": "Bounded review of all nine Australian electoral commission hubs and targeted official election, vacancy and replacement sources. Not an exhaustive council, parliamentary vacancy, candidate, result, political-party or current-officeholder audit.",
+  "method": "Independent concurrent reviews around 17:00 Brisbane distinguish ordinary native-origin responses, readable official retrieved copies and unsuccessful requests. Existing dates and source gaps remain intact; actual factual publication receipts will be appended only after completed journal evidence.",
+  "publication": {
+    "status": "published",
+    "receipts": [
+      {
+        "commit": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+        "tree": "1e351d07ebd78b872b50a32d33567906c7fe99ec",
+        "deployedOn": "2026-11-29",
+        "deployedAt": "2026-11-29T07:13:30Z",
+        "verifiedAt": "2026-11-29T07:17:01.337Z",
+        "scope": "Victoria: the VEC statement published on 29 November reports that 21 Morwell voters were issued Narracan lower-house papers at one issuing point at Newborough East for about 45 minutes on 28 November. The error was corrected; the papers could not be traced after entering the sealed box and monitoring continues. The guide records that attributed notice. Earlier polling, candidate, ballot and counting-check dates remain unchanged; no result is inferred.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905779",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905974",
+        "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+        "verifiedPaths": [
+          "assets/vic-election-data.js",
+          "content/elections/vic-2026.json",
+          "content/elections/vic-morwell-notice-review-2026-11-29.json",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/vic.md",
+          "content/refresh-log.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-11-29-vic-morwell-notice.md",
+          "sitemap.xml",
+          "states/vic/election/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236906031"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+        },
+        "releaseName": "vic-morwell-notice",
+        "evidence": "content/places/sources/election-review-2026-11-29.json",
+        "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905779",
+            "updated": "2026-11-29T07:13:30Z",
+            "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905974",
+            "updated": "2026-11-29T07:16:51Z",
+            "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236906031",
+            "updated": "2026-11-29T07:12:38Z",
+            "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/vic-election-data.js",
+            "status": 200,
+            "sha256": "135942f6c1948e00a8b8c96856e581ca94bac146ed3b15a99aabea3035adef10",
+            "url": "https://p4a.xyz/assets/vic-election-data.js"
+          },
+          {
+            "path": "content/elections/vic-2026.json",
+            "status": 200,
+            "sha256": "c1cdd0a069653ce0545d00d463cb1c805b70385874f552bfd38b532915ecd5a3",
+            "url": "https://p4a.xyz/content/elections/vic-2026.json"
+          },
+          {
+            "path": "content/elections/vic-morwell-notice-review-2026-11-29.json",
+            "status": 200,
+            "sha256": "c61762d8742a92a8cf778f73d2c735d53d33ee3ebdc6b66205edf91aca3e6b4b",
+            "url": "https://p4a.xyz/content/elections/vic-morwell-notice-review-2026-11-29.json"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "status": 200,
+            "sha256": "9c218c828db4fe331796f4e809bc2a8e2e064f436aeb85ffd391cf5ba6d3fde0",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json"
+          },
+          {
+            "path": "content/history/vic.md",
+            "status": 200,
+            "sha256": "37500db190ca962f9a537cb14456b4fd834126ca5ec4ac14759d3e92191758fb",
+            "url": "https://p4a.xyz/content/history/vic.md"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "status": 200,
+            "sha256": "aeb915957bf25aeecb528a8f5392e44ac701ac553bd2de9de36eef54625f545e",
+            "url": "https://p4a.xyz/content/refresh-log.md"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "status": 200,
+            "sha256": "0ce2f67b2a932a3dcdf7558a61da87b3732a4126f805e15dd7472094c59430aa",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md"
+          },
+          {
+            "path": "docs/releases/2026-11-29-vic-morwell-notice.md",
+            "status": 200,
+            "sha256": "65c69ec9b216c492c4873c473769104df2a3761cab8e5efcbabaa3cf18a26e63",
+            "url": "https://p4a.xyz/docs/releases/2026-11-29-vic-morwell-notice.md"
+          },
+          {
+            "path": "sitemap.xml",
+            "status": 200,
+            "sha256": "2cfd8907aedd0721297b13956dd86f8ea03908b08aeb27d9dc5a0789ded0ee14",
+            "url": "https://p4a.xyz/sitemap.xml"
+          },
+          {
+            "path": "states/vic/election/index.html",
+            "status": 200,
+            "sha256": "e59eedae2d2150bc38350c19a9a3640f11d0317cd20a9f51a11df1e138f54984",
+            "url": "https://p4a.xyz/states/vic/election/index.html"
+          }
+        ]
+      },
+      {
+        "commit": "26c74d00eafa481f11b0f4174db82497a81691fc",
+        "tree": "77b29d30ecd3db6d5505f82d874df57c83105854",
+        "deployedOn": "2026-11-29",
+        "deployedAt": "2026-11-29T07:24:47Z",
+        "verifiedAt": "2026-11-29T07:28:06.211Z",
+        "scope": "Tasmanian Senate: primary APH service data and the dated Tasmanian parliamentary record verify Jonathon Duniam resigned and his service ended on 25 November. His superseded serving entry is removed and archived exactly. A clearly labelled status record explains that the successor remains unverified. No current empty seat, successor, party affiliation or oath is inferred; the other eleven named entries retain their dates.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770099",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770306",
+        "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+        "verifiedPaths": [
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/places/federal.json",
+          "content/places/history/tas-senate-before-replacement-review-2026-11-29.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-11-29-tas-senate-replacement.md",
+          "sitemap.xml",
+          "states/tas/federal/senate/index.html",
+          "states/tas/places/federal/index.html",
+          "states/tas/places/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770349"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+        },
+        "releaseName": "tas-senate-replacement",
+        "evidence": "content/places/sources/election-review-2026-11-29.json",
+        "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770099",
+            "updated": "2026-11-29T07:24:47Z",
+            "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770306",
+            "updated": "2026-11-29T07:27:55Z",
+            "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770349",
+            "updated": "2026-11-29T07:23:43Z",
+            "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "status": 200,
+            "sha256": "3ad09f0a3b7cb72d75cb4b5e7d7b5fd554a6f2fd269bc0032af00f31419e5e1e",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+          },
+          {
+            "path": "content/places/federal.json",
+            "status": 200,
+            "sha256": "22fb1ced624c856e24f3a9d576932d9eb97ef6f73b56a45899c88a4517ebf7d2",
+            "url": "https://p4a.xyz/content/places/federal.json"
+          },
+          {
+            "path": "content/places/history/tas-senate-before-replacement-review-2026-11-29.json",
+            "status": 200,
+            "sha256": "43a838c921ba9ca5223e58679241443d6c9a7d22025eae76000919802ea913c6",
+            "url": "https://p4a.xyz/content/places/history/tas-senate-before-replacement-review-2026-11-29.json"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "status": 200,
+            "sha256": "dbd6854e1d0eb547e8115796fad8c78df33d37706a99a7e61540d4fb17cdadd5",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "status": 200,
+            "sha256": "6a50e3e25b2ffaa91017c29e80d1ba61dfdaa5a1219dab14a78a7630d165d826",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "status": 200,
+            "sha256": "fa843b893694ae170112131f49c32f8f7d6f3141bdf93244bb7266ec23d17131",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+          },
+          {
+            "path": "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+            "status": 200,
+            "sha256": "b738e31e1628a5555d2e59312239142bd5af4134462c775328c029a8c4029ba7",
+            "url": "https://p4a.xyz/content/places/sources/tas-senate-replacement-review-2026-11-29.json"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "status": 200,
+            "sha256": "09604cf9cefb8294f74b6eff0ccb2f46ba061e084fc90fbbc91ae6003deb1615",
+            "url": "https://p4a.xyz/content/refresh-log.md"
+          },
+          {
+            "path": "docs/releases/2026-11-29-tas-senate-replacement.md",
+            "status": 200,
+            "sha256": "97a4dbba815ec74a5db1de6af92d4a9816287442128bb310c63e46714ab441d3",
+            "url": "https://p4a.xyz/docs/releases/2026-11-29-tas-senate-replacement.md"
+          },
+          {
+            "path": "sitemap.xml",
+            "status": 200,
+            "sha256": "d68fb87c0255cfb62f07593ab84f472b2c3546751c70b3d87157439af605a651",
+            "url": "https://p4a.xyz/sitemap.xml"
+          },
+          {
+            "path": "states/tas/federal/senate/index.html",
+            "status": 200,
+            "sha256": "f11685b831555ba2b33e0c342bc67a6333941608ecfef81d0c14cd0f53c493e4",
+            "url": "https://p4a.xyz/states/tas/federal/senate/index.html"
+          },
+          {
+            "path": "states/tas/places/federal/index.html",
+            "status": 200,
+            "sha256": "6fe3a5e4af27b5c65a2128968791d88861ba8a4941f65ca5bed144d5a77eaca0",
+            "url": "https://p4a.xyz/states/tas/places/federal/index.html"
+          },
+          {
+            "path": "states/tas/places/index.html",
+            "status": 200,
+            "sha256": "7c7be90c5f6240c9e235aff98b709f334a3967f34070e154ad1d6e29356d5722",
+            "url": "https://p4a.xyz/states/tas/places/index.html"
+          }
+        ]
+      }
+    ],
+    "browserReview": "outstanding: no cloud browser available",
+    "note": "2 factual content revisions completed recorded Pages, Civic, Storage and bounded live HTTP verification. These receipts do not claim an exhaustive source review, browser acceptance or deployment of their own later metadata commit."
+  },
+  "commissions": [
+    {
+      "jurisdiction": "Commonwealth",
+      "commission": "Australian Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/media/2026/",
+        "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+      ],
+      "outcome": "AEC election hubs unchanged; separate primary evidence verifies Jonathon Duniam’s 25 November Senate resignation. Replacement status remains unverified.",
+      "findings": [
+        "Fresh native home, 2026 media and by-election indexes returned HTTP 200 at 06:57:50-06:59:45 UTC. Farrer on 9 May remains the latest listed by-election.",
+        "The latest reviewed news items are the 27 November signage action and dated 26 November disclosure statement. Neither announces a new public poll.",
+        "A fresh native APH Parliamentary Handbook API response at 07:03:59 UTC marks Jonathon Duniam InCurrentParliament false with ServiceHistory_End 2026-11-25. The official 25 November Tasmanian Legislative Council draft body records the resignation correspondence; this supports a resignation-only correction, not a verified successor."
+      ],
+      "limits": [
+        "The 26 November statement describes legislation awaiting Royal Assent at that publication time; present assent or commencement is not inferred.",
+        "The current API feed is not a complete Senate occupancy proof; Courtney’s absence does not establish an empty seat. No formal selection, oath or current-service proof for a successor was verified. The other eleven named Senate entries retain their prior dates; no complete Commonwealth vacancy or roster audit is claimed."
+      ],
+      "reportSummary": "Fresh native AEC election/media hubs retain Farrer as the latest listed by-election. Separate primary APH service data and the Tasmanian parliamentary record verify Duniam’s 25 November resignation, supporting a former-person correction. Successor/current-service evidence remains unverified; no current empty-seat or complete roster claim is made.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.aec.gov.au/",
+          "https://www.aec.gov.au/media/2026/",
+          "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+        ],
+        "observedUtcWindow": "2026-11-29T06:57:50Z/2026-11-29T06:59:45Z"
+      },
+      "retrievedCopies": [],
+      "sources": [
+        "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+        "https://parliament.tas.gov.au/__data/assets/pdf_file/0022/115960/LC-Wednesday-25-November-2026-Draft-Morning.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "New South Wales",
+      "commission": "NSW Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://elections.nsw.gov.au/",
+        "https://elections.nsw.gov.au/elections",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+        "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins"
+      ],
+      "outcome": "No additional material delta verified against the 28 November detailed-timetable updates.",
+      "findings": [
+        "Official home/news copies crawled today retain the three January by-elections on 16 January 2027; the latest reviewed news is the 26 November donation-report notice.",
+        "Coffs Harbour and Hunters Hill copies retain five/four candidates in ballot order, 12 December polling 8 am-6 pm, early voting from 5 December, postal applications closing 7 December at 5 pm and receipt closing 29 December at 6 pm.",
+        "Cobar remains uncontested with Knight declared 29 October. Tenterfield A Ward detailed copy crawled today matches the 29 literal rows retained on 28 November. Walcha detailed full copy crawled six days ago matches retained dates."
+      ],
+      "limits": [
+        "Ordinary native elections, news and bulletin hub requests returned HTTP 403. Home/news official copies were crawled today; elections copy three weeks old and bulletins copy two weeks old.",
+        "Kempsey detailed requests timed out twice; the current detailed timetable was not freshly reverified. Walcha timed out twice before an older full official copy was available.",
+        "No inferred timezone was added to literal NSW deadline rows; all ballots, withdrawals, councils, vacancies and officeholders were not exhaustively audited."
+      ],
+      "reportSummary": "Native hub requests returned 403. Official home/news and named contest copies retain the known December and January events; Tenterfield details match. Walcha detail is an older copy and Kempsey detail remains inaccessible, so those earlier dates and source gaps remain explicit.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://elections.nsw.gov.au/elections",
+          "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins"
+        ],
+        "observedUtcWindow": "2026-11-29 review"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://elections.nsw.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections",
+          "crawlAge": "3 weeks"
+        },
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins",
+          "crawlAge": "2 weeks"
+        }
+      ],
+      "sources": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election"
+      ]
+    },
+    {
+      "jurisdiction": "Victoria",
+      "commission": "Victorian Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.vec.vic.gov.au/voting/2026-state-election",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/about-us/media/media-releases"
+      ],
+      "outcome": "New 29 November Morwell ballot-paper statement; counting remains provisional.",
+      "findings": [
+        "Fresh native hub, district/region result and Baird sources returned HTTP 200 at 06:57:50-06:58:26 UTC. Declared-final flags remain zero of 88 districts and zero of eight regions; no winner or current-office change is inferred.",
+        "The VEC statement published 29 November reports 21 incorrect Narracan ballot papers issued at a Morwell voting centre on 28 November over 45 minutes. The issue was rectified, those papers could not be traced once placed in the sealed ballot box and monitoring continues.",
+        "Baird nominations remain 14-22 December with noon close; roll closed 25 November at 4 pm, mail-out starts 18 January and return closes 5 February at 6 pm."
+      ],
+      "limits": [
+        "The scoped Morwell notice does not refresh vote totals, countingReview checked 28 November, candidate baseline 2 October, official ballots checked 13 November or the 96 event dates. Results remain provisional; national inputs remain unchanged.",
+        "Baird information-session weekday conflict persists; no unsupported reconciliation is introduced. Full ballot, membership and office audits are not claimed."
+      ],
+      "reportSummary": "Fresh native VEC sources provide a new Morwell ballot-paper incident statement. Counting remains provisional with no declared-final district or region flags observed. Baird milestones match retained evidence, including the separate weekday discrepancy.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.vec.vic.gov.au/voting/2026-state-election",
+          "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov"
+        ],
+        "observedUtcWindow": "2026-11-29T06:57:50Z/2026-11-29T06:58:26Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+          "crawlAge": "today",
+          "limit": "Native media-hub request not separately captured."
+        }
+      ],
+      "sources": [
+        "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election"
+      ]
+    },
+    {
+      "jurisdiction": "Queensland",
+      "commission": "Electoral Commission of Queensland",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements"
+      ],
+      "outcome": "No material election or vacancy delta verified in reviewed sources.",
+      "findings": [
+        "Official web copies crawled today retain Redland on 12 December as a full postal mayoral by-election and the latest 19 November announcement of twelve candidates.",
+        "Postal completion remains 12 December at 6 pm and receipt 22 December at 5 pm. Tablelands Division 1 is a past event."
+      ],
+      "limits": [
+        "Initial restricted native requests failed DNS resolution; approved ordinary native home, events, Redland detail and media requests returned HTTP 403. Retrieved copies are not represented as fresh origin responses.",
+        "Dedicated Redland nomination monitoring ended 19 November and was not restarted. Candidate observation dates and D’Rose history remain unchanged; no exhaustive Queensland council, vacancy, withdrawal or roster audit is claimed."
+      ],
+      "reportSummary": "Native requests returned 403; official copies crawled today retain Redland’s twelve-candidate full postal event and separate completion/receipt deadlines. Dedicated nomination monitoring was not restarted and candidate observation dates remain intact.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://www.ecq.qld.gov.au/",
+          "https://www.ecq.qld.gov.au/elections/election-events",
+          "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election"
+        ],
+        "observedUtcWindow": "2026-11-29 review"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.ecq.qld.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "crawlAge": "today"
+        }
+      ],
+      "sources": [
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election"
+      ]
+    },
+    {
+      "jurisdiction": "Western Australia",
+      "commission": "Western Australian Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.elections.wa.gov.au/",
+        "https://www.elections.wa.gov.au/elections/local",
+        "https://www.elections.wa.gov.au/about-us/media/releases",
+        "https://www.elections.wa.gov.au/about-us/media/whats-new",
+        "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections"
+      ],
+      "outcome": "Reviewed December timetable and targeted Gingin/Bridgetown processes unchanged.",
+      "findings": [
+        "Fresh native WAEC home, local elections, media, news and December extraordinary-election sources returned HTTP 200 around 06:58-07:00 UTC. Notice 2642 retains postal receipt closing 3 December at 6 pm.",
+        "Gingin published 17 November minutes have the same SHA-256 as the 28 November baseline: efb0a5cfcb5b6479dd0a402759566aa6e7f3bc89eb5392602dc047e56f146aba. Reviewed native news/notices/election listings show no later vacancy-process notice.",
+        "Bridgetown reviewed native news/notices retain the known timetable; 5 November minutes remain HTTP 200 with the prior 377,791-byte metadata."
+      ],
+      "limits": [
+        "Gingin minutes still support leaving the vacancy unfilled until the 2027 ordinary election; no exact election day is inferred.",
+        "No full December candidate/withdrawal/ballot reconciliation or broad council/officeholder audit was undertaken."
+      ],
+      "reportSummary": "Fresh native WAEC sources retain the 3 December postal receipt deadline. Gingin minutes match the prior exact digest and reviewed listings provide no later process notice; Bridgetown evidence matches the retained timetable. Candidate, ballot and roster coverage remains bounded.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.elections.wa.gov.au/",
+          "https://www.elections.wa.gov.au/elections/local",
+          "https://www.elections.wa.gov.au/about-us/media/releases",
+          "https://www.elections.wa.gov.au/about-us/media/whats-new",
+          "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+          "https://www.elections.wa.gov.au/about-us/media/releases/2642"
+        ],
+        "observedUtcWindow": "2026-11-29T06:58:00Z/2026-11-29T07:00:00Z"
+      },
+      "retrievedCopies": [],
+      "sources": [
+        "https://www.elections.wa.gov.au/about-us/media/releases/2642",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.gingin.wa.gov.au/news/",
+        "https://www.gingin.wa.gov.au/publicnotices/",
+        "https://www.gingin.wa.gov.au/local-government-elections",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://www.bridgetown.wa.gov.au/news/",
+        "https://www.bridgetown.wa.gov.au/publicnotices/"
+      ]
+    },
+    {
+      "jurisdiction": "South Australia",
+      "commission": "Electoral Commission of South Australia",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election",
+        "https://www.ecsa.sa.gov.au/lg-news",
+        "https://www.ecsa.sa.gov.au/se2026news",
+        "https://www.ecsa.sa.gov.au/elections/current-elections"
+      ],
+      "outcome": "Known April 2027 council timetable unchanged in reviewed sources.",
+      "findings": [
+        "Fresh native ECSA home, 2027 council, local/state news, current elections and the dated July council release returned HTTP 200 around 06:58-07:00 UTC.",
+        "The July release corroborates the previously recorded roll close 4 January at 5 pm, nominations 26 January-9 February noon, mail-out 11-17 March and voting close 7 April at 5 pm.",
+        "The current hub’s 10 April scrutiny/count information was already recorded by the 23 October source review; it is not treated as a new announcement."
+      ],
+      "limits": [
+        "Native Council Elections SA key-dates returned HTTP 403. No new timezone wording was established and no timezone is inferred.",
+        "This does not establish exhaustive council vacancies, nominations, party registers or current office."
+      ],
+      "reportSummary": "Fresh native ECSA sources match the retained April 2027 council timetable. The separate council key-dates page returned 403 and unprinted timezone details remain unresolved. Older scrutiny information is not promoted to a new event.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.ecsa.sa.gov.au/",
+          "https://www.ecsa.sa.gov.au/2027-council-election",
+          "https://www.ecsa.sa.gov.au/lg-news",
+          "https://www.ecsa.sa.gov.au/se2026news",
+          "https://www.ecsa.sa.gov.au/elections/current-elections",
+          "https://www.ecsa.sa.gov.au/lg-news/lg-08072026"
+        ],
+        "observedUtcWindow": "2026-11-29T06:58:00Z/2026-11-29T07:00:00Z"
+      },
+      "retrievedCopies": [],
+      "otherNativeAccess": [
+        {
+          "url": "https://www.councilelections.sa.gov.au/about/key-dates",
+          "statusCode": 403
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Tasmania",
+      "commission": "Tasmanian Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.tec.tas.gov.au/local-government/",
+        "https://www.tec.tas.gov.au/house-of-assembly/",
+        "https://www.tec.tas.gov.au/media/"
+      ],
+      "outcome": "Known TEC consent deadline and May 2027 Council timing unchanged; separate Senate resignation verified with successor gap retained.",
+      "findings": [
+        "Official home, vacancies, Legislative Council, local-government and House of Assembly copies were crawled today. Derwent Valley retains Dracoulis’ 16 November resignation and noon 30 November candidate-consent deadline, with outcome still future.",
+        "Legislative Council information retains May 2027 for Derwent, Mersey and Windermere without an exact polling day."
+      ],
+      "limits": [
+        "Ordinary native requests to all six reviewed TEC hubs returned HTTP 403. The media open copy is four days old even though its search listing says today; open-copy age is retained.",
+        "Candidate consents, recount timing, result and full TEC rosters were not freshly established. The separate Senate primary review verifies Duniam’s resignation only; formal successor selection, oath and current-service proof remain unverified."
+      ],
+      "reportSummary": "Native TEC requests returned 403. Today’s official vacancy/election copies retain the noon 30 November Derwent Valley consent deadline and pending outcome, plus May 2027 Council timing without an exact day. A separate primary parliamentary review verifies Duniam’s Senate resignation, with replacement status unresolved.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://www.tec.tas.gov.au/",
+          "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "https://www.tec.tas.gov.au/legislative-council/",
+          "https://www.tec.tas.gov.au/local-government/",
+          "https://www.tec.tas.gov.au/house-of-assembly/",
+          "https://www.tec.tas.gov.au/media/"
+        ],
+        "observedUtcWindow": "2026-11-29T06:58:00Z/2026-11-29T07:00:00Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.tec.tas.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/legislative-council/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/house-of-assembly/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/media/",
+          "crawlAge": "4 days"
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Australian Capital Territory",
+      "commission": "Elections ACT",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+      ],
+      "outcome": "No material election, vacancy or determined-boundary delta verified.",
+      "findings": [
+        "Fresh ordinary native HTTP 200 home, elections, current-term vacancy-register and redistribution responses retain the existing election timing and Rattenbury/Vassarotti outcome. The register still records one casual vacancy since the 2024 election.",
+        "Rattenbury resigned 15 May and Vassarotti was formally declared 5 June. Redistribution suggestions/comments are closed; the proposal is anticipated early 2027 and proposal/final determination remain pending."
+      ],
+      "limits": [
+        "The web reader timed out on the vacancy register; fresh ordinary native response supplied its body.",
+        "No complete Assembly membership, party register, legal change or new boundary edition audit is claimed."
+      ],
+      "reportSummary": "Fresh native home, election, vacancy-register and redistribution bodies match existing records. Consultation is closed; proposal and final determination remain pending. No new map or complete membership/party audit is inferred.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.elections.act.gov.au/",
+          "https://www.elections.act.gov.au/elections",
+          "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+        ],
+        "observedUtcWindow": "2026-11-29 review before 2026-11-29T07:00:00Z"
+      },
+      "retrievedCopies": []
+    },
+    {
+      "jurisdiction": "Northern Territory",
+      "commission": "Northern Territory Electoral Commission",
+      "checked": "2026-11-29",
+      "hubUrls": [
+        "https://ntec.nt.gov.au/",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices"
+      ],
+      "outcome": "Known Milngin early-voting hours and opening-source conflict unchanged.",
+      "findings": [
+        "The detailed voting-options HTML and dated 20 November release retain Darwin early voting 30 November-2 December, 8:30 am-4 pm. The linked detailed PDF text agrees. Yesterday’s canonical 4 pm close is unchanged.",
+        "The summary updated 23 November still prints early voting from 23 November at 8:30 am, conflicting with the detailed sources. Mobile voting remains separately from 23 November at 9 am.",
+        "Two nominees and the MCTAGGART/McTahhart discrepancy remain attributed to the 21 November review. Overseas postal applications close 29 November at 6 pm Darwin, still future at this review; local applications close 1 December at 6 pm. Dispatch, completion, receipt and scheduled declaration remain separate."
+      ],
+      "limits": [
+        "Approved ordinary native home, current-election, public-notice, voting and timetable requests returned HTTP 403. No bypass was attempted.",
+        "Official copies: home today; current elections two days; summary yesterday; candidate list last week; voting options five days; 20 November release last week; 2026 media index six days. The public-notice open copy says last week while a search rendering says today; neither is represented as fresh native origin.",
+        "Detailed PDF text was crawled four days ago and marked correct as at 20 November. No new PDF visual confirmation, printed ACST evidence, winner or current office is claimed; earlier timezone/poll-close/receipt evidence retains its dates."
+      ],
+      "reportSummary": "Native requests returned 403. Detailed official copies retain the 4 pm close and 30 November opening while the summary’s conflicting opening remains explicit. Candidate dates, earlier timezone evidence and separate postal/polling milestones remain intact; no new result is inferred.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://ntec.nt.gov.au/",
+          "https://ntec.nt.gov.au/elections/current-elections",
+          "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable"
+        ],
+        "observedUtcWindow": "2026-11-29 review before 2026-11-29T07:00:00Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "crawlAge": "5 days"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "crawlAge": "yesterday"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases/2026/2026-victoria-daly-regional-council-milngin-ward-supplementary-by-election",
+          "crawlAge": "last week"
+        }
+      ],
+      "sources": [
+        "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases/2026/2026-victoria-daly-regional-council-milngin-ward-supplementary-by-election",
+        "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+        "https://ntec.nt.gov.au/__data/assets/pdf_file/0007/1656808/Final-timetable-2026-Victoria-Daly-Regional-Council,-Milngin-Ward-Supp.pdf"
+      ]
+    }
+  ],
+  "targetedReconciliations": [
+    {
+      "place": "Morwell District",
+      "releaseName": "vic-morwell-notice",
+      "status": "primary-statement-verified",
+      "evidence": "content/elections/vic-morwell-notice-review-2026-11-29.json",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov"
+      ],
+      "finding": "The incident occurred on 28 November and the statement was published on 29 November. A scoped election-guide notice is added; counting review, candidate baseline, official ballot review, vote totals and event dates retain their separate evidence.",
+      "canonical": "content/elections/vic-2026.json",
+      "release": "docs/releases/2026-11-29-vic-morwell-notice.md",
+      "primaryEvidence": [
+        {
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+          "method": "ordinary native HTTPS GET",
+          "statusCode": 200,
+          "bytes": 139072,
+          "sha256": "018c6e789505695e253f4ae38163031e9622164d3b32f94203ce3c7dade24b88",
+          "dateHeader": "2026-11-29T06:59:18Z",
+          "supports": "Incident occurred 28 November; statement published and checked 29 November.",
+          "limit": "Does not refresh countingReview checked 28 November, candidate baseline 2 October, official ballots 13 November, national inputs, vote totals or officeholders."
+        }
+      ]
+    },
+    {
+      "place": "Tasmanian Senate vacancy and replacement",
+      "releaseName": "tas-senate-replacement",
+      "status": "primary-resignation-verified-successor-unverified",
+      "finding": "Tasmanian Senate: primary APH service data and the dated Tasmanian parliamentary record verify Jonathon Duniam’s resignation and service ending on 25 November. His former-person record is corrected and a non-person record preserves the unresolved replacement status. No successor, current vacancy, party affiliation or oath is inferred; the other eleven named entries retain their dates.",
+      "evidence": "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+      "sourceUrls": [
+        "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+        "https://parliament.tas.gov.au/__data/assets/pdf_file/0022/115960/LC-Wednesday-25-November-2026-Draft-Morning.pdf"
+      ],
+      "primaryEvidence": [
+        {
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "method": "ordinary native HTTPS GET",
+          "observedAt": "2026-11-29T07:03:59Z",
+          "statusCode": 200,
+          "bytes": 3195,
+          "sha256": "150a8d9bce576f2b998934793cb23817be78b962eb41631211b25ffda4db72f4",
+          "supports": "PHID 263418 InCurrentParliament false and ServiceHistory_End 2026-11-25."
+        },
+        {
+          "url": "https://parliament.tas.gov.au/__data/assets/pdf_file/0022/115960/LC-Wednesday-25-November-2026-Draft-Morning.pdf",
+          "method": "official retrieved PDF text",
+          "crawlAge": "2 days",
+          "supports": "Printed 25 November draft body, pages 3-4, records Governor and President Sue Lines resignation correspondence.",
+          "limit": "Tool title incorrectly says 18 November; printed body date controls. Not a fresh native-origin 200 or proof of successor selection/current service."
+        }
+      ],
+      "replacementEvidenceGap": "Official 26 November joint-proceedings video title and secondary/mirror leads do not prove formal selection, party, oath or current service. API feed omissions do not prove current vacancy."
+    }
+  ],
+  "reviewLimits": [
+    "Source-access denials are not evidence of no change. Retrieved-copy crawl dates are not fresh native-origin response dates.",
+    "Earlier verified office, candidate, boundary and timetable evidence retain their own dates. No inferred current office from provisional counts.",
+    "Every actual new release requires exact workflow-head identity, completed success conclusions, HTTP 200 live digests matching the committed Git blobs and an independent metadata receipt.",
+    "Cloud browser responsive and interaction acceptance remains outstanding.",
+    "The Senate correction is limited to primary proof of Duniam’s resignation and former service. Successor selection, current service and occupancy remain unverified; the unresolved replacement record is not a claim that the seat is presently empty."
+  ]
+}

@@ -3044,6 +3044,273 @@
           "url": "https://p4a.xyz/states/nsw/index.html"
         }
       ]
+    },
+    {
+      "commit": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+      "tree": "1e351d07ebd78b872b50a32d33567906c7fe99ec",
+      "deployedOn": "2026-11-29",
+      "deployedAt": "2026-11-29T07:13:30Z",
+      "verifiedAt": "2026-11-29T07:17:01.337Z",
+      "scope": "Victoria: the VEC statement published on 29 November reports that 21 Morwell voters were issued Narracan lower-house papers at one issuing point at Newborough East for about 45 minutes on 28 November. The error was corrected; the papers could not be traced after entering the sealed box and monitoring continues. The guide records that attributed notice. Earlier polling, candidate, ballot and counting-check dates remain unchanged; no result is inferred.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905779",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905974",
+      "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+      "verifiedPaths": [
+        "assets/vic-election-data.js",
+        "content/elections/vic-2026.json",
+        "content/elections/vic-morwell-notice-review-2026-11-29.json",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/vic.md",
+        "content/refresh-log.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-11-29-vic-morwell-notice.md",
+        "sitemap.xml",
+        "states/vic/election/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236906031"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "outstanding",
+        "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+      },
+      "releaseName": "vic-morwell-notice",
+      "evidence": "content/places/sources/election-review-2026-11-29.json",
+      "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905779",
+          "updated": "2026-11-29T07:13:30Z",
+          "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236905974",
+          "updated": "2026-11-29T07:16:51Z",
+          "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46236906031",
+          "updated": "2026-11-29T07:12:38Z",
+          "headSha": "259b46cdf5cfe5a3db966257aecf261b4cd3b600",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/vic-election-data.js",
+          "status": 200,
+          "sha256": "135942f6c1948e00a8b8c96856e581ca94bac146ed3b15a99aabea3035adef10",
+          "url": "https://p4a.xyz/assets/vic-election-data.js"
+        },
+        {
+          "path": "content/elections/vic-2026.json",
+          "status": 200,
+          "sha256": "c1cdd0a069653ce0545d00d463cb1c805b70385874f552bfd38b532915ecd5a3",
+          "url": "https://p4a.xyz/content/elections/vic-2026.json"
+        },
+        {
+          "path": "content/elections/vic-morwell-notice-review-2026-11-29.json",
+          "status": 200,
+          "sha256": "c61762d8742a92a8cf778f73d2c735d53d33ee3ebdc6b66205edf91aca3e6b4b",
+          "url": "https://p4a.xyz/content/elections/vic-morwell-notice-review-2026-11-29.json"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "9c218c828db4fe331796f4e809bc2a8e2e064f436aeb85ffd391cf5ba6d3fde0",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/history/vic.md",
+          "status": 200,
+          "sha256": "37500db190ca962f9a537cb14456b4fd834126ca5ec4ac14759d3e92191758fb",
+          "url": "https://p4a.xyz/content/history/vic.md"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "status": 200,
+          "sha256": "aeb915957bf25aeecb528a8f5392e44ac701ac553bd2de9de36eef54625f545e",
+          "url": "https://p4a.xyz/content/refresh-log.md"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "status": 200,
+          "sha256": "0ce2f67b2a932a3dcdf7558a61da87b3732a4126f805e15dd7472094c59430aa",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md"
+        },
+        {
+          "path": "docs/releases/2026-11-29-vic-morwell-notice.md",
+          "status": 200,
+          "sha256": "65c69ec9b216c492c4873c473769104df2a3761cab8e5efcbabaa3cf18a26e63",
+          "url": "https://p4a.xyz/docs/releases/2026-11-29-vic-morwell-notice.md"
+        },
+        {
+          "path": "sitemap.xml",
+          "status": 200,
+          "sha256": "2cfd8907aedd0721297b13956dd86f8ea03908b08aeb27d9dc5a0789ded0ee14",
+          "url": "https://p4a.xyz/sitemap.xml"
+        },
+        {
+          "path": "states/vic/election/index.html",
+          "status": 200,
+          "sha256": "e59eedae2d2150bc38350c19a9a3640f11d0317cd20a9f51a11df1e138f54984",
+          "url": "https://p4a.xyz/states/vic/election/index.html"
+        }
+      ]
+    },
+    {
+      "commit": "26c74d00eafa481f11b0f4174db82497a81691fc",
+      "tree": "77b29d30ecd3db6d5505f82d874df57c83105854",
+      "deployedOn": "2026-11-29",
+      "deployedAt": "2026-11-29T07:24:47Z",
+      "verifiedAt": "2026-11-29T07:28:06.211Z",
+      "scope": "Tasmanian Senate: primary APH service data and the dated Tasmanian parliamentary record verify Jonathon Duniam resigned and his service ended on 25 November. His superseded serving entry is removed and archived exactly. A clearly labelled status record explains that the successor remains unverified. No current empty seat, successor, party affiliation or oath is inferred; the other eleven named entries retain their dates.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770099",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770306",
+      "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+      "verifiedPaths": [
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/places/federal.json",
+        "content/places/history/tas-senate-before-replacement-review-2026-11-29.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+        "content/refresh-log.md",
+        "docs/releases/2026-11-29-tas-senate-replacement.md",
+        "sitemap.xml",
+        "states/tas/federal/senate/index.html",
+        "states/tas/places/federal/index.html",
+        "states/tas/places/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770349"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "outstanding",
+        "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+      },
+      "releaseName": "tas-senate-replacement",
+      "evidence": "content/places/sources/election-review-2026-11-29.json",
+      "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770099",
+          "updated": "2026-11-29T07:24:47Z",
+          "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770306",
+          "updated": "2026-11-29T07:27:55Z",
+          "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46237770349",
+          "updated": "2026-11-29T07:23:43Z",
+          "headSha": "26c74d00eafa481f11b0f4174db82497a81691fc",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "3ad09f0a3b7cb72d75cb4b5e7d7b5fd554a6f2fd269bc0032af00f31419e5e1e",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/places/federal.json",
+          "status": 200,
+          "sha256": "22fb1ced624c856e24f3a9d576932d9eb97ef6f73b56a45899c88a4517ebf7d2",
+          "url": "https://p4a.xyz/content/places/federal.json"
+        },
+        {
+          "path": "content/places/history/tas-senate-before-replacement-review-2026-11-29.json",
+          "status": 200,
+          "sha256": "43a838c921ba9ca5223e58679241443d6c9a7d22025eae76000919802ea913c6",
+          "url": "https://p4a.xyz/content/places/history/tas-senate-before-replacement-review-2026-11-29.json"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "status": 200,
+          "sha256": "dbd6854e1d0eb547e8115796fad8c78df33d37706a99a7e61540d4fb17cdadd5",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "status": 200,
+          "sha256": "6a50e3e25b2ffaa91017c29e80d1ba61dfdaa5a1219dab14a78a7630d165d826",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "status": 200,
+          "sha256": "fa843b893694ae170112131f49c32f8f7d6f3141bdf93244bb7266ec23d17131",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+        },
+        {
+          "path": "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
+          "status": 200,
+          "sha256": "b738e31e1628a5555d2e59312239142bd5af4134462c775328c029a8c4029ba7",
+          "url": "https://p4a.xyz/content/places/sources/tas-senate-replacement-review-2026-11-29.json"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "status": 200,
+          "sha256": "09604cf9cefb8294f74b6eff0ccb2f46ba061e084fc90fbbc91ae6003deb1615",
+          "url": "https://p4a.xyz/content/refresh-log.md"
+        },
+        {
+          "path": "docs/releases/2026-11-29-tas-senate-replacement.md",
+          "status": 200,
+          "sha256": "97a4dbba815ec74a5db1de6af92d4a9816287442128bb310c63e46714ab441d3",
+          "url": "https://p4a.xyz/docs/releases/2026-11-29-tas-senate-replacement.md"
+        },
+        {
+          "path": "sitemap.xml",
+          "status": 200,
+          "sha256": "d68fb87c0255cfb62f07593ab84f472b2c3546751c70b3d87157439af605a651",
+          "url": "https://p4a.xyz/sitemap.xml"
+        },
+        {
+          "path": "states/tas/federal/senate/index.html",
+          "status": 200,
+          "sha256": "f11685b831555ba2b33e0c342bc67a6333941608ecfef81d0c14cd0f53c493e4",
+          "url": "https://p4a.xyz/states/tas/federal/senate/index.html"
+        },
+        {
+          "path": "states/tas/places/federal/index.html",
+          "status": 200,
+          "sha256": "6fe3a5e4af27b5c65a2128968791d88861ba8a4941f65ca5bed144d5a77eaca0",
+          "url": "https://p4a.xyz/states/tas/places/federal/index.html"
+        },
+        {
+          "path": "states/tas/places/index.html",
+          "status": 200,
+          "sha256": "7c7be90c5f6240c9e235aff98b709f334a3967f34070e154ad1d6e29356d5722",
+          "url": "https://p4a.xyz/states/tas/places/index.html"
+        }
+      ]
     }
   ]
 }
