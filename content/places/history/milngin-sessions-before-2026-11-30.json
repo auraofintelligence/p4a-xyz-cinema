@@ -1,0 +1,274 @@
+{
+  "saved": "2026-11-30",
+  "baseCommit": "459a32ff2588718ba98ab2221b858c77e26334e4",
+  "scope": "Exact prior current events and changed source/coverage/summary values before adding the two literal Nauiyu Council office sessions. Unrelated places, records and implementation dates are unchanged.",
+  "places": [
+    {
+      "placeId": "nt-council-74550",
+      "previousCurrentEvent": {
+        "id": "nt-council-74550-milngin-replacement-timetable-pending-2026",
+        "label": "Milngin Ward replacement by-election",
+        "kind": "by-election",
+        "status": "Contested election · two NTEC-declared candidates",
+        "date": "2026-12-03",
+        "dateBasis": "Scoped 28 November voting-hours review: NTEC's voting-options page and 20 November media release give Darwin early voting from 30 November at 8:30 am until 2 December at 4 pm. The linked detailed timetable text corroborates those hours. The summary timetable, updated 23 November, instead prints 23 November at 8:30 am for early voting; this conflict is retained and the 30 November opening follows the two detailed HTML sources and linked programme. Mobile voting is separately scheduled from 23 November at 9 am. The two declared candidates, ballot order and MCTAGGART/McTahhart spelling discrepancy retain their 21 November evidence and check dates. The detailed HTML also corroborates overseas/local postal application cutoffs of 6 pm on 29 November/1 December, separately from the summary's dispatch cutoffs. Election-day polling close at 6 pm on 3 December and postal receipt at noon on 16 December retain their earlier evidence; the summary's 6 pm election-day row means counting starts. Result declaration remains scheduled for 17 December at 10 am, not an observed result. Australia/Darwin (ACST) retains its earlier reviewed basis; no newly printed timezone is claimed. Official web-source copies were readable on 28 November; ordinary native NTEC GETs returned HTTP 403, and PDF visual confirmation was unavailable.",
+        "timezone": "Australia/Darwin",
+        "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+        "candidates": [
+          {
+            "name": "Andrew Victor MCTAGGART",
+            "contest": "Milngin Ward councillor",
+            "status": "NTEC-declared nominee",
+            "ballotOrder": 1,
+            "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+            "sourceId": "election-review-milngin-candidates-20261121",
+            "checked": "2026-11-21"
+          },
+          {
+            "name": "John BONSON",
+            "contest": "Milngin Ward councillor",
+            "status": "NTEC-declared nominee",
+            "ballotOrder": 2,
+            "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+            "sourceId": "election-review-milngin-candidates-20261121",
+            "checked": "2026-11-21"
+          }
+        ],
+        "checked": "2026-11-28",
+        "dateTime": "2026-12-03T18:00:00+09:30",
+        "milestoneLabel": "election-day voting closes",
+        "nominationsOpen": "2026-11-09",
+        "nominationsClose": "2026-11-20T12:00:00+09:30",
+        "earlyVotingOpens": "2026-11-30T08:30:00+09:30",
+        "earlyVotingCloses": "2026-12-02T16:00:00+09:30",
+        "pollingOpens": "2026-12-03T08:00:00+09:30",
+        "declarationDate": "2026-12-17",
+        "sourceId": "election-review-milngin-voting-20261128",
+        "postalReceiptDeadline": "2026-12-16T12:00:00+09:30",
+        "declarationDateTime": "2026-12-17T10:00:00+09:30",
+        "nominationNoticeUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council-milngin-ward-by-election-nominations-closed",
+        "postalApplicationsCloseOverseas": "2026-11-29T18:00:00+09:30",
+        "postalApplicationsCloseLocal": "2026-12-01T18:00:00+09:30",
+        "contestantNote": "NTEC declares two nominees for one councillor vacancy. Display names follow the current candidate list. The closure notice lists ballot order but spells the first surname McTahhart, while the candidate list spells it MCTAGGART; this source discrepancy is retained. Affiliations are not supplied and are not inferred.",
+        "nominationCoverage": {
+          "officialCandidateCount": 2,
+          "retainedCandidateCount": 2,
+          "complete": true
+        },
+        "seats": 1
+      },
+      "previousSources": [
+        "council-abs-2026-lga",
+        "council-ward-supp-geoscape-nt-native",
+        "council-ward-supp-geoscape-lga-attributes",
+        "council-nt-roster-victoria-daly",
+        "council-nt-2025-ballot-victoria-daly-daguragu-ward",
+        "council-nt-2025-ballot-victoria-daly-milngin-ward",
+        "council-nt-2025-ballot-victoria-daly-pine-creek-ward",
+        "council-nt-2025-ballot-victoria-daly-timber-creek-ward",
+        "council-nt-2025-ballot-victoria-daly-walangeri-ward",
+        "council-nt-ballot-failed-milngin-2026-victoria-daly-milngin-ward",
+        "election-review-milngin-20261030",
+        "election-review-milngin-20261101",
+        "election-review-milngin-20261107",
+        "election-review-milngin-nominations-20261114",
+        "election-review-milngin-cutoff-20261120",
+        "election-review-milngin-candidates-20261121",
+        "election-review-milngin-voting-20261128"
+      ],
+      "previousCoverageNotes": [
+        "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
+        "The Digital Atlas/Geoscape ward layer retains every original polygon part. Its live item says August 2026 while the service description says November 2025; later amendments and individual ward representation require separate reconciliation.",
+        "Dated official council roster snapshot checked 17 October 2026, independently of election results. Full original pages, contacts and biographies remain local-only. Individual profile URLs are retained where explicitly supplied; a roster link is labelled as such.",
+        "Published roster currently supplies four names, with no Milngin member listed. Do not infer an incumbent or a vacancy solely from that omission. The source describes Yvette Williams as deputy for a one-year term from 18 September 2025; that stated term has expired, so the role below is retained only as the published roster label and requires a fresh council appointment record.",
+        "Independent NTEC event page updated 24 August 2026 confirms the Milngin casual vacancy received zero nominations; a replacement election date was not yet announced. No current member is inferred for that ward.",
+        "NTEC’s current-election hub lists the Milngin Ward supplementary by-election. Its 9 November notice confirms nominations opened. The August round, which received zero nominations, remains in the election history.",
+        "The 21 November direct review supersedes the 20 November candidate-verification gap: NTEC now declares two nominees for one Milngin councillor vacancy and a contested election. Display names follow the current candidate list; the declaration notice’s MCTAGGART/McTahhart spelling discrepancy is explicit. Early voting starts 30 November at 8:30 am, distinct from mobile voting on 23 November at 9 am. Historical ballots and the earlier failed round remain unchanged. Closing, postal-application/receipt and ACST evidence retain their earlier review; the updated summary instead labels the postal dates as dispatch cutoffs.",
+        "28 November voting-hours correction: NTEC's voting-options page and dated 20 November media release specify Darwin early voting from 30 November to 2 December, 8:30 am to 4 pm; earlyVotingCloses is corrected from 6 pm to 4 pm on 2 December. The summary timetable updated 23 November prints 23 November for early voting, conflicting with both detailed HTML sources and the linked detailed programme; the retained opening is 30 November at 8:30 am. Candidate records and their 21 November dates, the source-name discrepancy, historical ballots, failed round, current-office evidence and all other event instants remain unchanged. Application deadlines, postal dispatch and ballot receipt remain distinct; the 6 pm summary counting row is not polling-close evidence. The timezone retains earlier provenance."
+      ]
+    },
+    {
+      "placeId": "nt-ward-wad03749a797707",
+      "previousCurrentEvent": {
+        "id": "nt-ward-wad03749a797707-milngin-replacement-timetable-pending-2026",
+        "label": "Milngin Ward replacement by-election",
+        "kind": "by-election",
+        "status": "Contested election · two NTEC-declared candidates",
+        "date": "2026-12-03",
+        "dateBasis": "Scoped 28 November voting-hours review: NTEC's voting-options page and 20 November media release give Darwin early voting from 30 November at 8:30 am until 2 December at 4 pm. The linked detailed timetable text corroborates those hours. The summary timetable, updated 23 November, instead prints 23 November at 8:30 am for early voting; this conflict is retained and the 30 November opening follows the two detailed HTML sources and linked programme. Mobile voting is separately scheduled from 23 November at 9 am. The two declared candidates, ballot order and MCTAGGART/McTahhart spelling discrepancy retain their 21 November evidence and check dates. The detailed HTML also corroborates overseas/local postal application cutoffs of 6 pm on 29 November/1 December, separately from the summary's dispatch cutoffs. Election-day polling close at 6 pm on 3 December and postal receipt at noon on 16 December retain their earlier evidence; the summary's 6 pm election-day row means counting starts. Result declaration remains scheduled for 17 December at 10 am, not an observed result. Australia/Darwin (ACST) retains its earlier reviewed basis; no newly printed timezone is claimed. Official web-source copies were readable on 28 November; ordinary native NTEC GETs returned HTTP 403, and PDF visual confirmation was unavailable.",
+        "timezone": "Australia/Darwin",
+        "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+        "candidates": [
+          {
+            "name": "Andrew Victor MCTAGGART",
+            "contest": "Milngin Ward councillor",
+            "status": "NTEC-declared nominee",
+            "ballotOrder": 1,
+            "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+            "sourceId": "election-review-milngin-candidates-20261121",
+            "checked": "2026-11-21"
+          },
+          {
+            "name": "John BONSON",
+            "contest": "Milngin Ward councillor",
+            "status": "NTEC-declared nominee",
+            "ballotOrder": 2,
+            "sourceUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+            "sourceId": "election-review-milngin-candidates-20261121",
+            "checked": "2026-11-21"
+          }
+        ],
+        "checked": "2026-11-28",
+        "dateTime": "2026-12-03T18:00:00+09:30",
+        "milestoneLabel": "election-day voting closes",
+        "nominationsOpen": "2026-11-09",
+        "nominationsClose": "2026-11-20T12:00:00+09:30",
+        "earlyVotingOpens": "2026-11-30T08:30:00+09:30",
+        "earlyVotingCloses": "2026-12-02T16:00:00+09:30",
+        "pollingOpens": "2026-12-03T08:00:00+09:30",
+        "declarationDate": "2026-12-17",
+        "sourceId": "election-review-milngin-voting-20261128",
+        "postalReceiptDeadline": "2026-12-16T12:00:00+09:30",
+        "declarationDateTime": "2026-12-17T10:00:00+09:30",
+        "nominationNoticeUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council-milngin-ward-by-election-nominations-closed",
+        "postalApplicationsCloseOverseas": "2026-11-29T18:00:00+09:30",
+        "postalApplicationsCloseLocal": "2026-12-01T18:00:00+09:30",
+        "contestantNote": "NTEC declares two nominees for one councillor vacancy. Display names follow the current candidate list. The closure notice lists ballot order but spells the first surname McTahhart, while the candidate list spells it MCTAGGART; this source discrepancy is retained. Affiliations are not supplied and are not inferred.",
+        "nominationCoverage": {
+          "officialCandidateCount": 2,
+          "retainedCandidateCount": 2,
+          "complete": true
+        },
+        "seats": 1
+      },
+      "previousSources": [
+        "council-ward-supp-geoscape-nt-native",
+        "council-ward-supp-geoscape-ward-item",
+        "council-ward-supp-geoscape-lga-attributes",
+        "council-nt-2025-ballot-victoria-daly-milngin-ward",
+        "council-nt-ballot-failed-milngin-2026-victoria-daly-milngin-ward",
+        "election-review-milngin-20261030",
+        "election-review-milngin-20261101",
+        "election-review-milngin-20261107",
+        "election-review-milngin-nominations-20261114",
+        "election-review-milngin-cutoff-20261120",
+        "election-review-milngin-candidates-20261121",
+        "election-review-milngin-voting-20261128"
+      ],
+      "previousCoverageNotes": [
+        "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
+        "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
+        "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy.",
+        "Historical ballot joins the verified council parent and exact source ward label; no current officeholder is inferred from the ballot.",
+        "NTEC’s current-election hub lists the Milngin Ward supplementary by-election. Its 9 November notice confirms nominations opened. The August round, which received zero nominations, remains in the election history.",
+        "The 21 November direct review supersedes the 20 November candidate-verification gap: NTEC now declares two nominees for one Milngin councillor vacancy and a contested election. Display names follow the current candidate list; the declaration notice’s MCTAGGART/McTahhart spelling discrepancy is explicit. Early voting starts 30 November at 8:30 am, distinct from mobile voting on 23 November at 9 am. Historical ballots and the earlier failed round remain unchanged. Closing, postal-application/receipt and ACST evidence retain their earlier review; the updated summary instead labels the postal dates as dispatch cutoffs.",
+        "28 November voting-hours correction: NTEC's voting-options page and dated 20 November media release specify Darwin early voting from 30 November to 2 December, 8:30 am to 4 pm; earlyVotingCloses is corrected from 6 pm to 4 pm on 2 December. The summary timetable updated 23 November prints 23 November for early voting, conflicting with both detailed HTML sources and the linked detailed programme; the retained opening is 30 November at 8:30 am. Candidate records and their 21 November dates, the source-name discrepancy, historical ballots, failed round, current-office evidence and all other event instants remain unchanged. Application deadlines, postal dispatch and ballot receipt remain distinct; the 6 pm summary counting row is not polling-close evidence. The timezone retains earlier provenance."
+      ]
+    }
+  ],
+  "previousNtSummary": {
+    "researchStatus": "Scoped 28 November Milngin voting-hours review: NTEC's voting-options page and dated 20 November media release give Darwin early voting from 30 November to 2 December, 8:30 am to 4 pm. The 2 December early-voting close is corrected from 6 pm to 4 pm. The summary timetable updated 23 November instead prints 23 November at 8:30 am for early voting; this conflicts with both detailed HTML sources and the linked detailed programme, so the 30 November opening is retained with that limit. Mobile voting remains separately scheduled from 23 November at 9 am. The two declared candidates, ballot order and surname discrepancy retain the 21 November review and candidate dates. The detailed HTML corroborates overseas/local postal application cutoffs at 6 pm on 29 November/1 December; the summary labels dispatch cutoffs separately. Earlier evidence is retained for election-day polling close at 6 pm on 3 December and completed-ballot receipt at noon on 16 December. The summary's 6 pm election-day entry means counting starts; result declaration remains scheduled for 17 December at 10 am. Australia/Darwin (ACST) retains its earlier reviewed basis; the sources do not newly print a timezone. Official web copies were readable; native NTEC requests returned HTTP 403. Parliament retains its 23 October review: September official roster reconciles 25 MLAs, 17 CLP, 6 Labor and 2 independents; Johnston identity join corrected and Mulka/Nightcliff results retained separately. Other council coverage remains partial; federal profiles were inaccessible in the prior review.",
+    "sources": [
+      {
+        "label": "NTEC about us and next election cycle",
+        "url": "https://ntec.nt.gov.au/about-us"
+      },
+      {
+        "label": "NT Legislative Assembly chamber seating plan",
+        "url": "https://parliament.nt.gov.au/members/chamber-seating/One-page-seating-plan-Feb-2026.pdf"
+      },
+      {
+        "label": "NT Legislative Assembly Ed Smelt member page",
+        "url": "https://parliament.nt.gov.au/members/by-name/Ed-Smelt"
+      },
+      {
+        "label": "ABC Nightcliff result report",
+        "url": "https://www.abc.net.au/news/2026-03-09/nt-labor-ed-smelt-wins-nightcliff-byelection-greens-seat-suki/106432806"
+      },
+      {
+        "label": "nt current roster",
+        "url": "https://parliament.nt.gov.au/members/MASTER-15th-Legislative-Assembly-List-of-Members-for-webpage-September-2026.pdf"
+      },
+      {
+        "label": "nt current davis",
+        "url": "https://parliament.nt.gov.au/members/by-name/justine-davis"
+      },
+      {
+        "label": "nt current paech",
+        "url": "https://parliament.nt.gov.au/members/by-name/chanston-paech"
+      },
+      {
+        "label": "nt current mcgrath",
+        "url": "https://parliament.nt.gov.au/members/by-name/yiwarr-mcgrath"
+      },
+      {
+        "label": "nt current lambley",
+        "url": "https://parliament.nt.gov.au/members/by-name/robyn-jane-lambley"
+      },
+      {
+        "label": "nt current ministry",
+        "url": "https://parliament.nt.gov.au/members/ministry"
+      },
+      {
+        "label": "nt assembly index",
+        "url": "https://ntec.nt.gov.au/elections/past-elections/legislative-assembly"
+      },
+      {
+        "label": "nt mulka results",
+        "url": "https://ntec.nt.gov.au/elections/past-elections/legislative-assembly/2026-mulka-by-election/results"
+      },
+      {
+        "label": "nt mulka timetable",
+        "url": "https://ntec.nt.gov.au/elections/past-elections/legislative-assembly/2026-mulka-by-election/Mulka-timetable"
+      },
+      {
+        "label": "nt nightcliff results",
+        "url": "https://ntec.nt.gov.au/elections/past-elections/legislative-assembly/2026-nightcliff-by-election/results"
+      },
+      {
+        "label": "nt nightcliff timetable",
+        "url": "https://ntec.nt.gov.au/elections/past-elections/legislative-assembly/2026-nightcliff-by-election/timetable"
+      },
+      {
+        "label": "nt ordinary rule",
+        "url": "https://ntec.nt.gov.au/elections/about-elections/legislative-assembly-elections/timetable"
+      },
+      {
+        "label": "nt current elections",
+        "url": "https://ntec.nt.gov.au/elections/current-elections"
+      },
+      {
+        "label": "nt public notices",
+        "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices"
+      },
+      {
+        "label": "NTEC — Milngin nominations and postal applications (checked 14 November 2026)",
+        "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council-milngin-ward-supplementary-by-election-nominations-open"
+      },
+      {
+        "label": "Victoria Daly Regional Council — Milngin by-election timetable (checked 1 November 2026)",
+        "url": "https://www.victoriadaly.nt.gov.au/could-i-be-a-councillor/"
+      },
+      {
+        "label": "NTEC — current Milngin candidate list (checked 21 November 2026)",
+        "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates"
+      },
+      {
+        "label": "NTEC — Milngin declaration and ballot order (checked 21 November 2026; spelling discrepancy retained)",
+        "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council-milngin-ward-by-election-nominations-closed"
+      },
+      {
+        "label": "NTEC — current Milngin timetable, updated 20 November (checked 21 November 2026)",
+        "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable"
+      },
+      {
+        "label": "NTEC - Milngin voting options and Darwin hours (read 28 November 2026; official web copy)",
+        "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options"
+      },
+      {
+        "label": "NTEC - 20 November Milngin declaration and voting-hours release (read 28 November 2026; official web copy)",
+        "url": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases/2026/2026-victoria-daly-regional-council-milngin-ward-supplementary-by-election"
+      }
+    ]
+  }
+}

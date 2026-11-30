@@ -646,3 +646,7 @@ Added the VEC statement about 21 incorrectly issued papers to the Victoria elect
 ## 29 November 2026 - Tasmania Senate resignation and replacement-status gap
 
 Corrected the Tasmania Senate serving list after the Parliamentary Handbook verified that Jonathon Duniam's service ended on 25 November. His exact earlier record is archived; the other eleven named records retain their earlier check dates. An explicit replacement-status placeholder does not assert that a seat is currently empty. Formal replacement selection and present service remain unverified. No House-style by-election or countdown was created. [Scoped review](../docs/releases/2026-11-29-tas-senate-replacement.md).
+
+## 30 November 2026 - Milngin Nauiyu remote voting
+
+Recorded NTEC's published Nauiyu - Council office sessions for 1 December 11:30 am-3:30 pm and 2 December 8:30 am-noon in both current Milngin event records and the NT summary. Literal new session times retain null timezone; no new precise countdown is created. The current official copy was crawled today and marked updated 27 November; ordinary native requests returned 403. Darwin hours, the summary opening-date conflict, general mobile commencement, candidate observation dates and all existing milestone instants are preserved. [Scoped review](../docs/releases/2026-11-30-milngin-remote-voting.md). Build, validation, publication and browser outcomes remain separately recorded.

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-milngin-sessions-20261130",
+  "checked": "2026-11-30",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Two published Nauiyu - Council office remote-voting sessions for the current Milngin replacement election only.",
+  "eventIds": [
+    "nt-council-74550-milngin-replacement-timetable-pending-2026",
+    "nt-ward-wad03749a797707-milngin-replacement-timetable-pending-2026"
+  ],
+  "method": "Read the complete official voting-options web-source body on 30 November; retrieved copy crawled today, page marked updated 27 November. Root independently read the same current body. This is not a fresh native-origin response, and no search snippet is the sole support for the sessions.",
+  "sources": [
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+      "pageLastUpdated": "2026-11-27",
+      "readOn": "2026-11-30",
+      "retrievedCopyCrawlAge": "today",
+      "format": "HTML official retrieved copy",
+      "supports": "Nauiyu - Council office: Tuesday 1 December, 11:30 am to 3:30 pm; Wednesday 2 December, 8:30 am to 12:00 pm. Darwin hours and postal application/completion dates remain unchanged.",
+      "timezone": null
+    }
+  ],
+  "literalRemoteVotingSessions": [
+    {
+      "location": "Nauiyu - Council office",
+      "date": "2026-12-01",
+      "opens": "11:30",
+      "closes": "15:30",
+      "timezone": null,
+      "sourceId": "election-review-milngin-sessions-20261130"
+    },
+    {
+      "location": "Nauiyu - Council office",
+      "date": "2026-12-02",
+      "opens": "08:30",
+      "closes": "12:00",
+      "timezone": null,
+      "sourceId": "election-review-milngin-sessions-20261130"
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+    "statusCode": 403,
+    "observedAt": "2026-11-30T07:09:23Z",
+    "urls": [
+      "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options"
+    ]
+  },
+  "sourceLimits": [
+    "The session table does not print a timezone. New sessions remain literal dates/times with timezone null; no new precise countdown or offset-bearing session instant is created.",
+    "This venue-specific table does not replace the separately evidenced general mobile-voting commencement on 23 November at 9 am. No cancellation or operational conclusion about other stops is inferred from their absence in this table.",
+    "Darwin early voting remains 30 November to 2 December, 8:30 am to 4 pm, retaining the 28 November evidence. The summary timetable updated 23 November still prints the conflicting 23 November early opening; it is not silently resolved.",
+    "Candidate objects and their 21 November observation dates, all existing event milestone instants, earlier timezone evidence, failed round, historical contests and officeholders are preserved.",
+    "Application, dispatch, ballot completion, receipt, polling close, counting and scheduled declaration remain distinct; no winner, result, extension, new affiliation or current office is inferred.",
+    "No build, validator, browser acceptance or publication outcome is claimed by this preparation record."
+  ],
+  "retainedMilestoneInstants": {
+    "dateTime": "2026-12-03T18:00:00+09:30",
+    "nominationsClose": "2026-11-20T12:00:00+09:30",
+    "earlyVotingOpens": "2026-11-30T08:30:00+09:30",
+    "earlyVotingCloses": "2026-12-02T16:00:00+09:30",
+    "pollingOpens": "2026-12-03T08:00:00+09:30",
+    "postalReceiptDeadline": "2026-12-16T12:00:00+09:30",
+    "declarationDateTime": "2026-12-17T10:00:00+09:30",
+    "postalApplicationsCloseOverseas": "2026-11-29T18:00:00+09:30",
+    "postalApplicationsCloseLocal": "2026-12-01T18:00:00+09:30"
+  },
+  "preservedCandidateReview": {
+    "sourceId": "election-review-milngin-candidates-20261121",
+    "checked": "2026-11-21"
+  },
+  "canonicalInputs": [
+    "content/places/councils.json",
+    "content/states/nt.md"
+  ],
+  "priorValues": "content/places/history/milngin-sessions-before-2026-11-30.json"
+}
