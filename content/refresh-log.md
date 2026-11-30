@@ -650,3 +650,9 @@ Corrected the Tasmania Senate serving list after the Parliamentary Handbook veri
 ## 30 November 2026 - Milngin Nauiyu remote voting
 
 Recorded NTEC's published Nauiyu - Council office sessions for 1 December 11:30 am-3:30 pm and 2 December 8:30 am-noon in both current Milngin event records and the NT summary. Literal new session times retain null timezone; no new precise countdown is created. The current official copy was crawled today and marked updated 27 November; ordinary native requests returned 403. Darwin hours, the summary opening-date conflict, general mobile commencement, candidate observation dates and all existing milestone instants are preserved. [Scoped review](../docs/releases/2026-11-30-milngin-remote-voting.md). Build, validation, publication and browser outcomes remain separately recorded.
+
+## 30 November 2026 · Derwent Valley recount conducted
+
+The TEC reports that a Derwent Valley Council councillor recount was conducted on 30 November 2026. Its opened vacancy page reports no current local government vacancies. The named recount outcome and current officeholder have not been verified in this collection. Earlier vacancy/consent records are archived exactly. No winner, present empty seat, exact hour or complete roster is inferred; other source dates and historical ballots are preserved.
+
+[TEC homepage](https://www.tec.tas.gov.au/) · [Scoped review](../docs/releases/2026-11-30-derwent-valley-recount.md) · [Prior records](places/history/derwent-valley-before-2026-11-30.json).

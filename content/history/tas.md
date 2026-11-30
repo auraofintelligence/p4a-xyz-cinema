@@ -279,3 +279,9 @@ The Tasmanian Electoral Commission says Michelle Dracoulis resigned as councillo
 The TEC confirms one councillor vacancy following Michelle Dracoulis’s resignation. The July TEC roster is archived, and the council’s available directory still shows its pre-election membership. Current full membership and declarations of office remain unverified.
 
 [Scoped review](../../docs/releases/2026-11-18-derwent-valley-recount.md) · [Prior records](../../content/places/history/derwent-valley-before-2026-11-18.json)
+
+## 30 November 2026 · Derwent Valley recount conducted
+
+The TEC reports that a Derwent Valley Council councillor recount was conducted on 30 November 2026. Its opened vacancy page reports no current local government vacancies. The named recount outcome and current officeholder have not been verified in this collection. Earlier vacancy/consent records are archived exactly. No winner, present empty seat, exact hour or complete roster is inferred; other source dates and historical ballots are preserved.
+
+[TEC homepage](https://www.tec.tas.gov.au/) · [Scoped review](../../docs/releases/2026-11-30-derwent-valley-recount.md) · [Prior records](../../content/places/history/derwent-valley-before-2026-11-30.json).

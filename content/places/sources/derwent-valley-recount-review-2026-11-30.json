@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-11-30",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Derwent Valley recount conducted-status only; named outcome and current office unverified.",
+  "sourceId": "election-review-derwent-valley-recount-20261130",
+  "sources": [
+    {
+      "title": "TEC homepage",
+      "url": "https://www.tec.tas.gov.au/",
+      "method": "Official retrieved HTML copy opened through web reader",
+      "crawlAge": "today",
+      "finding": "Opened homepage reports Derwent Valley councillor recount conducted on 30 November 2026.",
+      "limit": "Not fresh native-origin 200; no named outcome or exact time."
+    },
+    {
+      "title": "TEC local government vacancies",
+      "url": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+      "method": "Official retrieved HTML copy opened through web reader",
+      "crawlAge": "today",
+      "finding": "Opened page reports no current local government vacancies and offers Recounts/By-elections tabs since 2026.",
+      "limit": "Same-page Recounts rows hidden from reader. Separate search copy still gives earlier invitation despite today crawl label; opened changed body controls."
+    },
+    {
+      "title": "Derwent Valley Council elected members directory",
+      "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+      "method": "Official retrieved HTML copy opened through web reader",
+      "crawlAge": "4 days",
+      "finding": "Opened directory lists six members; does not verify named seventh/recount outcome.",
+      "limit": "Native request 403; older directory is not recount current-office proof."
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+    "statusCode": 403,
+    "urls": [
+      "https://www.tec.tas.gov.au/",
+      "https://www.tec.tas.gov.au/local-government/vacancies.html"
+    ],
+    "observedUtcWindow": "2026-11-30T07:12:07Z/2026-11-30T07:12:08Z"
+  },
+  "councilNativeAccess": {
+    "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+    "statusCode": 403,
+    "observedAt": "2026-11-30T07:14:47Z"
+  },
+  "recountConductedDate": "2026-11-30",
+  "recountConductedDateTime": null,
+  "namedOutcomeVerified": false,
+  "currentOfficeholderVerified": false,
+  "previousConsentInvitation": {
+    "checked": "2026-11-18",
+    "candidateConsentDeadline": "2026-11-30T12:00:00+11:00",
+    "sourceId": "election-review-derwent-valley-vacancy-20261118",
+    "archive": "content/places/history/derwent-valley-before-2026-11-30.json"
+  },
+  "limits": [
+    "No participant consent, named winner, declaration, oath, complete membership, exact recount hour, public poll or future date is inferred.",
+    "Earlier ordinary election, historical ballot, boundary and roster sources keep their dates.",
+    "Conducted date is from changed source body, not expiry of the consent deadline."
+  ]
+}

@@ -9288,6 +9288,15 @@
       "sha256": "985e481d6a15a7552e7b2d6ad6898de23e21ea44b96bd271c197c4387738dce2",
       "verificationMethod": "Current official HTML retrieved body crawled today and marked updated 27 November; native normal HTTPS returns 403. Literal venue-session times retain null timezone; earlier candidate and milestone provenance is preserved.",
       "licence": "Original publisher rights retained. Minimal normalized public facts only; no contacts, images or full raw source pages included."
+    },
+    {
+      "id": "election-review-derwent-valley-recount-20261130",
+      "title": "TEC Derwent Valley councillor recount conducted-status review",
+      "url": "https://www.tec.tas.gov.au/",
+      "checked": "2026-11-30",
+      "rawFile": "content/places/sources/derwent-valley-recount-review-2026-11-30.json",
+      "sha256": "844209813a559c136677c3bc430b503e45a20319c2dbad41ba6687653508080a",
+      "licence": "Source rights retained. Normalised public civic facts only; native access denied and retrieved-copy limits explicit."
     }
   ],
   "layers": [
@@ -215384,19 +215393,19 @@
         "election-review-tas-counting-20261031",
         "election-review-tas-counting-20261101",
         "election-review-tas-counting-20261107",
-        "election-review-derwent-valley-vacancy-20261118"
+        "election-review-derwent-valley-vacancy-20261118",
+        "election-review-derwent-valley-recount-20261130"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
         {
-          "name": "Vacant councillor position",
-          "role": "Councillor vacancy",
+          "name": "Recount outcome verification pending",
+          "role": "Representation status",
           "profileUrl": "https://www.tec.tas.gov.au/local-government/vacancies.html",
-          "profileType": "official vacancy notice",
-          "status": "Vacant since 16 November 2026. TEC recount process underway.",
-          "sourceId": "election-review-derwent-valley-vacancy-20261118",
-          "checked": "2026-11-18",
-          "asAt": "2026-11-16"
+          "profileType": "official recount status source; not an individual profile",
+          "status": "TEC reports the recount was conducted on 30 November 2026. Named outcome and current officeholder remain unverified in this collection.",
+          "sourceId": "election-review-derwent-valley-recount-20261130",
+          "checked": "2026-11-30"
         }
       ],
       "elections": [
@@ -215736,26 +215745,28 @@
           "id": "tas-council-61510-recount-2026-11-16",
           "label": "Derwent Valley Council councillor recount",
           "kind": "recount",
-          "status": "Councillor vacancy confirmed. Candidate consent sought",
+          "status": "Recount conducted; named outcome not verified",
           "date": null,
           "dateTime": null,
           "timingStatus": "awaiting-confirmation",
-          "waitingLabel": "Recount time and result pending",
-          "dateBasis": "The Tasmanian Electoral Commission says Michelle Dracoulis resigned as councillor on 16 November 2026. Unsuccessful candidates from the ordinary election have until noon AEDT on Monday 30 November to consent to the recount. The exact recount time and result are pending.",
+          "waitingLabel": "Recount conducted; named outcome not verified",
+          "dateBasis": "The TEC homepage reports a Derwent Valley Council councillor recount conducted on 30 November 2026. The named outcome, participants and exact time have not been verified in this review. The earlier candidate-consent deadline is retained as historical evidence; no public poll is inferred.",
           "timezone": "Australia/Hobart",
-          "sourceUrl": "https://www.tec.tas.gov.au/local-government/vacancies.html",
-          "sourceId": "election-review-derwent-valley-vacancy-20261118",
-          "checked": "2026-11-18",
+          "sourceUrl": "https://www.tec.tas.gov.au/",
+          "sourceId": "election-review-derwent-valley-recount-20261130",
+          "checked": "2026-11-30",
           "candidateConsentDeadline": "2026-11-30T12:00:00+11:00",
           "candidates": [],
-          "contestantNote": "The TEC has contacted eligible candidates from the 2026 ordinary election. The consent list is pending."
+          "contestantNote": "A recount was conducted on 30 November 2026. The consenting participant list and named outcome have not been verified in this collection.",
+          "recountConductedDate": "2026-11-30",
+          "candidateConsentDeadlineStatus": "Earlier consent invitation, checked 18 November; retained as historical evidence and superseded by the conducted notice."
         }
       ],
       "coverageNotes": [
         "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
         "All three 2022 office contests retain separate TEC final ballot/declaration facts. A 2022 winner is not inferred to be a current officeholder.",
         "TEC update at 10:30pm AEDT on 31 October: all mayoral and deputy-mayoral elections are complete. Councillor counting adjourned and resumes Monday 2 November; some councillor results are already final. Individual declarations and current-office changes are not certified by this update. Checked 1 November 2026.",
-        "The TEC confirms one councillor vacancy following Michelle Dracoulis’s resignation. The July TEC roster is archived, and the council’s available directory still shows its pre-election membership. Current full membership and declarations of office remain unverified."
+        "The TEC reports the Derwent Valley councillor recount was conducted on 30 November 2026, and its opened vacancy page reports no current local government vacancies. The named outcome, individual current officeholder and complete current membership remain unverified here. The July roster and prior vacancy placeholder are archived separately."
       ],
       "rosterHistory": [
         {
@@ -215851,9 +215862,28 @@
               "sourceId": "council-tas-my-reps-2201"
             }
           ]
+        },
+        {
+          "label": "Vacancy-status placeholder before 30 November recount-conducted review",
+          "checked": "2026-11-18",
+          "asAt": "2026-11-16",
+          "sourceId": "election-review-derwent-valley-vacancy-20261118",
+          "representatives": [
+            {
+              "name": "Vacant councillor position",
+              "role": "Councillor vacancy",
+              "profileUrl": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+              "profileType": "official vacancy notice",
+              "status": "Vacant since 16 November 2026. TEC recount process underway.",
+              "sourceId": "election-review-derwent-valley-vacancy-20261118",
+              "checked": "2026-11-18",
+              "asAt": "2026-11-16"
+            }
+          ],
+          "archive": "content/places/history/derwent-valley-before-2026-11-30.json"
         }
       ],
-      "representationReview": "The TEC confirms one councillor vacancy following Michelle Dracoulis’s resignation. The July TEC roster is archived, and the council’s available directory still shows its pre-election membership. Current full membership and declarations of office remain unverified."
+      "representationReview": "The TEC reports the Derwent Valley councillor recount was conducted on 30 November 2026, and its opened vacancy page reports no current local government vacancies. The named outcome, individual current officeholder and complete current membership remain unverified here. The July roster and prior vacancy placeholder are archived separately."
     },
     {
       "id": "tas-council-61610",

@@ -1434,7 +1434,7 @@ window.P4A_STATE_DATA = [
     "stateType": "State",
     "researchRun": "2026-11-18",
     "researchTimezone": "Australia/Brisbane",
-    "researchStatus": "Focused 9 November election check: TEC confirms counting completed for all 29 councils. Five King Island councillors were elected unopposed. Andrea Bowden and Saverina Stella won the two remaining council seats. After six Tasman councillors were elected unopposed, Alan John Hull won the remaining seat. Individual current-office transitions and full contestant/result coverage are not certified. Other parliamentary and federal facts retain their earlier checks. Scoped 18 November Derwent Valley review: The Tasmanian Electoral Commission says Michelle Dracoulis resigned as councillor on 16 November 2026. Unsuccessful candidates from the ordinary election have until noon AEDT on Monday 30 November to consent to the recount. The exact recount time and result are pending.",
+    "researchStatus": "Focused 9 November election check: TEC confirms counting completed for all 29 councils. Five King Island councillors were elected unopposed. Andrea Bowden and Saverina Stella won the two remaining council seats. After six Tasman councillors were elected unopposed, Alan John Hull won the remaining seat. Individual current-office transitions and full contestant/result coverage are not certified. Other parliamentary and federal facts retain their earlier checks. Scoped 30 November Derwent Valley review: The TEC reports that a Derwent Valley Council councillor recount was conducted on 30 November 2026. Its opened vacancy page reports no current local government vacancies. The named recount outcome and current officeholder have not been verified in this collection.",
     "government": {
       "leaderTitle": "Premier",
       "leader": "Jeremy Rockliff",
@@ -1528,10 +1528,10 @@ window.P4A_STATE_DATA = [
         "date": null,
         "kind": "Council recount",
         "scope": "local-government",
-        "status": "Councillor vacancy confirmed. Candidate consent sought",
+        "status": "Recount conducted; named outcome not verified",
         "timingStatus": "awaiting-confirmation",
-        "note": "The Tasmanian Electoral Commission says Michelle Dracoulis resigned as councillor on 16 November 2026. Unsuccessful candidates from the ordinary election have until noon AEDT on Monday 30 November to consent to the recount. The exact recount time and result are pending.",
-        "source": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "note": "The TEC homepage reports a Derwent Valley Council councillor recount conducted on 30 November 2026. The named outcome, participants and exact time have not been verified in this review. The earlier candidate-consent deadline is retained as historical evidence; no public poll is inferred.",
+        "source": "https://www.tec.tas.gov.au/",
         "timezone": "Australia/Hobart",
         "candidateConsentDeadline": "2026-11-30T12:00:00+11:00",
         "dayMetrics": {
