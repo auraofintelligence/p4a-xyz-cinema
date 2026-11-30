@@ -3311,6 +3311,791 @@
           "url": "https://p4a.xyz/states/tas/places/index.html"
         }
       ]
+    },
+    {
+      "commit": "c4df701275fb16b676b0ada855367ae44c481e9c",
+      "tree": "590052c10a171adb3aac1096c5ad3ab924b4d623",
+      "deployedOn": "2026-11-30",
+      "deployedAt": "2026-11-30T07:45:59Z",
+      "verifiedAt": "2026-11-30T07:48:22.911Z",
+      "scope": "Northern Territory: official detailed Milngin voting information lists Nauiyu Council office remote voting on 1 December 2026 from 11:30 am to 3:30 pm and 2 December from 8:30 am to noon. These new literal sessions retain unspecified timezones and create no offset-bearing clock. Earlier milestones and the 21 November candidate review retain their dates; no winner or current office is inferred.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067471",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067869",
+      "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/places/contracts/nt-council-74550-pattern-contract.json",
+        "content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/milngin-sessions-before-2026-11-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/milngin-sessions-review-2026-11-30.json",
+        "content/refresh-log.md",
+        "content/states/nt.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-11-30-milngin-remote-voting.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/nt/councils/victoria-daly/index.html",
+        "states/nt/index.html",
+        "states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067975"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "outstanding",
+        "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+      },
+      "releaseName": "milngin-remote-sessions",
+      "evidence": "content/places/sources/election-review-2026-11-30.json",
+      "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067471",
+          "updated": "2026-11-30T07:45:59Z",
+          "headSha": "c4df701275fb16b676b0ada855367ae44c481e9c",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067869",
+          "updated": "2026-11-30T07:48:06Z",
+          "headSha": "c4df701275fb16b676b0ada855367ae44c481e9c",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46376067975",
+          "updated": "2026-11-30T07:44:57Z",
+          "headSha": "c4df701275fb16b676b0ada855367ae44c481e9c",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "status": 200,
+          "sha256": "1de182c6afef38ae718b8dc0e866b1d38ce3a87b5bfec963afe69b19ba5ca88a",
+          "url": "https://p4a.xyz/assets/state-data.js"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "eabccbb8c9890b52f0a8e981384dd2c0eba8d29c313edb9cd28e9af67ed8f327",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "da9d96547c1ff199a234792c2cf8068720fc1dfd05e87c61e4c79cb10d7a8be5",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/places/contracts/nt-council-74550-pattern-contract.json",
+          "status": 200,
+          "sha256": "63d69f2f5a36814556f6edab3458746642fc27e223470ffcd80f968e17ea1c04",
+          "url": "https://p4a.xyz/content/places/contracts/nt-council-74550-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json",
+          "status": 200,
+          "sha256": "f1f5b3fd0f3de302827ad72a6f048f74a7b166c22a4805668e2f3831eec7800c",
+          "url": "https://p4a.xyz/content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json"
+        },
+        {
+          "path": "content/places/councils.json",
+          "status": 200,
+          "sha256": "54bb34f9e01b28647bbbea5790593e066f49ca0304c4aff02a2484ba322f5496",
+          "url": "https://p4a.xyz/content/places/councils.json"
+        },
+        {
+          "path": "content/places/history/milngin-sessions-before-2026-11-30.json",
+          "status": 200,
+          "sha256": "6faf0ea1ed13135dfc2970617cedca260cd07f88828183fe7b863ac0e512a2d4",
+          "url": "https://p4a.xyz/content/places/history/milngin-sessions-before-2026-11-30.json"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "status": 200,
+          "sha256": "cf27677e783d5b615fe2ad789ea0a529a87d4ad09803536b413300733245eaa0",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "status": 200,
+          "sha256": "c38efa8e2c4706621ddd516d5795f816393b2a74ec38b6939028749d8abd8fde",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "status": 200,
+          "sha256": "622f3796f0ef63c8758fa1e183fa88b8dd98ef40aea8c8500956827c3521ff02",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+        },
+        {
+          "path": "content/places/sources/milngin-sessions-review-2026-11-30.json",
+          "status": 200,
+          "sha256": "985e481d6a15a7552e7b2d6ad6898de23e21ea44b96bd271c197c4387738dce2",
+          "url": "https://p4a.xyz/content/places/sources/milngin-sessions-review-2026-11-30.json"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "status": 200,
+          "sha256": "cadd945bf6d38459a8e77cc1c2fd5cb682e6c97ba669c21d5e5b104fbd1b2893",
+          "url": "https://p4a.xyz/content/refresh-log.md"
+        },
+        {
+          "path": "content/states/nt.md",
+          "status": 200,
+          "sha256": "caabca0e21b856b246e4d314139320c9d6b02b1e161835b950929e4cf165fc48",
+          "url": "https://p4a.xyz/content/states/nt.md"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "status": 200,
+          "sha256": "09271fbb90aaa9d37631d021673c76afe51807c6bbf7a9ed61719646acde6e1a",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md"
+        },
+        {
+          "path": "docs/releases/2026-11-30-milngin-remote-voting.md",
+          "status": 200,
+          "sha256": "582477ca24fe1c506cc00553e7e476c0586d43f37d0c37cfd44376801f258245",
+          "url": "https://p4a.xyz/docs/releases/2026-11-30-milngin-remote-voting.md"
+        },
+        {
+          "path": "pages/states.html",
+          "status": 200,
+          "sha256": "6cd3e6011495c3f04121f7bd1b5f80c5864320f26f2856a0934fb9db3461f357",
+          "url": "https://p4a.xyz/pages/states.html"
+        },
+        {
+          "path": "sitemap.xml",
+          "status": 200,
+          "sha256": "b6e6ec7b4bc70d1651faf6979d7ab173bf7024aaf7d8dfd4c2d3292efe76e869",
+          "url": "https://p4a.xyz/sitemap.xml"
+        },
+        {
+          "path": "states/nt/councils/victoria-daly/index.html",
+          "status": 200,
+          "sha256": "26a7c4a5ba7ef86f9287ed29ce468c484ca88b4d04381817308fd60246a22aca",
+          "url": "https://p4a.xyz/states/nt/councils/victoria-daly/index.html"
+        },
+        {
+          "path": "states/nt/index.html",
+          "status": 200,
+          "sha256": "848ee7603245ca8b2c156881330a7afc246d09aaf3f80daab51c97c18e2841ec",
+          "url": "https://p4a.xyz/states/nt/index.html"
+        },
+        {
+          "path": "states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html",
+          "status": 200,
+          "sha256": "b91ca92e4b55679fc8af9333a15de2c9d35f863e23515655655a9604f5c4209c",
+          "url": "https://p4a.xyz/states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html"
+        }
+      ]
+    },
+    {
+      "commit": "55cdcfbf077869d89c99129d4adffbcedb643bec",
+      "tree": "786f83f3682d171992c2eccafe954255816644dd",
+      "deployedOn": "2026-11-30",
+      "deployedAt": "2026-11-30T07:59:22Z",
+      "verifiedAt": "2026-11-30T08:02:51.552Z",
+      "scope": "Tasmania: the official TEC home reports that a Derwent Valley councillor recount was conducted on 30 November 2026, and the official vacancy page reports no current local-government vacancies. The named outcome remains unverified because the result table is not exposed in accessible text. The vacancy placeholder records the conducted recount and unresolved named outcome without certifying an empty seat, winner or current officeholder; earlier invitation, consent and council-roster dates remain distinct.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377764797",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377765818",
+      "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/tas.md",
+        "content/places/contracts/tas-council-60210-pattern-contract.json",
+        "content/places/contracts/tas-council-60410-pattern-contract.json",
+        "content/places/contracts/tas-council-60610-pattern-contract.json",
+        "content/places/contracts/tas-council-60810-pattern-contract.json",
+        "content/places/contracts/tas-council-61010-pattern-contract.json",
+        "content/places/contracts/tas-council-61210-pattern-contract.json",
+        "content/places/contracts/tas-council-61410-pattern-contract.json",
+        "content/places/contracts/tas-council-61510-pattern-contract.json",
+        "content/places/contracts/tas-council-61610-pattern-contract.json",
+        "content/places/contracts/tas-council-61810-pattern-contract.json",
+        "content/places/contracts/tas-council-62010-pattern-contract.json",
+        "content/places/contracts/tas-council-62210-pattern-contract.json",
+        "content/places/contracts/tas-council-62410-pattern-contract.json",
+        "content/places/contracts/tas-council-62610-pattern-contract.json",
+        "content/places/contracts/tas-council-62810-pattern-contract.json",
+        "content/places/contracts/tas-council-63010-pattern-contract.json",
+        "content/places/contracts/tas-council-63210-pattern-contract.json",
+        "content/places/contracts/tas-council-63410-pattern-contract.json",
+        "content/places/contracts/tas-council-63610-pattern-contract.json",
+        "content/places/contracts/tas-council-63810-pattern-contract.json",
+        "content/places/contracts/tas-council-64010-pattern-contract.json",
+        "content/places/contracts/tas-council-64210-pattern-contract.json",
+        "content/places/contracts/tas-council-64610-pattern-contract.json",
+        "content/places/contracts/tas-council-64810-pattern-contract.json",
+        "content/places/contracts/tas-council-65010-pattern-contract.json",
+        "content/places/contracts/tas-council-65210-pattern-contract.json",
+        "content/places/contracts/tas-council-65410-pattern-contract.json",
+        "content/places/contracts/tas-council-65610-pattern-contract.json",
+        "content/places/contracts/tas-council-65810-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/derwent-valley-before-2026-11-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/derwent-valley-recount-review-2026-11-30.json",
+        "content/refresh-log.md",
+        "content/states/tas.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-11-30-derwent-valley-recount.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/tas/councils/break-o-day/index.html",
+        "states/tas/councils/brighton/index.html",
+        "states/tas/councils/burnie/index.html",
+        "states/tas/councils/central-coast-tas/index.html",
+        "states/tas/councils/central-highlands-tas/index.html",
+        "states/tas/councils/circular-head/index.html",
+        "states/tas/councils/clarence/index.html",
+        "states/tas/councils/derwent-valley/index.html",
+        "states/tas/councils/devonport/index.html",
+        "states/tas/councils/dorset/index.html",
+        "states/tas/councils/flinders-tas/index.html",
+        "states/tas/councils/george-town/index.html",
+        "states/tas/councils/glamorgan-spring-bay/index.html",
+        "states/tas/councils/glenorchy/index.html",
+        "states/tas/councils/hobart/index.html",
+        "states/tas/councils/huon-valley/index.html",
+        "states/tas/councils/kentish/index.html",
+        "states/tas/councils/king-island/index.html",
+        "states/tas/councils/kingborough/index.html",
+        "states/tas/councils/latrobe-tas/index.html",
+        "states/tas/councils/launceston/index.html",
+        "states/tas/councils/meander-valley/index.html",
+        "states/tas/councils/northern-midlands/index.html",
+        "states/tas/councils/sorell/index.html",
+        "states/tas/councils/southern-midlands/index.html",
+        "states/tas/councils/tasman/index.html",
+        "states/tas/councils/waratah-wynyard/index.html",
+        "states/tas/councils/west-coast/index.html",
+        "states/tas/councils/west-tamar/index.html",
+        "states/tas/index.html",
+        "states/tas/places/councils/index.html",
+        "states/tas/places/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377765810"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "outstanding",
+        "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+      },
+      "releaseName": "derwent-valley-recount",
+      "evidence": "content/places/sources/election-review-2026-11-30.json",
+      "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377764797",
+          "updated": "2026-11-30T07:59:22Z",
+          "headSha": "55cdcfbf077869d89c99129d4adffbcedb643bec",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377765818",
+          "updated": "2026-11-30T08:02:32Z",
+          "headSha": "55cdcfbf077869d89c99129d4adffbcedb643bec",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46377765810",
+          "updated": "2026-11-30T07:58:23Z",
+          "headSha": "55cdcfbf077869d89c99129d4adffbcedb643bec",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "status": 200,
+          "sha256": "0b2d62bd7a9455c17fcfdab92253cd1c864921b69de12516bd2310ad86e8350a",
+          "url": "https://p4a.xyz/assets/state-data.js"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "506b51e7b2696e349271661590009cd323884d9ac64678d0cc451f401da7c417",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "status": 200,
+          "sha256": "901f870d51703eee649991186d7ca83127f8ba8600efccb20f8a32ef5edf1309",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+        },
+        {
+          "path": "content/history/tas.md",
+          "status": 200,
+          "sha256": "000e88265ee4ade45a6b1258182ddd9b8ec88449fc10a341f7f7d8d1afa9bc5b",
+          "url": "https://p4a.xyz/content/history/tas.md"
+        },
+        {
+          "path": "content/places/contracts/tas-council-60210-pattern-contract.json",
+          "status": 200,
+          "sha256": "f8deedf828d455970199180a71f8d29529ce227ec4a9732afdd6e540eb609b85",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-60210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-60410-pattern-contract.json",
+          "status": 200,
+          "sha256": "8b82c9a46324fb15c0fcdb8cdd176d8a700c5ef08542db3b237ad8e7ab3a18c2",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-60410-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-60610-pattern-contract.json",
+          "status": 200,
+          "sha256": "c6a1794c9d305e61c970be9c4febf1d3d5704331acd8acfa1b44d070776de75e",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-60610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-60810-pattern-contract.json",
+          "status": 200,
+          "sha256": "898166ec43a5074f8288dccdac8567417a8d687409a21be92e067ef869949709",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-60810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61010-pattern-contract.json",
+          "status": 200,
+          "sha256": "98ecac595c22176543cb4779dd0bd11bc994584f54c9222e1200361b9e18ca03",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61010-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61210-pattern-contract.json",
+          "status": 200,
+          "sha256": "9eeaa95e4a19d81f7f984147b01a138c6a200eb5a61bccb05a544b2176ca199d",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61410-pattern-contract.json",
+          "status": 200,
+          "sha256": "ca9b8d113bcb74f2f73c8cad28640bde59fec3119059c38f3964d58607448a0d",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61410-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61510-pattern-contract.json",
+          "status": 200,
+          "sha256": "842eab71f0a8d9504597aa38eb00122ec93788a61663b0190be800a2be5d39f9",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61510-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61610-pattern-contract.json",
+          "status": 200,
+          "sha256": "a4237459aa819fc62efec2005f0324996844ad733ca7c8d1dc5a51963b439edd",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-61810-pattern-contract.json",
+          "status": 200,
+          "sha256": "7133a892c15cf6ce37766f33b0933270fd8307f2741d2a1901a07137e03b046e",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-61810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-62010-pattern-contract.json",
+          "status": 200,
+          "sha256": "5a814623dfb4af17dba66b3109fe3f790670328f2f524b16773677202ed9f439",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-62010-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-62210-pattern-contract.json",
+          "status": 200,
+          "sha256": "a39c22ced69bb70c51e00d8f2bb5ed1b309711ff025d73f0ea16b3e3c32774ad",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-62210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-62410-pattern-contract.json",
+          "status": 200,
+          "sha256": "71cf441299d2e3aedea2d5b1f93d1515a17b20d870bad96a3ef635a956ed4060",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-62410-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-62610-pattern-contract.json",
+          "status": 200,
+          "sha256": "eb29d8335876b33d421b0360291016ef905e42d82ea9de0166dd47bbd85ab82c",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-62610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-62810-pattern-contract.json",
+          "status": 200,
+          "sha256": "5450a96845b3eb76ba03b28ca985b335faf3bd0a8ae2bb205b72d201f25877e2",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-62810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-63010-pattern-contract.json",
+          "status": 200,
+          "sha256": "3a69faa3fddbfdc8930301a7edb6e0d91b9da6b3bf77775353dd9876b43ed5f5",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-63010-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-63210-pattern-contract.json",
+          "status": 200,
+          "sha256": "fd8f714364a47ecf42ab59b79343b50837c5b679c0d1ad603f13770ad969ef68",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-63210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-63410-pattern-contract.json",
+          "status": 200,
+          "sha256": "8530316463abc41d04332a1539a226fd51d174cdea40ddc75418c0f753e7fa6f",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-63410-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-63610-pattern-contract.json",
+          "status": 200,
+          "sha256": "ddc0d4410f6b968b4ccaf8e23707a44843e7d9711c30c38d48c31206ed24d318",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-63610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-63810-pattern-contract.json",
+          "status": 200,
+          "sha256": "1f58e4423b6d176f6c1f66637679bd228c0deafff24b682a3452c8b7b0dc6b3d",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-63810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-64010-pattern-contract.json",
+          "status": 200,
+          "sha256": "62fba3eee289bb39992c29b20db5902239f0c268e06498b9c088ee149a7a3523",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-64010-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-64210-pattern-contract.json",
+          "status": 200,
+          "sha256": "d6eebdb97867cf14ce356eccc3443371a8ce5b2fdeb10a92f9afa05468acd4d6",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-64210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-64610-pattern-contract.json",
+          "status": 200,
+          "sha256": "26a46e8bcb6fb0ab2f40a1610b329a5daecff7518f653a9ba1f8003a4af09899",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-64610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-64810-pattern-contract.json",
+          "status": 200,
+          "sha256": "9b0135203782f82818c24b5b548d67d9b56e41da6f755da2fa025884dff64933",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-64810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-65010-pattern-contract.json",
+          "status": 200,
+          "sha256": "61a7ea752bd0642c65f6e31f5f589bd383768c3fe987cadd2a8cfa461fa84bd4",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-65010-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-65210-pattern-contract.json",
+          "status": 200,
+          "sha256": "b63be6c23171d21ce145c3ae3b7018c7f703dc5386de51174117a36c334f8161",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-65210-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-65410-pattern-contract.json",
+          "status": 200,
+          "sha256": "6448edba1a3b6e29ddb7f72bfef55c700b5e1c404e65393b3db0a11b24898e11",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-65410-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-65610-pattern-contract.json",
+          "status": 200,
+          "sha256": "03de7190e61e2f3c8bee41dc8d9ba60efc3c1580cf8415d3abe10dd0b3e628d8",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-65610-pattern-contract.json"
+        },
+        {
+          "path": "content/places/contracts/tas-council-65810-pattern-contract.json",
+          "status": 200,
+          "sha256": "b33e61ef55b2d10d9f08947c503e51bccf71866f3d91c92e0f66c88f342d55d1",
+          "url": "https://p4a.xyz/content/places/contracts/tas-council-65810-pattern-contract.json"
+        },
+        {
+          "path": "content/places/councils.json",
+          "status": 200,
+          "sha256": "0d1a454c5580360a7581536e88daa5be7c7fb9a846800059afefd4f23af89389",
+          "url": "https://p4a.xyz/content/places/councils.json"
+        },
+        {
+          "path": "content/places/history/derwent-valley-before-2026-11-30.json",
+          "status": 200,
+          "sha256": "89a8b53d1a16498daaa7dba247a19e55623e5db5ff9f9bed75dbd4748a8bd2c0",
+          "url": "https://p4a.xyz/content/places/history/derwent-valley-before-2026-11-30.json"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "status": 200,
+          "sha256": "fe188b4fd550f11b6b238e031702dd6b5784333a3f26c8412065ee213211129a",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "status": 200,
+          "sha256": "040666ece1193ec3ec5faf2f636268983c6043c6d9063ec7ff9e80c207631df8",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "status": 200,
+          "sha256": "c8d83a3a8229fa4fd6b399d2ea2bfee2d2fc37895bbfad3b687299ea048983e8",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+        },
+        {
+          "path": "content/places/sources/derwent-valley-recount-review-2026-11-30.json",
+          "status": 200,
+          "sha256": "844209813a559c136677c3bc430b503e45a20319c2dbad41ba6687653508080a",
+          "url": "https://p4a.xyz/content/places/sources/derwent-valley-recount-review-2026-11-30.json"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "status": 200,
+          "sha256": "6cc4da1625a3574e48d9c610582b59053a442faf9eb022c247b7851e2e79ffa4",
+          "url": "https://p4a.xyz/content/refresh-log.md"
+        },
+        {
+          "path": "content/states/tas.md",
+          "status": 200,
+          "sha256": "ab4f360df97da4dc7eefb9fd779bc3c237127227ea8b4430d31762b22ac678ed",
+          "url": "https://p4a.xyz/content/states/tas.md"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "status": 200,
+          "sha256": "1596ed04262f2cc66333168d5206d9fc2d9616fd41ee518d764e501c2f977dd1",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md"
+        },
+        {
+          "path": "docs/releases/2026-11-30-derwent-valley-recount.md",
+          "status": 200,
+          "sha256": "14dd1854672b9e83a9745138980ea18dbec904502d83d7b470ac4ef16da93519",
+          "url": "https://p4a.xyz/docs/releases/2026-11-30-derwent-valley-recount.md"
+        },
+        {
+          "path": "pages/states.html",
+          "status": 200,
+          "sha256": "4249030bf8d97feb92e4fce768276a2acda60c020cc8f1f481eb955190533e7e",
+          "url": "https://p4a.xyz/pages/states.html"
+        },
+        {
+          "path": "sitemap.xml",
+          "status": 200,
+          "sha256": "583545ef04a6873f411b1edd4a4c05f544c3c2f9c25c1b46561a12152c80e86e",
+          "url": "https://p4a.xyz/sitemap.xml"
+        },
+        {
+          "path": "states/tas/councils/break-o-day/index.html",
+          "status": 200,
+          "sha256": "f9f90f751c192d51fe670bcaf93ec2e85033f445d297ed3854abf72997597508",
+          "url": "https://p4a.xyz/states/tas/councils/break-o-day/index.html"
+        },
+        {
+          "path": "states/tas/councils/brighton/index.html",
+          "status": 200,
+          "sha256": "942fb014616c175c37172d7cedd7d7d2b3150ae97afecae9a92e266e72fbe4a1",
+          "url": "https://p4a.xyz/states/tas/councils/brighton/index.html"
+        },
+        {
+          "path": "states/tas/councils/burnie/index.html",
+          "status": 200,
+          "sha256": "7fc1580f1a4571245bbff7f4e2994cecd2853242ec05845df187c71373c509be",
+          "url": "https://p4a.xyz/states/tas/councils/burnie/index.html"
+        },
+        {
+          "path": "states/tas/councils/central-coast-tas/index.html",
+          "status": 200,
+          "sha256": "f19cbdc29632ffbdb1b0141bce7c6330de0c175ad3903efbe301ecf187f8ffc0",
+          "url": "https://p4a.xyz/states/tas/councils/central-coast-tas/index.html"
+        },
+        {
+          "path": "states/tas/councils/central-highlands-tas/index.html",
+          "status": 200,
+          "sha256": "f490835c4b34af74ae552343016ee546a7e1527bab1394cf4c3dde20525d3f1d",
+          "url": "https://p4a.xyz/states/tas/councils/central-highlands-tas/index.html"
+        },
+        {
+          "path": "states/tas/councils/circular-head/index.html",
+          "status": 200,
+          "sha256": "be25c8b55f0b9ea38919761ded8aed3f64d485005a0278dc40330634d8f76d16",
+          "url": "https://p4a.xyz/states/tas/councils/circular-head/index.html"
+        },
+        {
+          "path": "states/tas/councils/clarence/index.html",
+          "status": 200,
+          "sha256": "5f7d7848401d38e9f75b20926185ef4cc4c14908f6e85381fd8569b9ee2b0cf4",
+          "url": "https://p4a.xyz/states/tas/councils/clarence/index.html"
+        },
+        {
+          "path": "states/tas/councils/derwent-valley/index.html",
+          "status": 200,
+          "sha256": "7b82c01bbbc8f8a386d7c39fcebf90f228985f49cb274367570b141fa04101d0",
+          "url": "https://p4a.xyz/states/tas/councils/derwent-valley/index.html"
+        },
+        {
+          "path": "states/tas/councils/devonport/index.html",
+          "status": 200,
+          "sha256": "8a9e50d07d26c730f7611ed1e3c19c717084a00b2b26a518b5caccb130f5446c",
+          "url": "https://p4a.xyz/states/tas/councils/devonport/index.html"
+        },
+        {
+          "path": "states/tas/councils/dorset/index.html",
+          "status": 200,
+          "sha256": "222e1a8ed6729e7018684658a78d15b46b01aeb819c350c13ba6925f65652ff9",
+          "url": "https://p4a.xyz/states/tas/councils/dorset/index.html"
+        },
+        {
+          "path": "states/tas/councils/flinders-tas/index.html",
+          "status": 200,
+          "sha256": "0de145d8fd6315371cc381f125deeda1a6bca3540e53121d00701d52c9a790e6",
+          "url": "https://p4a.xyz/states/tas/councils/flinders-tas/index.html"
+        },
+        {
+          "path": "states/tas/councils/george-town/index.html",
+          "status": 200,
+          "sha256": "11ea8f2c658b749c560b7884cde7c6a096ed57278d16ce942545d35042ca099f",
+          "url": "https://p4a.xyz/states/tas/councils/george-town/index.html"
+        },
+        {
+          "path": "states/tas/councils/glamorgan-spring-bay/index.html",
+          "status": 200,
+          "sha256": "44d8ba4c713b103cff25fa89f2db3ac6a0f9f63202cdb63111b5ee7c9032362d",
+          "url": "https://p4a.xyz/states/tas/councils/glamorgan-spring-bay/index.html"
+        },
+        {
+          "path": "states/tas/councils/glenorchy/index.html",
+          "status": 200,
+          "sha256": "a63f7b70fb159aa854f8876f2e1f56abc9c5730b5aa651d4b0b0acfaaacf6f06",
+          "url": "https://p4a.xyz/states/tas/councils/glenorchy/index.html"
+        },
+        {
+          "path": "states/tas/councils/hobart/index.html",
+          "status": 200,
+          "sha256": "3fcb37164cf28d18a6364a3379b37bc9e6010b1c890267402e581b73ee6783a4",
+          "url": "https://p4a.xyz/states/tas/councils/hobart/index.html"
+        },
+        {
+          "path": "states/tas/councils/huon-valley/index.html",
+          "status": 200,
+          "sha256": "d24f6640f2b6f0993696389142482fce810cacea1361e2f40c2642321cc441e0",
+          "url": "https://p4a.xyz/states/tas/councils/huon-valley/index.html"
+        },
+        {
+          "path": "states/tas/councils/kentish/index.html",
+          "status": 200,
+          "sha256": "fbb7a9f1a8090ce382a980bb6ee06dda10f777824dc84a8d85fb2898612e3b3e",
+          "url": "https://p4a.xyz/states/tas/councils/kentish/index.html"
+        },
+        {
+          "path": "states/tas/councils/king-island/index.html",
+          "status": 200,
+          "sha256": "a7db6f6b10f06abcbd00f8046e6ed76ce024ebb5b0073bb49e4fe61315eef511",
+          "url": "https://p4a.xyz/states/tas/councils/king-island/index.html"
+        },
+        {
+          "path": "states/tas/councils/kingborough/index.html",
+          "status": 200,
+          "sha256": "e764531d8477b0b352bff9cc7ecf3a34f7aca6aadd2145fdafcd51426037e929",
+          "url": "https://p4a.xyz/states/tas/councils/kingborough/index.html"
+        },
+        {
+          "path": "states/tas/councils/latrobe-tas/index.html",
+          "status": 200,
+          "sha256": "440ecf071e306691cabbf04d6341e3f0550888572730a6c9d216c56ae537752a",
+          "url": "https://p4a.xyz/states/tas/councils/latrobe-tas/index.html"
+        },
+        {
+          "path": "states/tas/councils/launceston/index.html",
+          "status": 200,
+          "sha256": "82cb10de9eca21a5600d077448a7e98fe4449969dc970515629e6a854236c416",
+          "url": "https://p4a.xyz/states/tas/councils/launceston/index.html"
+        },
+        {
+          "path": "states/tas/councils/meander-valley/index.html",
+          "status": 200,
+          "sha256": "43269bed908c0f3dfc2f0328be96fcb981a0a7a16ec77cea0949dd8aa577b63d",
+          "url": "https://p4a.xyz/states/tas/councils/meander-valley/index.html"
+        },
+        {
+          "path": "states/tas/councils/northern-midlands/index.html",
+          "status": 200,
+          "sha256": "f2e0c5d1c3e90eb73fe458efdf0256141c4d866fa4d6dc091f48e1cee14ff5ef",
+          "url": "https://p4a.xyz/states/tas/councils/northern-midlands/index.html"
+        },
+        {
+          "path": "states/tas/councils/sorell/index.html",
+          "status": 200,
+          "sha256": "4903afa4e34fd88e59ae3d9a9d8a31a42524e343278b7f6be48585da9791a383",
+          "url": "https://p4a.xyz/states/tas/councils/sorell/index.html"
+        },
+        {
+          "path": "states/tas/councils/southern-midlands/index.html",
+          "status": 200,
+          "sha256": "dd2789917982e4fd3325c34d5347dd3bfddf3181dc7fd8ba91d2ba08bc77b8fe",
+          "url": "https://p4a.xyz/states/tas/councils/southern-midlands/index.html"
+        },
+        {
+          "path": "states/tas/councils/tasman/index.html",
+          "status": 200,
+          "sha256": "2e1db00af26b545396eafc020eb660c6fc7ce28d955e6d32e0ed924eb169b4c9",
+          "url": "https://p4a.xyz/states/tas/councils/tasman/index.html"
+        },
+        {
+          "path": "states/tas/councils/waratah-wynyard/index.html",
+          "status": 200,
+          "sha256": "597f755921097fbe2e89af623a1688bdc8d2a0c1c5a37e57f4c1637f8327cca1",
+          "url": "https://p4a.xyz/states/tas/councils/waratah-wynyard/index.html"
+        },
+        {
+          "path": "states/tas/councils/west-coast/index.html",
+          "status": 200,
+          "sha256": "695600f387a7e32670e397e4248bc067fcc7c178bb1cf14b6047bfc0b36f523f",
+          "url": "https://p4a.xyz/states/tas/councils/west-coast/index.html"
+        },
+        {
+          "path": "states/tas/councils/west-tamar/index.html",
+          "status": 200,
+          "sha256": "45440f43d51641e71cbfa88c20965b12abc98da4bf5eef9eaa2d5cdb40b6f545",
+          "url": "https://p4a.xyz/states/tas/councils/west-tamar/index.html"
+        },
+        {
+          "path": "states/tas/index.html",
+          "status": 200,
+          "sha256": "33d71c3874d5edc97d2c887b3ab6bceee67082fd2b03ef8e8875a12de2fb5e53",
+          "url": "https://p4a.xyz/states/tas/index.html"
+        },
+        {
+          "path": "states/tas/places/councils/index.html",
+          "status": 200,
+          "sha256": "f5ee901a5859f718935e378440191f4a5a3560b1dcfe5ddba4127592b478198e",
+          "url": "https://p4a.xyz/states/tas/places/councils/index.html"
+        },
+        {
+          "path": "states/tas/places/index.html",
+          "status": 200,
+          "sha256": "5c06bfdbccaa823557fd53fc4f3e69d8a14cd8b6f30c8d6bf898c1e3fd64fa9f",
+          "url": "https://p4a.xyz/states/tas/places/index.html"
+        }
+      ]
     }
   ]
 }
