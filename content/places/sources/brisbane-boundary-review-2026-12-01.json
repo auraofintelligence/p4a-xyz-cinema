@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-01",
+  "checkTimezone": "Australia/Brisbane",
+  "sourceId": "election-review-brisbane-boundary-20261201",
+  "scope": "Brisbane City Council ward-boundary suggestions round only. No determined boundary, election or current-office change.",
+  "sources": [
+    {
+      "title": "ECQ Brisbane City Council ward boundary review",
+      "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+      "method": "Official retrieved HTML opened through web reader",
+      "crawlAge": "today",
+      "finding": "Public suggestions from 16 November at 09:00 to 7 December at 17:00; referral on 24 September 2026; proposed report and wards for further consultation expected early 2027. No timezone printed."
+    },
+    {
+      "title": "ECQ 30 November 2026 media reminder",
+      "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+      "published": "2026-11-30",
+      "method": "Official retrieved HTML opened through web reader",
+      "crawlAge": "today",
+      "finding": "Review covers 26 wards ahead of the 2028 local elections; suggestions close on 7 December at 17:00; proposals expected early 2027 and finalisation expected late 2027. No exact finalisation date or newly determined geometry."
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with normal TLS; no bypass",
+    "statusCode": 403,
+    "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+    "observedUtcWindow": "2026-12-01T07:01:35.307010Z/2026-12-01T07:01:35.389550Z"
+  },
+  "review": {
+    "stage": "public suggestions",
+    "referralDate": "2026-09-24",
+    "opens": {
+      "date": "2026-11-16",
+      "time": "09:00",
+      "timezone": null
+    },
+    "closes": {
+      "date": "2026-12-07",
+      "time": "17:00",
+      "timezone": null
+    },
+    "proposedReportExpected": "early 2027",
+    "finalisationExpected": "late 2027",
+    "exactFutureDeterminationDate": null,
+    "currentGeometryChanged": false
+  },
+  "limits": [
+    "The source does not print a timezone; no offset-bearing instant or clock is introduced.",
+    "Early/late 2027 are expectations, not determined boundaries or exact dates.",
+    "Current mapped boundary edition, all 26 ward historical contests, candidates, officeholder check dates and ordinary-election records are preserved.",
+    "The invitation links official submission methods/publication guidelines. No form is submitted or contact made.",
+    "Restricted-execution DNS failures were not HTTP responses; the separately approved ordinary native request returned 403."
+  ]
+}

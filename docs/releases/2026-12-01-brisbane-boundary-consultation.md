@@ -1,0 +1,11 @@
+# 1 December 2026 · Brisbane ward-boundary consultation
+
+Scoped 1 December 2026 Brisbane ward-boundary review: ECQ's dedicated review page and 30 November reminder invite public suggestions from 16 November at 9am until 7 December 2026 at 5pm. Neither opened body prints a timezone, so these are literal dates and times without an exact countdown. A proposed report and proposed wards for further consultation are expected in early 2027; finalisation is expected in late 2027. These are consultation stages, not determined or effective boundaries. Current mapped geometry, ward identities, election history, officeholder evidence and existing election dates retain their earlier sources. See the official review page for submission methods and publication guidelines.
+
+This scoped record adds the invitation and its publication context. It preserves the complete previous place record, current geometry/joins/edition, representatives and their observation dates, every ordinary/historical election and candidate, and all other councils. No state-wide research date is advanced. No polling clock, nomination, boundary proposal map, determined ward or public submission is created.
+
+The dedicated ECQ source and media index were opened as official retrieved copies crawled today. The dedicated source returned 403 to an ordinary native request at 07:01:35 UTC; this is not fresh native-origin confirmation. A prior restricted DNS failure established no HTTP status. Submission/publication instructions remain on the official source page.
+
+Canonical: content/places/councils.json, qld-council-1000. Existing scoped national-place generation supplies the detail/map/source dependants. Root records actual generated routes, validations, exact revision, deployment/live checks and separate browser acceptance.
+
+[ECQ review](https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review) · [30 November reminder](https://www.ecq.qld.gov.au/media/2026-media-statements) · [Source review](../../content/places/sources/brisbane-boundary-review-2026-12-01.json) · [Prior record](../../content/places/history/brisbane-boundary-before-2026-12-01.json).
