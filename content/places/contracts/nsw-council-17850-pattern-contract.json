@@ -30,7 +30,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-11-28"
+      "2026-12-01"
     ]
   },
   "routes": [
@@ -79,7 +79,8 @@
           "election-review-walcha-conflict-20261102",
           "election-review-walcha-date-endorsement-20261116",
           "election-review-walcha-date-20261120",
-          "election-review-walcha-timetable-20261128"
+          "election-review-walcha-timetable-20261128",
+          "election-review-walcha-voting-20261201"
         ],
         "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
         "representatives": [
@@ -185,11 +186,11 @@
             "dateTime": null,
             "nominationsOpen": null,
             "nominationsClose": null,
-            "dateBasis": "Adam Iuston resigned effective 23 October 2026. Walcha Council’s 28 October draft minutes endorsed the NSW Electoral Commission’s preferred date of 16 January 2027. The NSWEC expenditure-cap schedule, updated 19 November 2026, now lists Walcha’s by-election date as 16 January 2027. The date-only clock marks the start of that date in Sydney. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. Nominations open 7 December and close 16 December at noon; no opening hour is printed. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Early voting opens 9 January and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately.",
+            "dateBasis": "Adam Iuston resigned effective 23 October 2026. Walcha Council’s 28 October draft minutes endorsed the NSW Electoral Commission’s preferred date of 16 January 2027. The NSWEC expenditure-cap schedule, updated 19 November 2026, now lists Walcha’s by-election date as 16 January 2027. The date-only clock marks the start of that date in Sydney. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. Nominations open 7 December and close 16 December at noon; no opening hour is printed. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Walcha voting-session update checked 1 December 2026: Nowendoc mobile voting is 9 January from 10 am to 2 pm. Early voting opens 11 January at 8:30 am and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately.",
             "timezone": "Australia/Sydney",
             "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
-            "sourceId": "election-review-walcha-timetable-20261128",
-            "checked": "2026-11-28",
+            "sourceId": "election-review-walcha-voting-20261201",
+            "checked": "2026-12-01",
             "candidates": [],
             "councilEndorsedDate": "2027-01-16",
             "timingStatus": "date-confirmed",
@@ -317,11 +318,12 @@
               },
               {
                 "label": "Early voting opens",
-                "date": "2027-01-09",
-                "time": null,
+                "date": "2027-01-11",
+                "time": "08:30",
                 "timezone": null,
                 "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
-                "checked": "2026-11-28"
+                "checked": "2026-12-01",
+                "sourceId": "election-review-walcha-voting-20261201"
               },
               {
                 "label": "Telephone-assisted applications and voting open (blind or low vision eligibility)",
@@ -426,6 +428,18 @@
                 "timezone": null,
                 "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
                 "checked": "2026-11-28"
+              }
+            ],
+            "mobileVotingSessions": [
+              {
+                "location": "Nowendoc",
+                "date": "2027-01-09",
+                "opens": "10:00",
+                "closes": "14:00",
+                "timezone": null,
+                "sourceId": "election-review-walcha-voting-20261201",
+                "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+                "checked": "2026-12-01"
               }
             ]
           }

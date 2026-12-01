@@ -310,3 +310,9 @@ NSWEC now publishes the detailed January by-election timetable. This supersedes 
 ## 28 November 2026 - Tenterfield Shire Council (A Ward) detailed timetable
 
 NSWEC now publishes the detailed January by-election timetable. This supersedes the earlier scoped statement that detailed nomination and polling times were awaiting verification. The historical-outline JSON, its research date, rosters, historical contests and prior source records remain unchanged. [Scoped review](../../docs/releases/2026-11-28-tenterfield-timetable.md) · [Source observations](../../content/places/sources/tenterfield-timetable-review-2026-11-28.json) · [Prior event](../../content/places/history/tenterfield-timetable-before-2026-11-28.json).
+
+## 1 December 2026 - Walcha voting timetable update
+
+NSWEC's current timetable lists early voting from 11 January 2027 at 8:30 am and Nowendoc mobile voting on 9 January from 10 am to 2 pm. This supersedes the earlier 9 January early-voting opening in the 28 November review. The new session times retain null timezone. The other 28 timetable rows, historic-outline JSON, broad research dates, rosters and earlier source records remain unchanged.
+
+[Scoped review](../../docs/releases/2026-12-01-walcha-voting-timetable.md) · [Source observations](../places/sources/walcha-voting-review-2026-12-01.json) · [Exact prior place and state](../places/history/walcha-voting-before-2026-12-01.json).

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-walcha-voting-20261201",
+  "checked": "2026-12-01",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Walcha Council by-election early-voting opening and one separate Nowendoc mobile-voting session only.",
+  "placeId": "nsw-council-17850",
+  "eventId": "nsw-council-17850-vacancy-2026-10-23",
+  "source": {
+    "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+    "publisher": "NSW Electoral Commission",
+    "method": "Two ordinary native HTTPS GETs using Windows Invoke-WebRequest with normal TLS and default client headers. RawContentStream bytes hashed; no access bypass.",
+    "pageUpdated": "01 December 2026 at 5:02 PM",
+    "pageUpdatedTimezone": null,
+    "publicationDate": null,
+    "nativeReads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "statusCode": 200,
+        "observedAt": "2026-12-01T07:04:38.4524513Z",
+        "responseBytes": 112587,
+        "sourceBodySha256": "e9ea992f13146b70f620d5813bc8852bebbf3a95e29be8c338a5dfe51ed44e72",
+        "pageUpdated": "01 December 2026 at 5:02 PM",
+        "pageUpdatedTimezone": null
+      },
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "statusCode": 200,
+        "observedAt": "2026-12-01T07:06:34.1611438Z",
+        "responseBytes": 112587,
+        "sourceBodySha256": "eb9fa938d22acf6aa29529de0cd25ed110fcafbde40f03212e72cf1969dca139",
+        "pageUpdated": "01 December 2026 at 5:02 PM",
+        "pageUpdatedTimezone": null
+      }
+    ],
+    "supports": {
+      "earlyVotingOpening": {
+        "date": "2027-01-11",
+        "time": "08:30",
+        "timezone": null
+      },
+      "nowendocMobileVoting": {
+        "date": "2027-01-09",
+        "opens": "10:00",
+        "closes": "14:00",
+        "timezone": null
+      }
+    },
+    "literalSourceWording": [
+      "Saturday, 9 January 2027",
+      "10am - 2pm: Nowendoc mobile voting",
+      "Monday, 11 January 2027",
+      "8:30am: Early voting period opens"
+    ],
+    "timezoneEvidence": "The key-date timetable and page-update label print no timezone. No source timezone or offset is inferred from the existing Australia/Sydney date-only clock.",
+    "retention": "Minimal normalized civic facts, source URLs and response digests only; complete source HTML and incidental personal contacts are not republished."
+  },
+  "priorSourceId": "election-review-walcha-timetable-20261128",
+  "priorChecked": "2026-11-28",
+  "priorEarlyVotingOpening": {
+    "label": "Early voting opens",
+    "date": "2027-01-09",
+    "time": null,
+    "timezone": null,
+    "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+    "checked": "2026-11-28"
+  },
+  "publishedEarlyVotingOpening": {
+    "label": "Early voting opens",
+    "date": "2027-01-11",
+    "time": "08:30",
+    "timezone": null,
+    "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+    "checked": "2026-12-01",
+    "sourceId": "election-review-walcha-voting-20261201"
+  },
+  "literalMobileVotingSessions": [
+    {
+      "location": "Nowendoc",
+      "date": "2027-01-09",
+      "opens": "10:00",
+      "closes": "14:00",
+      "timezone": null,
+      "sourceId": "election-review-walcha-voting-20261201",
+      "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "checked": "2026-12-01"
+    }
+  ],
+  "preservedTimetableRows": 28,
+  "preservedTimetableEvidenceDate": "2026-11-28",
+  "clockHandling": "No offset-bearing earlyVotingOpens field exists in the reviewed current event. Only literal dates/times with timezone:null are updated or added. The existing date-only 16 January Sydney polling clock, day-start basis and every other timing field remain unchanged.",
+  "canonicalInputs": [
+    "content/places/councils.json",
+    "content/states/nsw.md"
+  ],
+  "priorValues": "content/places/history/walcha-voting-before-2026-12-01.json",
+  "sourceLimits": [
+    "The displayed update label is not asserted to be the first-publication date of either changed fact.",
+    "The web reader's Walcha copy was crawled today but omitted the key-dates accordion. The changed facts are supported by two directly read native 200 bodies, not the incomplete retrieved copy.",
+    "Python urllib's earlier native request returned 403; the ordinary Windows client subsequently returned complete 200 bodies. Access outcomes remain client-specific.",
+    "Kempsey and Tenterfield retain their separately reviewed 9 January early-voting openings. No cancellation or operational conclusion about any unlisted venue is inferred.",
+    "All other 28 timetable rows and their 28 November checks, telephone-assisted eligibility and milestones, postal stages, nomination stages, poll day, scheduled count and declaration remain unchanged.",
+    "Candidates, officeholders, party affiliations, leadership history, historic elections and broad NSW research dates are unchanged.",
+    "Count completion on 1 February and declaration on 2 February remain prospective timetable entries, not completed outcomes.",
+    "No build, checks, publication, served-content verification or browser acceptance is claimed by this source-preparation record."
+  ]
+}

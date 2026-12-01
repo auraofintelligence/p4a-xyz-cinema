@@ -668,3 +668,7 @@ The TEC's 30 November 2026 release confirms Melinda Pearce elected councillor in
 Scoped 1 December 2026 Brisbane ward-boundary review: ECQ's dedicated review page and 30 November reminder invite public suggestions from 16 November at 9am until 7 December 2026 at 5pm. Neither opened body prints a timezone, so these are literal dates and times without an exact countdown. A proposed report and proposed wards for further consultation are expected in early 2027; finalisation is expected in late 2027. These are consultation stages, not determined or effective boundaries. Current mapped geometry, ward identities, election history, officeholder evidence and existing election dates retain their earlier sources. See the official review page for submission methods and publication guidelines.
 
 [Official review](https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review) · [Scoped review](../docs/releases/2026-12-01-brisbane-boundary-consultation.md) · [Prior record](places/history/brisbane-boundary-before-2026-12-01.json).
+
+## 1 December 2026 - Walcha voting timetable
+
+NSWEC now lists Walcha early voting from 11 January 2027 at 8:30 am and a separate Nowendoc mobile session on 9 January, 10 am to 2 pm. Literal new times retain null timezone; the date-only polling clock, other 28 timetable rows and earlier source dates remain unchanged. [Scoped review](../docs/releases/2026-12-01-walcha-voting-timetable.md).
