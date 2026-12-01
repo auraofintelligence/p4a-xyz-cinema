@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-01",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Derwent Valley named recount outcome and eleven consenting candidates only; current office and complete membership remain unverified.",
+  "sourceId": "election-review-derwent-valley-result-20261201",
+  "sources": [
+    {
+      "title": "TEC media release index",
+      "url": "https://www.tec.tas.gov.au/media/",
+      "method": "Official retrieved HTML copy opened through web reader",
+      "crawlAge": "today",
+      "finding": "Index links Derwent Valley Council recount complete, media release 30/11/26.",
+      "limit": "Ordinary native request returned 403; the opened copy is not fresh native-origin access."
+    },
+    {
+      "title": "TEC Derwent Valley Council recount complete",
+      "url": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+      "published": "2026-11-30",
+      "method": "Official TEC-linked release body opened through web reader and independently read with ordinary native HTTPS",
+      "crawlAge": "today",
+      "nativeStatusCode": 200,
+      "nativeObservedAt": "2026-12-01T07:06:04.678381Z",
+      "nativeBytes": 21836,
+      "nativeSha256": "e877f7f16c9546d2cd0a72148a44b9ca9262d0c37f3099b4a0cbc74fc6b82f6f",
+      "finding": "Eleven eligible candidates consented; Melinda Pearce elected councillor to serve until the 2030 ordinary elections. Release dated Monday 30 November 2026.",
+      "limit": "Elected outcome does not independently verify oath, taking office or a complete current council roster."
+    },
+    {
+      "title": "TEC Derwent Valley councillor recount abstract",
+      "url": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+      "sourceDate": "2026-11-30",
+      "method": "Official PDF retrieved text opened through web reader",
+      "crawlAge": "today",
+      "finding": "Abstract dates Dracoulis resignation to 16 November and recount to 30 November 2026; names eleven candidates in columns and marks PEARCE elected.",
+      "limit": "Native request returned 403. PDF screenshot failed with Cache miss; no numeric vote values or ballot order are published from this review."
+    },
+    {
+      "title": "TEC homepage and local government vacancies",
+      "urls": [
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/local-government/vacancies.html"
+      ],
+      "method": "Official retrieved HTML bodies opened through web reader",
+      "crawlAge": "today",
+      "finding": "Homepage retains recount conducted on 30 November; vacancies body reports no current local-government vacancies.",
+      "limit": "Named table rows remain hidden in accessible vacancy-page text; neither body independently certifies current office."
+    },
+    {
+      "title": "Derwent Valley Council elected members",
+      "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+      "method": "Official retrieved HTML copy opened through web reader",
+      "crawlAge": "5 days",
+      "finding": "Directory lists six members and supplies no current-office evidence for Pearce.",
+      "limit": "Native request returned 403; the older directory is not a complete contemporaneous roster or proof of an empty seat."
+    },
+    {
+      "title": "Derwent Valley Council homepage and latest news",
+      "urls": [
+        "https://www.derwentvalley.tas.gov.au/",
+        "https://www.derwentvalley.tas.gov.au/home/latest-news"
+      ],
+      "method": "Official retrieved HTML bodies opened through web reader",
+      "crawlAge": "today",
+      "finding": "Reviewed homepage and first news page supply no contemporary Pearce office-transition announcement.",
+      "limit": "Bounded page review and official-domain searches do not establish absence of all other notices."
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+    "statusCode": 403,
+    "urls": [
+      "https://www.tec.tas.gov.au/",
+      "https://www.tec.tas.gov.au/local-government/vacancies.html",
+      "https://www.tec.tas.gov.au/media/",
+      "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+      "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+    ],
+    "observedUtcWindow": "2026-12-01T07:01:09Z/2026-12-01T07:01:11Z"
+  },
+  "recountConductedDate": "2026-11-30",
+  "recountResultDate": "2026-11-30",
+  "announcementDate": "2026-11-30",
+  "recountConductedDateTime": null,
+  "resignationDate": "2026-11-16",
+  "winner": "Melinda Pearce",
+  "eligibleConsentingCandidates": 11,
+  "candidateNames": [
+    "Phillip Bigg",
+    "Nick Cooley",
+    "Justin Derksen",
+    "James Graham",
+    "Matt Hill",
+    "Kerry Kievit",
+    "Tony Nicholson",
+    "Melinda Pearce",
+    "James Randall",
+    "Wayne Shoobridge",
+    "Brody Wiggins"
+  ],
+  "candidateOrder": "Official recount abstract column order; not asserted to be ballot order",
+  "termUntil": "2030 ordinary elections",
+  "termEndExactDate": null,
+  "namedOutcomeVerified": true,
+  "candidateNamesVerified": true,
+  "numericVoteValuesPublished": false,
+  "pdfVisualReview": "Unavailable: screenshot request failed with Cache miss",
+  "currentOfficeholderVerified": false,
+  "previousConductedStatusReview": {
+    "checked": "2026-11-30",
+    "sourceId": "election-review-derwent-valley-recount-20261130",
+    "archive": "content/places/history/derwent-valley-before-2026-12-01.json"
+  },
+  "previousConsentInvitation": {
+    "checked": "2026-11-18",
+    "candidateConsentDeadline": "2026-11-30T12:00:00+11:00",
+    "sourceId": "election-review-derwent-valley-vacancy-20261118",
+    "status": "Earlier consent invitation, checked 18 November; retained as historical evidence and superseded by the conducted notice."
+  },
+  "limits": [
+    "Source announcement/result dates are 30 November; source and candidate checks are 1 December 2026.",
+    "No current office, oath, complete membership, presently empty seat, exact recount hour, public poll or future exact election date is inferred.",
+    "All ordinary election, historical ballot, boundary and earlier roster/source facts retain their own dates.",
+    "No personal profile, party affiliation, ballot order or numeric vote values are guessed."
+  ]
+}

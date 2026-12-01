@@ -1434,7 +1434,7 @@ window.P4A_STATE_DATA = [
     "stateType": "State",
     "researchRun": "2026-11-18",
     "researchTimezone": "Australia/Brisbane",
-    "researchStatus": "Focused 9 November election check: TEC confirms counting completed for all 29 councils. Five King Island councillors were elected unopposed. Andrea Bowden and Saverina Stella won the two remaining council seats. After six Tasman councillors were elected unopposed, Alan John Hull won the remaining seat. Individual current-office transitions and full contestant/result coverage are not certified. Other parliamentary and federal facts retain their earlier checks. Scoped 30 November Derwent Valley review: The TEC reports that a Derwent Valley Council councillor recount was conducted on 30 November 2026. Its opened vacancy page reports no current local government vacancies. The named recount outcome and current officeholder have not been verified in this collection.",
+    "researchStatus": "Focused 9 November election check: TEC confirms counting completed for all 29 councils. Five King Island councillors were elected unopposed. Andrea Bowden and Saverina Stella won the two remaining council seats. After six Tasman councillors were elected unopposed, Alan John Hull won the remaining seat. Individual current-office transitions and full contestant/result coverage are not certified. Other parliamentary and federal facts retain their earlier checks. Scoped 1 December Derwent Valley result review: The TEC's 30 November 2026 release confirms Melinda Pearce elected councillor in the Derwent Valley recount, with eleven eligible candidates consenting. The recount followed Michelle Dracoulis's resignation on 16 November 2026. Pearce was elected to serve until the 2030 ordinary elections; no exact future polling day is inferred. Current office and complete current membership remain unverified in this collection.",
     "government": {
       "leaderTitle": "Premier",
       "leader": "Jeremy Rockliff",
@@ -1528,10 +1528,10 @@ window.P4A_STATE_DATA = [
         "date": null,
         "kind": "Council recount",
         "scope": "local-government",
-        "status": "Recount conducted; named outcome not verified",
+        "status": "Recount complete; Melinda Pearce elected",
         "timingStatus": "awaiting-confirmation",
-        "note": "The TEC homepage reports a Derwent Valley Council councillor recount conducted on 30 November 2026. The named outcome, participants and exact time have not been verified in this review. The earlier candidate-consent deadline is retained as historical evidence; no public poll is inferred.",
-        "source": "https://www.tec.tas.gov.au/",
+        "note": "The TEC's 30 November 2026 release confirms Melinda Pearce elected councillor after eleven eligible candidates consented to the recount. Its abstract dates Michelle Dracoulis's resignation to 16 November and the recount to 30 November 2026. Pearce was elected to serve until the 2030 ordinary elections; this supplies no exact future polling day. Current office, oath and exact recount hour remain unverified. The earlier candidate-consent deadline is retained as historical evidence; no public poll or clock is inferred.",
+        "source": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
         "timezone": "Australia/Hobart",
         "candidateConsentDeadline": "2026-11-30T12:00:00+11:00",
         "dayMetrics": {
@@ -1773,6 +1773,14 @@ window.P4A_STATE_DATA = [
       {
         "label": "TEC statewide count status: completion expected 3 November, not declared; checked 2026-11-02T12:49:52.060088+00:00",
         "url": "https://www.tec.tas.gov.au/local-government/elections-2026/index.html"
+      },
+      {
+        "label": "TEC Derwent Valley recount complete, 30 November 2026; checked 1 December 2026",
+        "url": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw"
+      },
+      {
+        "label": "TEC Derwent Valley recount abstract, 30 November 2026; checked 1 December 2026",
+        "url": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf"
       }
     ],
     "previousResearchRun": "2026-11-02",

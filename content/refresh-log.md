@@ -656,3 +656,9 @@ Recorded NTEC's published Nauiyu - Council office sessions for 1 December 11:30 
 The TEC reports that a Derwent Valley Council councillor recount was conducted on 30 November 2026. Its opened vacancy page reports no current local government vacancies. The named recount outcome and current officeholder have not been verified in this collection. Earlier vacancy/consent records are archived exactly. No winner, present empty seat, exact hour or complete roster is inferred; other source dates and historical ballots are preserved.
 
 [TEC homepage](https://www.tec.tas.gov.au/) · [Scoped review](../docs/releases/2026-11-30-derwent-valley-recount.md) · [Prior records](places/history/derwent-valley-before-2026-11-30.json).
+
+## 1 December 2026 · Derwent Valley recount result
+
+The TEC's 30 November 2026 release confirms Melinda Pearce elected councillor in the Derwent Valley recount, with eleven eligible candidates consenting. The recount followed Michelle Dracoulis's resignation on 16 November 2026. Pearce was elected to serve until the 2030 ordinary elections; no exact future polling day is inferred. Current office and complete current membership remain unverified in this collection. The eleven named contestants retain the abstract's column order. Source/candidate checks are dated 1 December; the announcement and recount result remain dated 30 November. Earlier consent timing, null public polling fields, ordinary elections and rosters are preserved.
+
+[TEC result release](https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw) · [Recount abstract](https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf) · [Scoped review](../docs/releases/2026-12-01-derwent-valley-result.md) · [Prior records](places/history/derwent-valley-before-2026-12-01.json).
