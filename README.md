@@ -8,6 +8,12 @@ The civic workbench is a public, local-first exploration of democratic participa
 
 **README reviewed 25 November 2026. Repository snapshot: 22 November 2026, commit `d5126ab`.** These dates describe the documentation and source revision, not a fresh verification of election, legal or representative information.
 
+## Role in Aura of Intelligence
+
+This is the civic participation, democratic reform and public-evidence component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. P4A connects everyday concerns with local-government, state and federal representation, electorate maps, legal research, public participation and proposed civic institutions. Its policy rooms, personal-intelligence concepts and non-monetary C-Hour model connect civic choices to the system's broader work on capability, ownership and sovereignty.
+
+[Open the website](https://p4a.xyz/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
+
 ## Three complementary P4A workspaces
 
 | Project | Role |
@@ -16,7 +22,7 @@ The civic workbench is a public, local-first exploration of democratic participa
 | [Committees and inquiries](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/) ([source](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries)) | Jurisdiction-specific public participation opportunities, committee directories, hearing/sitting calendars and archives |
 | [People & possibility](https://auraofintelligence.github.io/p4a-membership/) ([source](https://github.com/auraofintelligence/p4a-membership)) | Membership and civic collaboration development, induction, projects, constitution drafts, contribution records and financial planning |
 
-These are separately maintained projects. Public information and participation discovery remain freely accessible. Linking an official inquiry is not permission to represent P4A, submit on someone's behalf, or enrol anyone. The public membership preview does not create real memberships, collect payments or share its sample records with either public information site. P4A is a proposed movement in formation, not a registered political party or an adopted constitution.
+These are separately maintained components of the Aura of Intelligence master system. Public information and participation discovery remain freely accessible. Linking an official inquiry is not permission to represent P4A, submit on someone's behalf, or enrol anyone. The public membership preview does not create real memberships, collect payments or share its sample records with either public information site. P4A is a proposed movement in formation, not a registered political party or an adopted constitution.
 
 ## Current scale and scope
 
@@ -40,13 +46,13 @@ The reviewed Git tree contains 5,465 tracked files totalling 881,450,027 bytes (
 
 ## Latest election and public-record maintenance
 
-The latest recorded scoped publication review is 22 November 2026. See [refresh history](content/refresh-log.md), [publication evidence](content/history/site-publications.json) and [maintenance index](docs/site-maintenance.md) for exact source, date, revision and publication scope.
+The repository's [refresh history](content/refresh-log.md) and [publication evidence](content/history/site-publications.json) now record scoped maintenance through **1 December 2026**. The earlier 25 November README review and 22 November source snapshot remain historical checkpoints; the later entries preserve each affected record's own source and review dates.
 
-- **Victoria:** the 28 November 2026 state-election guide retains the earlier 495 announcement/preselection records, separately from the VEC's official 1,037 candidate/ballot-position count (734 Assembly and 303 Council), recorded on 13 November. The official candidate directory is linked. The 19 November voting notices and 20 November how-to-vote card registration closure are distinct scoped updates. The 495 records are not a complete current ballot.
-- **Redland City:** the mayoral by-election source record specifies a full postal ballot for 12 December 2026. The 20 November review confirms twelve current ECQ-certified entries and keeps earlier records separate; no candidate is inferred from an announcement or prior certification. The earlier 2028 ordinary-election date is still indicative, not an official countdown.
-- **National maintenance:** the 20-22 November passes cover Milngin, Walcha, Tenterfield, Derby-West Kimberley, South Australian council milestones, Bridgetown-Greenbushes and Kempsey. Deadlines, timezones, roll eligibility, candidate status and current officeholder evidence are independently recorded. A missing deadline or unsuccessful source fetch remains an explicit gap.
+- **Victoria:** the late-November records cover the counting phase and the VEC's Morwell ballot-paper notice. Candidate announcements, formal ballot records, provisional counts and officeholder records retain their distinct meanings.
+- **Council elections and vacancies:** scoped updates cover Milngin, Gingin, Kempsey, Walcha, Tenterfield and Derwent Valley. The 1 December [Walcha timetable review](docs/releases/2026-12-01-walcha-voting-timetable.md) and [Derwent Valley result review](docs/releases/2026-12-01-derwent-valley-result.md) identify their specific evidence and remaining gaps.
+- **Representation and participation:** the [Brisbane ward-boundary consultation review](docs/releases/2026-12-01-brisbane-boundary-consultation.md) records a public participation route separately from effective boundary changes. The Tasmania Senate maintenance retains its explicit replacement-status gap.
 
-These are descriptions of the repository's recorded findings, not a newly researched election update. Consult the linked election authority for current official information.
+These are the repository's recorded research and publication scopes. They do not refresh every national record or establish complete current coverage. The linked election and parliamentary authorities remain the sources for current official information.
 
 ## Civic content and local architecture
 
