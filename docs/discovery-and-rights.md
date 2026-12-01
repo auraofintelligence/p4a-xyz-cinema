@@ -2,6 +2,8 @@
 
 Added and reviewed 17 October 2026, Australia/Brisbane. Prepared locally for the existing custom domain `p4a.xyz`; these files do not change the live site until uploaded.
 
+Crawler policy updated 1 December 2026: added Claude search with the same private-source exclusions and separate ClaudeBot/Google-Extended restrictions. Page, source and original discovery dates remain unchanged.
+
 ## What each file does
 
 | File | Purpose |
@@ -9,12 +11,12 @@ Added and reviewed 17 October 2026, Australia/Brisbane. Prepared locally for the
 | `pages/site-map.html` | Readable, searchable navigation grouped by what a person wants to do. |
 | `content/site-page-inventory.json` | Actual public HTML routes, generated from the site tree; source mirrors and QA are not separate public pages. |
 | `sitemap.xml` | The same public routes as absolute `https://p4a.xyz/` URLs. A `lastmod` appears only where an explicit reviewed implementation date supports it. |
-| `robots.txt` | Origin-root crawl directions: welcome general search and OAI-SearchBot; separately request that GPTBot does not crawl for foundation-model training. |
+| `robots.txt` | Origin-root crawl directions: welcome general search, OAI-SearchBot and Claude-SearchBot; separately disallow GPTBot, ClaudeBot and Google-Extended. |
 | `llms.txt` | A voluntary proposed discovery format: a plain-language guide to the journey, page links, source dates and existing rights. It is not a grant of rights or a binding instruction for another system. |
 
 The **Strange But True Public Source Licence** in [LICENCE.md](../LICENCE.md) remains unchanged. The original Windows CRLF copy has SHA-256 `4d41a7bdffbf8daac0ad9847d2f6a2857444b770c0d0312acea592cc9eadb009`; Git's LF checkout of the same text has SHA-256 `84027220f6bc7d69f5a3d2a091f32d0576ee24d5368beabee599399881fd80ac`. The validator accepts only these two known byte sequences, so Windows/Linux checkout line endings do not create a false licence-change failure. It never rewrites the file. Third-party maps, electoral boundaries, statistics and other material retain their own terms. Discovery does not grant additional reuse, commercial use, institutional use or AI-training permission. The licence itself remains the authority for its permissions and restrictions.
 
-Crawl directions depend on a crawler's cooperation. They are not access controls or copyright enforcement, and no indexing or ranking is promised. The explicit GPTBot opt-out is specific to that crawler; it must not be described as blocking every AI collector.
+Crawl directions depend on a crawler's cooperation. They are not access controls or copyright enforcement, and no indexing or ranking is promised. The explicit GPTBot, ClaudeBot and Google-Extended rules apply to those identified agents; they must not be described as blocking every AI collector.
 
 ## Recent repository examples used
 

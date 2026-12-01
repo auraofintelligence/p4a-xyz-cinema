@@ -103,23 +103,21 @@ def markdown_label(value):
 
 def render_robots():
     lines = [
-        "# P4A discovery directions - reviewed 17 October 2026.",
+        "# P4A discovery directions - crawler policy reviewed 1 December 2026.",
         "# Existing Strange But True Public Source Licence and third-party rights remain unchanged:",
         "# https://p4a.xyz/LICENCE.md",
         "# Cooperative crawl directions do not enforce copyright or guarantee indexing.",
         "# Search discovery grants no additional reuse or AI-training permission.",
         "",
     ]
-    for agent in ("*", "OAI-SearchBot"):
+    for agent in ("*", "OAI-SearchBot", "Claude-SearchBot"):
         lines.append("User-agent: " + agent)
         # Named groups do not inherit the wildcard group's exclusions.
         lines.extend("Disallow: " + path for path in EXCLUSIONS)
         lines += ["Allow: /", ""]
-    lines += [
-        "# Separate request for this identified foundation-model training crawler.",
-        "User-agent: GPTBot", "Disallow: /", "",
-        "Sitemap: https://p4a.xyz/sitemap.xml", "",
-    ]
+    for agent in ("GPTBot", "ClaudeBot", "Google-Extended"):
+        lines += ["User-agent: " + agent, "Disallow: /", ""]
+    lines += ["Sitemap: https://p4a.xyz/sitemap.xml", ""]
     return "\n".join(lines)
 
 

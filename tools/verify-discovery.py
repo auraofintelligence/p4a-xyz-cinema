@@ -66,15 +66,16 @@ def verify(root=ROOT):
     robots = RobotFileParser()
     robots.parse(robots_text.splitlines())
     check(robots.site_maps() == ["https://p4a.xyz/sitemap.xml"], "robots.txt does not declare the canonical sitemap")
-    for agent in ("Googlebot", "bingbot", "OAI-SearchBot"):
+    for agent in ("Googlebot", "bingbot", "OAI-SearchBot", "Claude-SearchBot"):
         for url in expected:
             check(robots.can_fetch(agent, url), agent + " cannot discover public page: " + url)
         for prefix in ("qa", "content", "tools", "scripts", "backend"):
             check(not robots.can_fetch(agent, "https://p4a.xyz/" + prefix + "/example"), agent + " lost a source/QA exclusion")
         check(robots.can_fetch(agent, "https://p4a.xyz/LICENCE.md"), "Licence must remain discoverable")
         check(robots.can_fetch(agent, "https://p4a.xyz/docs/agents/council-journey-rules.md"), "Public agent documentation must remain discoverable")
-    for path in ("/", "/pages/site-map.html", "/states/qld/councils/redland/index.html", "/LICENCE.md"):
-        check(not robots.can_fetch("GPTBot", "https://p4a.xyz" + path), "GPTBot training crawl request must be disallowed")
+    for agent in ("GPTBot", "ClaudeBot", "Google-Extended"):
+        for path in ("/", "/pages/site-map.html", "/states/qld/councils/redland/index.html", "/LICENCE.md"):
+            check(not robots.can_fetch(agent, "https://p4a.xyz" + path), agent + " training crawl request must be disallowed")
     check("User-agent: OAI-SearchBot" in robots_text and "User-agent: GPTBot" in robots_text, "Search and training requests are not separate")
 
     llms = (root / "llms.txt").read_text(encoding="utf-8")

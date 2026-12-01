@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "timezone": "Australia/Brisbane",
   "dateMeaning": "Work started records the documented implementation scope. First verified build is the completed-build record, not a claimed publication date or filesystem creation time. Last updated records the implementation change. Source observations and source checks retain their own dates.",
   "publicationState": "Implementation review snapshot prepared locally on 17 October 2026. Publication was subsequently authorised; GitHub commit history and Pages deployment runs record the published version.",
@@ -354,6 +354,13 @@
       "version": "1.0",
       "updated": "2026-11-09",
       "reviewWhen": "Publication sequencing, cloud browser capability or acceptance requirements change."
+    },
+    {
+      "path": "docs/discovery-and-rights.md",
+      "label": "Search discovery and existing rights",
+      "version": "1.1",
+      "updated": "2026-12-01",
+      "reviewWhen": "Crawler identities, source exclusions, canonical domain, discovery output or licence terms change."
     }
   ],
   "maintenanceRules": [
@@ -388,6 +395,11 @@
       "date": "2026-11-05",
       "change": "Added a contract-audit link to the insurance policy scenario in Risk and Mutual Care. Checked the room generator and scoped the published change to the new paragraph.",
       "evidence": "content/rooms/community-insurance.html"
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Extended the separate search/training crawler policy with Claude-SearchBot, ClaudeBot and Google-Extended; preserved source exclusions, existing licence bytes, sitemap and all page/source dates.",
+      "evidence": "robots.txt"
     }
   ]
 }

@@ -89,7 +89,7 @@ Start with the [human-readable site map](pages/site-map.html). It groups the who
 
 ## Search discovery and rights
 
-Added 17 October 2026, following the recent Aura Genesis repository pattern: [robots.txt](robots.txt) points search crawlers to the [XML sitemap](sitemap.xml), and [llms.txt](llms.txt) provides a voluntary guide for assistants. These discovery files preserve the [Strange But True Public Source Licence](LICENCE.md) and third-party rights; they grant no additional reuse or AI-training permission. The crawl policy welcomes search discovery and separately signals a GPTBot training opt-out. These are cooperative signals, not enforcement or a promise of indexing.
+Added 17 October 2026, following the recent Aura Genesis repository pattern: [robots.txt](robots.txt) points search crawlers to the [XML sitemap](sitemap.xml), and [llms.txt](llms.txt) provides a voluntary guide for assistants. These discovery files preserve the [Strange But True Public Source Licence](LICENCE.md) and third-party rights; they grant no additional reuse or AI-training permission. The crawl policy welcomes general search, OAI-SearchBot and Claude-SearchBot, and separately disallows GPTBot, ClaudeBot and Google-Extended (crawler policy reviewed 1 December 2026). These are cooperative signals, not enforcement or a promise of indexing.
 
 Run `python tools/build-human-site-map.py` after adding or retiring public pages; it rebuilds the human directory, page inventory and discovery files together. Run `python tools/verify-discovery.py` to check coverage, supported update dates, crawler rules and the unchanged licence. See the [discovery and rights maintenance notes](docs/discovery-and-rights.md) for the examples and review triggers.
 
