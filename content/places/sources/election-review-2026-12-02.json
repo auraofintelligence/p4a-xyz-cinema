@@ -1,0 +1,1529 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-02",
+  "checkTimezone": "Australia/Brisbane",
+  "sourceAuditStatus": "bounded-review-complete",
+  "reviewBlockers": [],
+  "scope": "Bounded review of all nine Australian electoral commission hubs and targeted election, vacancy and replacement sources. Not an exhaustive council, parliamentary vacancy, candidate, result, party or current-officeholder audit.",
+  "method": "Independent bounded checks at about 18:15 Brisbane on 2 December 2026, after the delayed daily trigger, distinguish native responses, official retrieved copies and failed access. All nine commission reviews are current for this bounded source pass. Actual publication receipts are added only after completed exact-commit workflows and changed-file HTTP verification.",
+  "publication": {
+    "status": "published",
+    "receipts": [
+      {
+        "commit": "9f613ab1ce652f003617e7ae9fdb437591f23473",
+        "tree": "20a76d5ecb2b843fd8e4df2c3bafaf4897e0ce57",
+        "deployedOn": "2026-12-02",
+        "deployedAt": "2026-12-02T08:41:28Z",
+        "verifiedAt": "2026-12-02T08:43:46.399Z",
+        "scope": "Victoria: the official VEC Baird Ward by-election page now provides a link to register for its online candidate information session scheduled for Tuesday 8 December 2026 at 6 pm. The printed session date and time have no timezone. The direct VEC-linked Teams registration URL is recorded; its native response is a JavaScript shell without readable event details. No registration, completed session, election timing change, result or current office is inferred. Earlier event and candidate observations retain their dates.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843389328",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843391050",
+        "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+        "verifiedPaths": [
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/vic.md",
+          "content/places/contracts/vic-lga-336-pattern-contract.json",
+          "content/places/contracts/vic-ward-3360120151112-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/baird-information-session-before-2026-12-02.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/baird-information-session-review-2026-12-02.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-02-baird-information-session.md",
+          "sitemap.xml",
+          "states/vic/councils/knox-city-council/index.html",
+          "states/vic/local-electoral-areas/vic-ward-3360120151112/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843391187"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+        },
+        "releaseName": "baird-information-session",
+        "evidence": "content/places/sources/election-review-2026-12-02.json",
+        "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843389328",
+            "updated": "2026-12-02T08:41:28Z",
+            "headSha": "9f613ab1ce652f003617e7ae9fdb437591f23473",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843391050",
+            "updated": "2026-12-02T08:43:27Z",
+            "headSha": "9f613ab1ce652f003617e7ae9fdb437591f23473",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46843391187",
+            "updated": "2026-12-02T08:40:27Z",
+            "headSha": "9f613ab1ce652f003617e7ae9fdb437591f23473",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "status": 200,
+            "sha256": "d8b821d8bfb74c25f19843eb975affe29aa9d89f349e1f79e6cdc08f5e4f1b54",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+          },
+          {
+            "path": "content/history/vic.md",
+            "status": 200,
+            "sha256": "30892cd4ec4778198bd2bc0dbecad3be233d4ededcf4dacd001d25e85bab8794",
+            "url": "https://p4a.xyz/content/history/vic.md"
+          },
+          {
+            "path": "content/places/contracts/vic-lga-336-pattern-contract.json",
+            "status": 200,
+            "sha256": "6a8545a624b2a2b109005bacd6f21371567c753968cf7bdb487fa15991c9b073",
+            "url": "https://p4a.xyz/content/places/contracts/vic-lga-336-pattern-contract.json"
+          },
+          {
+            "path": "content/places/contracts/vic-ward-3360120151112-pattern-contract.json",
+            "status": 200,
+            "sha256": "4dab2b76bde6f1bf6c435ea2801800b31e793e7817665b7956438c6a15d587ee",
+            "url": "https://p4a.xyz/content/places/contracts/vic-ward-3360120151112-pattern-contract.json"
+          },
+          {
+            "path": "content/places/councils.json",
+            "status": 200,
+            "sha256": "e63ca020b76335d0ad88adeaabe2c8f6531b3f9a7064a3f2e48a7e1c6826946f",
+            "url": "https://p4a.xyz/content/places/councils.json"
+          },
+          {
+            "path": "content/places/history/baird-information-session-before-2026-12-02.json",
+            "status": 200,
+            "sha256": "80a5f6a28db2748a1c5dd5729dd4003ea5b425386a57217cd6808192c892ad3a",
+            "url": "https://p4a.xyz/content/places/history/baird-information-session-before-2026-12-02.json"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "status": 200,
+            "sha256": "0c3b8248cd0436d762ce9dd48b383a23fac5a376848ddf03b995220d356b16c5",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "status": 200,
+            "sha256": "e0875bde66f1f30ad1cac56ac4f0b4c8ce1701783770147f1d6634657f634ab8",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "status": 200,
+            "sha256": "61276db3781fcdc8660510643655bcc4145c7998fc7621c52ee0499278097de2",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+          },
+          {
+            "path": "content/places/sources/baird-information-session-review-2026-12-02.json",
+            "status": 200,
+            "sha256": "9184e3233156f5b2b4d142d7e2d92c7c28d0d7ac56c3f81e86decd5bfbed748e",
+            "url": "https://p4a.xyz/content/places/sources/baird-information-session-review-2026-12-02.json"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "status": 200,
+            "sha256": "8acb0ed42fa60921c5d210479b58a2554c3ac7d538dacd067085651940b574bc",
+            "url": "https://p4a.xyz/content/refresh-log.md"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "status": 200,
+            "sha256": "9664a71c4ab6ae90bb369ce5b8eb633aeeb0d9e9bd3b1f1d79586b4836e15c90",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md"
+          },
+          {
+            "path": "docs/releases/2026-12-02-baird-information-session.md",
+            "status": 200,
+            "sha256": "763fafd165095f8d931db9640259d9917b5013794719ee9daafefe14e4f616f8",
+            "url": "https://p4a.xyz/docs/releases/2026-12-02-baird-information-session.md"
+          },
+          {
+            "path": "sitemap.xml",
+            "status": 200,
+            "sha256": "f8668f393d728fa48023125ba76d4e0fbecea866b201e1791d99b07100b3f370",
+            "url": "https://p4a.xyz/sitemap.xml"
+          },
+          {
+            "path": "states/vic/councils/knox-city-council/index.html",
+            "status": 200,
+            "sha256": "28868cc39d6675407d489d0af331049e0bb99e1dc4bc24d41125e2a7dc10a8dc",
+            "url": "https://p4a.xyz/states/vic/councils/knox-city-council/index.html"
+          },
+          {
+            "path": "states/vic/local-electoral-areas/vic-ward-3360120151112/index.html",
+            "status": 200,
+            "sha256": "51aa2dd5d5c1f3ebce9354843a11ff0e61baca0e1497c7b632388a693bc0335b",
+            "url": "https://p4a.xyz/states/vic/local-electoral-areas/vic-ward-3360120151112/index.html"
+          }
+        ]
+      },
+      {
+        "commit": "f36fad314f52174bc333411b41ab97794b8d2ed2",
+        "tree": "ad0d19e146b51a6446f6d8c0af7c5c498b341d78",
+        "deployedOn": "2026-12-02",
+        "deployedAt": "2026-12-02T08:52:32Z",
+        "verifiedAt": "2026-12-02T08:54:17.608Z",
+        "scope": "New South Wales: the official NSW Electoral Commission reminder published 2 December 2026 verifies four named Coffs Harbour early-voting venues with street addresses for 5 December and 7-11 December 2026. No session hours or timezone are printed in this reminder. The venues are recorded as scheduled voting information; existing polling day, candidate and ballot observations, timetable clocks, representatives and current office remain unchanged.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845164231",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845167124",
+        "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+        "verifiedPaths": [
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nsw.md",
+          "content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/coffs-early-voting-venues-before-2026-12-02.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/coffs-early-voting-venues-2026-12-02.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-12-02-coffs-early-voting-venues.md",
+          "sitemap.xml",
+          "states/nsw/councils/coffs-harbour/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845166947"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+        },
+        "releaseName": "coffs-early-voting-venues",
+        "evidence": "content/places/sources/election-review-2026-12-02.json",
+        "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845164231",
+            "updated": "2026-12-02T08:52:32Z",
+            "headSha": "f36fad314f52174bc333411b41ab97794b8d2ed2",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845167124",
+            "updated": "2026-12-02T08:54:07Z",
+            "headSha": "f36fad314f52174bc333411b41ab97794b8d2ed2",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46845166947",
+            "updated": "2026-12-02T08:51:29Z",
+            "headSha": "f36fad314f52174bc333411b41ab97794b8d2ed2",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "status": 200,
+            "sha256": "fa24fe75d90b9cac12d9746e2acba719e035ad03c0a7c82762f65e0d2e20ef53",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+          },
+          {
+            "path": "content/history/nsw.md",
+            "status": 200,
+            "sha256": "8b63d53ea334bdda3a7b0409d21ff2e300a70aafb51e7c7fe9ff41cf35344cb6",
+            "url": "https://p4a.xyz/content/history/nsw.md"
+          },
+          {
+            "path": "content/places/contracts/nsw-council-11800-pattern-contract.json",
+            "status": 200,
+            "sha256": "da0e27a1b5d9c2b5a7b156e00bffa8cf262c3e85977d9681cb307a0768e810c5",
+            "url": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json"
+          },
+          {
+            "path": "content/places/councils.json",
+            "status": 200,
+            "sha256": "b3463b8fbc79347c2c0d386ff950a5ea84d8204b9760f39801bd65c2dd4e6d31",
+            "url": "https://p4a.xyz/content/places/councils.json"
+          },
+          {
+            "path": "content/places/history/coffs-early-voting-venues-before-2026-12-02.json",
+            "status": 200,
+            "sha256": "9c84442ceba54d3907395174cb10007860d4b9ef53cf61bfc11ce6e627b0fd70",
+            "url": "https://p4a.xyz/content/places/history/coffs-early-voting-venues-before-2026-12-02.json"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "status": 200,
+            "sha256": "810439b725aefdf529420e48a39629961094fe1b230f37d03334a6aa71b476f0",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "status": 200,
+            "sha256": "6bd390ebe59a13e61c5105c4546b06299f55e93797ea07dfb242bcb596b4ef06",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "status": 200,
+            "sha256": "56fdb145980679d4d9f46d5043f9953b65408b22d7b07ffbd00a3ecc4f8ed39e",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+          },
+          {
+            "path": "content/places/sources/coffs-early-voting-venues-2026-12-02.json",
+            "status": 200,
+            "sha256": "b0d6fc739ddef2a7adaa38931040f69d4320579da277ac8f07a9288fa90b8117",
+            "url": "https://p4a.xyz/content/places/sources/coffs-early-voting-venues-2026-12-02.json"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "status": 200,
+            "sha256": "71e2454cca3b8a2a62ab684011cfe04597d9954253f2de891e229cc1dd8297a9",
+            "url": "https://p4a.xyz/content/refresh-log.md"
+          },
+          {
+            "path": "docs/releases/2026-12-02-coffs-early-voting-venues.md",
+            "status": 200,
+            "sha256": "6e9773c137daa7e37761e11a05fe5cb6bad1bdcd0935d9842aacece5fc9ed197",
+            "url": "https://p4a.xyz/docs/releases/2026-12-02-coffs-early-voting-venues.md"
+          },
+          {
+            "path": "sitemap.xml",
+            "status": 200,
+            "sha256": "3a7f60e42c0dd78a6551d5bad64e5615700e24887c3fa4f706593ceb954e7920",
+            "url": "https://p4a.xyz/sitemap.xml"
+          },
+          {
+            "path": "states/nsw/councils/coffs-harbour/index.html",
+            "status": 200,
+            "sha256": "c53dbae23d9e54e389275f844418eb532e48b8ee17a4bdb9d2fc3120690a6776",
+            "url": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html"
+          }
+        ]
+      },
+      {
+        "commit": "ce22c83a4a443f7a7db29ffc1e7b0adda850be53",
+        "tree": "a521c420f96b178dc4adb7b85ce0b4b10940af47",
+        "deployedOn": "2026-12-02",
+        "deployedAt": "2026-12-02T09:03:06Z",
+        "verifiedAt": "2026-12-02T09:07:44.345Z",
+        "scope": "New South Wales: the official NSW Electoral Commission reminder published 2 December 2026 verifies Hunter's Hill Town Hall, 22 Alexandra Street, Hunters Hill NSW 2110 as an early-voting venue for the South Ward by-election on 5 December and 7-11 December 2026. No session hours or timezone are printed in this reminder. The venue is recorded as scheduled voting information; existing polling day, candidate and ballot observations, timetable clocks, representatives and current office remain unchanged.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846893597",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846894670",
+        "liveVerification": "The recorded exact-commit Pages and CI checks succeeded, followed by ordinary live HTTP file verification for the enumerated verifiedPaths. This receipt records that bounded delivery verification.",
+        "verifiedPaths": [
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nsw.md",
+          "content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/hunters-hill-early-voting-venue-before-2026-12-02.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/hunters-hill-early-voting-venue-2026-12-02.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-12-02-hunters-hill-early-voting-venue.md",
+          "sitemap.xml",
+          "states/nsw/councils/hunters-hill/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846894747"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser was available. Responsive layout and interaction acceptance remain outstanding; HTTP verification does not establish browser acceptance."
+        },
+        "releaseName": "hunters-hill-early-voting-venue",
+        "evidence": "content/places/sources/election-review-2026-12-02.json",
+        "note": "Metadata-only receipt for the previously deployed content revision. It is not a new factual review and does not assert deployment of its own later metadata commit.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846893597",
+            "updated": "2026-12-02T09:03:06Z",
+            "headSha": "ce22c83a4a443f7a7db29ffc1e7b0adda850be53",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846894670",
+            "updated": "2026-12-02T09:05:08Z",
+            "headSha": "ce22c83a4a443f7a7db29ffc1e7b0adda850be53",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/46846894747",
+            "updated": "2026-12-02T09:02:12Z",
+            "headSha": "ce22c83a4a443f7a7db29ffc1e7b0adda850be53",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "status": 200,
+            "sha256": "ea5b14a426a490a80bc15696f60f60034c04c20488e0b5dba695e629ed6ba80c",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json"
+          },
+          {
+            "path": "content/history/nsw.md",
+            "status": 200,
+            "sha256": "0b53eda57c25dae1528b21c59244711cf942926158e47807403b04fb6acb8bfe",
+            "url": "https://p4a.xyz/content/history/nsw.md"
+          },
+          {
+            "path": "content/places/contracts/nsw-council-14100-pattern-contract.json",
+            "status": 200,
+            "sha256": "47c394c89530f51493dc6fdcd4fb4a2fd8b7f06c3aba4a7e3449d5fdecb3425c",
+            "url": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json"
+          },
+          {
+            "path": "content/places/councils.json",
+            "status": 200,
+            "sha256": "791ee519f1b36b3a250e17b528ac19d1ebc2f5db11f0d72334f204da2307e747",
+            "url": "https://p4a.xyz/content/places/councils.json"
+          },
+          {
+            "path": "content/places/history/hunters-hill-early-voting-venue-before-2026-12-02.json",
+            "status": 200,
+            "sha256": "785c23909e793a6d539d632a9f7727139480cac6a7cbba79c5c1bab118bcdc79",
+            "url": "https://p4a.xyz/content/places/history/hunters-hill-early-voting-venue-before-2026-12-02.json"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "status": 200,
+            "sha256": "4510209fe24c5be7e39d454565ab045c3e2b7917e306f2742f1d0b6c295fa8cc",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "status": 200,
+            "sha256": "01a230f913b6e00fe52ad18b4bfb2140592b5937822b387211010b91c6c5f2cf",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "status": 200,
+            "sha256": "67ab462536e92d0c6835d52cf6ead63644c7954c87f8cba294fd9ada6b0b6cd5",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json"
+          },
+          {
+            "path": "content/places/sources/hunters-hill-early-voting-venue-2026-12-02.json",
+            "status": 200,
+            "sha256": "77c681965a00be5731d4ea0bc3825f6e04623ff1de556a679a48a33a7735071c",
+            "url": "https://p4a.xyz/content/places/sources/hunters-hill-early-voting-venue-2026-12-02.json"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "status": 200,
+            "sha256": "7f65cf0e7f39113a926df457be8357c4aeff5395221b96e750148023cd149220",
+            "url": "https://p4a.xyz/content/refresh-log.md"
+          },
+          {
+            "path": "docs/releases/2026-12-02-hunters-hill-early-voting-venue.md",
+            "status": 200,
+            "sha256": "0690b22aa6f69d14e204fa87f28f5e11cbeab9a21b677c38ac5f1ea37d65f647",
+            "url": "https://p4a.xyz/docs/releases/2026-12-02-hunters-hill-early-voting-venue.md"
+          },
+          {
+            "path": "sitemap.xml",
+            "status": 200,
+            "sha256": "96301f1e35866d0ee079d8ff173d3517698bf885131219b6161de340a3ce8122",
+            "url": "https://p4a.xyz/sitemap.xml"
+          },
+          {
+            "path": "states/nsw/councils/hunters-hill/index.html",
+            "status": 200,
+            "sha256": "b88649b945f5912f81345f6f93491bd65142180996665346b856a4bf89af8b84",
+            "url": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html"
+          }
+        ]
+      }
+    ],
+    "browserReview": "outstanding: no cloud browser available",
+    "note": "3 factual content revisions completed recorded Pages, Civic, Storage and bounded live HTTP verification. These receipts do not claim an exhaustive source review, browser acceptance or deployment of their own later metadata commit."
+  },
+  "commissions": [
+    {
+      "jurisdiction": "Commonwealth",
+      "commission": "Australian Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/media/2026/",
+        "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+      ],
+      "outcome": "New regulatory statement indexed on 2 December; no new public poll verified. Tasmanian Senate successor selection and current service remain unresolved.",
+      "findings": [
+        "Fresh ordinary Windows native HTTPS reads of all three AEC hubs returned 200. Farrer on 9 May 2026 remains the latest listed by-election.",
+        "The new 2 December AEC statement concerns a $120,000 Federal Court penalty for 41 unauthorised CFMEU signs in Cooper during the 2022 federal election. This is regulatory news, not a new election, timetable, result or current-office event.",
+        "Fresh official APH API data marks Duniam PHID 263418 InCurrentParliament False and ServiceHistory_End 2026-11-25. Exact FamilyName COURTNEY query returns zero records; current-parliament feed contains 225 records with no next link and neither Duniam nor Courtney. Omission does not establish non-selection or an empty seat.",
+        "Fresh native Tasmanian 26 November proceedings body returned 200 and retains the broadcast title Joint Sitting to Elect a Senator - Sarah Courtney. No positive formal successor selection, party, oath or current-service proof was established in this bounded review."
+      ],
+      "limits": [
+        "Native APH roster, Senate Journals index and Senate Hansard index returned 403. Web-reader opens of those pages were inaccessible; official-domain searches established no positive successor proof.",
+        "Web-reader opens of the retained Tasmanian 26 November Votes and Proceedings and draft Hansard PDF URLs were inaccessible today. Those PDFs were not independently extracted from native bytes in this review; the accessible proceedings-page broadcast title remains only a lead.",
+        "The current API feed is not a complete Senate occupancy proof. Existing resignation-only correction and unresolved successor record remain unchanged; no presently empty seat is inferred.",
+        "The other eleven representative observation dates, 2025 ballot/result records and broader current-office coverage are not refreshed. No present assent or commencement is inferred from AEC's retained 26 November disclosure-law statement."
+      ],
+      "reportSummary": "AEC adds a 2 December regulatory statement about 2022 Cooper signage; no new poll was verified. Duniam remains explicitly former in fresh official API data, while formal successor selection and current service remain unverified.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with default client headers and normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.aec.gov.au/",
+          "https://www.aec.gov.au/media/2026/",
+          "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+        ],
+        "observedUtcWindow": "2026-12-02T08:16:20.9982111Z/2026-12-02T08:16:21.7922083Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.aec.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.aec.gov.au/media/2026/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.aec.gov.au/media/2026/12-02.htm",
+          "crawlAge": "today",
+          "limit": "Page prints Updated: 2 Decmeber 2026; native body independently read."
+        }
+      ],
+      "targetedNativeEvidence": [
+        {
+          "url": "https://www.aec.gov.au/media/2026/12-02.htm",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:19:54.3861539Z",
+          "bytes": 53773,
+          "sha256": "3dff58163d6cae3932748950477d1e237fb547edb3e947a5f430faf451a46e26",
+          "publicationDate": "2026-12-02",
+          "finding": "Regulatory statement about a Federal Court penalty for 2022 Cooper signage, not an election-calendar delta."
+        },
+        {
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:13.4145798Z",
+          "bytes": 3194,
+          "sha256": "8faa17a61f43dac03ab8de2e1e7d67fe93ffb357a275620d7b453ba8ed05d18e",
+          "finding": "Duniam explicitly former; service ended 25 November 2026."
+        },
+        {
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=FamilyName%20eq%20%27COURTNEY%27",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:13.5510286Z",
+          "bytes": 88,
+          "sha256": "2affa60b0ebb0a4702c118b95d765242ffdf17abf7f18711f294dc1c1eebbb35",
+          "finding": "Zero records, not evidence of non-selection or an empty seat."
+        },
+        {
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20%27True%27",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:13.8888609Z",
+          "bytes": 800952,
+          "sha256": "4c33e15fafe390bc4324708c32f6d44aae247c7eacd604cfd76aaaf7b1ab81a2",
+          "finding": "225 records and no @odata.nextLink; neither Duniam nor Courtney. Feed omission is not occupancy proof."
+        },
+        {
+          "url": "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:51.4029923Z",
+          "bytes": 334311,
+          "sha256": "4b1cc09acfd584c58e3917624ba0a61796fdd19247a6da08cdc52d476c8fb4bd",
+          "finding": "Complete ordinary native body retains Courtney joint-sitting broadcast title, which is not formal selection or current-service proof."
+        }
+      ],
+      "otherNativeAccess": [
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:19:54.1000289Z"
+        },
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard/Senate_Hansard",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:19:54.1638961Z"
+        },
+        {
+          "url": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian_Search_Results?q=*&mem=1&sen=1&par=-1&gen=0&ps=0",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:19:54.2216248Z"
+        }
+      ],
+      "sources": [
+        "https://www.aec.gov.au/media/2026/12-02.htm",
+        "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+        "https://handbookapi.aph.gov.au/api/individuals?$filter=FamilyName%20eq%20%27COURTNEY%27",
+        "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20%27True%27",
+        "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+        "https://parliament.tas.gov.au/__data/assets/pdf_file/0017/116081/v61-261126.pdf",
+        "https://parliament.tas.gov.au/__data/assets/pdf_file/0012/116040/HA-Thursday-26-November-2026-Draft-Full-Text.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "New South Wales",
+      "commission": "NSW Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://elections.nsw.gov.au/",
+        "https://elections.nsw.gov.au/elections",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+        "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins"
+      ],
+      "outcome": "New official reminder supplies four Coffs Harbour early-voting venues and one Hunters Hill South Ward venue; existing event timetables and ballot records show no material change.",
+      "findings": [
+        "Fresh ordinary Windows native HTTPS returned 200 for all four hubs and five targeted December/January detail pages. The latest indexed news is the 2 December early-voting reminder for Coffs Harbour and Hunters Hill South Ward.",
+        "The complete 2 December reminder lists early voting on Saturday 5 December and Monday 7 to Friday 11 December, four Coffs Harbour venues and Hunters Hill Town Hall. These venue names and addresses are absent from the pinned canonical events and are material voter-access additions. The reminder prints no session hours or timezone; existing date endpoints are corroborated.",
+        "Walcha retains Nowendoc mobile voting on 9 January 2027 10 am to 2 pm and early voting opening on 11 January at 8:30 am, with no printed timezone. Kempsey and Tenterfield retain 9 January early-voting openings. All three retain nominations 7 to 16 December closing at noon, and polling on 16 January. These match canonical records; 14 to 22 December belongs to Baird, not these NSW events.",
+        "Coffs Harbour and Hunters Hill South retain their five/four ballot candidates in canonical order and with the same printed affiliations. Polling remains 12 December, postal applications close 7 December at 5 pm and postal receipt closes 29 December at 6 pm.",
+        "Tenterfield's earlier future 7 December notice-2 target still returns 404; its current native detail body lists notice 1 only. No nomination opening or future action is inferred from a future-dated lead or elapsed date."
+      ],
+      "limits": [
+        "Dates and milestone hours on the five native detail bodies match retained records. Other Walcha timing rows retain their 28 November observations; the two corrected Walcha sessions retain their 1 December evidence. No offset-bearing clock is created from unprinted timezone.",
+        "Canonical Coffs Harbour and Hunters Hill candidate objects retain their 13 November checks. January event candidate objects, older representative/party/resignation/boundary dates and date-only Sydney poll clocks are not refreshed by this bounded review.",
+        "The two new venue units record literal names, street addresses and 5 / 7–11 December dates only, with null hours and timezone. They do not establish operational opening, additional polls or completed outcomes. No Sunday 6 December session is implied.",
+        "The native default Windows client returned complete 200 bodies. Earlier Python urllib 403 outcomes belong to earlier reviews and were not repeated or relabelled as today's observations.",
+        "The new reminder detail was inaccessible through the web reader; its complete ordinary native 200 body is the authority. Daily transient postal metrics were not imported; scheduled count/declaration dates remain prospective."
+      ],
+      "reportSummary": "Fresh native NSW evidence verifies four Coffs Harbour early-voting venues and one Hunters Hill South Ward venue for 5 and 7–11 December, with no printed venue hours or timezone. Existing event clocks, candidate records and prior observation dates are preserved.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with default client headers and normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://elections.nsw.gov.au/",
+          "https://elections.nsw.gov.au/elections",
+          "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins",
+          "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+          "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+          "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+          "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+          "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election"
+        ],
+        "observedUtcWindow": "2026-12-02T08:17:29.6439806Z/2026-12-02T08:18:49.1299989Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://elections.nsw.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "crawlAge": "today"
+        }
+      ],
+      "targetedNativeEvidence": [
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:21:10.4684416Z",
+          "bytes": 91251,
+          "sha256": "6bb4b02c8df0608fe3b6ba03148821202e266533c9d0da978fa5835b0916c0f4",
+          "publicationDate": "2026-12-02",
+          "pageUpdated": "02 December 2026 at 11:00 AM",
+          "pageUpdatedTimezone": null,
+          "finding": "Early voting 5 December and 7–11 December; four Coffs venues and one Hunters Hill venue; no hours or timezone printed.",
+          "venues": [
+            "Coffs Harbour Indoor Sports Stadium: 74A Bray Street, Coffs Harbour NSW 2450",
+            "Coffs Harbour Showground - Exhibition Halls: 123 Pacific Highway, Coffs Harbour NSW 2450",
+            "Toormina Community Centre: 171 Toormina Road, Toormina NSW 2452",
+            "Woolgoolga Uniting Church: 5 Trafalgar Street, Woolgoolga NSW 2456",
+            "Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110"
+          ]
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:20:32.0091739Z",
+          "bytes": 113738,
+          "sha256": "cd6f26ac2497b78b379063c24a51fb0db74a13d9a94d717c6f2107cad4629709",
+          "pageUpdated": "02 December 2026 at 9:00 AM",
+          "pageUpdatedTimezone": null,
+          "finding": "Native key-date body corroborates retained Nowendoc 9 January 10:00–14:00, early opening 11 January 08:30 and remaining milestone dates/hours. No timezone printed."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:47.7649539Z",
+          "bytes": 133032,
+          "sha256": "bb461b56d98f4f3a7c1844eec12c13eb67b90dc7205a7cd7a6eb6326ff22a83b",
+          "finding": "Five ballot entries exactly match canonical 13 November order and printed affiliations."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:49.1299989Z",
+          "bytes": 130753,
+          "sha256": "033b7daefee757ffaf138ce1ac4c33b63d2ab71dec79cb612503362eed7794f8",
+          "finding": "Four ballot entries exactly match canonical 13 November order and printed affiliations."
+        }
+      ],
+      "otherNativeAccess": [
+        {
+          "url": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+          "statusCode": 404,
+          "observedAt": "2026-12-02T08:19:54.3265493Z",
+          "finding": "Earlier future-dated publication lead remains unavailable; no present action inferred."
+        }
+      ],
+      "sources": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council"
+      ],
+      "targetedReconciliations": [
+        {
+          "placeId": "nsw-council-11800",
+          "eventId": "nsw-council-11800-by-election-2026-12-12",
+          "sourceId": "election-review-coffs-early-venues-20261202",
+          "evidence": "content/places/sources/coffs-early-voting-venues-2026-12-02.json",
+          "releaseName": "coffs-early-voting-venues",
+          "status": "official-native-venue-facts-verified-preparation-only"
+        },
+        {
+          "placeId": "nsw-council-14100",
+          "eventId": "nsw-council-14100-by-election-2026-12-12",
+          "sourceId": "election-review-hunters-hill-early-venue-20261202",
+          "evidence": "content/places/sources/hunters-hill-early-voting-venue-2026-12-02.json",
+          "releaseName": "hunters-hill-early-voting-venue",
+          "status": "official-native-venue-facts-verified-preparation-only"
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Victoria",
+      "commission": "Victorian Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.vec.vic.gov.au/",
+        "https://www.vec.vic.gov.au/voting/2026-state-election",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/about-us/media/media-releases"
+      ],
+      "outcome": "Baird now exposes a public candidate-session registration link and corroborates Tuesday 8 December at 6 pm. State counting remains provisional with zero declared/final districts or regions.",
+      "findings": [
+        "Fresh native home, state-election hub, district/region result indexes, media index, Morwell statement and Baird detail returned 200. Both result indexes print Last updated Wednesday 2 December 2026 19:15:15, without a timezone label; Declared / Final remains 0/88 districts and 0/8 regions.",
+        "Lower-house results continue to describe rechecking in progress and changing vote totals; the region page says its overall statistics show primary figures only. Progressive totals were not imported and no winner or current office was inferred.",
+        "The latest indexed VEC media release remains 29 November. The complete native Morwell statement remains 139072 bytes with SHA-256 018c6e789505695e253f4ae38163031e9622164d3b32f94203ce3c7dade24b88, exactly matching retained evidence.",
+        "Baird's native information-session section now gives 6 pm on Tuesday 8 December and exposes Register for information session. The page's notice of election, labelled published 1 December, corroborates 6 pm on Tuesday 8 December 2026. This resolves the current page's earlier weekday discrepancy while preserving the earlier observations as history.",
+        "Baird's existing nominations 14–22 December closing noon, mail-out from 18 January, postal close 5 February at 6 pm and broader February polling timetable remain unchanged. The new session is information for prospective candidates, not nomination acceptance, a new poll or present office."
+      ],
+      "limits": [
+        "The Baird session sections print no timezone. Record its literal 2026-12-08 18:00 with timezone null; do not manufacture an offset from venue/jurisdiction.",
+        "The VEC-exposed public Teams target returned native HTTP 200 but only a 5000-byte JavaScript application shell; no event details, date/time/timezone or working registration flow were independently established there. The web-reader click was inaccessible. No sign-in, registration, form submission or contact was performed.",
+        "The district/region web-reader copies, crawled today, display earlier 2 December labels 18:45:15 and 19:00:18. They do not replace the fresh native 19:15:15 labels.",
+        "Candidate baseline, ballot snapshot, earlier counting evidence, event timings and representative records retain their own dates. No complete ballot, membership or current-office audit is claimed.",
+        "Initial native AEC/VEC requests in the restricted environment failed DNS resolution at 08:15:58 UTC. Approved ordinary network reads subsequently returned the recorded 200 responses with normal TLS and default client headers; neither failure nor success is an access bypass."
+      ],
+      "reportSummary": "Fresh VEC sources verify Baird's newly exposed session-registration link and Tuesday 8 December 6 pm session with no printed timezone. State result indexes remain provisional with zero declared/final flags, and the Morwell statement is byte-identical to retained evidence.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with default client headers and normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.vec.vic.gov.au/",
+          "https://www.vec.vic.gov.au/voting/2026-state-election",
+          "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "https://www.vec.vic.gov.au/about-us/media/media-releases",
+          "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+          "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election"
+        ],
+        "observedUtcWindow": "2026-12-02T08:16:22.4058756Z/2026-12-02T08:20:32.5428613Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "crawlAge": "today",
+          "pageUpdated": "Wednesday, 2 December 2026 18:45:15",
+          "pageUpdatedTimezone": null
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "crawlAge": "today",
+          "pageUpdated": "Wednesday, 2 December 2026 19:00:18",
+          "pageUpdatedTimezone": null
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "crawlAge": "today",
+          "finding": "Information section and 1 December notice both say Tuesday 8 December at 6 pm; registration link exposed."
+        }
+      ],
+      "targetedNativeEvidence": [
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:16:58.6082405Z",
+          "bytes": 423536,
+          "sha256": "bd7d15c209c2c8ec73a65a35f2a0b57c094474b4c4122ccda282258c70174f7c",
+          "pageUpdated": "Wednesday, 2 December 2026 19:15:15",
+          "pageUpdatedTimezone": null,
+          "finding": "Declared / Final 0 / 88 (0%); rechecking ongoing."
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:16:58.8326729Z",
+          "bytes": 190432,
+          "sha256": "ddc3e10226258c232abc8a82d05596da501d7c66f559fc504f67d4ac3772f442",
+          "pageUpdated": "Wednesday, 2 December 2026 19:15:15",
+          "pageUpdatedTimezone": null,
+          "finding": "Declared / Final 0 / 8 (0%); overall figures remain primary only."
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:47.6653859Z",
+          "bytes": 139072,
+          "sha256": "018c6e789505695e253f4ae38163031e9622164d3b32f94203ce3c7dade24b88",
+          "finding": "Exact retained Morwell statement digest."
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:46.4877744Z",
+          "bytes": 158313,
+          "sha256": "909d29fdc312cb93bfedcae555bbed5495b6c202d6a6f9598a388a88eb1627e8",
+          "finding": "Information section says 6 pm on Tuesday 8 December; 1 December notice says Tuesday 8 December 2026 at 6 pm. Register for information session anchor now exposed.",
+          "session": {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "timezone": null,
+            "sourceLiteral": "6 pm on Tuesday 8 December",
+            "registrationUrl": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog"
+          }
+        }
+      ],
+      "otherNativeAccess": [
+        {
+          "url": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog",
+          "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with default headers and normal TLS; read only",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:19:53.9925270Z",
+          "bytes": 5000,
+          "sha256": "621c0b83fe39b286a1d24ce46ed60affce16f37b898f9d10fde15bc335a87089",
+          "finding": "Microsoft Virtual Events Powered by Teams JavaScript shell only; no readable event details or timezone, and registration not attempted."
+        }
+      ],
+      "sources": [
+        "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog"
+      ]
+    },
+    {
+      "jurisdiction": "Queensland",
+      "commission": "Electoral Commission of Queensland",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election"
+      ],
+      "outcome": "No material Redland timetable or Brisbane consultation delta verified from official retrieved copies.",
+      "findings": [
+        "Official home, event, media and Redland detail copies retain the 12 December full postal mayoral election. Ballot completion remains 12 December at 6 pm and receipt 22 December at 5 pm. The 19 November twelve-candidate announcement remains separate from results or current office.",
+        "The media index still leads with the 30 November Brisbane ward-boundary consultation reminder. The dedicated review retains suggestions from 16 November at 9 am until 7 December at 5 pm and proposed report/wards for further consultation early 2027. No timezone is printed. The media statement retains finalisation as expected late 2027.",
+        "Brisbane evidence remains consultation-stage and prospective; no newly determined ward map, geometry, election or office change is verified."
+      ],
+      "limits": [
+        "All five ordinary native requests returned 403. All five official retrieved copies were crawled today and are not native-origin success.",
+        "Dedicated nomination monitoring was not restarted. Earlier candidate observations, ballot provenance, officeholders and other milestones are not refreshed; no complete Queensland vacancy audit is claimed.",
+        "The Brisbane source prints no timezone; retain literal times with null timezone. Early 2027 proposal and expected late 2027 finalisation remain prospective; current ward geometry and boundary edition remain unchanged."
+      ],
+      "reportSummary": "Native ECQ requests returned 403. Official copies retain Redland full postal deadlines and Brisbane suggestions closing 7 December at 5 pm, proposed consultation early 2027 and expected finalisation late 2027. No printed Brisbane timezone or determined map is supplied.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with normal TLS/default request behaviour; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://www.ecq.qld.gov.au/",
+          "https://www.ecq.qld.gov.au/elections/election-events",
+          "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review"
+        ],
+        "observedUtcWindow": "2026-12-02T08:16:50.3234180Z/2026-12-02T08:16:51.2259083Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.ecq.qld.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+          "crawlAge": "today"
+        }
+      ],
+      "sources": [
+        "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review"
+      ]
+    },
+    {
+      "jurisdiction": "Western Australia",
+      "commission": "Western Australian Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.elections.wa.gov.au/",
+        "https://www.elections.wa.gov.au/elections/local",
+        "https://www.elections.wa.gov.au/about-us/media/releases",
+        "https://www.elections.wa.gov.au/about-us/media/whats-new"
+      ],
+      "outcome": "Known December postal deadlines and targeted council decisions unchanged; roll-scan date advances administratively.",
+      "findings": [
+        "Fresh ordinary native WAEC home, local election, media/news and December event/release bodies returned 200. The retained 17 November release still requires postal votes to be received by 6 pm on Thursday 3 December for Carnarvon, Coolgardie and Esperance.",
+        "The native December event body now prints Voters scanned off the Roll as at 1 December 2026. Its opened official retrieved copy labelled crawled today says 30 November. This administrative observation is not a result or changed deadline.",
+        "Native Gingin 17 November and Bridgetown 5 November minutes exactly match retained digests. Reviewed Gingin news/election and Bridgetown news/public-notice bodies provide no later election process notice. New 2 December news concerns Christmas waste collection at Gingin and temporary carpark closures at Bridgetown."
+      ],
+      "limits": [
+        "No new full PDF visual review or exhaustive December candidate, withdrawal, ballot or current-office audit was undertaken. Exact body-digest matches preserve earlier minute-based findings and their source dates.",
+        "Gingin publicnotices returned 200 with title Home and a homepage-like body. That response is not a successfully reviewed fresh public-notice index.",
+        "Gingin remains until the 2027 ordinary election without an inferred exact day. Bridgetown retains its separately sourced 18 March 2027 postal election and exact-hour gaps."
+      ],
+      "reportSummary": "Fresh native WAEC bodies retain the 3 December postal receipt deadline. Roll scanning advances to 1 December in the native body while the retrieved copy says 30 November. Both council minute digests match; no later election process notice was verified. Candidate, result and current-office coverage remains bounded.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.elections.wa.gov.au/",
+          "https://www.elections.wa.gov.au/elections/local",
+          "https://www.elections.wa.gov.au/about-us/media/releases",
+          "https://www.elections.wa.gov.au/about-us/media/whats-new",
+          "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+          "https://www.elections.wa.gov.au/about-us/media/releases/2642"
+        ],
+        "observedUtcWindow": "2026-12-02T08:17:07.798945Z/2026-12-02T08:17:08.516444Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.elections.wa.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/releases",
+          "crawlAge": "2 weeks",
+          "limit": "Retrieved release-index copy omits the newer retained 17 November release; native 200 body includes it."
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/whats-new",
+          "crawlAge": "4 days"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+          "crawlAge": "today",
+          "limit": "Opened copy says scan as at 30 November; native body says 1 December."
+        }
+      ],
+      "sources": [
+        "https://www.elections.wa.gov.au/about-us/media/releases/2642",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://www.gingin.wa.gov.au/news/",
+        "https://www.gingin.wa.gov.au/publicnotices/",
+        "https://www.gingin.wa.gov.au/local-government-elections",
+        "https://www.bridgetown.wa.gov.au/news/",
+        "https://www.bridgetown.wa.gov.au/publicnotices/"
+      ],
+      "targetedNativeEvidence": [
+        {
+          "url": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:17:39.906591Z",
+          "bytes": 8934400,
+          "sha256": "efb0a5cfcb5b6479dd0a402759566aa6e7f3bc89eb5392602dc047e56f146aba",
+          "finding": "Exact retained body digest."
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:17:39.107445Z",
+          "bytes": 377791,
+          "sha256": "512bf330138471a73b3532764335839a5ab0b816b9dbab4cea92b7871d71471e",
+          "finding": "Exact retained body digest."
+        }
+      ],
+      "administrativeObservation": {
+        "url": "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+        "method": "Ordinary native HTTPS body read",
+        "observedAt": "2026-12-02T08:17:07.823295Z",
+        "statusCode": 200,
+        "wording": "Voters scanned off the Roll as at 1 December 2026",
+        "classification": "Administrative scan observation; not result or changed deadline.",
+        "bytes": 64900,
+        "sha256": "264f6c897995415321458fef3c65f149378106c0c2bce1bdfb38ce00de1bbcf8"
+      },
+      "otherNativeAccess": [
+        {
+          "url": "https://www.gingin.wa.gov.au/news/",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:33.743179Z",
+          "finding": "Fresh native list includes 2 December Christmas waste collection; no later election process notice verified."
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/publicnotices/",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:33.782337Z",
+          "finding": "Title Home; homepage-like body, not a successfully reviewed fresh public-notice index."
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/local-government-elections",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:33.430654Z",
+          "finding": "Older ordinary-election information; no new extraordinary election process established."
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/news/",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:18:11.651358Z",
+          "finding": "Fresh native list includes 2 December temporary carpark closures; no later election process notice verified."
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/publicnotices/",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:17:39.080394Z",
+          "finding": "Latest listed notice is 25 November burn permit update; retained resignation and meeting notices remain."
+        }
+      ],
+      "otherOfficialRetrievedSources": [
+        {
+          "url": "https://www.gingin.wa.gov.au/news/",
+          "crawlAge": "2 days",
+          "limit": "Fresh native body reviewed separately."
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/local-government-elections",
+          "crawlAge": "2 months",
+          "limit": "Fresh native body reviewed separately."
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/news/",
+          "crawlAge": "2 days",
+          "limit": "Fresh native body reviewed separately."
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/publicnotices/",
+          "crawlAge": "today"
+        }
+      ]
+    },
+    {
+      "jurisdiction": "South Australia",
+      "commission": "Electoral Commission of South Australia",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election",
+        "https://www.ecsa.sa.gov.au/lg-news",
+        "https://www.ecsa.sa.gov.au/se2026news",
+        "https://www.ecsa.sa.gov.au/elections/current-elections"
+      ],
+      "outcome": "Known April 2027 council timetable unchanged.",
+      "findings": [
+        "Native ECSA home, 2027 council information, local/state news, current elections and dated July release returned 200, with fresh source-body reads.",
+        "The retained timetable remains roll close 4 January at 5 pm, nominations 26 January to 9 February noon, mail-out 11 to 17 March and voting close 7 April at 5 pm. Current elections retains 10 April scrutiny/count; these are not new announcements.",
+        "The 2027 information page still says Candidate Briefings Coming, Candidates (Listed by Ward) Coming and Councils (Listed) Coming. No new briefing date or named candidate list was established. Council news retains the known delayed-election timetable as its latest item."
+      ],
+      "limits": [
+        "The separate Council Elections SA key-dates page returned 403. No new timezone wording was established and no timezone is inferred.",
+        "Council exceptions, complete candidate/party records and current office/vacancy coverage were not exhaustively re-audited."
+      ],
+      "reportSummary": "Fresh native ECSA bodies retain the April 2027 council timetable. Briefings, ward candidate lists and council listings remain forthcoming. Separate council key-dates access remains 403; timezone gaps and earlier candidate/roster dates remain explicit.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.ecsa.sa.gov.au/",
+          "https://www.ecsa.sa.gov.au/2027-council-election",
+          "https://www.ecsa.sa.gov.au/lg-news",
+          "https://www.ecsa.sa.gov.au/se2026news",
+          "https://www.ecsa.sa.gov.au/elections/current-elections",
+          "https://www.ecsa.sa.gov.au/lg-news/lg-08072026"
+        ],
+        "observedUtcWindow": "2026-12-02T08:17:08.936228Z/2026-12-02T08:17:09.670979Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.ecsa.sa.gov.au/lg-news",
+          "crawlAge": "3 weeks"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/se2026news",
+          "crawlAge": "today"
+        }
+      ],
+      "otherNativeAccess": [
+        {
+          "url": "https://www.councilelections.sa.gov.au/about/key-dates",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:17:08.846661Z"
+        }
+      ],
+      "otherOfficialRetrievedSources": [
+        {
+          "url": "https://www.councilelections.sa.gov.au/about/key-dates",
+          "crawlAge": "last month",
+          "method": "Official search-retrieved body",
+          "limit": "Known timetable retained; native response remains 403 and no new timezone wording established."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Tasmania",
+      "commission": "Tasmanian Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.tec.tas.gov.au/local-government/",
+        "https://www.tec.tas.gov.au/house-of-assembly/",
+        "https://www.tec.tas.gov.au/media/"
+      ],
+      "outcome": "Retained Derwent Valley recount result reconfirmed by identical release body; current office remains unverified.",
+      "findings": [
+        "The official TEC media index copy retains Derwent Valley Council recount complete, dated 30 November. Its TEC-linked release returned ordinary native HTTPS 200 with exactly the retained digest, reconfirming Melinda Pearce elected councillor until the 2030 ordinary elections and eleven eligible candidates consenting.",
+        "The separately recorded 1 December abstract review retains Michelle Dracoulis resignation on 16 November, recount on 30 November and eleven candidate names in PDF column order. This review did not newly verify candidate names, ballot order or numeric votes; the native abstract request returned 403.",
+        "Current office, oath and complete current membership remain unverified. The council directory retrieved copy is six days old and lists six members. Homepage, news and council agenda/minutes copies plus bounded official-domain searches provide no new contemporary Pearce office-transition evidence.",
+        "Legislative Council information retains May 2027 for Derwent, Mersey and Windermere without an exact polling day. The separate Commonwealth Senate successor gap is not resolved by these TEC checks."
+      ],
+      "limits": [
+        "All six ordinary native TEC hub requests returned 403. The abstract and the four targeted council pages also returned 403. The TEC-linked release returned 200 as a distinct access outcome.",
+        "TEC home and Legislative Council retrieved copies were labelled crawled today; vacancies, local government and media yesterday; Assembly three days ago. Copy ages are not native-origin response dates.",
+        "The earlier abstract screenshot failed with Cache miss. No new visual PDF review, numeric votes, ballot order, exact recount hour, oath/current-office verification or exact future polling day is asserted.",
+        "The council directory copy is six days old; a missing name does not prove a presently empty seat. Historical ballot, candidate, resignation and roster evidence retains its own source/check dates."
+      ],
+      "reportSummary": "An identical native 200 TEC-linked release reconfirms the retained 30 November Pearce result and eleven consenting candidates. Native TEC/PDF/council access remains 403. Retrieved official council sources and bounded searches do not verify oath, current office or complete membership.",
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET with normal TLS; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://www.tec.tas.gov.au/",
+          "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "https://www.tec.tas.gov.au/legislative-council/",
+          "https://www.tec.tas.gov.au/local-government/",
+          "https://www.tec.tas.gov.au/house-of-assembly/",
+          "https://www.tec.tas.gov.au/media/"
+        ],
+        "observedUtcWindow": "2026-12-02T08:17:09.079666Z/2026-12-02T08:17:09.231247Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.tec.tas.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "crawlAge": "yesterday"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/legislative-council/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/",
+          "crawlAge": "yesterday"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/house-of-assembly/",
+          "crawlAge": "3 days"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/media/",
+          "crawlAge": "yesterday"
+        }
+      ],
+      "sources": [
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+        "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+        "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+        "https://www.derwentvalley.tas.gov.au/",
+        "https://www.derwentvalley.tas.gov.au/home/latest-news",
+        "https://www.derwentvalley.tas.gov.au/council/council-meetings/minutes-and-agendas/council"
+      ],
+      "otherNativeAccess": [
+        {
+          "url": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:17:39.415248Z",
+          "bytes": 21836,
+          "sha256": "e877f7f16c9546d2cd0a72148a44b9ca9262d0c37f3099b4a0cbc74fc6b82f6f",
+          "finding": "Exact retained digest; result facts reconfirmed, current office not independently verified."
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:17:39.238105Z"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:18:51.4106886Z",
+          "method": "Ordinary Windows Invoke-WebRequest HTTPS with default client headers and normal TLS; normal Python HTTPS also returned 403 for roster/home/news."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:18:51.4655669Z",
+          "method": "Ordinary Windows Invoke-WebRequest HTTPS with default client headers and normal TLS; normal Python HTTPS also returned 403 for roster/home/news."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/home/latest-news",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:18:51.5116142Z",
+          "method": "Ordinary Windows Invoke-WebRequest HTTPS with default client headers and normal TLS; normal Python HTTPS also returned 403 for roster/home/news."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/council-meetings/minutes-and-agendas/council",
+          "statusCode": 403,
+          "observedAt": "2026-12-02T08:18:51.5460950Z",
+          "method": "Ordinary Windows Invoke-WebRequest HTTPS with default client headers and normal TLS; normal Python HTTPS also returned 403 for roster/home/news."
+        }
+      ],
+      "namedResult": {
+        "resultDate": "2026-11-30",
+        "checked": "2026-12-01",
+        "winner": "Melinda Pearce",
+        "eligibleConsentingCandidates": 11,
+        "termUntil": "2030 ordinary elections",
+        "currentOfficeholderVerified": false,
+        "evidence": "content/places/sources/derwent-valley-result-review-2026-12-01.json"
+      },
+      "otherOfficialRetrievedSources": [
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+          "crawlAge": "6 days",
+          "finding": "Six retained names; no contemporary Pearce office transition verified.",
+          "limit": "Not a complete contemporaneous roster or evidence of a presently empty seat."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/",
+          "crawlAge": "today",
+          "limit": "No new office-transition evidence in opened body."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/home/latest-news",
+          "crawlAge": "today",
+          "limit": "No new office-transition evidence in opened first news page."
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/council-meetings/minutes-and-agendas/council",
+          "crawlAge": "today",
+          "finding": "Latest exposed meeting documents are for 26 November; no later oath evidence established."
+        },
+        {
+          "url": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+          "checked": "2026-12-02",
+          "method": "Official TEC-linked release read directly by ordinary native HTTPS",
+          "limit": "200 body is identical to retained release; no new web-reader crawl age claimed."
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+          "checked": "2026-12-01",
+          "method": "Retained prior official PDF retrieved-text review",
+          "limit": "Earlier screenshot failed with Cache miss; no new PDF copy/text/visual review claimed on 2 December."
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Australian Capital Territory",
+      "commission": "Elections ACT",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+      ],
+      "outcome": "No material election, vacancy or determined-boundary delta; contemporary native bodies confirm retained facts.",
+      "findings": [
+        "The official home retains closed suggestion/comment consultation and a proposed redistribution expected early 2027. The dedicated redistribution page retains the proposed publication and final determination as TBC.",
+        "The current-term register still reports one vacancy since the 2024 election: Shane Rattenbury resigned 15 May and Rebecca Vassarotti was formally declared elected 5 June 2026. The election hub retains October 2028 for the next Assembly election."
+      ],
+      "limits": [
+        "All four ordinary native HTTPS requests succeeded with 200 and their page bodies were read. Official retrieved-copy ages are recorded separately.",
+        "This bounded hub/register review does not establish complete Assembly membership, party status, legal changes, address entitlement or a newly determined map. Earlier unaffected factual observation dates remain intact."
+      ],
+      "reportSummary": "Four native Elections ACT pages returned 200 and confirm the retained vacancy outcome and closed redistribution consultation. A proposed redistribution is expected early 2027; no final determination or other material delta was verified.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with normal TLS/default request behaviour; no access bypass",
+        "statusCode": 200,
+        "urls": [
+          "https://www.elections.act.gov.au/",
+          "https://www.elections.act.gov.au/elections",
+          "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+        ],
+        "observedUtcWindow": "2026-12-02T08:17:11.9401752Z/2026-12-02T08:17:12.4432857Z",
+        "reads": [
+          {
+            "url": "https://www.elections.act.gov.au/",
+            "observedAt": "2026-12-02T08:17:11.9401752Z",
+            "statusCode": 200,
+            "bytes": 79339,
+            "sha256": "237c31067a6000eb273b5f981825db330b48572cd09f8ef8b2348271aaac5825"
+          },
+          {
+            "url": "https://www.elections.act.gov.au/elections",
+            "observedAt": "2026-12-02T08:17:12.3052434Z",
+            "statusCode": 200,
+            "bytes": 90427,
+            "sha256": "04988859d2864adef85742f44631a23c80be5ab3932b2057626d34e5958bbc30"
+          },
+          {
+            "url": "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+            "observedAt": "2026-12-02T08:17:12.3726963Z",
+            "statusCode": 200,
+            "bytes": 177402,
+            "sha256": "ea9dbd9aec51cde6a16754628b21f8ad4c184c58632b5177af14507f383893cb"
+          },
+          {
+            "url": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+            "observedAt": "2026-12-02T08:17:12.4432857Z",
+            "statusCode": 200,
+            "bytes": 94760,
+            "sha256": "76a274992ba447a14ee89accbcbb020a68bf705b5ecea2b3c3a84a7e4ec709ac"
+          }
+        ]
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://www.elections.act.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections",
+          "crawlAge": "3 days ago"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "crawlAge": "2 days ago"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+          "crawlAge": "today"
+        }
+      ]
+    },
+    {
+      "jurisdiction": "Northern Territory",
+      "commission": "Northern Territory Electoral Commission",
+      "checked": "2026-12-02",
+      "hubUrls": [
+        "https://ntec.nt.gov.au/",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices"
+      ],
+      "outcome": "Milngin voting details match 1 December; no extension, operational completion or result verified.",
+      "findings": [
+        "The voting-options copy, updated 27 November, retains Nauiyu Council office sessions on 1 December 11:30 am to 3:30 pm and 2 December 8:30 am to noon, with no printed timezone. Darwin early voting remains scheduled 30 November to 2 December, 8:30 am to 4 pm.",
+        "Local postal applications remain due 1 December at 6 pm. The timetable separately describes all postal despatches ceasing then. Ballot completion remains before 6 pm on 3 December and the result declaration is scheduled for 17 December at 10 am.",
+        "The timetable updated 23 November retains a conflicting 23 November 8:30 am early-voting opening and separately records general mobile commencement on 23 November at 9 am."
+      ],
+      "limits": [
+        "All six native requests returned 403. Official home copy was crawled today; current-election, voting and timetable copies two days ago; public notices last week. Main Milngin event web-reader access was unavailable without a numeric status. Readable copies do not establish native-origin freshness.",
+        "Candidate objects and the MCTAGGART/McTahhart discrepancy retain their 21 November review. No new candidate or PDF visual verification is claimed. Earlier 16 December noon receipt evidence and milestone timezone provenance were not refreshed.",
+        "At the review clock, the published Darwin early-voting window is past its scheduled end. This clock-derived context establishes no operational closure, extension, conducted activity, winner or current office. The displayed schedule itself is unchanged."
+      ],
+      "reportSummary": "Native NTEC requests returned 403. Official copies retain Nauiyu sessions, Darwin hours, distinct application/despatch/completion milestones and the unresolved summary opening conflict. No operational closure or result is inferred from elapsed scheduled dates.",
+      "nativeAccess": {
+        "method": "Ordinary Windows Invoke-WebRequest HTTPS GET with normal TLS/default request behaviour; no access bypass",
+        "statusCode": 403,
+        "urls": [
+          "https://ntec.nt.gov.au/",
+          "https://ntec.nt.gov.au/elections/current-elections",
+          "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election",
+          "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable"
+        ],
+        "observedUtcWindow": "2026-12-02T08:16:48.8789655Z/2026-12-02T08:16:50.2849305Z"
+      },
+      "retrievedCopies": [
+        {
+          "url": "https://ntec.nt.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections",
+          "crawlAge": "2 days ago"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "crawlAge": "last week"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "crawlAge": "2 days ago"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "crawlAge": "2 days ago"
+        }
+      ],
+      "otherAccess": [
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election",
+          "method": "Official URL opened through web reader",
+          "statusCode": null,
+          "finding": "Tool reported not accessible; no numeric response status or readable event body obtained."
+        }
+      ]
+    }
+  ],
+  "targetedReconciliations": [
+    {
+      "place": "Knox City Council Baird Ward candidate information session",
+      "releaseName": "baird-information-session",
+      "status": "official-session-notice-and-linked-registration-verified",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog"
+      ],
+      "finding": "The current VEC body and notice corroborate Tuesday 8 December 2026 at 6 pm and now provide a public registration link. No session timezone is printed. Existing election milestones, candidates, office records and earlier observations remain unchanged.",
+      "primaryEvidence": [
+        {
+          "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "method": "Ordinary native HTTPS 200 and official retrieved body independently opened by parent",
+          "checked": "2026-12-02",
+          "nativeObservedAt": "2026-12-02T08:18:46.4877744Z",
+          "nativeBytes": 158313,
+          "nativeSha256": "909d29fdc312cb93bfedcae555bbed5495b6c202d6a6f9598a388a88eb1627e8",
+          "crawlAge": "today",
+          "supports": "Both information-session section and notice give Tuesday 8 December at 18:00, with year 2026 in notice, and link registration."
+        },
+        {
+          "url": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog",
+          "method": "Ordinary public HTTPS GET; no login/form/meeting interaction",
+          "statusCode": 200,
+          "observedAt": "2026-12-02T08:19:53.9925270Z",
+          "bytes": 5000,
+          "sha256": "621c0b83fe39b286a1d24ce46ed60affce16f37b898f9d10fde15bc335a87089",
+          "supports": "Public destination returns a Microsoft Teams JavaScript shell.",
+          "limit": "The web reader could not open it. No readable target event date/time/timezone or successful registration verified."
+        }
+      ],
+      "limit": "The VEC supplies the session date and time; target details remain separately unverified. No session clock, nomination, accepted candidacy or result is inferred."
+    },
+    {
+      "place": "Coffs Harbour Council by-election",
+      "releaseName": "coffs-early-voting-venues",
+      "status": "official-native-early-voting-venue-facts-verified",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council"
+      ],
+      "finding": "4 named early-voting venue(s) with public street addresses are absent from the earlier canonical event. NSWEC lists Saturday 5 December and Monday 7 to Friday 11 December 2026; no session hours or timezone. Existing polling, ballot and role records retain their earlier evidence.",
+      "primaryEvidence": [
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+          "method": "Ordinary native Windows Invoke-WebRequest HTTPS 200, normal TLS/default headers; independently read by parent at 08:24:52 UTC",
+          "published": "2026-12-02",
+          "observedAt": "2026-12-02T08:21:10.4684416Z",
+          "bytes": 91251,
+          "sha256": "6bb4b02c8df0608fe3b6ba03148821202e266533c9d0da978fa5835b0916c0f4",
+          "supports": "Four Coffs Harbour venues and Hunter's Hill Town Hall, with early-voting dates 5 December and 7-11 December 2026.",
+          "limit": "Reminder prints no venue hours or timezone; new records retain null values and no new instant."
+        }
+      ],
+      "canonicalScope": "One existing event only; the other council is released separately. New venue details do not refresh 13 November candidate/event checks or supply operation, result or current-office proof.",
+      "limit": "No Sunday 6 December session or venue-specific opening/closing hours are inferred. Earlier clock instants and source-date provenance stay separate."
+    },
+    {
+      "place": "Hunters Hill Council South Ward by-election",
+      "releaseName": "hunters-hill-early-voting-venue",
+      "status": "official-native-early-voting-venue-facts-verified",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council"
+      ],
+      "finding": "1 named early-voting venue(s) with public street addresses are absent from the earlier canonical event. NSWEC lists Saturday 5 December and Monday 7 to Friday 11 December 2026; no session hours or timezone. Existing polling, ballot and role records retain their earlier evidence.",
+      "primaryEvidence": [
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+          "method": "Ordinary native Windows Invoke-WebRequest HTTPS 200, normal TLS/default headers; independently read by parent at 08:24:52 UTC",
+          "published": "2026-12-02",
+          "observedAt": "2026-12-02T08:21:10.4684416Z",
+          "bytes": 91251,
+          "sha256": "6bb4b02c8df0608fe3b6ba03148821202e266533c9d0da978fa5835b0916c0f4",
+          "supports": "Four Coffs Harbour venues and Hunter's Hill Town Hall, with early-voting dates 5 December and 7-11 December 2026.",
+          "limit": "Reminder prints no venue hours or timezone; new records retain null values and no new instant."
+        }
+      ],
+      "canonicalScope": "One existing event only; the other council is released separately. New venue details do not refresh 13 November candidate/event checks or supply operation, result or current-office proof.",
+      "limit": "No Sunday 6 December session or venue-specific opening/closing hours are inferred. Earlier clock instants and source-date provenance stay separate."
+    }
+  ],
+  "reviewLimits": [
+    "Native access denial is not evidence of no change. Retrieved-copy crawl labels are not fresh native-origin response dates.",
+    "Earlier candidate, ballot, representative, boundary, timing and timezone facts retain their own observation dates; no office is inferred from provisional counting or a conducted-status notice.",
+    "The separate Tasmanian Senate successor gap remains unresolved. API omission, secondary reports and a broadcast title do not establish a named replacement, party, oath, current service or presently empty seat.",
+    "Each actual content release must retain exact workflow head identity, raw completed/success outcomes, complete changed-file HTTP 200 SHA-256 proof and matching committed Git blobs before any publication receipt is appended.",
+    "The source audit does not certify its later metadata deployment. Cloud browser responsive/interaction acceptance remains outstanding."
+  ],
+  "reviewProgress": {
+    "completedJurisdictions": [
+      "Commonwealth",
+      "New South Wales",
+      "Victoria",
+      "Queensland",
+      "Western Australia",
+      "South Australia",
+      "Tasmania",
+      "Australian Capital Territory",
+      "Northern Territory"
+    ],
+    "pendingJurisdictions": [],
+    "note": "All nine bounded official commission reviews and three targeted source rounds have current 2 December evidence; source, current-office and browser gaps remain explicit."
+  }
+}
