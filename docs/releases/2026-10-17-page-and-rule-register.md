@@ -1,6 +1,6 @@
 # Pages and rules review register
 
-Updated 2026-11-20, Australia/Brisbane. This records the pages built in this local pass and the existing entry pages updated to reach them. Source research dates remain separate.
+Updated 2026-12-01, Australia/Brisbane. This records the pages built in this local pass and the existing entry pages updated to reach them. Source research dates remain separate.
 
 ## The local journey
 
@@ -83,6 +83,7 @@ These were updated, rather than newly created.
 | [Completion checks](../../docs/agents/council-build-acceptance.md) | 1.1 | 2026-11-09 | A missed shortfall, new feature or test changes acceptance requirements. |
 | [Agent handover report](../../docs/agents/council-expansion-report-template.md) | 1.0 | 2026-10-17 | The required evidence, review scope or handover information changes. |
 | [Publication then cloud browser review](../../docs/agents/publication-and-browser-review.md) | 1.0 | 2026-11-09 | Publication sequencing, cloud browser capability or acceptance requirements change. |
+| [Search discovery and existing rights](../../docs/discovery-and-rights.md) | 1.1 | 2026-12-01 | Crawler identities, source exclusions, canonical domain, discovery output or licence terms change. |
 
 ## Keeping this reviewable
 

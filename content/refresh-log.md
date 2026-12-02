@@ -672,3 +672,9 @@ Scoped 1 December 2026 Brisbane ward-boundary review: ECQ's dedicated review pag
 ## 1 December 2026 - Walcha voting timetable
 
 NSWEC now lists Walcha early voting from 11 January 2027 at 8:30 am and a separate Nowendoc mobile session on 9 January, 10 am to 2 pm. Literal new times retain null timezone; the date-only polling clock, other 28 timetable rows and earlier source dates remain unchanged. [Scoped review](../docs/releases/2026-12-01-walcha-voting-timetable.md).
+
+## 2 December 2026 · Baird candidate information session
+
+Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged.
+
+[VEC official page](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election) · [Scoped review](../docs/releases/2026-12-02-baird-information-session.md) · [Prior records](places/history/baird-information-session-before-2026-12-02.json).

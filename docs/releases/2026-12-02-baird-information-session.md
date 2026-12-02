@@ -1,0 +1,11 @@
+# 2 December 2026 · Baird candidate information session
+
+Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged.
+
+The VEC primary body returned native HTTPS 200 and was independently readable as an official retrieved copy crawled today. Its notice corroborates Tuesday 8 December 2026 at 6 pm. The linked Teams destination returned 200 but exposes only a JavaScript shell to the ordinary reader; the event details/timezone and successful registration were not verified. No form, account or meeting interaction was performed. The prior 1 December link/weekday uncertainty remains historical, separate from this new source check.
+
+Only the two existing canonical by-election records gain a scoped session object and date-basis paragraph, with two dated source entries for the official notice and linked registration destination. All existing event source/check dates, timetable instants, candidates, current roles, other contests and geometry remain unchanged. No state summary or broad research date is changed. Actual generated dependants and review dates are recorded after the scoped build.
+
+Canonical targets: vic-lga-336 and vic-ward-3360120151112, each existing Baird by-election event. The exact earlier records are archived. Source preparation does not claim build, deployment, HTTP proof or browser acceptance; these are checked separately.
+
+[VEC page](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election) · [VEC-linked registration](https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog) · [Source review](../../content/places/sources/baird-information-session-review-2026-12-02.json) · [Prior records](../../content/places/history/baird-information-session-before-2026-12-02.json).

@@ -9325,6 +9325,24 @@
       "sha256": "96ea94fc073bc4257b02b5341db578794b6e9e0dbf5776fd2857b1b549495466",
       "verificationMethod": "Two ordinary native HTTPS 200 bodies; raw-byte digests and literal timetable retained in the scoped source review. New times retain null timezone.",
       "licence": "Original publisher rights retained; minimal normalized civic facts only."
+    },
+    {
+      "id": "election-review-baird-session-20261202",
+      "title": "VEC Baird Ward candidate information-session notice, checked 2 December 2026",
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "checked": "2026-12-02",
+      "rawFile": "content/places/sources/baird-information-session-review-2026-12-02.json",
+      "sha256": "9184e3233156f5b2b4d142d7e2d92c7c28d0d7ac56c3f81e86decd5bfbed748e",
+      "licence": "Original publisher rights retained. Normalised public civic facts only."
+    },
+    {
+      "id": "election-review-baird-session-20261202-registration",
+      "title": "VEC-linked Baird Ward candidate information-session registration (8 December 2026)",
+      "url": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog",
+      "checked": "2026-12-02",
+      "rawFile": "content/places/sources/baird-information-session-review-2026-12-02.json",
+      "sha256": "9184e3233156f5b2b4d142d7e2d92c7c28d0d7ac56c3f81e86decd5bfbed748e",
+      "licence": "VEC and Microsoft retain their rights. Officially linked public registration destination; target details remain unverified."
     }
   ],
   "layers": [
@@ -45260,7 +45278,9 @@
         "council-vic-roster-336",
         "election-review-knox-baird-20261031",
         "election-review-knox-baird-20261107",
-        "vec-knox-baird-timetable-20261118"
+        "vec-knox-baird-timetable-20261118",
+        "election-review-baird-session-20261202",
+        "election-review-baird-session-20261202-registration"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [
@@ -45649,7 +45669,7 @@
           "date": "2027-02-05",
           "dateTime": "2027-02-05T18:00:00+11:00",
           "nominationsClose": "2026-12-22T12:00:00+11:00",
-          "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred. VEC’s timetable lists ballot pack mail-out from Monday 18 January 2027. Its 18 November reminder reconfirms the enrolment deadline.",
+          "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred. VEC’s timetable lists ballot pack mail-out from Monday 18 January 2027. Its 18 November reminder reconfirms the enrolment deadline. Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged.",
           "timezone": "Australia/Melbourne",
           "sourceUrl": "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027",
           "sourceId": "election-review-knox-baird-20261107",
@@ -45658,7 +45678,19 @@
           "milestoneLabel": "postal voting closes",
           "nominationsOpen": "2026-12-14",
           "rollClose": "2026-11-25T16:00:00+11:00",
-          "electionDay": "2027-02-06"
+          "electionDay": "2027-02-06",
+          "informationSession": {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "timezone": null,
+            "mode": "Online Microsoft Teams",
+            "registrationUrl": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog",
+            "checked": "2026-12-02",
+            "sourceId": "election-review-baird-session-20261202",
+            "registrationSourceId": "election-review-baird-session-20261202-registration",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+            "registrationTargetDetailsVerified": false
+          }
         }
       ],
       "coverageNotes": [
@@ -86586,7 +86618,9 @@
         "council-vic-2024-336",
         "council-vic-roster-336",
         "election-review-knox-baird-20261031",
-        "election-review-knox-baird-20261107"
+        "election-review-knox-baird-20261107",
+        "election-review-baird-session-20261202",
+        "election-review-baird-session-20261202-registration"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [],
@@ -86669,7 +86703,7 @@
           "date": "2027-02-05",
           "dateTime": "2027-02-05T18:00:00+11:00",
           "nominationsClose": "2026-12-22T12:00:00+11:00",
-          "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred.",
+          "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred. Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged.",
           "timezone": "Australia/Melbourne",
           "sourceUrl": "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027",
           "sourceId": "election-review-knox-baird-20261107",
@@ -86678,7 +86712,19 @@
           "milestoneLabel": "postal voting closes",
           "nominationsOpen": "2026-12-14",
           "rollClose": "2026-11-25T16:00:00+11:00",
-          "electionDay": "2027-02-06"
+          "electionDay": "2027-02-06",
+          "informationSession": {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "timezone": null,
+            "mode": "Online Microsoft Teams",
+            "registrationUrl": "https://events.teams.microsoft.com/event/a0982fc5-a2d1-48e0-9472-5026a625d14d@a11aa02e-fecd-447e-acd9-816f5449ad3c?source=copyLinkLegacyShareLinkDialog",
+            "checked": "2026-12-02",
+            "sourceId": "election-review-baird-session-20261202",
+            "registrationSourceId": "election-review-baird-session-20261202-registration",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+            "registrationTargetDetailsVerified": false
+          }
         }
       ],
       "coverageNotes": [
