@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-hunters-hill-early-venue-20261202",
+  "checked": "2026-12-02",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Hunter's Hill Council South Ward by-election early-voting venue only.",
+  "placeId": "nsw-council-14100",
+  "eventId": "nsw-council-14100-by-election-2026-12-12",
+  "matchingChildEventIds": [],
+  "source": {
+    "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+    "publisher": "NSW Electoral Commission",
+    "publicationDate": "2026-12-02",
+    "method": "Ordinary native HTTPS GET using Windows Invoke-WebRequest with normal TLS and default client headers. RawContentStream bytes hashed; no access bypass.",
+    "observedAt": "2026-12-02T08:21:10.4684416Z",
+    "statusCode": 200,
+    "responseBytes": 91251,
+    "sourceBodySha256": "6bb4b02c8df0608fe3b6ba03148821202e266533c9d0da978fa5835b0916c0f4",
+    "pageUpdated": "02 December 2026 at 11:00 AM",
+    "pageUpdatedTimezone": null,
+    "literalSourceWording": [
+      "Saturday, 5 December",
+      "Monday, 7 December to Friday, 11 December 2026"
+    ],
+    "timezoneEvidence": "No session hours or timezone label is printed by this reminder. Existing event timezone does not supply source provenance for these venue records.",
+    "retention": "Minimal normalised civic facts, source URL and response digest only; complete HTML and incidental contacts are not republished."
+  },
+  "earlyVotingVenues": [
+    {
+      "name": "Hunter's Hill Town Hall",
+      "address": "22 Alexandra Street, Hunters Hill NSW 2110",
+      "dates": [
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "hours": null,
+      "timezone": null,
+      "sourceId": "election-review-hunters-hill-early-venue-20261202",
+      "sourceUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+      "checked": "2026-12-02"
+    }
+  ],
+  "literalDates": [
+    "2026-12-05",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ],
+  "hours": null,
+  "timezone": null,
+  "priorEventChecked": "2026-11-13",
+  "priorEventSourceId": "election-review-hunters-hill-ballot-20261113",
+  "baseline": {
+    "commit": "f1852a9073647acd9a4cb09b058e6fe9cce96de6",
+    "councilsBlobSha256": "7dc21f06118ef2bb7e0623133309b65050076d1170239ce134ddb06402b6e138",
+    "placeObjectSha256": "bee36231d6f698b304a647ab40a236c521a74476542271d2a813d77894522e65",
+    "eventObjectSha256": "a4ee60f0fb327afc030e180b4dc1dc364b8f9e502b118838eeb56db82435b68e"
+  },
+  "canonicalInputs": [
+    "content/places/councils.json"
+  ],
+  "priorValues": "content/places/history/hunters-hill-early-voting-venue-before-2026-12-02.json",
+  "sourceLimits": [
+    "The web reader could not open the reminder detail; the complete ordinary native 200 body supplies the venue facts.",
+    "5 December and 7–11 December are literal session dates, not proof of operational opening; no Sunday 6 December session is implied.",
+    "No venue-specific opening or closing hours, source timezone, offset or new countdown is inferred.",
+    "The event checked date and source ID, all ballot candidates and their 13 November checks, status, existing timetable instants, timezone, representative records and historical elections remain unchanged.",
+    "The NSW state canonical source has no matching venue fields and is unchanged; broad state research dates are not advanced.",
+    "No build, CI, publication, live-file or browser acceptance is claimed by this preparation record."
+  ]
+}

@@ -322,3 +322,9 @@ NSWEC's current timetable lists early voting from 11 January 2027 at 8:30 am and
 Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Coffs Harbour Indoor Sports Stadium: 74A Bray Street, Coffs Harbour NSW 2450; Coffs Harbour Showground - Exhibition Halls: 123 Pacific Highway, Coffs Harbour NSW 2450; Toormina Community Centre: 171 Toormina Road, Toormina NSW 2452; Woolgoolga Uniting Church: 5 Trafalgar Street, Woolgoolga NSW 2456. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.
 
 The event and ballot-source checks remain 13 November. [Scoped review](../../docs/releases/2026-12-02-coffs-early-voting-venues.md) · [Source observations](../places/sources/coffs-early-voting-venues-2026-12-02.json) · [Exact prior place](../places/history/coffs-early-voting-venues-before-2026-12-02.json).
+
+## 2 December 2026 - Hunter's Hill Council South Ward by-election early-voting venue
+
+Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.
+
+The event and ballot-source checks remain 13 November. [Scoped review](../../docs/releases/2026-12-02-hunters-hill-early-voting-venue.md) · [Source observations](../places/sources/hunters-hill-early-voting-venue-2026-12-02.json) · [Exact prior place](../places/history/hunters-hill-early-voting-venue-before-2026-12-02.json).

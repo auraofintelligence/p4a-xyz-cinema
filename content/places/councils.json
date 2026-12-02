@@ -9353,6 +9353,16 @@
       "sha256": "b0d6fc739ddef2a7adaa38931040f69d4320579da277ac8f07a9288fa90b8117",
       "verificationMethod": "Official native 200 reminder body: literal venue names, street addresses and 5 / 7–11 December 2026 dates. No venue hours or source timezone printed.",
       "licence": "Original source rights retained; normalised public civic facts only."
+    },
+    {
+      "id": "election-review-hunters-hill-early-venue-20261202",
+      "title": "NSWEC Hunter's Hill Council South Ward by-election early-voting venue",
+      "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+      "checked": "2026-12-02",
+      "rawFile": "content/places/sources/hunters-hill-early-voting-venue-2026-12-02.json",
+      "sha256": "77c681965a00be5731d4ea0bc3825f6e04623ff1de556a679a48a33a7735071c",
+      "verificationMethod": "Official native 200 reminder body: literal venue names, street addresses and 5 / 7–11 December 2026 dates. No venue hours or source timezone printed.",
+      "licence": "Original source rights retained; normalised public civic facts only."
     }
   ],
   "layers": [
@@ -130177,7 +130187,8 @@
         "election-review-hunters-hill-nomination-period-20261102",
         "election-review-hunters-hill-20261107",
         "election-review-hunters-hill-ballot-20261113",
-        "election-review-hunters-hill-contested-20261113"
+        "election-review-hunters-hill-contested-20261113",
+        "election-review-hunters-hill-early-venue-20261202"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -130458,7 +130469,7 @@
           "kind": "by-election",
           "status": "Contested election · 4 candidates in official ballot order",
           "date": "2026-12-12",
-          "dateBasis": "Official commission timetable; the clock targets the stated completion/voting close, not a later postal receipt or declaration. Historical result/current office are independently sourced where available; no result has been declared. Nominations close 2026-11-11T12:00:00+11:00. Postal ballots received by 2026-12-29T18:00:00+11:00. Council election notice published 20 October confirms resignation on 14 October 2026; 15 October was the earlier notice publication date. Verified 1 November 2026. Nomination period 2–11 November, closing at noon AEDT; opening hour not published. Nomination-period source rechecked 2 November 2026. Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order.",
+          "dateBasis": "Official commission timetable; the clock targets the stated completion/voting close, not a later postal receipt or declaration. Historical result/current office are independently sourced where available; no result has been declared. Nominations close 2026-11-11T12:00:00+11:00. Postal ballots received by 2026-12-29T18:00:00+11:00. Council election notice published 20 October confirms resignation on 14 October 2026; 15 October was the earlier notice publication date. Verified 1 November 2026. Nomination period 2–11 November, closing at noon AEDT; opening hour not published. Nomination-period source rechecked 2 November 2026. Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order. Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.",
           "timezone": "Australia/Sydney",
           "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
           "candidates": [
@@ -130512,7 +130523,43 @@
           "sourceId": "election-review-hunters-hill-ballot-20261113",
           "nominationSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/becoming-a-candidate",
           "nominationPeriodNote": "Published nominations commence 2 November and close 11 November 2026 at noon AEDT; no opening hour is confirmed. Checked 2 November 2026.",
-          "candidateCoverage": "Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order."
+          "candidateCoverage": "Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order.",
+          "earlyVotingVenues": [
+            {
+              "name": "Hunter's Hill Town Hall",
+              "address": "22 Alexandra Street, Hunters Hill NSW 2110",
+              "dates": [
+                "2026-12-05",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09",
+                "2026-12-10",
+                "2026-12-11"
+              ],
+              "hours": null,
+              "timezone": null,
+              "sourceId": "election-review-hunters-hill-early-venue-20261202",
+              "sourceUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+              "checked": "2026-12-02"
+            }
+          ],
+          "venueReview": {
+            "checked": "2026-12-02",
+            "sourceId": "election-review-hunters-hill-early-venue-20261202",
+            "sourceUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+            "publicationDate": "2026-12-02",
+            "dates": [
+              "2026-12-05",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09",
+              "2026-12-10",
+              "2026-12-11"
+            ],
+            "hours": null,
+            "timezone": null,
+            "note": "Literal source dates and addresses only. No operational opening or venue-specific hours verified; earlier timetable and candidate checks retain their dates."
+          }
         }
       ],
       "coverageNotes": [
