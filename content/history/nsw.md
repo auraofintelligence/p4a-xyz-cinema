@@ -316,3 +316,9 @@ NSWEC now publishes the detailed January by-election timetable. This supersedes 
 NSWEC's current timetable lists early voting from 11 January 2027 at 8:30 am and Nowendoc mobile voting on 9 January from 10 am to 2 pm. This supersedes the earlier 9 January early-voting opening in the 28 November review. The new session times retain null timezone. The other 28 timetable rows, historic-outline JSON, broad research dates, rosters and earlier source records remain unchanged.
 
 [Scoped review](../../docs/releases/2026-12-01-walcha-voting-timetable.md) · [Source observations](../places/sources/walcha-voting-review-2026-12-01.json) · [Exact prior place and state](../places/history/walcha-voting-before-2026-12-01.json).
+
+## 2 December 2026 - City of Coffs Harbour Council by-election early-voting venues
+
+Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Coffs Harbour Indoor Sports Stadium: 74A Bray Street, Coffs Harbour NSW 2450; Coffs Harbour Showground - Exhibition Halls: 123 Pacific Highway, Coffs Harbour NSW 2450; Toormina Community Centre: 171 Toormina Road, Toormina NSW 2452; Woolgoolga Uniting Church: 5 Trafalgar Street, Woolgoolga NSW 2456. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.
+
+The event and ballot-source checks remain 13 November. [Scoped review](../../docs/releases/2026-12-02-coffs-early-voting-venues.md) · [Source observations](../places/sources/coffs-early-voting-venues-2026-12-02.json) · [Exact prior place](../places/history/coffs-early-voting-venues-before-2026-12-02.json).
