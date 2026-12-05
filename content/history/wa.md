@@ -285,3 +285,9 @@ WAEC final declarations dated 3 December 2026 elect Burke Maslen as Shire Presid
 WAEC declares Wade Tyler Leeson elected for the 3 December 2026 Coolgardie extraordinary councillor election. The signed declaration has a conflicting Plantation Ward heading; official event metadata and calculation evidence identify the Coolgardie councillor contest. The existing district label is preserved. No current-office or oath transition is inferred.
 
 [Official declaration](https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Coolgardie.pdf) · [Scoped review](../../docs/releases/2026-12-05-coolgardie-results.md) · [Prior records](../../content/places/history/coolgardie-results-before-2026-12-05.json).
+
+## 5 December 2026 - Esperance declared extraordinary election result
+
+WAEC final declaration dated 3 December 2026 elects Michael Ian Hart for the single Esperance Town Ward vacancy until 16 October 2027. The 4 December Commission announcement corroborates the declared event. Candidate nomination provenance, previous elections, existing office records and all timing remain separate and unchanged.
+
+[Official declaration](https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Esperance.pdf) · [Scoped review](../../docs/releases/2026-12-05-esperance-results.md) · [Prior records](../../content/places/history/esperance-results-before-2026-12-05.json).
