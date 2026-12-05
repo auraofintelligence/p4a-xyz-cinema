@@ -1,0 +1,3203 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-05",
+  "checkTimezone": "Australia/Brisbane",
+  "sourceAuditStatus": "bounded-review-complete",
+  "reviewBlockers": [],
+  "scope": "Nine commission hubs and named official leads only; not a full vacancy, ballot, result, roster, council or boundary census.",
+  "sourceObservationBasis": "All source observations refer to 5 December 2026. Source publication/update dates may be earlier. Later delivery dates do not establish a new source review; relative retained source wording refers to the observation date.",
+  "authorAuditBindings": [
+    {
+      "sha256": "f7c732940a0559c67832cce752350c27702205f8f6c00b45bd606ac21f36e46e",
+      "bytes": 49864,
+      "jurisdictions": [
+        "Commonwealth",
+        "New South Wales",
+        "Victoria"
+      ],
+      "originalPrivateAuditPublished": false
+    },
+    {
+      "sha256": "92ff210f25afcb4c4c15239355f14c2fe5bfa4021adbe5567d0730aef339cb9b",
+      "bytes": 41490,
+      "jurisdictions": [
+        "Australian Capital Territory",
+        "Northern Territory",
+        "Queensland"
+      ],
+      "originalPrivateAuditPublished": false
+    },
+    {
+      "sha256": "d6d0e37485a7d35fdc100ec3856795fe083d1b510db97af517f0891a4f41f66f",
+      "bytes": 57367,
+      "jurisdictions": [
+        "Western Australia",
+        "South Australia",
+        "Tasmania"
+      ],
+      "originalPrivateAuditPublished": false
+    }
+  ],
+  "sourcePackageBinding": {
+    "sha256": "af7067d69ee833e992cce9260d8be752088db8a1f65a2f247f637d4dcbb379f0",
+    "originalPrivatePackagePublished": false
+  },
+  "commissions": [
+    {
+      "jurisdiction": "Commonwealth",
+      "commission": "Australian Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/media/2026/",
+        "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+      ],
+      "outcome": "Material scoped current-service correction verified: Sarah Courtney is explicitly a current Senator for Tasmania in fresh official APH API data. No new public poll/calendar change verified.",
+      "findings": [
+        "All three AEC hubs returned fresh native 200. The latest media item remains the 2 December 2026 Cooper-signage court-decision statement; Farrer 9 May 2026 remains the latest listed by-election. No new poll or date change was found in these hubs.",
+        "Exact Courtney surname and PHID 325235 queries return one matching individual: Sarah COURTNEY, Senator, Tasmania, Liberal Party of Australia, InCurrentParliament True, ServiceHistory_Start 2026-11-26. The current-parliament feed has 226 records without nextLink and includes the same positive individual. This is positive service evidence, not an inference from omissions.",
+        "Exact Duniam PHID 263418 still explicitly reports InCurrentParliament False and ServiceHistory_End 2026-11-25. His earlier former-person correction and archived record remain historical.",
+        "The native 26 November Tasmanian proceedings page retains the Sarah Courtney joint-sitting broadcast title. It is not used as a formal resolution or oath. The new current-service claim rests on fresh APH API records.",
+        "One external proposal replaces the existing federal-senate-tas status placeholder with the named current representative and updates only its dependent current-status/replacement-event explanation. The other eleven representative objects, historical 2025/future events and all geographic data are preserved."
+      ],
+      "limits": [
+        "Formal Tasmanian selection-resolution and oath evidence were not separately verified. No poll date or exact countdown is established.",
+        "Courtney ServiceHistory_End equals the 5 December observation date while explicit current status is True. This rolling current-service field is not interpreted as resignation or tenure end.",
+        "Courtney public handbook route returned native 200 but only a 998-byte JavaScript shell. APH human profile, roster and Senate Journals index returned native 403. The proposed name link is the verified official API service-status record; readable profile content is not claimed.",
+        "Official-domain web searches and the APH web reader supplied no positive formal-resolution/oath text; APH is blocked by robots for that reader. No access restriction was bypassed.",
+        "The current feed contains eleven records labelled Tasmania+Senator and differs from older canonical names beyond Courtney. No complete fresh roster reconciliation, current vacancy or comprehensive party-balance conclusion is drawn; all other canonical dates remain.",
+        "This is a bounded official commission-hub and named-lead review, not a complete national vacancy, candidacy, result, current-office or redistribution census.",
+        "No repository/Git writes, builds, contacts, registrations or submissions were performed. Root owns proposed application and publication."
+      ],
+      "reportSummary": "Fresh APH API data positively verifies Sarah Courtney current Tasmanian Senate service and affiliation from 26 November, resolving the one current-service placeholder. Formal selection/oath remain separate gaps; AEC poll hubs show no new event.",
+      "nativeMethod": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+      "nativeObservations": [
+        {
+          "id": "aec-home",
+          "url": "https://www.aec.gov.au/",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:15.5658489Z",
+          "observedAt": "2026-12-05T09:02:16.5719450Z",
+          "finalUrl": "https://www.aec.gov.au/",
+          "bytes": 81202,
+          "sha256": "e6ac437adfd7ae68916273b98d9c6268b1b12b4412f2bc5d2abc4fedde698d6c",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aec-media",
+          "url": "https://www.aec.gov.au/media/2026/",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.5766323Z",
+          "observedAt": "2026-12-05T09:02:16.6660233Z",
+          "finalUrl": "https://www.aec.gov.au/media/2026/",
+          "bytes": 63476,
+          "sha256": "f2b25ae496a2a55888a59c56fba7535f0c914e5d8a1c94b806e838f66b41700c",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aec-by-elections",
+          "url": "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.6663914Z",
+          "observedAt": "2026-12-05T09:02:16.7700092Z",
+          "finalUrl": "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm",
+          "bytes": 82496,
+          "sha256": "45bcfdabc91b36f321e1dc0750b77c29c686347f54648274e7cf83ff11bfba5c",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-duniam",
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.7703473Z",
+          "observedAt": "2026-12-05T09:02:17.7787613Z",
+          "finalUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "bytes": 3194,
+          "sha256": "577c95d21aea4fec0c788ecad2c41fa2c49aec4b47ffabce27ba87e27f3607bc",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-courtney",
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=FamilyName%20eq%20%27COURTNEY%27",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.7791714Z",
+          "observedAt": "2026-12-05T09:02:17.8620844Z",
+          "finalUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=FamilyName%20eq%20%27COURTNEY%27",
+          "bytes": 1678,
+          "sha256": "65ba63349c27fcbb08ddbbeb7da71d6f37da867cd1c7a9b43b75b97a46478dd6",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-current",
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20%27True%27",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.8624624Z",
+          "observedAt": "2026-12-05T09:02:18.1675717Z",
+          "finalUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20%27True%27",
+          "bytes": 802721,
+          "sha256": "0157c71680ae7cb94ff2c6c8cd509f8be9ee46a88b3f3e83b64cb8bce746ce4e",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "tas-proceedings",
+          "url": "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:18.1679591Z",
+          "observedAt": "2026-12-05T09:02:20.5915154Z",
+          "finalUrl": "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+          "bytes": 334311,
+          "sha256": "92922b4af53f110be5f2c839373370232c64e238f96c640ca8dea77cdccea426",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-roster",
+          "url": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian_Search_Results?q=*&mem=1&sen=1&par=-1&gen=0&ps=0",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:02:20.5917599Z",
+          "observedAt": "2026-12-05T09:02:20.8420948Z",
+          "finalUrl": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian_Search_Results?q=*&mem=1&sen=1&par=-1&gen=0&ps=0",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-journals",
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:02:20.8423040Z",
+          "observedAt": "2026-12-05T09:02:20.9043216Z",
+          "finalUrl": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "aph-courtney-phid",
+          "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:03:33.4685250Z",
+          "observedAt": "2026-12-05T09:03:33.6970346Z",
+          "finalUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
+          "bytes": 1678,
+          "sha256": "65ba63349c27fcbb08ddbbeb7da71d6f37da867cd1c7a9b43b75b97a46478dd6",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "courtney-handbook",
+          "url": "https://handbook.aph.gov.au/parliamentarians/325235",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:03:33.6996486Z",
+          "observedAt": "2026-12-05T09:03:33.8501719Z",
+          "finalUrl": "https://handbook.aph.gov.au/parliamentarians/325235",
+          "bytes": 998,
+          "sha256": "2d083e989a0f9f48fca2343f911f462b2374bf7a776105fcecdfea3a2d0587c0",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "courtney-aph-profile",
+          "url": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=325235",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:03:33.8504671Z",
+          "observedAt": "2026-12-05T09:03:33.9513514Z",
+          "finalUrl": "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=325235",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://handbook.aph.gov.au/parliamentarians/325235",
+          "method": "web reader open"
+        },
+        {
+          "url": "https://parliament.tas.gov.au/house-of-assembly/chamber-proceedings/proceedings/2026/november/house-of-assembly-26-november",
+          "method": "official web-reader copy",
+          "crawlAge": "3 days ago",
+          "finding": "Broadcast-title lead remains; no resolution or oath inferred."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "New South Wales",
+      "commission": "New South Wales Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://elections.nsw.gov.au/",
+        "https://elections.nsw.gov.au/elections",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+        "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins"
+      ],
+      "outcome": "No material change verified in accessible targeted election facts. The scheduled 5 December early-voting dates are already canonical; no date-only refresh is proposed.",
+      "findings": [
+        "Fresh native 200 reads cover four commission hubs, five targeted event pages, the early-voting reminder and December bulletin detail. News still leads with the 2 December early-voting reminder and 30 November January by-election announcement. Bulletin No 1 remains 2 November and No 2 remains 11 November.",
+        "Coffs Harbour retains five candidates and Hunters Hill South Ward four, with exact literal ballot names, order and printed affiliations matching canonical 13 November records.",
+        "The four Coffs Harbour early venues and one Hunters Hill venue retain exact canonical names/addresses and dates 5 December plus 7-11 December 2026. The reminder prints no hours/timezone; existing 2 December venue checks remain. A scheduled date and an opening label are not treated as verified operational activity or a result.",
+        "Both December events retain polling 12 December 8 am-6 pm, postal applications 7 December 5 pm and receipt 29 December 6 pm. The dates, clocks and separate source-timezone provenance are unchanged.",
+        "Kempsey, Tenterfield A Ward and Walcha retain nominations 7-16 December, closing noon, and polling 16 January 2027. Kempsey/Tenterfield retain early opening 9 January; Walcha retains 9 January Nowendoc 10 am-2 pm and 11 January 8:30 am early opening. Postal applications close 11 January 5 pm and receipt 29 January 6 pm. Current key-date bodies do not print timezone.",
+        "The exact existing Kempsey Selby resignation notice, council election page and news route still return native 403. An official reader copy crawled last week retains publication 4 November/effective-immediately and the 16 January by-election banner. This is a dated historical resignation plus current commission timetable, not new office or candidate proof."
+      ],
+      "limits": [
+        "Kempsey native 403 is a retained access gap, not a newly broken URL or new site blocker. The existing managed resignation source keeps its prior date; no unverified replacement URL is introduced.",
+        "The sole native 404 is the previously exploratory Tenterfield notice 2 URL. It is absent from the three canonical place JSON files and remained 404 on prior checks. Existing notice 1 links do not establish a newly issued 7 December notice or current nominations.",
+        "Progressive postal metrics and page-update labels changed; these operational totals and individual electoral-material certificates were not imported or fully audited.",
+        "Kempsey/Tenterfield/Walcha postal timelines still call 29 January 2027 Tuesday while key-date lists say Friday. Existing canonical date 2027-01-29 is retained; no timezone or corrected source weekday is invented.",
+        "Venue-specific list/map tools and every response/registration route were not exhaustively inspected; no Sunday 6 December voting session, venue hour or operational opening is inferred.",
+        "Candidate checks remain 13 November, venue checks 2 December, January timetable rows 28 November except two Walcha corrections 1 December. Existing representatives, boundaries and historical contests retain their dates.",
+        "This is a bounded official commission-hub and named-lead review, not a complete national vacancy, candidacy, result, current-office or redistribution census.",
+        "No repository/Git writes, builds, contacts, registrations or submissions were performed. Root owns proposed application and publication."
+      ],
+      "reportSummary": "Accessible NSWEC hubs and five targeted polls retain the current December/January facts. Exact ballots, five early venues, January timetables and existing clock provenance remain unchanged; Kempsey council access gaps remain explicit.",
+      "nativeMethod": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+      "nativeObservations": [
+        {
+          "id": "nsw-home",
+          "url": "https://elections.nsw.gov.au/",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.0001939Z",
+          "observedAt": "2026-12-05T09:02:16.9861171Z",
+          "finalUrl": "https://elections.nsw.gov.au/",
+          "bytes": 95596,
+          "sha256": "995fd133056edd104f8dc735be3b31fa34ddfe8f0827880498df5b7747c20ac7",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "nsw-elections",
+          "url": "https://elections.nsw.gov.au/elections",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.9888584Z",
+          "observedAt": "2026-12-05T09:02:17.0950189Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections",
+          "bytes": 94535,
+          "sha256": "284ab4e736029ef2d5f93ffb5427f22524783b2d9bbaab35d66502bba428054e",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "nsw-news",
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.0954140Z",
+          "observedAt": "2026-12-05T09:02:17.2018562Z",
+          "finalUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "bytes": 293094,
+          "sha256": "ce5789f99b8e0efda22d25714e182dc5c4b0d61917cfad4d26ef440fbb9d3829",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "nsw-bulletins",
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.2022351Z",
+          "observedAt": "2026-12-05T09:02:21.7605126Z",
+          "finalUrl": "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins",
+          "bytes": 108972,
+          "sha256": "1745e1a308fd68730d32889efedfec3258b5b691b59e9e6db24f5d7b1c3ccb99",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "kempsey",
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:21.7610455Z",
+          "observedAt": "2026-12-05T09:02:23.3218587Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+          "bytes": 114329,
+          "sha256": "1056c6a07454730e650fcd47a3942e30a81d4723d81f3183da1433fc384310bf",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "tenterfield",
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.3221988Z",
+          "observedAt": "2026-12-05T09:02:23.4411826Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+          "bytes": 114565,
+          "sha256": "da8579c888a9a87a22731b06e7fafd3d3aa808482a00b799afe446fef11079c7",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "walcha",
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.4416016Z",
+          "observedAt": "2026-12-05T09:02:23.5619415Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+          "bytes": 115149,
+          "sha256": "09d12b63b6b0b1c15a80c7ce227d9910eb90b881c233f412433d292fce03ef13",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "coffs",
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.5623064Z",
+          "observedAt": "2026-12-05T09:02:23.6681289Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+          "bytes": 133697,
+          "sha256": "4b826798d3c5924a607d1d7f3eb8bcc1f49ef8966cbfa9d04551326026a79b8e",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "hunters",
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.6683373Z",
+          "observedAt": "2026-12-05T09:02:23.7596969Z",
+          "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+          "bytes": 131522,
+          "sha256": "f24f0c8ce4bce0739e1560949ab11c9d0a0bd69013007b15b5865776e4026216",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "nsw-early-reminder",
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.7603726Z",
+          "observedAt": "2026-12-05T09:02:23.9927976Z",
+          "finalUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/early-voting-opens-saturday-by-elections-for-city-of-coffs-harbour-council-and-hunters-hill-council",
+          "bytes": 91257,
+          "sha256": "559f296531a858af87b0c262ad353047c2c5f79b10f98c3582ff272cbe883eb7",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "nsw-dec-bulletins",
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins/2026-december-by-election-bulletins",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:23.9930117Z",
+          "observedAt": "2026-12-05T09:02:24.5204260Z",
+          "finalUrl": "https://elections.nsw.gov.au/about-us/media-centre/election-bulletins/2026-december-by-election-bulletins",
+          "bytes": 90578,
+          "sha256": "d7683795574e9734101f862ab2afe60dffedd5b339a7fdfa4b1724d8c6c58eb4",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "kempsey-council",
+          "url": "https://www.kempsey.nsw.gov.au/Your-Council/About-Council/Local-government-elections",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:02:24.5206473Z",
+          "observedAt": "2026-12-05T09:02:25.6054504Z",
+          "finalUrl": "https://www.kempsey.nsw.gov.au/Your-Council/About-Council/Local-government-elections",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "kempsey-news",
+          "url": "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:02:25.6056279Z",
+          "observedAt": "2026-12-05T09:02:25.6441266Z",
+          "finalUrl": "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "kempsey-resignation",
+          "url": "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates/Councillor-Noel-Selby-resigns-from-Kempsey-Shire-Council",
+          "statusCode": 403,
+          "startedAt": "2026-12-05T09:02:25.6442981Z",
+          "observedAt": "2026-12-05T09:02:25.6840441Z",
+          "finalUrl": "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates/Councillor-Noel-Selby-resigns-from-Kempsey-Shire-Council",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "tenterfield-future-notice",
+          "url": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+          "statusCode": 404,
+          "startedAt": "2026-12-05T09:02:25.6842176Z",
+          "observedAt": "2026-12-05T09:02:25.8392991Z",
+          "finalUrl": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+          "bytes": null,
+          "sha256": null,
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "method": "official web-reader copy",
+          "crawlAge": "today",
+          "finding": "Latest2December reminder agrees with native news body."
+        },
+        {
+          "url": "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates/Councillor-Noel-Selby-resigns-from-Kempsey-Shire-Council",
+          "method": "official web-reader copy",
+          "crawlAge": "last week",
+          "finding": "Published4November/effective-immediately resignation;16January banner. Not a fresh native council success."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Victoria",
+      "commission": "Victorian Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.vec.vic.gov.au/",
+        "https://www.vec.vic.gov.au/voting/2026-state-election",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/about-us/media/media-releases"
+      ],
+      "outcome": "No material change verified. State results remain progressive with 0/88 districts and 0/8 regions declared/final; Baird session and nomination milestones unchanged.",
+      "findings": [
+        "Fresh native 200 reads cover home,2026 state-election hub, both result indexes, media index, exact Morwell statement and Baird detail. Both native indexes print Last updated Saturday 5 December 2026 at 20:00:17 without timezone.",
+        "Declared/Final remains 0/88 districts and 0/8 regions. Lower-house rechecking remains in progress; upper-house aggregate statistics reflect primary figures only. No progressive vote share or elapsed poll date is promoted to a declared winner or present office.",
+        "The media index still leads with 29 November. The exact Morwell statement body is byte-identical to retained 3 December evidence: 139072 bytes, SHA-256 018c6e789505695e253f4ae38163031e9622164d3b32f94203ce3c7dade24b88.",
+        "Baird still states 6 pm Tuesday 8 December for the Microsoft Teams information session and exposes the same canonical registration URL. Both genuine council/ward informationSession objects match, retain checked 2 December and timezone null.",
+        "Baird nominations remain 14-22 December closing noon; ballot packs from 18 January and postal close 5 February 2027 at 6 pm remain unchanged. Session attendance is separate from formal nomination, accepted candidacy and current office."
+      ],
+      "limits": [
+        "Neither fresh result update label prints timezone. The retrieved district copy crawled today prints 19:45:15, earlier than native 20:00:17; retrieved region copy prints 20:00:17. These distinct access observations are retained without conversion.",
+        "The unchanged Teams target was not reopened or submitted. Prior JavaScript-shell-only retrieval/unknown registration-target details remain historical limits; verifying the VEC href is not a form/functionality claim.",
+        "No complete ballot, individual district/region declaration, allocation or current-office audit is claimed. Existing candidate baseline and unrelated role-source dates remain unchanged.",
+        "This is a bounded official commission-hub and named-lead review, not a complete national vacancy, candidacy, result, current-office or redistribution census.",
+        "No repository/Git writes, builds, contacts, registrations or submissions were performed. Root owns proposed application and publication."
+      ],
+      "reportSummary": "Fresh VEC indexes continue to show progressive counts and zero declared/final areas. The Morwell statement and Baird 8 December session/registration and nomination deadlines retain their existing facts and dates.",
+      "nativeMethod": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+      "nativeObservations": [
+        {
+          "id": "vec-home",
+          "url": "https://www.vec.vic.gov.au/",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:15.1850852Z",
+          "observedAt": "2026-12-05T09:02:16.3990679Z",
+          "finalUrl": "https://www.vec.vic.gov.au/",
+          "bytes": 146872,
+          "sha256": "5f74cb7ee4f506a79596f8526804a4f47cb07d9ef2d375cfcc70199fe19eabb0",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "vec-election",
+          "url": "https://www.vec.vic.gov.au/voting/2026-state-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.4017269Z",
+          "observedAt": "2026-12-05T09:02:16.6378545Z",
+          "finalUrl": "https://www.vec.vic.gov.au/voting/2026-state-election",
+          "bytes": 153911,
+          "sha256": "271bc04788f08e026083fc7479ac97c462adf7d59c1943449a46377a15212dce",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "vec-districts",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.6382352Z",
+          "observedAt": "2026-12-05T09:02:16.8204602Z",
+          "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "bytes": 423540,
+          "sha256": "9cb72b3a9d3ddd3a06ff30b0475bd50c0632b43c847fb02a664a7082e49b2f49",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "vec-regions",
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:16.8208961Z",
+          "observedAt": "2026-12-05T09:02:17.1778639Z",
+          "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "bytes": 190433,
+          "sha256": "a7a022e46b7ca2b27a22eef7844d986d6c8011494491016c355f89ef5c772d22",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "vec-media",
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.1783005Z",
+          "observedAt": "2026-12-05T09:02:17.4226961Z",
+          "finalUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+          "bytes": 168726,
+          "sha256": "b31e3b51516c983dedc84edf031544e11185f46fcb5c4af5ef93ad18e7e94633",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "vec-morwell",
+          "url": "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.4231922Z",
+          "observedAt": "2026-12-05T09:02:17.7288819Z",
+          "finalUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases/media-statement-from-the-victorian-electoral-commissioner-29-nov",
+          "bytes": 139072,
+          "sha256": "018c6e789505695e253f4ae38163031e9622164d3b32f94203ce3c7dade24b88",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        },
+        {
+          "id": "baird",
+          "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "statusCode": 200,
+          "startedAt": "2026-12-05T09:02:17.7292164Z",
+          "observedAt": "2026-12-05T09:02:18.8660928Z",
+          "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+          "bytes": 158313,
+          "sha256": "b583a977191faaf9dc6e0b825fd331e70eeded07ac542eba97ebda16dd679a9e",
+          "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+          "bodyEncoding": "Original response bytes via OutFile, where retained"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+          "method": "official web-reader copy",
+          "crawlAge": "today",
+          "literalUpdateLabel": "Saturday, 5 December 2026 19:45:15",
+          "timezonePrinted": false
+        },
+        {
+          "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+          "method": "official web-reader copy",
+          "crawlAge": "today",
+          "literalUpdateLabel": "Saturday, 5 December 2026 20:00:17",
+          "timezonePrinted": false
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Queensland",
+      "commission": "Electoral Commission of Queensland",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election"
+      ],
+      "outcome": "No material announced event, Redland voting/timetable or Brisbane boundary-review change verified.",
+      "findings": [
+        "The current/upcoming election hub retains the Redland mayoral by-election on 12 December 2026 as the listed current election. It remains full postal, with ballot completion on 12 December at 18:00 and receipt on 22 December at 17:00. No result or new office is established.",
+        "The ECQ media index still leads with the 30 November Brisbane reminder. The dedicated review retains suggestions from 16 November at 09:00 to 7 December at 17:00, with no printed timezone. A proposed report, proposed wards and further consultation are expected in early 2027; finalisation is expected in late 2027.",
+        "Current boundaries, election history and office observations remain distinct from proposed consultation. No other current state/local poll change was established by the bounded hubs and targeted official search."
+      ],
+      "limits": [
+        "All five ordinary native ECQ GETs returned 403. All five official reader copies were labelled crawled today. Readable retrieved bodies are not native-origin access.",
+        "Dedicated Redland nomination checks ended on 19 November and were not restarted. No separate candidate-list request, ballot-order check or candidate date refresh was performed.",
+        "No complete Queensland council/parliament vacancy, roster or industrial-election audit. The postal accepted-votes XLSX, every linked notice and all detailed past-election sources were not refreshed.",
+        "Fresh HTML prints no explicit timezone for the cited Redland/Brisbane clocks. Existing Redland offsets retain their earlier reviewed basis; Brisbane literal clocks stay null-zone."
+      ],
+      "reportSummary": "Today-crawled ECQ copies retain the Redland 12 December full-postal deadlines and Brisbane suggestions closing on 7 December at 17:00 without a printed timezone. Proposed consultation in early 2027 and expected finalisation in late 2027 remain prospective. No canonical change is proposed.",
+      "nativeMethod": "Ordinary Python urllib public HTTPS GET, normal TLS/default client behaviour.",
+      "nativeObservations": [
+        {
+          "url": "https://www.ecq.qld.gov.au/",
+          "observedAt": "2026-12-05T09:03:13.595957+00:00",
+          "status": 403,
+          "finalUrl": "https://www.ecq.qld.gov.au/",
+          "bytes": 5041,
+          "sha256": "6cb28c0b862f0b64255b9d1a3a53b59c027606a03e648902a7fd0244c14d4037"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events",
+          "observedAt": "2026-12-05T09:03:13.606223+00:00",
+          "status": 403,
+          "finalUrl": "https://www.ecq.qld.gov.au/elections/election-events",
+          "bytes": 5139,
+          "sha256": "0876985e1af554748f0de01ce828ab95263961cf9156002007ab0532a8da7e10"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "observedAt": "2026-12-05T09:03:13.611221+00:00",
+          "status": 403,
+          "finalUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "bytes": 5151,
+          "sha256": "20fd4d5afac49d1cdb1da8c13ca5c5d40d1198f30be5fece9021d3e0754ec57b"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "observedAt": "2026-12-05T09:03:13.631704+00:00",
+          "status": 403,
+          "finalUrl": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "bytes": 5311,
+          "sha256": "efeb9e732c75ab8cb63f76807cb9dba08125a8ab1136780a0a86b0a6c0ccdcb9"
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+          "observedAt": "2026-12-05T09:03:13.642709+00:00",
+          "status": 403,
+          "finalUrl": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+          "bytes": 5527,
+          "sha256": "484a4e304d7fcca7c98535e62b0f44bfd6cee7b3cbf6cad949b7ad0463b90e4d"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.ecq.qld.gov.au/",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Western Australia",
+      "commission": "Western Australian Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.elections.wa.gov.au/",
+        "https://www.elections.wa.gov.au/elections/local",
+        "https://www.elections.wa.gov.au/about-us/media/releases",
+        "https://www.elections.wa.gov.au/about-us/media/whats-new",
+        "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+        "https://www.elections.wa.gov.au/about-us/media/releases/2642"
+      ],
+      "outcome": "Three material declared-result proposals; Gingin and Bridgetown process facts reconfirmed without change.",
+      "findings": [
+        "WAEC release2645, dated4December, explicitly declares all3December extraordinary results. The refreshed event hub says voting has closed and final results are available. Native release and final declarations returned200.",
+        "Carnarvon final declaration is specifically dated3December2026, not the2025ordinary contest: President1vacancy, Town Ward4vacancies and Gascoyne/Minilya1vacancy. BurkeMaslen, KayMongoo, DudleyMaslen, ScottMedhurst, KylieConiglio and DavidGooch are declared elected. CoralBay/Plantation unopposed sheets dated20October are separate and untouched.",
+        "Coolgardie signed3December declaration elects WadeTylerLeeson until16October2027. Its table heading saysPlantationWard; official contest metadata and calculation sheet identify Coolgardie councillor. No ward relabelling is proposed.",
+        "Esperance signed3December declaration elects MichaelIanHart for its singleTownWard vacancy until16October2027. Parent and existing TownWard event copies are included in one coherent result proposal.",
+        "Gingin17November minutes remain byte-identical to the retained source: Weeks resigned effective3November;7/0 decision leaves vacancy unfilled until2027ordinary election with Commissioner approval. No exact polling day is established.",
+        "Bridgetown5November minutes remain byte-identical: adoptedSCM182-26/27,6/0absolute majority,WAEC postal election Thursday18March2027. Fresh resolutions register repeats it as completed;29October6February in-person alternative was lost. No roll/nomination/receipt-hour notice was found on the opened news/notices pages."
+      ],
+      "limits": [
+        "Only the3December Carnarvon/Coolgardie/Esperance election results were reconciled. No complete WA council result or current-office census.",
+        "No vote values, inferred ballot order, party affiliation, oath or current roster is imported. Full old nomination/profile fields and all event instants remain exact.",
+        "Gingin publicnotices URL returned200 but rendered homepage content; this is not proof of a fresh notice index. Its election page still describes2025.",
+        "Coolgardie source heading disagreement is disclosed; the canonical district contest is retained.",
+        "Native local-election hub returned403 while its official retrieved copy is2days old. Other native WAEC hubs/read declarations succeeded."
+      ],
+      "reportSummary": "Three scoped result units staged with exact council/ward event before-images plus sequential WA state-summary dependants. No current-office promotion.",
+      "nativeMethod": "Ordinary urllib HTTPS GET, default headers and normal TLS; no bypass. Restricted DNS failed first; ordinary direct HTTPS evidence was then obtained under approved access.",
+      "nativeObservations": [
+        {
+          "url": "https://www.elections.wa.gov.au/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.976529+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/",
+          "bytes": 62761,
+          "sha256": "7a8b5654bc487ae2730b2b978c4fc1537c51db047690b1c7a87fcc4e8277a336"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/elections/local",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.977527+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.elections.wa.gov.au/elections/local",
+          "bytes": 54241,
+          "sha256": "aee9b8acb843a1c60e5a02edc5d0c1a6c73c9f5ac49f491e073476b79cde24d9"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/releases",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.977527+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/about-us/media/releases",
+          "bytes": 64048,
+          "sha256": "8dcb1dc3fd1d60754c13ac5a366db2dedbed26d647be22d55bb382b21e2cde27"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/whats-new",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.977527+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/about-us/media/whats-new",
+          "bytes": 65120,
+          "sha256": "1986d3eebbef8e1e5df1fdb9b213aa8766b709db73dab9d527ab12beebd77f22"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.979040+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/elections/local-government-elections/2026-december-local-government-extraordinary-elections",
+          "bytes": 60825,
+          "sha256": "a709827de277432c2ef30af48aeaa3e93bdc80230ce4580ce98f6c354f1b15b5"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/releases/2642",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:09.979040+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/about-us/media/releases/2642",
+          "bytes": 57277,
+          "sha256": "40d353a557383df9690af1ed36b2db2e9c6f5c7e0198773061f53d415f4d6523"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/elections/local/election/",
+          "observedAt": "2026-12-05T09:04:01.912472+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/elections/local/election",
+          "bytes": 54152,
+          "sha256": "c9ff77d526530906fd4419fccfd4ced117c74b92b9ad0c8467b3c82bcf0957cc"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/modules/custom/elections/shared/js/config-loader.js?v=23.8.7",
+          "observedAt": "2026-12-05T09:05:16.270380+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/modules/custom/elections/shared/js/config-loader.js?v=23.8.7",
+          "bytes": 1462,
+          "sha256": "6cb252a3c7e2c89da3e2190f6e47e8d47fd208f3d8581349ff1efb6f3170366c"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/modules/custom/elections/lg_elections/js/application.min.js?v=23.8.7",
+          "observedAt": "2026-12-05T09:05:16.272380+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/modules/custom/elections/lg_elections/js/application.min.js?v=23.8.7",
+          "bytes": 28426,
+          "sha256": "ab5cd876224d551ac94ce4e46046448ddb0265c520772a90c6ea2228cb4b8ed6"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/modules/custom/elections/shared/js/env-override.js?v=23.8.7",
+          "observedAt": "2026-12-05T09:05:16.272380+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/modules/custom/elections/shared/js/env-override.js?v=23.8.7",
+          "bytes": 1693,
+          "sha256": "4f2cd7b1a3b8cc03ea035ab42fc26ac47d035ffacffa2ebae96632ae05df72f3"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/api/elections-config",
+          "observedAt": "2026-12-05T09:06:06.065936+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/api/elections-config",
+          "bytes": 243,
+          "sha256": "85431a50680a156ae2b2714d88f0bf48498f467f913c40b817018891c806503a"
+        },
+        {
+          "url": "https://eis.waec.wa.gov.au/api/localElections/ordinaryList/ff5ca6af-9052-4310-9e63-402365420ef0",
+          "method": "Ordinary default public GET, normal TLS; exact endpoint assembled by official frontend JS from linked election id.",
+          "observedAt": "2026-12-05T09:06:41.855706+00:00",
+          "statusCode": 200,
+          "bytes": 92,
+          "sha256": "c02ac52c5ca17b1894fd11211d6a91999d04774acbf64c7320c35630a624f295"
+        },
+        {
+          "url": "https://eis.waec.wa.gov.au/api/localElections/council/Carnarvon/ff5ca6af-9052-4310-9e63-402365420ef0",
+          "observedAt": "2026-12-05T09:07:06.411826+00:00",
+          "method": "Ordinary default public GET, exact route used by official result frontend, normal TLS, no bypass.",
+          "statusCode": 200,
+          "bytes": 46584,
+          "sha256": "87b8fe2d52899bdb8ccc4d0f031c263469e0b64f5f8f94cf424e6085721e556d"
+        },
+        {
+          "url": "https://eis.waec.wa.gov.au/api/localElections/council/Coolgardie/ff5ca6af-9052-4310-9e63-402365420ef0",
+          "observedAt": "2026-12-05T09:07:06.413332+00:00",
+          "method": "Ordinary default public GET, exact route used by official result frontend, normal TLS, no bypass.",
+          "statusCode": 200,
+          "bytes": 9104,
+          "sha256": "ae06ba10ae30d6a7f3485ae650a2356a699581530a5717ed78b17a36e435e15e"
+        },
+        {
+          "url": "https://eis.waec.wa.gov.au/api/localElections/council/Esperance/ff5ca6af-9052-4310-9e63-402365420ef0",
+          "observedAt": "2026-12-05T09:07:06.413332+00:00",
+          "method": "Ordinary default public GET, exact route used by official result frontend, normal TLS, no bypass.",
+          "statusCode": 200,
+          "bytes": 11571,
+          "sha256": "b07180f99402cc73e437372942dfc152a594a63480278765be86a145b5d7905a"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Carnarvon.pdf",
+          "method": "Ordinary default GET of exact final-PDF URL constructed by official frontend from verified3December event metadata; normal TLS, no bypass.",
+          "observedAt": "2026-12-05T09:07:36.111005+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Carnarvon.pdf",
+          "bytes": 779790,
+          "sha256": "81e0624fcd031a4a518c53b2bdf988b6bab7c476c6f18c11ea89698fa65f2ca6"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Coolgardie.pdf",
+          "method": "Ordinary default GET of exact final-PDF URL constructed by official frontend from verified3December event metadata; normal TLS, no bypass.",
+          "observedAt": "2026-12-05T09:07:36.112005+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Coolgardie.pdf",
+          "bytes": 191882,
+          "sha256": "27d0ddeb0fb8cb1069c4ef1c0218f1dadf36aeff0099fa16edd6ab72e054f78c"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Esperance.pdf",
+          "method": "Ordinary default GET of exact final-PDF URL constructed by official frontend from verified3December event metadata; normal TLS, no bypass.",
+          "observedAt": "2026-12-05T09:07:36.113004+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Esperance.pdf",
+          "bytes": 231239,
+          "sha256": "8f18374f2ad27ab1a08865b7224d97c00c48e4eb577b7ef864327eabb73ee04b"
+        },
+        {
+          "url": "https://www.elections.wa.gov.au/about-us/media/releases/2645",
+          "observedAt": "2026-12-05T09:03:05.102235+00:00",
+          "method": "Default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.elections.wa.gov.au/about-us/media/releases/2645",
+          "bytes": 55927,
+          "sha256": "b53abce460deb0fdfbc5cc7ec0385f99e452833fdfd3362026829e1b7004068d"
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.398880+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+          "bytes": 8934400,
+          "sha256": "efb0a5cfcb5b6479dd0a402759566aa6e7f3bc89eb5392602dc047e56f146aba"
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.418931+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+          "bytes": 377791,
+          "sha256": "512bf330138471a73b3532764335839a5ab0b816b9dbab4cea92b7871d71471e"
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/documents/1195/council-resolutions-register",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.444490+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.bridgetown.wa.gov.au/documents/1195/council-resolutions-register",
+          "bytes": 888103,
+          "sha256": "d1c4b2f4731c85b107854104a01b0d791d0a573243f7e978e16cf517df4f54bc"
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/news/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.444490+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.gingin.wa.gov.au/news/",
+          "bytes": 149171,
+          "sha256": "bc08a2d91a96bd7bcfa6a3dfc21ca722d57bb34721191b986a6a78c16ff6d9a3"
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/publicnotices/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.445495+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.gingin.wa.gov.au/",
+          "bytes": 89499,
+          "sha256": "17e7acb0f52ebc53c96a3301029a1601371c13012ff8faff42963dfecbda145e"
+        },
+        {
+          "url": "https://www.gingin.wa.gov.au/local-government-elections",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:10.564613+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.gingin.wa.gov.au/local-government-elections",
+          "bytes": 86201,
+          "sha256": "581609f75afb54f725a5662afb794e4c3583d51adde292763226823488f1762c"
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/news/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.013388+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.bridgetown.wa.gov.au/news/",
+          "bytes": 120079,
+          "sha256": "e18a018522376cca1d8ac41d5f32933864e6b3d491337c03055f20b7d10b71ff"
+        },
+        {
+          "url": "https://www.bridgetown.wa.gov.au/publicnotices/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.198674+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.bridgetown.wa.gov.au/publicnotices/",
+          "bytes": 108911,
+          "sha256": "af67efc20a530e5c74461340e6c04ea57d0ecca2b7cbdb35eff0ec127e75ecf2"
+        },
+        {
+          "url": "https://www.carnarvon.wa.gov.au/council/council-business/elections/election-notices-and-candidate-nominations.aspx",
+          "observedAt": "2026-12-05T09:04:01.912472+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.carnarvon.wa.gov.au/council/council-business/elections/election-notices-and-candidate-nominations.aspx",
+          "bytes": 95886,
+          "sha256": "046d2330c867884c32b1526d354d3ac22eacc80d4a5520b931cf064d0da92bec"
+        },
+        {
+          "url": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+          "observedAt": "2026-12-05T09:04:01.914015+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+          "bytes": 86548,
+          "sha256": "f28c18d8bd1d7e42154335ca286016dd97704a3c489c0a79cf45cb3c01a6ad11"
+        },
+        {
+          "url": "https://www.esperance.wa.gov.au/local-government-elections",
+          "observedAt": "2026-12-05T09:04:01.914015+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.esperance.wa.gov.au/local-government-elections",
+          "bytes": 184161,
+          "sha256": "e4778eba40616983af8c70026ee269a5773076aaea23abf17167dd1c13f64499"
+        },
+        {
+          "url": "https://www.coolgardie.wa.gov.au/publicnotices/election-results-3-december-2026/380",
+          "observedAt": "2026-12-05T09:05:16.272380+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.coolgardie.wa.gov.au/publicnotices/election-results-3-december-2026/380",
+          "bytes": 73874,
+          "sha256": "549a0379bb1afc4793afd87e8100ebbed257df2d42c9822e7287aa54dec43a2d"
+        },
+        {
+          "url": "https://www.carnarvon.wa.gov.au/council/council-business/elections",
+          "observedAt": "2026-12-05T09:05:16.273380+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.carnarvon.wa.gov.au/council/council-business/elections",
+          "bytes": 90180,
+          "sha256": "78f26321bd3e69501bc0ad5f0dc6727fb1ac65627ca0adcc2160a6516e2ea40b"
+        },
+        {
+          "url": "https://www.carnarvon.wa.gov.au/news/2026-extraordinary-local-government-election-official-election-results/542?c=2",
+          "observedAt": "2026-12-05T09:05:16.327463+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.carnarvon.wa.gov.au/news/2026-extraordinary-local-government-election-official-election-results/542?c=2",
+          "bytes": 104684,
+          "sha256": "d63eaacc9b35eb3a0457a524b50d1c5e280df8b5138398df4e40667637fe1c66"
+        },
+        {
+          "url": "https://www.carnarvon.wa.gov.au/Profiles/carnarvon/Assets/ClientData/Council/Election/2026/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Carnarvon.pdf",
+          "observedAt": "2026-12-05T09:06:06.066936+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.carnarvon.wa.gov.au/Profiles/carnarvon/Assets/ClientData/Council/Election/2026/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Carnarvon.pdf",
+          "bytes": 779790,
+          "sha256": "81e0624fcd031a4a518c53b2bdf988b6bab7c476c6f18c11ea89698fa65f2ca6"
+        },
+        {
+          "url": "https://www.coolgardie.wa.gov.au/Profiles/coolgardie/Assets/ClientData/Elections/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Coolgardie_Page_1.jpg",
+          "observedAt": "2026-12-05T09:06:06.066936+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.coolgardie.wa.gov.au/Profiles/coolgardie/Assets/ClientData/Elections/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Coolgardie_Page_1.jpg",
+          "bytes": 104713,
+          "sha256": "c3928f313f91584c0bf9b61da36ce44dc54b43fab0f78552231e62d8cba3e419"
+        },
+        {
+          "url": "https://www.coolgardie.wa.gov.au/Profiles/coolgardie/Assets/ClientData/Elections/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Coolgardie_Page_2.jpg",
+          "observedAt": "2026-12-05T09:06:06.067935+00:00",
+          "method": "Ordinary default urllib GET, normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.coolgardie.wa.gov.au/Profiles/coolgardie/Assets/ClientData/Elections/3_December_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Coolgardie_Page_2.jpg",
+          "bytes": 96454,
+          "sha256": "3d0b123a53e80e256c257ff06d949207df58103f9424b5cda47403a01852b2fe"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.elections.wa.gov.au/elections/local",
+          "crawlAge": "2 days ago",
+          "finding": "Retrieved listing is older than the new native result hub/release; it is not treated as contemporary no-change proof."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "South Australia",
+      "commission": "Electoral Commission of South Australia",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election",
+        "https://www.ecsa.sa.gov.au/lg-news",
+        "https://www.ecsa.sa.gov.au/se2026news",
+        "https://www.ecsa.sa.gov.au/elections/current-elections",
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026"
+      ],
+      "outcome": "No substantive retained event, clock or timetable delta verified.",
+      "findings": [
+        "All6commission hubs returned native200. The2027information page still labels candidate briefings, ward candidate lists and council listingsComing.",
+        "The3December close-of-roll HTML notice was freshly read:4January2027 at17:00, with no printed timezone. It repeats retained enrolment eligibility/process information and the existing roll milestone across66canonical council events.",
+        "A newly listed enrolment-reminder article was read in the native article-body container. It repeats4January5pm,26January nominations opening and9February noon closing, plus broader council-roll eligibility. No printed publication date/timezone or new substantive milestone was imported.",
+        "Retained8July official timetable still states ballot mailing11-17March and voting close7April5pm; current-elections page retains10April scrutiny/count. All66existing date/time/source fields remain untouched."
+      ],
+      "limits": [
+        "The external council-election key-dates domain returned403. Its unavailable native body is not certified by the ECSA notice.",
+        "No candidate nomination, briefing date or final candidate listing is inferred from aComing label.",
+        "Published milestone timezone gaps remain null; this review does not newly certify the existing main Adelaide event-clock conversion.",
+        "No complete66-council ward/eligibility or individual state declaration census. The new reminder URL is audit evidence rather than a reason to advance canonical dates."
+      ],
+      "reportSummary": "Fresh roll notice and new enrolment reminder repeat retained milestones/eligibility; no SA canonical proposal.",
+      "nativeMethod": "Ordinary urllib HTTPS GET, default headers and normal TLS; no bypass. Restricted DNS failed first; ordinary direct HTTPS evidence was then obtained under approved access.",
+      "nativeObservations": [
+        {
+          "url": "https://www.ecsa.sa.gov.au/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.221722+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/",
+          "bytes": 56551,
+          "sha256": "d6e51af280dfb938b3eea35c6d604475f2c564e94b4f6f9b2389df63f38d9323"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/2027-council-election",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.355215+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/2027-council-election",
+          "bytes": 60473,
+          "sha256": "3ce5ffd62bc7a63ea3b8d5331b564dbc3f7dd6d459010acb46bbbb8a86821892"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/lg-news",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.435322+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/lg-news",
+          "bytes": 49965,
+          "sha256": "940fe987cc48bb10e888eaa95268e31f24bab777b0653d60c90d1446af52fd3d"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/se2026news",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.600233+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/se2026news",
+          "bytes": 54950,
+          "sha256": "e9ac43eca2f125275368c99d374418d2c3b39b70c6daa66fc6cb93c092eb3787"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/elections/current-elections",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:11.762301+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/elections/current-elections",
+          "bytes": 50019,
+          "sha256": "1395723d049eba5c6b7e5171a3d80d9116e081e9eead44e7665126a1333ecb3f"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:12.014173+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+          "bytes": 46460,
+          "sha256": "ae19d7614500737160cc04c5f16d73908ca95986dabc8d5eaf88de7540ea77ec"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/lg-news/notices-03122026",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.112475+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/lg-news/notices-03122026",
+          "bytes": 47522,
+          "sha256": "ec86ce0f536002cd416935d9e530a76b8402a5ed1ea0aca58aa10a111089c9a2"
+        },
+        {
+          "url": "https://www.ecsa.sa.gov.au/lg-news/media-ce2027-enrol",
+          "observedAt": "2026-12-05T09:04:01.914015+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 200,
+          "finalUrl": "https://www.ecsa.sa.gov.au/lg-news/media-ce2027-enrol",
+          "bytes": 48080,
+          "sha256": "11fb6e932f9ac4f9895d23b37052b3ccd2951f11802be5d55f57293afb9f218c"
+        },
+        {
+          "url": "https://www.councilelections.sa.gov.au/about/key-dates",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.135533+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.councilelections.sa.gov.au/about/key-dates",
+          "bytes": 5139,
+          "sha256": "7c12e55afcad497b11b3bdc1580cbda6e0f33e20b0d4c814ef7d633162f62d6a"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.ecsa.sa.gov.au/",
+          "crawlAge": "yesterday",
+          "finding": "Official retrieved home corroborates the2027portal/navigation only; native detailed pages supply the timetable findings."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Tasmania",
+      "commission": "Tasmanian Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/local-government/",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.tec.tas.gov.au/house-of-assembly/",
+        "https://www.tec.tas.gov.au/media/"
+      ],
+      "outcome": "Retained Pearce recount result reconfirmed; current office/oath/complete roster remain unverified.",
+      "findings": [
+        "All6native TEC hubs returned403. Official retrieved home/local/vacancy/media bodies retain completed2026local elections and the30November DerwentValley recount; the vacancy index says no current vacancies. That index statement is not imported as an office/roster conclusion.",
+        "The TEC-linked30November release returned native200 with the exact retained digest e877f7f1. It reconfirms MelindaPearce elected after11eligible candidates consented, to serve until2030ordinary elections. No new future polling day or current-office transition follows.",
+        "DerwentValley roster/home/news/meeting-list native routes returned403; the roster retrieved lastweek lists6names. Its omission of Pearce is not evidence of an empty seat. Current office, oath and a complete contemporary roster remain unverified.",
+        "The official meeting-list copy now exposes10December agendas. The targeted agenda returned native403 and the official web reader could not retrieve it, so no scheduled or completed oath is asserted.",
+        "The LegislativeCouncil copy retains May2027 for Derwent,Mersey,Windermere only. No exact day is manufactured. AEC agent separately reviews the Commonwealth Senate successor."
+      ],
+      "limits": [
+        "Retrieved-copy ages are stated separately from native access/source dates. No native TEC hub success or full current-office verification is claimed.",
+        "Recount abstract returned403; no fresh visual count table, numeric vote import or exact recount hour is asserted.",
+        "The first news-list copy still shows older news despite a today crawl label; it is not a complete contemporary office-transition check.",
+        "No full individual2026 declaration/countback or contemporary29-council membership census."
+      ],
+      "reportSummary": "Identical linked release reconfirms the retained result only. No Tasmanian canonical proposal.",
+      "nativeMethod": "Ordinary urllib HTTPS GET, default headers and normal TLS; no bypass. Restricted DNS failed first; ordinary direct HTTPS evidence was then obtained under approved access.",
+      "nativeObservations": [
+        {
+          "url": "https://www.tec.tas.gov.au/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.135533+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.281061+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.310298+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/local-government/",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/legislative-council/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.331837+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/legislative-council/",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/house-of-assembly/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.564268+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/house-of-assembly/",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/media/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.614329+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/media/",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.788510+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.tec.tas.gov.au/local-government/Recounts/Results/2026/DER-recount-261130.pdf",
+          "bytes": 1317,
+          "sha256": "16acf13e39f75fdee65aeddad88e863d154e57bb584afec5bfeb6a48f25e7248"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.642831+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+          "bytes": 5250,
+          "sha256": "46ac146c235d55dfdf9c33a28d48442578e896a9cf672e4c8f002c736b54d267"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.667383+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.derwentvalley.tas.gov.au/",
+          "bytes": 5071,
+          "sha256": "0600e6c5a28a54f57d93f8c4685f20342078a5c9fba5da300a918cc45adbace7"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/home/latest-news",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.687540+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.derwentvalley.tas.gov.au/home/latest-news",
+          "bytes": 5140,
+          "sha256": "322aedef281a8579f0d839ad9ecd71151c345b36577bb00eadd55c0cac0853fa"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/council/council-meetings/minutes-and-agendas/council",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.741405+00:00",
+          "statusCode": 403,
+          "finalUrl": "https://www.derwentvalley.tas.gov.au/council/council-meetings/minutes-and-agendas/council",
+          "bytes": 5280,
+          "sha256": "9aa641f2e5efca4565695f1fa0b5a82012f3b3297fc8d919be42d7c2bdfaeeb0"
+        },
+        {
+          "url": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+          "method": "Ordinary Python urllib HTTPS GET with default headers and normal TLS; no access bypass.",
+          "observedAt": "2026-12-05T09:02:13.763141+00:00",
+          "statusCode": 200,
+          "finalUrl": "https://app4.vision6.com.au/em/message/email/view.php?a=58639&id=1755474&k=ouRUVubNa8ekKr16_9nyduKody4ePiAhhZN78o1eNlw",
+          "bytes": 21836,
+          "sha256": "e877f7f16c9546d2cd0a72148a44b9ca9262d0c37f3099b4a0cbc74fc6b82f6f"
+        },
+        {
+          "url": "https://www.derwentvalley.tas.gov.au/__data/assets/pdf_file/0027/2091186/Open-Agenda_December-2026.pdf",
+          "observedAt": "2026-12-05T09:04:01.914015+00:00",
+          "method": "Ordinary default urllib GET; normal TLS, no bypass.",
+          "statusCode": 403,
+          "bytes": 5350,
+          "sha256": "724c5b6b6a6ebd2868fc9f3a6668babcd412ee3914d7378ee570d7f58c239c7d"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.tec.tas.gov.au/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/vacancies.html",
+          "crawlAge": "yesterday"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/local-government/",
+          "crawlAge": "4 days ago"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/legislative-council/",
+          "crawlAge": "2 days ago"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/house-of-assembly/",
+          "crawlAge": "today"
+        },
+        {
+          "url": "https://www.tec.tas.gov.au/media/",
+          "crawlAge": "4 days ago"
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Australian Capital Territory",
+      "commission": "Elections ACT",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+      ],
+      "outcome": "No material event, vacancy or determined-boundary change verified.",
+      "findings": [
+        "The election hub retains the next Assembly election in October 2028; the redistribution page retains 21 October 2028.",
+        "The current-term vacancy register retains Shane Rattenbury resignation on 15 May 2026 and Rebecca Vassarotti formal declaration on 5 June 2026. This is the historical replacement, not a new vacancy.",
+        "Redistribution suggestions and comments are closed. The home page expects the proposed redistribution in early 2027; the specific timetable gives proposed publication and final determination as TBC. No effective boundary or current-office change is established.",
+        "The home page lists a 4 December Canberra Socialists party-secretary and registered-officer application. This headline is outside the scoped election/office records. Its specific article was inaccessible, so no substantive party-register change is proposed."
+      ],
+      "limits": [
+        "All five native ACT requests returned 403. Reader ages: home and redistribution today, elections yesterday, current-term vacancy register five days ago. Older copy ages are not relabelled as fresh origin observations.",
+        "No complete parliament roster, party-register, legislation or address-entitlement audit. Source dates, timezone provenance and officeholder evidence remain unchanged. The specific 4 December officer-change article was unavailable through both ordinary native and web-reader access."
+      ],
+      "reportSummary": "Official ACT copies retain the existing vacancy outcome, 2028 election and closed redistribution consultation. Exact proposal and final determination dates remain TBC; no canonical change is proposed.",
+      "nativeMethod": "Ordinary Python urllib public HTTPS GET, normal TLS/default client behaviour; no custom access bypass.",
+      "nativeObservations": [
+        {
+          "url": "https://www.elections.act.gov.au/",
+          "observedAt": "2026-12-05T09:03:13.203368+00:00",
+          "status": 403,
+          "finalUrl": "https://www.elections.act.gov.au/",
+          "bytes": 17,
+          "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections",
+          "observedAt": "2026-12-05T09:03:13.204365+00:00",
+          "status": 403,
+          "finalUrl": "https://www.elections.act.gov.au/elections",
+          "bytes": 17,
+          "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "observedAt": "2026-12-05T09:03:13.204874+00:00",
+          "status": 403,
+          "finalUrl": "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "bytes": 17,
+          "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+          "observedAt": "2026-12-05T09:03:13.204874+00:00",
+          "status": 403,
+          "finalUrl": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+          "bytes": 17,
+          "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+        },
+        {
+          "url": "https://www.elections.act.gov.au/about-the-commission/publications/news-archives/the-canberra-socialists-apply-to-change-their-partys-secretary-and-registered-officer",
+          "observedAt": "2026-12-05T09:05:42.719151+00:00",
+          "status": 403,
+          "finalUrl": "https://www.elections.act.gov.au/about-the-commission/publications/news-archives/the-canberra-socialists-apply-to-change-their-partys-secretary-and-registered-officer",
+          "bytes": 17,
+          "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://www.elections.act.gov.au/",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections",
+          "openedOn": "2026-12-05",
+          "crawlAge": "yesterday",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+          "openedOn": "2026-12-05",
+          "crawlAge": "5 days ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    },
+    {
+      "jurisdiction": "Northern Territory",
+      "commission": "Northern Territory Electoral Commission",
+      "checked": "2026-12-05",
+      "hubUrls": [
+        "https://ntec.nt.gov.au/",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices"
+      ],
+      "outcome": "Material Milngin published primary-count snapshot verified; no declared winner/current-office change verified.",
+      "findings": [
+        "The home and event copies now link Results. The today-crawled results page publishes first preferences of 48 (50.5%) for Andrew Victor MCTAGGART and 47 (49.5%) for John BONSON: 95 formal, 1 informal, 96 counted, enrolment 358 (26.8%). Count updated 4 Dec 2026 9:16 am; timezone unprinted.",
+        "The linked one-page voting-centre PDF text corroborates all totals and update time. It does not supply a declared winner. The PDF screenshot request failed.",
+        "The timetable still schedules declaration on 17 December at 10:00. This is not an actual declaration. Prior postal receipt on 16 December at noon and all voting/application instants retain their older basis. The conflicting 23 November summary early opening remains explicit.",
+        "The Tiwi Milikapiti historical result copy retains Norman James Tipiloura elected unopposed at the 19 August nominations close; it does not establish new current office. The Palmerston resignation copy retains the 3 November vacancy, with future by-election dates to follow. No new date was verified."
+      ],
+      "limits": [
+        "The primary-count figures are an observed publication, not a clock-derived transition. Neither the results HTML nor linked PDF text states a declaration or winner. No completed count or current office is inferred.",
+        "Reader ages: home, results and PDF today; event and timetable yesterday; current-election and voting copies five days ago; notices and past-election index two weeks ago; media, Tiwi result and local-elections copies two months ago; Palmerston resignation two weeks ago. These bounded copies do not prove a complete live NT vacancy/notice inventory.",
+        "The candidate-list native request returned 403; no candidate object, ballot order, name spelling, affiliation or 21 November check is refreshed. PDF Ind labels are not used to amend candidate affiliations.",
+        "No newly printed timezone is claimed. All prior schedule instants, receipt evidence, source disagreement and timetable offsets remain dated. Elapsed scheduled voting windows alone do not prove operational closure."
+      ],
+      "reportSummary": "Today-crawled NTEC HTML and linked PDF text publish Milngin primary-count totals of 48/47, 95 formal/1 informal/96 total, updated 4 December at 9:16 am without a printed timezone. Provisional count only; no declaration or current-office change verified. Palmerston timing remains unconfirmed and the Tiwi historical result is unchanged.",
+      "nativeMethod": "Ordinary Python urllib public HTTPS GET, normal TLS/default client behaviour.",
+      "nativeObservations": [
+        {
+          "url": "https://ntec.nt.gov.au/",
+          "observedAt": "2026-12-05T09:03:13.205877+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/",
+          "bytes": 5019,
+          "sha256": "969375b222e220227506d3a59a703f327c9b731a6e867e34dc32ca323358665e"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections",
+          "observedAt": "2026-12-05T09:03:13.205877+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections",
+          "bytes": 5131,
+          "sha256": "9285fd2711787b3ab0f8dc3e4817c00f4cad77396f8484ddb99274f2cf6c8348"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "observedAt": "2026-12-05T09:03:13.552034+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "bytes": 5210,
+          "sha256": "aae4b1b5c7722876176def6ecc5481064223d9107c7a3b9160e600edd1704bb6"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election",
+          "observedAt": "2026-12-05T09:03:13.552034+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election",
+          "bytes": 5270,
+          "sha256": "002a91a41ea63735a3a147eb58bce00e3012af0946dfc86cad80adc0d827aee4"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "observedAt": "2026-12-05T09:03:13.583313+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "bytes": 5328,
+          "sha256": "a8cb3d08b096b3d090fe6d4c96a82268db9fdb315f881bd84a0668b16a1bd55e"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "observedAt": "2026-12-05T09:03:13.586819+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "bytes": 5307,
+          "sha256": "059423f7ad1165867dbb3c66a39de6f7869547542b4e0e920835623de51129ea"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+          "observedAt": "2026-12-05T09:03:13.594959+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/list-of-candidates",
+          "bytes": 5348,
+          "sha256": "5d01a286832deeb9d51548dd20dffdb8dba4cf75acb066bede4b2111f0cd3fcd"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+          "observedAt": "2026-12-05T09:05:42.504838+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+          "bytes": 5299,
+          "sha256": "e37d8c69c4aecc51822a4e80db91feafc8bad26fb90ad10f67097ec534a0790d"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results/votes-by-voting-centre-victoria-daly-milngin-20261204091700.pdf",
+          "observedAt": "2026-12-05T09:05:42.504838+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results/votes-by-voting-centre-victoria-daly-milngin-20261204091700.pdf",
+          "bytes": 5557,
+          "sha256": "fc2c38346eb99c3f2397304db2afec05cbb634b55333e514bfc6dfda9e6c9255"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases",
+          "observedAt": "2026-12-05T09:05:42.505845+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases",
+          "bytes": 5208,
+          "sha256": "cafb2e36711a295e2644e486a34ceeae2fc6185c03b2640a61754ab7e02e2431"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections",
+          "observedAt": "2026-12-05T09:05:42.505845+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections",
+          "bytes": 5238,
+          "sha256": "a63dc8dd1100a37670032736df1657f5fb674bb06e4bdc29ca668b9f2fcf18df"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections/2026-tiwi-regional-council-by-election/results",
+          "observedAt": "2026-12-05T09:05:42.506846+00:00",
+          "status": 403,
+          "finalUrl": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections/2026-tiwi-regional-council-by-election/results",
+          "bytes": 5421,
+          "sha256": "b932e01333d9ffb85cb6b846ca97a71169c4fb3828c050d6169b91197372feac"
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+          "observedAt": "2026-12-05T09:05:42.506846+00:00",
+          "status": 200,
+          "finalUrl": "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+          "bytes": 12187,
+          "sha256": "7304b98d74820490d40ffbfa2b54755efc9aae7f97d75fbc96181e5b529fa2dd"
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/your-council/local-elections",
+          "observedAt": "2026-12-05T09:05:42.717151+00:00",
+          "status": 200,
+          "finalUrl": "https://palmerston.nt.gov.au/your-council/local-elections",
+          "bytes": 12146,
+          "sha256": "da04b614c0f8bc5d564e1f12a1889a1513c38858c5ffc15e23ef5991ebebf902"
+        }
+      ],
+      "retrievedCopies": [
+        {
+          "url": "https://ntec.nt.gov.au/",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections",
+          "openedOn": "2026-12-05",
+          "crawlAge": "5 days ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-11-06"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 weeks ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-11-20"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election",
+          "openedOn": "2026-12-05",
+          "crawlAge": "yesterday",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-11-30"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/voting-options",
+          "openedOn": "2026-12-05",
+          "crawlAge": "5 days ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-11-27"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "openedOn": "2026-12-05",
+          "crawlAge": "yesterday",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-11-23"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-12-04"
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results/votes-by-voting-centre-victoria-daly-milngin-20261204091700.pdf",
+          "openedOn": "2026-12-05",
+          "crawlAge": "today",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "limit": "PDF text readable; screenshot request inaccessible, so no PDF visual verification."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 months ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2024-02-27",
+          "limit": "Retrieved media index leads with September entries; cannot establish a current complete 5 December media inventory."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 weeks ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/past-elections/past-local-government-elections/2026-tiwi-regional-council-by-election/results",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 months ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read.",
+          "pageLastUpdated": "2026-08-19"
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 weeks ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/your-council/local-elections",
+          "openedOn": "2026-12-05",
+          "crawlAge": "2 months ago",
+          "access": "Readable official web-reader copy, not a successful native-origin read."
+        }
+      ],
+      "sourceWordingBasis": "Source wording describes the 5 December 2026 observation, not a later publication date."
+    }
+  ],
+  "targetedReconciliations": [
+    {
+      "releaseName": "courtney-current-service",
+      "status": "prior-source-change-published",
+      "scope": "Positive APH API evidence records Sarah Courtney as current Senator for Tasmania, Liberal Party of Australia, with service from 26 November 2026. Formal selection-resolution and oath remain separate gaps. Other representatives, historical Duniam evidence, 2025 contests, future timing and geography retain their earlier observations.",
+      "commit": "b696d4264023e665b3497bcefbf899a74fc1a7ae"
+    },
+    {
+      "releaseName": "milngin-primary-count",
+      "status": "prior-source-change-published",
+      "scope": "Milngin provisional first preferences are 48 for Andrew Victor MCTAGGART and 47 for John BONSON, with 95 formal, 1 informal and 96 counted. The printed 4 December update at 9:16 am has no verified timezone. No declared winner or current-office change is inferred; candidate and timetable observations retain their dates.",
+      "commit": "33d6dca986f3da2eb314522e56afcbb3babd5faf"
+    },
+    {
+      "releaseName": "carnarvon-results",
+      "status": "prior-source-change-published",
+      "scope": "WAEC final declarations record the Carnarvon extraordinary outcomes and genuine council/ward copies. Earlier unopposed events remain separate. Declared results do not establish current-office, oath or first-meeting transitions; the WA state summary is a same-release dependant.",
+      "commit": "ae7a8f532800d3892040b3587c830226f7d3d3a6"
+    },
+    {
+      "releaseName": "coolgardie-results",
+      "status": "prior-source-change-published",
+      "scope": "WAEC declares Wade Tyler Leeson elected in the Coolgardie extraordinary councillor contest. A conflicting Plantation Ward declaration heading is retained alongside exact official event/calculation evidence. The existing district label is preserved. No current-office or oath transition is inferred.",
+      "commit": "b367c0a307d5651de2d1f0d1e925df0aa746de7d"
+    },
+    {
+      "releaseName": "esperance-results",
+      "status": "prior-source-change-published",
+      "scope": "WAEC final declaration records Michael Ian Hart elected for the Esperance Town Ward vacancy until 16 October 2027. Council/ward copies and the sequential WA state summary are updated together; nomination provenance, prior contests, timing and current-office records retain their earlier evidence.",
+      "commit": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81"
+    }
+  ],
+  "publication": {
+    "status": "five-prior-source-revisions-verified",
+    "baseline": "14d9826ff1e16610f7b94a2d1041e6dd30f053dd",
+    "sourceHead": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81",
+    "receipts": [
+      {
+        "commit": "b696d4264023e665b3497bcefbf899a74fc1a7ae",
+        "tree": "5d701338aaedbd82b177e346bb0bebf7ebe25316",
+        "deployedOn": "2026-12-05",
+        "deployedAt": "2026-12-05T09:25:38Z",
+        "verifiedAt": "2026-12-05T09:28:14.899Z",
+        "scope": "Positive APH API evidence records Sarah Courtney as current Senator for Tasmania, Liberal Party of Australia, with service from 26 November 2026. Formal selection-resolution and oath remain separate gaps. Other representatives, historical Duniam evidence, 2025 contests, future timing and geography retain their earlier observations.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080333",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080862",
+        "liveVerification": "Every changed file matched exact committed blob bytes after recorded exact-head Pages/Civic/Storage success. This is bounded delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "README.md",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/tas.md",
+          "content/places/contracts/federal-senate-tas-pattern-contract.json",
+          "content/places/federal.json",
+          "content/places/history/courtney-current-service-before-2026-12-05.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/tas-senate-courtney-current-2026-12-05.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-12-05-courtney-current-service.md",
+          "sitemap.xml",
+          "states/tas/federal/senate/index.html",
+          "states/tas/places/federal/index.html",
+          "states/tas/places/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080868"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser available in publisher observations; HTTP/CI do not establish responsive or interaction acceptance."
+        },
+        "releaseName": "courtney-current-service",
+        "evidence": "content/places/sources/election-review-2026-12-05.json",
+        "note": "Prior source-revision receipt only. The later metadata revision is self-excluded and requires its own subsequent CI/live verification.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080333",
+            "id": 47504080333,
+            "headSha": "b696d4264023e665b3497bcefbf899a74fc1a7ae",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:25:38Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080862",
+            "id": 47504080862,
+            "headSha": "b696d4264023e665b3497bcefbf899a74fc1a7ae",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:28:01Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47504080868",
+            "id": 47504080868,
+            "headSha": "b696d4264023e665b3497bcefbf899a74fc1a7ae",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:24:43Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "README.md",
+            "url": "https://p4a.xyz/README.md",
+            "requestedUrl": "https://p4a.xyz/README.md?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/README.md?release=b696d4264023",
+            "status": 200,
+            "bytes": 35355,
+            "sha256": "73e0db12a3539c1802d569ee307bb54d7d7035465b5073ff9931cddd19816731"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 1563392,
+            "sha256": "bfadf80e8935b5ddd0dfc3729abe8eb0dee05b1bf4ad6206116dc1826ff464d5"
+          },
+          {
+            "path": "content/history/tas.md",
+            "url": "https://p4a.xyz/content/history/tas.md",
+            "requestedUrl": "https://p4a.xyz/content/history/tas.md?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/history/tas.md?release=b696d4264023",
+            "status": 200,
+            "bytes": 15746,
+            "sha256": "99874da0536b7ee1e8988cd22da48b0bb5827f434e2834c0bdb9134eafe5b045"
+          },
+          {
+            "path": "content/places/contracts/federal-senate-tas-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/federal-senate-tas-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/federal-senate-tas-pattern-contract.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/federal-senate-tas-pattern-contract.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 36256,
+            "sha256": "8563bb6ad1fc729c9624d10e78f24478048b8eec8115f96c6f108903feeeb639"
+          },
+          {
+            "path": "content/places/federal.json",
+            "url": "https://p4a.xyz/content/places/federal.json",
+            "requestedUrl": "https://p4a.xyz/content/places/federal.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/federal.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 1262072,
+            "sha256": "3d52cfcddf24c335981e9beed2d5b49e312e8d3196e5ab9f4ac6446fda59ead3"
+          },
+          {
+            "path": "content/places/history/courtney-current-service-before-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/history/courtney-current-service-before-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/courtney-current-service-before-2026-12-05.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/history/courtney-current-service-before-2026-12-05.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 29832,
+            "sha256": "5c7254a23adbaa3dba2513d71017e40ac79132ddfbb68c8415cec472f41e3611"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "90fe377a032674cfcc03f3575fc94962165733ac3899b894445dca5f61612db6"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 811815,
+            "sha256": "ca922f0b8ff857d1586e43302855cb9a02eea6c175950877f003f1d0de717137"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "df72cd73fa90e37686864508b00d63f6a3699debefd6dacaae8ab451fedc519c"
+          },
+          {
+            "path": "content/places/sources/tas-senate-courtney-current-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/sources/tas-senate-courtney-current-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/tas-senate-courtney-current-2026-12-05.json?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/places/sources/tas-senate-courtney-current-2026-12-05.json?release=b696d4264023",
+            "status": 200,
+            "bytes": 3555,
+            "sha256": "04f8b6e56fda396e227ef4ab02b44d6f2cb233d6a9f3011d1fc830742fb006f0"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=b696d4264023",
+            "status": 200,
+            "bytes": 116260,
+            "sha256": "61dcfbc89c346f1ee046a90692e3f2dc8a51bf45b123091afd0fd4602179c3b4"
+          },
+          {
+            "path": "docs/releases/2026-12-05-courtney-current-service.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-05-courtney-current-service.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-05-courtney-current-service.md?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-05-courtney-current-service.md?release=b696d4264023",
+            "status": 200,
+            "bytes": 1330,
+            "sha256": "80160423e717a2039022cb87ad995996a02781b69d4a93a731391c5130d2cb28"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=b696d4264023",
+            "status": 200,
+            "bytes": 308881,
+            "sha256": "d1535faf189bab9a05cfed36d62575802aa3a154cb233bf5234f61deaa4eb7e0"
+          },
+          {
+            "path": "states/tas/federal/senate/index.html",
+            "url": "https://p4a.xyz/states/tas/federal/senate/index.html",
+            "requestedUrl": "https://p4a.xyz/states/tas/federal/senate/index.html?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/states/tas/federal/senate/index.html?release=b696d4264023",
+            "status": 200,
+            "bytes": 39666,
+            "sha256": "ee0b93ee9cad2549e528ed0d28c3265ee44fccfd8c05b21196fc91a5933c0a5f"
+          },
+          {
+            "path": "states/tas/places/federal/index.html",
+            "url": "https://p4a.xyz/states/tas/places/federal/index.html",
+            "requestedUrl": "https://p4a.xyz/states/tas/places/federal/index.html?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/states/tas/places/federal/index.html?release=b696d4264023",
+            "status": 200,
+            "bytes": 19875,
+            "sha256": "9fe6ae2d257640234da991c4b044b149038ab91177500bcaadfc944f20ef62ac"
+          },
+          {
+            "path": "states/tas/places/index.html",
+            "url": "https://p4a.xyz/states/tas/places/index.html",
+            "requestedUrl": "https://p4a.xyz/states/tas/places/index.html?release=b696d4264023",
+            "finalUrl": "https://p4a.xyz/states/tas/places/index.html?release=b696d4264023",
+            "status": 200,
+            "bytes": 40488,
+            "sha256": "812538131cb51e6668a8ee244c51ab41a086336f8de1e2f405d29277b0612988"
+          }
+        ],
+        "recordedLocalChecks": {
+          "status": "all recorded checks passed",
+          "count": 24,
+          "checkLabels": [
+            "verify-national-places.py",
+            "build-national-contracts.py",
+            "verify-place-contracts.py",
+            "check-contract-cache.py",
+            "check-site-maintenance.py",
+            "verify-discovery.py",
+            "check-civic-navigation.py",
+            "verify-redland.py",
+            "verify-redland-election.py",
+            "verify-vic-map.py",
+            "verify-vic-numbers.py",
+            "verify-vic-councils.py",
+            "test_page_review_dates.py",
+            "test_state_clock_parity.py",
+            "test_national_contract_dates.py",
+            "check-redland-clock.mjs",
+            "redland-election.test.mjs",
+            "check-civic-geometry.mjs",
+            "check-civic-delivery.mjs",
+            "check-civic-clocks.mjs",
+            "election-timing-confirmation.test.mjs",
+            "state-data.js",
+            "civic-places.js",
+            "check-site-size.py"
+          ],
+          "privateReceiptSha256": "082ca80a166d7d266a4f67a3349490d9d13045d378826e5ba746e6baf9c8c889",
+          "privateReceiptBytes": 92637,
+          "privateCommandLinesPublished": false,
+          "performanceClaim": false
+        },
+        "canonicalSourceTargets": [
+          "content/places/federal.json"
+        ],
+        "reviewedStableIds": [
+          "federal-senate-tas"
+        ]
+      },
+      {
+        "commit": "33d6dca986f3da2eb314522e56afcbb3babd5faf",
+        "tree": "0c62dad43d18d08bf21d8313c4ffd4ce4266192a",
+        "deployedOn": "2026-12-05",
+        "deployedAt": "2026-12-05T09:37:51Z",
+        "verifiedAt": "2026-12-05T09:41:49.998Z",
+        "scope": "Milngin provisional first preferences are 48 for Andrew Victor MCTAGGART and 47 for John BONSON, with 95 formal, 1 informal and 96 counted. The printed 4 December update at 9:16 am has no verified timezone. No declared winner or current-office change is inferred; candidate and timetable observations retain their dates.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505123923",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505124965",
+        "liveVerification": "Every changed file matched exact committed blob bytes after recorded exact-head Pages/Civic/Storage success. This is bounded delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nt.md",
+          "content/places/contracts/nt-council-74550-pattern-contract.json",
+          "content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/milngin-primary-count-before-2026-12-05.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/milngin-primary-count-facts-20261205.json",
+          "content/refresh-log.md",
+          "content/states/nt.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-05-milngin-primary-count.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/nt/councils/victoria-daly/index.html",
+          "states/nt/index.html",
+          "states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505124891"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser available in publisher observations; HTTP/CI do not establish responsive or interaction acceptance."
+        },
+        "releaseName": "milngin-primary-count",
+        "evidence": "content/places/sources/election-review-2026-12-05.json",
+        "note": "Prior source-revision receipt only. The later metadata revision is self-excluded and requires its own subsequent CI/live verification.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505123923",
+            "id": 47505123923,
+            "headSha": "33d6dca986f3da2eb314522e56afcbb3babd5faf",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:37:51Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505124965",
+            "id": 47505124965,
+            "headSha": "33d6dca986f3da2eb314522e56afcbb3babd5faf",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:41:19Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47505124891",
+            "id": 47505124891,
+            "headSha": "33d6dca986f3da2eb314522e56afcbb3babd5faf",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:36:54Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 113774,
+            "sha256": "24e3f4accc6bd5c349a23b02128b7f43b8f5595e59994fd41154f0f5c640412f"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 25961,
+            "sha256": "7582c4fd8d100e0358efaf3c4ce31e33e32701d111c6e607e57a76ba416383b6"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 1565135,
+            "sha256": "77ff46acb6f2e058bacb52f58a09b58091453c080289559069eb12bc93c9eac8"
+          },
+          {
+            "path": "content/history/nt.md",
+            "url": "https://p4a.xyz/content/history/nt.md",
+            "requestedUrl": "https://p4a.xyz/content/history/nt.md?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/history/nt.md?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 12970,
+            "sha256": "88b4a338cd410591484dec89fc9e5aca12cb3114c79e9705dc5a3bf73584b9fe"
+          },
+          {
+            "path": "content/places/contracts/nt-council-74550-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/nt-council-74550-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/nt-council-74550-pattern-contract.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/nt-council-74550-pattern-contract.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 34482,
+            "sha256": "79c8aff371ba400bc29f4b90cb6538e6cf35c23ba3d70f99918caf18b29db87d"
+          },
+          {
+            "path": "content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/nt-ward-wad03749a797707-pattern-contract.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 24770,
+            "sha256": "76e2ec483387517bdd6340cca2875dae1d6f0d8f177bd09165ec255d8c9042be"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 15598868,
+            "sha256": "046a986333b6ddada8fba56fb19134c7e6571de1169d85e1e9663c10eb916238"
+          },
+          {
+            "path": "content/places/history/milngin-primary-count-before-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/history/milngin-primary-count-before-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/milngin-primary-count-before-2026-12-05.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/history/milngin-primary-count-before-2026-12-05.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 38840,
+            "sha256": "e83f231a7c267742e844a01cd44e28b7df10aa42a5e6d273c61c91a0e3617128"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "4303344dc81f061661d4cb9fd6a4a9b4c10fcf630172098b85fb878620fecccc"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 812014,
+            "sha256": "f9cc625489043e9eca4c1a4ce63ffa205b42093907bce817f00c65ff1bb2beb7"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "40b778ab6480b654f33f50433ff8cc5f4228a027ef40a2fdb6799e14ec116bd6"
+          },
+          {
+            "path": "content/places/sources/milngin-primary-count-facts-20261205.json",
+            "url": "https://p4a.xyz/content/places/sources/milngin-primary-count-facts-20261205.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/milngin-primary-count-facts-20261205.json?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/places/sources/milngin-primary-count-facts-20261205.json?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 3068,
+            "sha256": "a0e0b1d6dad05c73d29466b975c6907cd2adc9be312b6140ea34922744799add"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 117174,
+            "sha256": "9f5eaa59c0fcb74b93398442166521f0ed7bc0b71787e53435bc85c8939e5d3e"
+          },
+          {
+            "path": "content/states/nt.md",
+            "url": "https://p4a.xyz/content/states/nt.md",
+            "requestedUrl": "https://p4a.xyz/content/states/nt.md?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/content/states/nt.md?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 14111,
+            "sha256": "f33bf8b1b1e3c73f9735294cdf4ee070a4e2e354715959f1d86adee8658ac351"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 19167,
+            "sha256": "27efccd5e185eabe64fbed7a9339d4793db39e43a8965a38a3df7aab4e6f6be5"
+          },
+          {
+            "path": "docs/releases/2026-12-05-milngin-primary-count.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-05-milngin-primary-count.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-05-milngin-primary-count.md?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-05-milngin-primary-count.md?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 1406,
+            "sha256": "ac0922fc38874b02f5d5b832e3c972e86a61bbc09aeef0c8accfa9ab0be2a3a9"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 90467,
+            "sha256": "8201c49439c75c07d1e58c1927a6630d34062d2b4e99fac74f449f13985ce393"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 308881,
+            "sha256": "3cd0af0454a938d90b9ac5f44c51353c2a15b9df1e534173dbefa420786f660c"
+          },
+          {
+            "path": "states/nt/councils/victoria-daly/index.html",
+            "url": "https://p4a.xyz/states/nt/councils/victoria-daly/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nt/councils/victoria-daly/index.html?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/states/nt/councils/victoria-daly/index.html?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 46754,
+            "sha256": "32405ec1324d7da528bd0cd0dccc91df62baa3d5565802899b8b9624d47d2ba1"
+          },
+          {
+            "path": "states/nt/index.html",
+            "url": "https://p4a.xyz/states/nt/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nt/index.html?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/states/nt/index.html?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 24641,
+            "sha256": "9f31737240656a8efd89cc6465c2b4678da19500864374c9c87f4e8069076690"
+          },
+          {
+            "path": "states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html",
+            "url": "https://p4a.xyz/states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html?release=33d6dca986f3",
+            "finalUrl": "https://p4a.xyz/states/nt/local-electoral-areas/nt-ward-wad03749a797707/index.html?release=33d6dca986f3",
+            "status": 200,
+            "bytes": 35518,
+            "sha256": "47043f8d4c836b2b68f12dd5cf52382be1550ccde9c285cb9899d332d0f82962"
+          }
+        ],
+        "recordedLocalChecks": {
+          "status": "all recorded checks passed",
+          "count": 24,
+          "checkLabels": [
+            "verify-national-places.py",
+            "build-national-contracts.py",
+            "original aggregate via guarded wrapper",
+            "check-contract-cache.py",
+            "check-site-maintenance.py",
+            "verify-discovery.py",
+            "check-civic-navigation.py",
+            "verify-redland.py",
+            "verify-redland-election.py",
+            "verify-vic-map.py",
+            "verify-vic-numbers.py",
+            "verify-vic-councils.py",
+            "test_page_review_dates.py",
+            "test_state_clock_parity.py",
+            "test_national_contract_dates.py",
+            "check-redland-clock.mjs",
+            "redland-election.test.mjs",
+            "check-civic-geometry.mjs",
+            "check-civic-delivery.mjs",
+            "check-civic-clocks.mjs",
+            "election-timing-confirmation.test.mjs",
+            "state-data.js",
+            "civic-places.js",
+            "check-site-size.py"
+          ],
+          "privateReceiptSha256": "8b21e1977e36378454cff04817accc83ab72a0748861d253f20d4374b5a8b103",
+          "privateReceiptBytes": 17777,
+          "privateCommandLinesPublished": false,
+          "performanceClaim": false
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/nt.md"
+        ],
+        "reviewedStableIds": [
+          "nt-council-74550-milngin-replacement-timetable-pending-2026",
+          "nt-ward-wad03749a797707-milngin-replacement-timetable-pending-2026"
+        ]
+      },
+      {
+        "commit": "ae7a8f532800d3892040b3587c830226f7d3d3a6",
+        "tree": "fd1e07b96ce128df7f2494f1e010c398afd4dd98",
+        "deployedOn": "2026-12-05",
+        "deployedAt": "2026-12-05T09:48:38Z",
+        "verifiedAt": "2026-12-05T09:51:52.335Z",
+        "scope": "WAEC final declarations record the Carnarvon extraordinary outcomes and genuine council/ward copies. Earlier unopposed events remain separate. Declared results do not establish current-office, oath or first-meeting transitions; the WA state summary is a same-release dependant.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506028139",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506029001",
+        "liveVerification": "Every changed file matched exact committed blob bytes after recorded exact-head Pages/Civic/Storage success. This is bounded delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/wa.md",
+          "content/places/contracts/wa-council-51540-pattern-contract.json",
+          "content/places/contracts/wa-ward-wad76ffebcf31a1-pattern-contract.json",
+          "content/places/contracts/wa-ward-wad81060d56c255-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/carnarvon-results-before-2026-12-05.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/wa-carnarvon-results-2026-12-05.json",
+          "content/refresh-log.md",
+          "content/states/wa.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-05-carnarvon-results.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/wa/councils/carnarvon/index.html",
+          "states/wa/index.html",
+          "states/wa/local-electoral-areas/wa-ward-wad76ffebcf31a1/index.html",
+          "states/wa/local-electoral-areas/wa-ward-wad81060d56c255/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506029067"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser available in publisher observations; HTTP/CI do not establish responsive or interaction acceptance."
+        },
+        "releaseName": "carnarvon-results",
+        "evidence": "content/places/sources/election-review-2026-12-05.json",
+        "note": "Prior source-revision receipt only. The later metadata revision is self-excluded and requires its own subsequent CI/live verification.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506028139",
+            "id": 47506028139,
+            "headSha": "ae7a8f532800d3892040b3587c830226f7d3d3a6",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:48:38Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506029001",
+            "id": 47506029001,
+            "headSha": "ae7a8f532800d3892040b3587c830226f7d3d3a6",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:51:11Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506029067",
+            "id": 47506029067,
+            "headSha": "ae7a8f532800d3892040b3587c830226f7d3d3a6",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:47:36Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 115712,
+            "sha256": "3df1c8c1991fbc9aa5515405edff49595312b425151e5d7fd6828b7f244d4db2"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 26369,
+            "sha256": "5a1f58a15a17ef5d13087bbe845e807e884e76f8e13258e15da4ac12ff96ed33"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 1566767,
+            "sha256": "4ae01ced5c05d6e6b11200baae3c5cbd24d2049d995a9445bbff27495c57514f"
+          },
+          {
+            "path": "content/history/wa.md",
+            "url": "https://p4a.xyz/content/history/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/history/wa.md?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/history/wa.md?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 13723,
+            "sha256": "84a2be4ed9c2944158bdeaecb09fa7e0b865e2a273985d5c021c35abc1cb6e95"
+          },
+          {
+            "path": "content/places/contracts/wa-council-51540-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-council-51540-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-council-51540-pattern-contract.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-council-51540-pattern-contract.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 25752,
+            "sha256": "e8f3655f900e1abdb9b0900bd616df24341a596bcddde6d9f4f4644c466fc333"
+          },
+          {
+            "path": "content/places/contracts/wa-ward-wad76ffebcf31a1-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-ward-wad76ffebcf31a1-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad76ffebcf31a1-pattern-contract.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad76ffebcf31a1-pattern-contract.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 19663,
+            "sha256": "dbb11e6462ad5d2e82ef38e4cdd62c935cb803aac2f5c685665e62a581b03baf"
+          },
+          {
+            "path": "content/places/contracts/wa-ward-wad81060d56c255-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-ward-wad81060d56c255-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad81060d56c255-pattern-contract.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad81060d56c255-pattern-contract.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 12569,
+            "sha256": "5d10388868c66c319362525035154c9a88c44d43e0cc4f9886b4e73a74ef8985"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 15618708,
+            "sha256": "32890f6fefdb2630304139dd76908c2cdf01bb4e8bc3da5a4db744388037be20"
+          },
+          {
+            "path": "content/places/history/carnarvon-results-before-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/history/carnarvon-results-before-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/carnarvon-results-before-2026-12-05.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/history/carnarvon-results-before-2026-12-05.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 24522,
+            "sha256": "2ab03753758f38683b1b124fc91af0f0946a7a7e2869880e36afb8c3ac273adc"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "c3555e456634ac9372b9fdd9bcbed0c6ff291ae99eb93d2da96d0908aacf15d0"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 812208,
+            "sha256": "bdc4790d540866c9f14d28f3b8aab9bec25091f2a4f4f3f401c8337dbe827c20"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "6033236b9afddba8cd7050dcce517d90861104e39ddd8d99a51bf9ff892bf3a0"
+          },
+          {
+            "path": "content/places/sources/wa-carnarvon-results-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/sources/wa-carnarvon-results-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/wa-carnarvon-results-2026-12-05.json?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/places/sources/wa-carnarvon-results-2026-12-05.json?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 9939,
+            "sha256": "cdb5f8ff447b4c6d9034699d73b42d0d1a614b1b3fa3afb53a99c5184176cc86"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 118062,
+            "sha256": "b8cce645563f8d428f55e98709b39cba51a1a9aa3bfb9b03ffde247b7deaa16f"
+          },
+          {
+            "path": "content/states/wa.md",
+            "url": "https://p4a.xyz/content/states/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/states/wa.md?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/content/states/wa.md?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 17335,
+            "sha256": "47a2f64ec0cb795278ad853798b1919b5aab35a5e989365e34385824fa7dff90"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 19575,
+            "sha256": "a4abe57a4416bf69a4dfb1bfd8b3bf1f1c535718d07e66d698d0e6fd92992900"
+          },
+          {
+            "path": "docs/releases/2026-12-05-carnarvon-results.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-05-carnarvon-results.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-05-carnarvon-results.md?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-05-carnarvon-results.md?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 1231,
+            "sha256": "05d7d3992b691b0d2dc062eb03a3a6686b580221a8b0c6ce4305c1ca1a9117db"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 92018,
+            "sha256": "a40e7c7e0b0e46e8aab28a04f7bd32924437899a77c3490f8f0294766fa0f2e1"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 308881,
+            "sha256": "e95e65088a50aabe3e8414d814881dbd30268ad236e122cdb142075f1ebd286d"
+          },
+          {
+            "path": "states/wa/councils/carnarvon/index.html",
+            "url": "https://p4a.xyz/states/wa/councils/carnarvon/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/councils/carnarvon/index.html?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/states/wa/councils/carnarvon/index.html?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 31838,
+            "sha256": "0a9d538a9fc9e050ce2ac1a5dd1de14348d0fe738b3367705f23503aca6c4599"
+          },
+          {
+            "path": "states/wa/index.html",
+            "url": "https://p4a.xyz/states/wa/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/index.html?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/states/wa/index.html?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 30433,
+            "sha256": "767bc2712ce573409ce6e8df576024a136688a3a024e8f465a48a5206781fadb"
+          },
+          {
+            "path": "states/wa/local-electoral-areas/wa-ward-wad76ffebcf31a1/index.html",
+            "url": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad76ffebcf31a1/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad76ffebcf31a1/index.html?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad76ffebcf31a1/index.html?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 27991,
+            "sha256": "3c770d015a607f65a1ce3c600571d0d79e044182768baef66b973bc5bf6094e2"
+          },
+          {
+            "path": "states/wa/local-electoral-areas/wa-ward-wad81060d56c255/index.html",
+            "url": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad81060d56c255/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad81060d56c255/index.html?release=ae7a8f532800",
+            "finalUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad81060d56c255/index.html?release=ae7a8f532800",
+            "status": 200,
+            "bytes": 25582,
+            "sha256": "85cd90965eb33fe5773bb1a1a3dd2ebdfca6d236e76177d2da09ab7bfd0862d9"
+          }
+        ],
+        "recordedLocalChecks": {
+          "status": "all recorded checks passed",
+          "count": 24,
+          "checkLabels": [
+            "verify-national-places.py",
+            "build-national-contracts.py",
+            "verify-place-contracts.py",
+            "check-contract-cache.py",
+            "check-site-maintenance.py",
+            "verify-discovery.py",
+            "check-civic-navigation.py",
+            "verify-redland.py",
+            "verify-redland-election.py",
+            "verify-vic-map.py",
+            "verify-vic-numbers.py",
+            "verify-vic-councils.py",
+            "test_page_review_dates.py",
+            "test_state_clock_parity.py",
+            "test_national_contract_dates.py",
+            "check-redland-clock.mjs",
+            "redland-election.test.mjs",
+            "check-civic-geometry.mjs",
+            "check-civic-delivery.mjs",
+            "check-civic-clocks.mjs",
+            "election-timing-confirmation.test.mjs",
+            "state-data.js",
+            "civic-places.js",
+            "check-site-size.py"
+          ],
+          "privateReceiptSha256": "78eec0cc06ca379a94f54e8389197a57b1301aac22221812f06e3049237d5068",
+          "privateReceiptBytes": 92632,
+          "privateCommandLinesPublished": false,
+          "performanceClaim": false
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/wa.md"
+        ],
+        "reviewedStableIds": [
+          "wa-council-51540-extraordinary-2026-12-03",
+          "wa-ward-wad76ffebcf31a1-extraordinary-2026-12-03",
+          "wa-ward-wad81060d56c255-extraordinary-2026-12-03"
+        ]
+      },
+      {
+        "commit": "b367c0a307d5651de2d1f0d1e925df0aa746de7d",
+        "tree": "325b3ce82fe6b80b5646b842fadffc257194c94d",
+        "deployedOn": "2026-12-05",
+        "deployedAt": "2026-12-05T09:59:07Z",
+        "verifiedAt": "2026-12-05T10:02:06.930Z",
+        "scope": "WAEC declares Wade Tyler Leeson elected in the Coolgardie extraordinary councillor contest. A conflicting Plantation Ward declaration heading is retained alongside exact official event/calculation evidence. The existing district label is preserved. No current-office or oath transition is inferred.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506899649",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506900530",
+        "liveVerification": "Every changed file matched exact committed blob bytes after recorded exact-head Pages/Civic/Storage success. This is bounded delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/wa.md",
+          "content/places/contracts/wa-council-51960-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/coolgardie-results-before-2026-12-05.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/wa-coolgardie-results-2026-12-05.json",
+          "content/refresh-log.md",
+          "content/states/wa.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-05-coolgardie-results.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/wa/councils/coolgardie/index.html",
+          "states/wa/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506900580"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser available in publisher observations; HTTP/CI do not establish responsive or interaction acceptance."
+        },
+        "releaseName": "coolgardie-results",
+        "evidence": "content/places/sources/election-review-2026-12-05.json",
+        "note": "Prior source-revision receipt only. The later metadata revision is self-excluded and requires its own subsequent CI/live verification.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506899649",
+            "id": 47506899649,
+            "headSha": "b367c0a307d5651de2d1f0d1e925df0aa746de7d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:59:07Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506900530",
+            "id": 47506900530,
+            "headSha": "b367c0a307d5651de2d1f0d1e925df0aa746de7d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T10:01:16Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47506900580",
+            "id": 47506900580,
+            "headSha": "b367c0a307d5651de2d1f0d1e925df0aa746de7d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T09:58:05Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 116955,
+            "sha256": "5b44fd36450df949e5f03b4016f973b7f2af8d224f171fd53c2c2aa7cf410f84"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 26730,
+            "sha256": "78c9f707b05f9f823429a0c1f5c88eeb7059e090e2b215d58f0fce9dc36fdc0a"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 1567489,
+            "sha256": "777c1133cfb49b8e771eaf1782b7f6ccb93ff18b269e5ed5718650a24ce65aa3"
+          },
+          {
+            "path": "content/history/wa.md",
+            "url": "https://p4a.xyz/content/history/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/history/wa.md?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/history/wa.md?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 14584,
+            "sha256": "964e60ae1365bf9a3d3026df8ae6d4b1a5443821c83d19bf1fa75db1ca4c4700"
+          },
+          {
+            "path": "content/places/contracts/wa-council-51960-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-council-51960-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-council-51960-pattern-contract.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-council-51960-pattern-contract.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 23369,
+            "sha256": "3e8e47a0a4b4bb3ee04c9afaf4a2c3873a3aa58c95271beec671738c93a17c0b"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 15623296,
+            "sha256": "a8039665b1039ab75f9867d80542738795a9de842cb5a3404a1fd04a0525aa48"
+          },
+          {
+            "path": "content/places/history/coolgardie-results-before-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/history/coolgardie-results-before-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/coolgardie-results-before-2026-12-05.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/history/coolgardie-results-before-2026-12-05.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 14496,
+            "sha256": "6e83ef4dda75e2cb284668651e4e3fc43f0ff7105352fea3590592eabd14934f"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "557e7ab6a5859fae3b9e00ca58e0c48cda928dbdc5b039201c2aa69d5ed55e5a"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 812403,
+            "sha256": "f5a3ee52774a3951a2ce631f80e578f6229d7dce7ca94379df45f8c801d24e9b"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "6975255c67a65daa227095e083100d57be0234f99efe2a52d0fe05e83aaecfdc"
+          },
+          {
+            "path": "content/places/sources/wa-coolgardie-results-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/sources/wa-coolgardie-results-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/wa-coolgardie-results-2026-12-05.json?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/places/sources/wa-coolgardie-results-2026-12-05.json?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 4464,
+            "sha256": "8500edb63ecc9358260047652b86bbba206f1e0841056860c5785fa0a613a98a"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 118906,
+            "sha256": "e65486775f149cd628e9248c1eda47056293a5a180210b522ae0475a7e966ca9"
+          },
+          {
+            "path": "content/states/wa.md",
+            "url": "https://p4a.xyz/content/states/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/states/wa.md?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/content/states/wa.md?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 18570,
+            "sha256": "4283ddb413804f2ffacc7d85d5b49446031f1ba4ed33d6f147e7d2bbf54742f9"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 19936,
+            "sha256": "52e11fdcb95fda346d893006f77640ef86b4efd97e8ca259d61b7639b2ec4810"
+          },
+          {
+            "path": "docs/releases/2026-12-05-coolgardie-results.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-05-coolgardie-results.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-05-coolgardie-results.md?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-05-coolgardie-results.md?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 1187,
+            "sha256": "31f393fe897c9bc37d745d7b749aaf9e3089d57efc59c507ca1cb2829f6051d4"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 92872,
+            "sha256": "a7d2baf5833b11c39b1432ac2690a875493c8e45d9380db2b61c43612af1f771"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 308881,
+            "sha256": "97ccaac4a73e55fc033c03a98c2dc3bed46cfc98d06d9237ea07d022196e4139"
+          },
+          {
+            "path": "states/wa/councils/coolgardie/index.html",
+            "url": "https://p4a.xyz/states/wa/councils/coolgardie/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/councils/coolgardie/index.html?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/states/wa/councils/coolgardie/index.html?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 109461,
+            "sha256": "76b26c05ab60261ad5ceb2c958ae63afd478e950163c7f90e909c7512e2282cc"
+          },
+          {
+            "path": "states/wa/index.html",
+            "url": "https://p4a.xyz/states/wa/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/index.html?release=b367c0a307d5",
+            "finalUrl": "https://p4a.xyz/states/wa/index.html?release=b367c0a307d5",
+            "status": 200,
+            "bytes": 31687,
+            "sha256": "f9f8b96d1290cdff7605da23919cefa13d8ff89a5010f184d457d85056818450"
+          }
+        ],
+        "recordedLocalChecks": {
+          "status": "all recorded checks passed",
+          "count": 24,
+          "checkLabels": [
+            "verify-national-places.py",
+            "build-national-contracts.py",
+            "verify-place-contracts.py",
+            "check-contract-cache.py",
+            "check-site-maintenance.py",
+            "verify-discovery.py",
+            "check-civic-navigation.py",
+            "verify-redland.py",
+            "verify-redland-election.py",
+            "verify-vic-map.py",
+            "verify-vic-numbers.py",
+            "verify-vic-councils.py",
+            "test_page_review_dates.py",
+            "test_state_clock_parity.py",
+            "test_national_contract_dates.py",
+            "check-redland-clock.mjs",
+            "redland-election.test.mjs",
+            "check-civic-geometry.mjs",
+            "check-civic-delivery.mjs",
+            "check-civic-clocks.mjs",
+            "election-timing-confirmation.test.mjs",
+            "state-data.js",
+            "civic-places.js",
+            "check-site-size.py"
+          ],
+          "privateReceiptSha256": "db732bb6b7961179c577433e1bc0f73cdd0e9cebd6e123dcfccb95c46a41eea1",
+          "privateReceiptBytes": 92627,
+          "privateCommandLinesPublished": false,
+          "performanceClaim": false
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/wa.md"
+        ],
+        "reviewedStableIds": [
+          "wa-council-51960-extraordinary-2026-12-03"
+        ]
+      },
+      {
+        "commit": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81",
+        "tree": "e192d85f1a77ca6d42a1818a02fb1ffb2899c8dc",
+        "deployedOn": "2026-12-05",
+        "deployedAt": "2026-12-05T10:10:06Z",
+        "verifiedAt": "2026-12-05T10:13:44.175Z",
+        "scope": "WAEC final declaration records Michael Ian Hart elected for the Esperance Town Ward vacancy until 16 October 2027. Council/ward copies and the sequential WA state summary are updated together; nomination provenance, prior contests, timing and current-office records retain their earlier evidence.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507842816",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507843161",
+        "liveVerification": "Every changed file matched exact committed blob bytes after recorded exact-head Pages/Civic/Storage success. This is bounded delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/wa.md",
+          "content/places/contracts/wa-council-53290-pattern-contract.json",
+          "content/places/contracts/wa-ward-wad34da53cd7ae1-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/esperance-results-before-2026-12-05.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/wa-esperance-results-2026-12-05.json",
+          "content/refresh-log.md",
+          "content/states/wa.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-05-esperance-results.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/wa/councils/esperance/index.html",
+          "states/wa/index.html",
+          "states/wa/local-electoral-areas/wa-ward-wad34da53cd7ae1/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507843103"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "outstanding",
+          "scope": "No cloud browser available in publisher observations; HTTP/CI do not establish responsive or interaction acceptance."
+        },
+        "releaseName": "esperance-results",
+        "evidence": "content/places/sources/election-review-2026-12-05.json",
+        "note": "Prior source-revision receipt only. The later metadata revision is self-excluded and requires its own subsequent CI/live verification.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507842816",
+            "id": 47507842816,
+            "headSha": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T10:10:06Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507843161",
+            "id": 47507843161,
+            "headSha": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T10:13:21Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/47507843103",
+            "id": 47507843103,
+            "headSha": "945a87a099ef9ba9f257b10a8eabfa0fd8d28f81",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-05T10:09:08Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=945a87a099ef",
+            "status": 200,
+            "bytes": 117768,
+            "sha256": "e9aa276468c687522340dc12c5b784809b2b4ed7d30a4fca2adeef7b42a8be0e"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 27060,
+            "sha256": "7537701b5e6c4d7332da6aecc8903c0a63dd9371110c8e2a989689f3e7237cd7"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 1568479,
+            "sha256": "3bdb2c3a1010cd2ce0941bdd712c99a3b080b684382ba0b6fb94d51b84427068"
+          },
+          {
+            "path": "content/history/wa.md",
+            "url": "https://p4a.xyz/content/history/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/history/wa.md?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/history/wa.md?release=945a87a099ef",
+            "status": 200,
+            "bytes": 15410,
+            "sha256": "cb95848db2fa6ff337454c08803505c111ca8ac225fc6791fb0fc3296f87ab3c"
+          },
+          {
+            "path": "content/places/contracts/wa-council-53290-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-council-53290-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-council-53290-pattern-contract.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-council-53290-pattern-contract.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 21695,
+            "sha256": "6f33b68088ff7ef998ff6ee6f51441f65fddec244bc3ec158177e1e63a183a5e"
+          },
+          {
+            "path": "content/places/contracts/wa-ward-wad34da53cd7ae1-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/wa-ward-wad34da53cd7ae1-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad34da53cd7ae1-pattern-contract.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/wa-ward-wad34da53cd7ae1-pattern-contract.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 18199,
+            "sha256": "012bd9c6b007fff3f81eb87f2f9f6aabc1c71818969397d544ccc4d878e9ea0a"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 15631817,
+            "sha256": "b387dd139ee6092f1a4d21651c788faa4038074f386cd7de96adbc5be7ae6560"
+          },
+          {
+            "path": "content/places/history/esperance-results-before-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/history/esperance-results-before-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/esperance-results-before-2026-12-05.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/history/esperance-results-before-2026-12-05.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 21647,
+            "sha256": "ba5446cdb77d7d71bad152e8ef59a87161c40dacc308f6133744af5e33409485"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "59fcce96a2dd9fb5058d59c5eafb404da0d7c643bbe22f41ebe70e091478acb0"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 812597,
+            "sha256": "f6165f72af1de0eef97cb0a061351f8166d84631c94f7e30379c3235e13b85df"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "919ab7432f43add9194ea68180a894d986c1843a5fc9323bd10de93ea3cb5191"
+          },
+          {
+            "path": "content/places/sources/wa-esperance-results-2026-12-05.json",
+            "url": "https://p4a.xyz/content/places/sources/wa-esperance-results-2026-12-05.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/wa-esperance-results-2026-12-05.json?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/places/sources/wa-esperance-results-2026-12-05.json?release=945a87a099ef",
+            "status": 200,
+            "bytes": 5985,
+            "sha256": "8b1ba631bbbe7e090f33211689b237f6b7090b667fdddafa18378d86482de1ec"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=945a87a099ef",
+            "status": 200,
+            "bytes": 119715,
+            "sha256": "97f84b475c2f883dea30833c315fda56cf8c72b161ef7cd8944cf7dc43995393"
+          },
+          {
+            "path": "content/states/wa.md",
+            "url": "https://p4a.xyz/content/states/wa.md",
+            "requestedUrl": "https://p4a.xyz/content/states/wa.md?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/content/states/wa.md?release=945a87a099ef",
+            "status": 200,
+            "bytes": 19375,
+            "sha256": "267d8a05a75fa957ed377c07e644d0fc8182cf551f9c0b852bb94bee3b8bb4ed"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=945a87a099ef",
+            "status": 200,
+            "bytes": 20266,
+            "sha256": "0d35a2863dcc4fd83ee3c43cdc6e85da4f721b5c110aa8c4a7ca34d073a010c6"
+          },
+          {
+            "path": "docs/releases/2026-12-05-esperance-results.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-05-esperance-results.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-05-esperance-results.md?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-05-esperance-results.md?release=945a87a099ef",
+            "status": 200,
+            "bytes": 1152,
+            "sha256": "9d2a81398010ae0e37c1ae1fc6fcd708f1940f6b4242a0c11b853ff9150c7cf4"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=945a87a099ef",
+            "status": 200,
+            "bytes": 93298,
+            "sha256": "e8e634f580c4cac5dbf0306aa6c381586fc5529ea7215cf66b0fc2377af0c8bd"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=945a87a099ef",
+            "status": 200,
+            "bytes": 308881,
+            "sha256": "c2c4c5ff9a547e7b84a518e8b9b1f0f326662b423f5afcab80eb78cf3ec575ae"
+          },
+          {
+            "path": "states/wa/councils/esperance/index.html",
+            "url": "https://p4a.xyz/states/wa/councils/esperance/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/councils/esperance/index.html?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/states/wa/councils/esperance/index.html?release=945a87a099ef",
+            "status": 200,
+            "bytes": 32082,
+            "sha256": "e903952cf834b46f6e259dd6d376fea7a4dd6853a93216077e995f4110a7c324"
+          },
+          {
+            "path": "states/wa/index.html",
+            "url": "https://p4a.xyz/states/wa/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/index.html?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/states/wa/index.html?release=945a87a099ef",
+            "status": 200,
+            "bytes": 32511,
+            "sha256": "26ff18de07c087fc4704fa62eb463f5c291432f70af275c97dad5b8e0c04f62d"
+          },
+          {
+            "path": "states/wa/local-electoral-areas/wa-ward-wad34da53cd7ae1/index.html",
+            "url": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad34da53cd7ae1/index.html",
+            "requestedUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad34da53cd7ae1/index.html?release=945a87a099ef",
+            "finalUrl": "https://p4a.xyz/states/wa/local-electoral-areas/wa-ward-wad34da53cd7ae1/index.html?release=945a87a099ef",
+            "status": 200,
+            "bytes": 28107,
+            "sha256": "f30be8005c779f3c08c43dc1f224063045c9fe3ec979a71cca83e886df2dbdd0"
+          }
+        ],
+        "recordedLocalChecks": {
+          "status": "all recorded checks passed",
+          "count": 24,
+          "checkLabels": [
+            "verify-national-places.py",
+            "build-national-contracts.py",
+            "verify-place-contracts.py",
+            "check-contract-cache.py",
+            "check-site-maintenance.py",
+            "verify-discovery.py",
+            "check-civic-navigation.py",
+            "verify-redland.py",
+            "verify-redland-election.py",
+            "verify-vic-map.py",
+            "verify-vic-numbers.py",
+            "verify-vic-councils.py",
+            "test_page_review_dates.py",
+            "test_state_clock_parity.py",
+            "test_national_contract_dates.py",
+            "check-redland-clock.mjs",
+            "redland-election.test.mjs",
+            "check-civic-geometry.mjs",
+            "check-civic-delivery.mjs",
+            "check-civic-clocks.mjs",
+            "election-timing-confirmation.test.mjs",
+            "state-data.js",
+            "civic-places.js",
+            "check-site-size.py"
+          ],
+          "privateReceiptSha256": "b05d718d6bd696e30aacb8c58d571341cefacc4149c5fc5c909e3725ce00bbc7",
+          "privateReceiptBytes": 92627,
+          "privateCommandLinesPublished": false,
+          "performanceClaim": false
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/wa.md"
+        ],
+        "reviewedStableIds": [
+          "wa-council-53290-extraordinary-2026-12-03",
+          "wa-ward-wad34da53cd7ae1-extraordinary-2026-12-03"
+        ]
+      }
+    ],
+    "browserReview": "outstanding",
+    "metadataSelfExcluded": true,
+    "note": "No publication receipt for the later metadata revision is asserted."
+  }
+}
