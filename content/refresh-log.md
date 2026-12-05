@@ -698,3 +698,9 @@ The official Parliamentary Handbook API now positively records Sarah Courtney as
 NTEC's published first-preference snapshot, updated 4 December 2026 at 9:16 am with no printed timezone, records Andrew Victor MCTAGGART 48 and John BONSON 47, with 95 formal votes, 1 informal, 96 counted and enrolment 358. It is a provisional count, with no declared winner or current-office change. Candidate observation dates and existing election, postal-receipt and scheduled declaration instants retain their earlier evidence. Official HTML and linked PDF text copies were readable and crawled today; native requests returned 403 and PDF visual confirmation was unavailable.
 
 [Official source](https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results) · [Scoped review](../docs/releases/2026-12-05-milngin-primary-count.md) · [Prior records](places/history/milngin-primary-count-before-2026-12-05.json).
+
+## 5 December 2026 - Carnarvon declared extraordinary election results
+
+WAEC final declarations dated 3 December 2026 elect Burke Maslen as Shire President; Kay Mongoo, Dudley Maslen, Scott Medhurst and Kylie Coniglio for Town Ward; and David Gooch for Gascoyne/Minilya Ward. The 4 December Commission announcement corroborates the declared event. Earlier Coral Bay and Plantation unopposed events remain separate. No current-office, oath or first-meeting transition is inferred.
+
+[Official declaration](https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Carnarvon.pdf) · [Scoped review](../docs/releases/2026-12-05-carnarvon-results.md) · [Prior records](places/history/carnarvon-results-before-2026-12-05.json).
