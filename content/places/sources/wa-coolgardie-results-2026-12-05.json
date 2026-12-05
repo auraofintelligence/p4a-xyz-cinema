@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-05",
+  "scope": "Declared 3 December 2026 extraordinary event outcomes only. Current office, oath, numeric votes and ballot order are not imported.",
+  "sourceId": "election-review-coolgardie-results-20261205",
+  "events": [
+    {
+      "placeId": "wa-council-51960",
+      "eventId": "wa-council-51960-extraordinary-2026-12-03",
+      "label": "December 2026 Coolgardie extraordinary election · district councillor",
+      "status": "Results declared; Wade Leeson elected district councillor",
+      "resultsReview": {
+        "checked": "2026-12-05",
+        "sourceId": "election-review-coolgardie-results-20261205",
+        "officialElectionEventId": "ff5ca6af-9052-4310-9e63-402365420ef0",
+        "electionDate": "2026-12-03",
+        "declarationDate": "2026-12-03",
+        "announcementDate": "2026-12-04",
+        "resultStatus": "declared",
+        "winners": [
+          {
+            "name": "LEESON, Wade",
+            "declarationName": "Wade Tyler LEESON",
+            "contest": "District councillor",
+            "termExpiry": "2027-10-16",
+            "sourcePage": 1
+          }
+        ],
+        "declarationUrl": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Coolgardie.pdf",
+        "announcementUrl": "https://www.elections.wa.gov.au/about-us/media/releases/2645",
+        "currentOfficeholderVerified": false,
+        "numericVoteValuesImported": false,
+        "reviewNote": "The signed declaration names Shire of Coolgardie and 3 December 2026 but its table heading says Plantation Ward. The official result application and calculation sheet identify the Coolgardie councillor contest. The retained district-contest label is not replaced by that conflicting heading.",
+        "candidateEvidenceNote": "Original nomination/profile source URLs and check dates are retained. The separately dated resultSourceUrl/resultChecked fields attribute the changed event outcome. Existing display order is preserved."
+      }
+    }
+  ],
+  "officialAccess": {
+    "declaration": {
+      "url": "https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Coolgardie.pdf",
+      "observedAt": "2026-12-05T09:07:36.112005+00:00",
+      "statusCode": 200,
+      "bytes": 191882,
+      "sha256": "27d0ddeb0fb8cb1069c4ef1c0218f1dadf36aeff0099fa16edd6ab72e054f78c"
+    },
+    "announcement": {
+      "url": "https://www.elections.wa.gov.au/about-us/media/releases/2645",
+      "observedAt": "2026-12-05T09:03:05.102235+00:00",
+      "statusCode": 200,
+      "bytes": 55927,
+      "sha256": "b53abce460deb0fdfbc5cc7ec0385f99e452833fdfd3362026829e1b7004068d"
+    },
+    "publicFrontendEventIdentity": {
+      "url": "https://eis.waec.wa.gov.au/api/localElections/council/Coolgardie/ff5ca6af-9052-4310-9e63-402365420ef0",
+      "observedAt": "2026-12-05T09:07:06.413332+00:00",
+      "statusCode": 200,
+      "bytes": 9104,
+      "sha256": "ae06ba10ae30d6a7f3485ae650a2356a699581530a5717ed78b17a36e435e15e"
+    }
+  },
+  "frontendProvenance": "The WAEC hub links the event id. Its own script reads the public production config and assembles these council-result and final-PDF routes. API/profile data is not used as current-office evidence.",
+  "contextAndLimits": "The signed declaration names Shire of Coolgardie and 3 December 2026 but its table heading says Plantation Ward. The official result application and calculation sheet identify the Coolgardie councillor contest. The retained district-contest label is not replaced by that conflicting heading.",
+  "visualVerification": {
+    "reviewerMethod": "Relevant declaration pages rendered with installed Poppler and visually inspected; candidate names/outcome and term checked against extracted text and exact-event frontend metadata.",
+    "localImageFilesExcluded": true
+  },
+  "delivery": "Source verification only. Build, exact-commit deployment, live parity and cloud browser acceptance are recorded separately.",
+  "licence": "Minimal normalized public election facts only. Original publisher rights retained; no raw source bodies, local cache paths, screenshots, contacts or profile statements republished."
+}
