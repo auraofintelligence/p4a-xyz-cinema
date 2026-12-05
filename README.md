@@ -50,7 +50,7 @@ The repository's [refresh history](content/refresh-log.md) and [publication evid
 
 - **Victoria:** the late-November records cover the counting phase and the VEC's Morwell ballot-paper notice. Candidate announcements, formal ballot records, provisional counts and officeholder records retain their distinct meanings.
 - **Council elections and vacancies:** scoped updates cover Milngin, Gingin, Kempsey, Walcha, Tenterfield and Derwent Valley. The 1 December [Walcha timetable review](docs/releases/2026-12-01-walcha-voting-timetable.md) and [Derwent Valley result review](docs/releases/2026-12-01-derwent-valley-result.md) identify their specific evidence and remaining gaps.
-- **Representation and participation:** the [Brisbane ward-boundary consultation review](docs/releases/2026-12-01-brisbane-boundary-consultation.md) records a public participation route separately from effective boundary changes. The Tasmania Senate maintenance retains its explicit replacement-status gap.
+- **Representation and participation:** the [Brisbane ward-boundary consultation review](docs/releases/2026-12-01-brisbane-boundary-consultation.md) records a public participation route separately from effective boundary changes. The [5 December Tasmania Senate review](docs/releases/2026-12-05-courtney-current-service.md) verifies Sarah Courtney's current service; formal selection-resolution and oath evidence remain separate gaps.
 
 These are the repository's recorded research and publication scopes. They do not refresh every national record or establish complete current coverage. The linked election and parliamentary authorities remain the sources for current official information.
 

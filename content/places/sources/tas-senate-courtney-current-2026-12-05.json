@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-05",
+  "checkTimezone": "Australia/Brisbane",
+  "placeId": "federal-senate-tas",
+  "scope": "Scoped positive Sarah Courtney current-service correction only. Formal Tasmanian selection resolution and oath are not separately verified; no new poll or complete roster reconciliation.",
+  "primaryIndividualSource": {
+    "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
+    "method": "Ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; no custom headers or access bypass",
+    "statusCode": 200,
+    "observedAt": "2026-12-05T09:03:33.6970346Z",
+    "bytes": 1678,
+    "sha256": "65ba63349c27fcbb08ddbbeb7da71d6f37da867cd1c7a9b43b75b97a46478dd6",
+    "record": {
+      "PHID": "325235",
+      "GivenName": "Sarah",
+      "FamilyName": "COURTNEY",
+      "SenateState": "Tasmania",
+      "MPorSenator": [
+        "Senator"
+      ],
+      "Party": "Liberal Party of Australia",
+      "InCurrentParliament": "True",
+      "ServiceHistory_Start": "2026-11-26"
+    },
+    "meaning": "Explicit current-Parliament status, Senator role and Tasmania field establish current service in this official record; start field records 26 November 2026."
+  },
+  "corroboratingQueries": [
+    {
+      "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=FamilyName%20eq%20%27COURTNEY%27",
+      "observedAt": "2026-12-05T09:02:17.8620844Z",
+      "sha256": "65ba63349c27fcbb08ddbbeb7da71d6f37da867cd1c7a9b43b75b97a46478dd6",
+      "statusCode": 200,
+      "finding": "Exact surname query returns the same one current individual."
+    },
+    {
+      "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=InCurrentParliament%20eq%20%27True%27",
+      "observedAt": "2026-12-05T09:02:18.1675717Z",
+      "sha256": "0157c71680ae7cb94ff2c6c8cd509f8be9ee46a88b3f3e83b64cb8bce746ce4e",
+      "statusCode": 200,
+      "finding": "Current-parliament feed has226 records, no nextLink and the same positive Courtney record; no vacancy inference is made from other omissions."
+    }
+  ],
+  "stageLimits": [
+    "Formal Tasmanian joint-sitting selection resolution and oath were not separately verified. The 26 November broadcast title remains historical lead evidence only.",
+    "The public handbook route returns 200 but only a 998-byte JavaScript shell; the APH profile route returns 403. The linked representative source is the verified official API status record.",
+    "ServiceHistory_End equals the observation date 5 December for this explicitly current record. It is not treated as a resignation or term end.",
+    "The current feed is not a complete fresh reconciliation of all canonical Tasmanian names. The other eleven representative objects and their earlier check dates are preserved.",
+    "Duniam remains explicitly outside the current Parliament with service ended 25 November; his already-archived former entry and historical evidence remain unchanged.",
+    "No by-election, voting date, countdown, accepted candidacy, new boundary or complete party balance is established."
+  ],
+  "preserved": [
+    "Other eleven representative objects and dates",
+    "2025 contestants and results",
+    "Future Senate election event",
+    "Existing resignation date, previous evidence and historical archive",
+    "All other federal places, geometry, broad source dates and inherited event timezone"
+  ],
+  "delivery": "Scoped source verification. Build, publication, exact-commit deployment and live/browser results are recorded separately."
+}

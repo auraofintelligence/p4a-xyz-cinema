@@ -686,3 +686,9 @@ Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists C
 ## 2 December 2026 - Hunter's Hill Council South Ward by-election early-voting venue
 
 Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged. Event/candidate checks, status, representatives, historical contests and broader NSW research dates are unchanged. [Scoped review](../docs/releases/2026-12-02-hunters-hill-early-voting-venue.md).
+
+## 5 December 2026 - Sarah Courtney current Senate service
+
+The official Parliamentary Handbook API now positively records Sarah Courtney as a current Senator for Tasmania, Liberal Party of Australia, with service from 26 November 2026. This replaces the unresolved-status card. The formal selection resolution and oath remain separate source gaps. The other eleven representative records retain their earlier checks; this is not a complete current-roster reconciliation. Historical Duniam resignation evidence, 2025 contests, future election timing and geometry are preserved.
+
+[Official source](https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27) · [Scoped review](../docs/releases/2026-12-05-courtney-current-service.md) · [Prior records](places/history/courtney-current-service-before-2026-12-05.json).

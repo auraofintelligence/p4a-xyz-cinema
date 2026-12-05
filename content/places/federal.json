@@ -230,6 +230,19 @@
       "rawFile": "content/places/sources/tas-senate-replacement-review-2026-11-29.json",
       "originalResponseSha256": "150a8d9bce576f2b998934793cb23817be78b962eb41631211b25ffda4db72f4",
       "verificationMethod": "Minimal official service-status facts; normalized source evidence is pinned locally, while the original HTTPS response hash remains separately recorded."
+    },
+    {
+      "id": "federal-courtney-current-20261205",
+      "title": "Parliamentary Handbook: Sarah Courtney current Senator for Tasmania",
+      "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
+      "checked": "2026-12-05",
+      "sha256": "04f8b6e56fda396e227ef4ab02b44d6f2cb233d6a9f3011d1fc830742fb006f0",
+      "bytes": 3555,
+      "query": "PHID eq '325235'; one individual; InCurrentParliament True; Senator; Tasmania; Liberal Party of Australia; ServiceHistory_Start2026-11-26.",
+      "licence": "Minimal public parliamentary role/name/party/service facts extracted; original Parliamentary rights retained. Full API response and personal fields are not republished.",
+      "rawFile": "content/places/sources/tas-senate-courtney-current-2026-12-05.json",
+      "originalResponseSha256": "65ba63349c27fcbb08ddbbeb7da71d6f37da867cd1c7a9b43b75b97a46478dd6",
+      "verificationMethod": "Fresh ordinary native official API record, corroborated by exact surname and current-parliament queries. Normalized minimal evidence is pinned separately from original responses."
     }
   ],
   "layers": [
@@ -24927,7 +24940,8 @@
         "federal-handbook-current",
         "federal-aec-2025-timetable",
         "federal-aec-election-dates",
-        "federal-duniam-resignation-20261129"
+        "federal-duniam-resignation-20261129",
+        "federal-courtney-current-20261205"
       ],
       "representatives": [
         {
@@ -24985,14 +24999,14 @@
           "checked": "2026-10-17"
         },
         {
-          "name": "Replacement status not yet verified",
-          "role": "Tasmanian Senate replacement status",
-          "officialUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
+          "name": "Sarah COURTNEY",
+          "role": "Senator for Tasmania",
+          "party": "Liberal Party of Australia",
+          "officialUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
           "profileType": "official-service-status-record",
-          "party": null,
-          "status": "Duniam resignation verified; replacement selection and current service require separate verification. This is not a claim that the seat is currently empty.",
-          "sourceId": "federal-duniam-resignation-20261129",
-          "checked": "2026-11-29"
+          "sourceId": "federal-courtney-current-20261205",
+          "checked": "2026-12-05",
+          "status": "The Parliamentary Handbook marks Sarah Courtney as a current Senator for Tasmania and records service from 26 November 2026. Formal Tasmanian selection-resolution and oath evidence were not separately verified."
         },
         {
           "name": "Chris GATENBY",
@@ -25440,17 +25454,17 @@
           "id": "federal-senate-tas-duniam-replacement-2026-11-25",
           "label": "Tasmania Senate replacement following Duniam resignation",
           "kind": "casual-vacancy-replacement",
-          "status": "Resignation verified; replacement status not yet verified",
+          "status": "Current service verified; formal selection resolution and oath not separately verified",
           "date": null,
-          "dateBasis": "Duniam resignation on 25 November 2026 is verified separately from replacement selection and present service. The 26 November official proceedings page names a joint-sitting broadcast concerning Sarah Courtney, but its title alone is not a verified resolution, party affiliation, commencement or current-office record. No House-style by-election or polling date is inferred.",
+          "dateBasis": "Fresh official APH API data on 5 December 2026 explicitly records Sarah Courtney as current Senator for Tasmania, Liberal Party of Australia, with recorded service from 26 November 2026. This positive current-service evidence supersedes the earlier unresolved status. The formal joint-sitting selection resolution and oath remain unverified; the event date stays null and no poll or exact countdown is established.",
           "timezone": "Australia/Hobart",
-          "sourceUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27263418%27",
-          "sourceId": "federal-duniam-resignation-20261129",
-          "checked": "2026-11-29",
+          "sourceUrl": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27",
+          "sourceId": "federal-courtney-current-20261205",
+          "checked": "2026-12-05",
           "resignationDate": "2026-11-25",
           "timingStatus": "awaiting-confirmation",
-          "waitingLabel": "Replacement status requires separate verification",
-          "contestantNote": "This record concerns a Senate replacement process. The formal replacement resolution and present service are not yet verified here; no ballot, affiliation, oath or new serving member is inferred.",
+          "waitingLabel": "Current service verified; no polling date",
+          "contestantNote": "This is a Senate replacement process, not a ballot. Positive APH API current-service evidence now identifies Sarah Courtney; formal selection-resolution and oath evidence were not separately verified. No candidacy, polling date or completed election is inferred.",
           "candidates": []
         }
       ],
@@ -25460,10 +25474,11 @@
         "A state Senate casual vacancy normally uses a replacement process, not a House-style by-election. Verify the actual vacancy process before adding an event.",
         "Current senators are independently sourced from the Parliamentary Handbook; 2022 continuing terms and subsequent replacements are not inferred from 2025 winners.",
         "External territory representation needs AEC enrolment advice; state/territory context maps are navigation aids, not enrolment determinations.",
-        "Scoped 29 November 2026 review: Duniam resignation on 25 November verified; formal replacement selection and present service unresolved. The replacement-status placeholder does not assert a currently empty seat. The other eleven named records keep their earlier check dates; 2025 contestants, next-election timing and geography are unchanged."
+        "Scoped 29 November 2026 review: Duniam resignation on 25 November verified; formal replacement selection and present service unresolved. The replacement-status placeholder does not assert a currently empty seat. The other eleven named records keep their earlier check dates; 2025 contestants, next-election timing and geography are unchanged.",
+        "Scoped 5 December 2026 review supersedes the 29 November current-service uncertainty for Sarah Courtney using positive official API evidence. The earlier resignation review remains historical; formal selection-resolution and oath evidence are still separate gaps. Other eleven representatives, 2025 contests, future timing and geography retain their prior records and dates."
       ],
-      "representationStatus": "replacement-status-unverified",
-      "representationReview": "Jonathon Duniam resigned from the Senate on 25 November 2026. The Parliamentary Handbook individual record now marks him outside the current Parliament and gives that service-end date. His earlier serving entry has been archived. Replacement selection and present service have not yet been verified in this collection. The status card does not assert that a Senate place is currently empty. The other eleven named entries retain their earlier source checks; they have not been freshly reconciled. A state Senate replacement is a separate process, not a House by-election; no polling date or countdown is established."
+      "representationStatus": "scoped-current-service-verified",
+      "representationReview": "A scoped 5 December 2026 check of the official Parliamentary Handbook API marks Sarah Courtney PHID 325235 as a current Senator for Tasmania, records Liberal Party of Australia and service from 26 November 2026. She replaces the earlier unresolved-status card. The formal Tasmanian joint-sitting selection resolution and oath were not separately verified. Duniam remains former with service ended 25 November. The other eleven named entries keep their earlier checks and were not freshly reconciled; no complete roster, party-balance or current-vacancy claim is made. This Senate replacement process establishes no House-style by-election, polling date or countdown."
     },
     {
       "id": "federal-senate-vic",
