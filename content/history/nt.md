@@ -276,3 +276,9 @@ This markdown file powers the generated P4A history page for Northern Territory.
 September roster confirms17CLP/6Labor/2independent; Johnston identity join corrected toJustineDavis, Paech retained inGwoja. Mulka12Sep results already detailed and now in overview; Nightcliff official support retained. NTEC current-election index lists none. Milngin failed nomination round still no replacement date; local/federal review partial.
 
 This is a later current-civic research note; the historical-outline research date above is unchanged. See [the refresh report](../../docs/releases/2026-10-23-state-research-refresh.md) and retained prior overview snapshots.
+
+## 5 December 2026 - Milngin provisional first-preference count
+
+NTEC's published first-preference snapshot, updated 4 December 2026 at 9:16 am with no printed timezone, records Andrew Victor MCTAGGART 48 and John BONSON 47, with 95 formal votes, 1 informal, 96 counted and enrolment 358. It is a provisional count, with no declared winner or current-office change. Candidate observation dates and existing election, postal-receipt and scheduled declaration instants retain their earlier evidence. Official HTML and linked PDF text copies were readable and crawled today; native requests returned 403 and PDF visual confirmation was unavailable.
+
+[Official source](https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results) · [Scoped review](../../docs/releases/2026-12-05-milngin-primary-count.md) · [Prior records](../../content/places/history/milngin-primary-count-before-2026-12-05.json).

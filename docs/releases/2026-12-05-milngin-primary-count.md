@@ -1,0 +1,7 @@
+# 5 December 2026 - Milngin provisional first-preference count
+
+NTEC's published first-preference snapshot, updated 4 December 2026 at 9:16 am with no printed timezone, records Andrew Victor MCTAGGART 48 and John BONSON 47, with 95 formal votes, 1 informal, 96 counted and enrolment 358. It is a provisional count, with no declared winner or current-office change. Candidate observation dates and existing election, postal-receipt and scheduled declaration instants retain their earlier evidence. Official HTML and linked PDF text copies were readable and crawled today; native requests returned 403 and PDF visual confirmation was unavailable.
+
+[Official source](https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results) · [Normalized source evidence](../../content/places/sources/milngin-primary-count-facts-20261205.json) · [Exact prior records](../../content/places/history/milngin-primary-count-before-2026-12-05.json).
+
+Only the named stable canonical records and actual generated dependants are in scope. No broad research or unrelated observation date is refreshed. Source and data preparation does not claim a deployment or browser pass. Required structural, source-hash, contract, date, clock, geometry, delivery and size checks run before publication; exact-commit workflow and live checks follow each push. Cloud browser acceptance is recorded separately.

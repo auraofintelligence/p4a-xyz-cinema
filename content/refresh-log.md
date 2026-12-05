@@ -692,3 +692,9 @@ Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists H
 The official Parliamentary Handbook API now positively records Sarah Courtney as a current Senator for Tasmania, Liberal Party of Australia, with service from 26 November 2026. This replaces the unresolved-status card. The formal selection resolution and oath remain separate source gaps. The other eleven representative records retain their earlier checks; this is not a complete current-roster reconciliation. Historical Duniam resignation evidence, 2025 contests, future election timing and geometry are preserved.
 
 [Official source](https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27) · [Scoped review](../docs/releases/2026-12-05-courtney-current-service.md) · [Prior records](places/history/courtney-current-service-before-2026-12-05.json).
+
+## 5 December 2026 - Milngin provisional first-preference count
+
+NTEC's published first-preference snapshot, updated 4 December 2026 at 9:16 am with no printed timezone, records Andrew Victor MCTAGGART 48 and John BONSON 47, with 95 formal votes, 1 informal, 96 counted and enrolment 358. It is a provisional count, with no declared winner or current-office change. Candidate observation dates and existing election, postal-receipt and scheduled declaration instants retain their earlier evidence. Official HTML and linked PDF text copies were readable and crawled today; native requests returned 403 and PDF visual confirmation was unavailable.
+
+[Official source](https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results) · [Scoped review](../docs/releases/2026-12-05-milngin-primary-count.md) · [Prior records](places/history/milngin-primary-count-before-2026-12-05.json).
