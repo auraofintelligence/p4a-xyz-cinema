@@ -722,3 +722,9 @@ WAEC final declaration dated 3 December 2026 elects Michael Ian Hart for the sin
 Five prior source revisions completed exact-head Pages, Civic and Storage checks and byte verification of every changed file. Courtney current service, Milngin provisional counts and three WA declared-result units remain scoped. Source/current-office/oath gaps and prior observations are retained. This metadata adds no source review or browser acceptance.
 
 [Final report](../docs/releases/2026-12-05-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-05.json) · [Publication ledger](history/site-publications.json).
+
+## 6 December 2026 - Esperance current website roster
+
+The fresh Shire of Esperance Elected Members directory and all nine linked profiles list Ron Chambers as Shire President, Wes Graham as Deputy Shire President, and Michael Hart in Town Ward. Six listed members have explicit Town labels and two Rural labels; the President has no printed ward label. Three prior council/ward snapshots are archived. This verifies the current-designated website listing, without establishing a source as-at date, oath, individual commencement or leadership-change effective date. All election, candidate, declared-result and timing records retain their earlier evidence.
+
+[Official Elected Members directory](https://www.esperance.wa.gov.au/profiles/elected-members) · [Scoped review](../docs/releases/2026-12-06-esperance-current-roster.md) · [Prior snapshots](places/history/esperance-current-roster-before-2026-12-06.json).

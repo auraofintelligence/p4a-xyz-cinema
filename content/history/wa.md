@@ -291,3 +291,9 @@ WAEC declares Wade Tyler Leeson elected for the 3 December 2026 Coolgardie extra
 WAEC final declaration dated 3 December 2026 elects Michael Ian Hart for the single Esperance Town Ward vacancy until 16 October 2027. The 4 December Commission announcement corroborates the declared event. Candidate nomination provenance, previous elections, existing office records and all timing remain separate and unchanged.
 
 [Official declaration](https://www.elections.wa.gov.au/sites/default/files/content/3%20December%202026%20Extraordinary%20Elections/Results%20Notice/3%20December%202026%20Extraordinary%20Elections%20-%20Results%20of%20Election%20-%20Shire%20of%20Esperance.pdf) · [Scoped review](../../docs/releases/2026-12-05-esperance-results.md) · [Prior records](../../content/places/history/esperance-results-before-2026-12-05.json).
+
+## 6 December 2026 - Esperance current website roster
+
+The fresh Shire of Esperance Elected Members directory and all nine linked profiles list Ron Chambers as Shire President, Wes Graham as Deputy Shire President, and Michael Hart in Town Ward. Six listed members have explicit Town labels and two Rural labels; the President has no printed ward label. Three prior council/ward snapshots are archived. This verifies the current-designated website listing, without establishing a source as-at date, oath, individual commencement or leadership-change effective date. All election, candidate, declared-result and timing records retain their earlier evidence.
+
+[Official Elected Members directory](https://www.esperance.wa.gov.au/profiles/elected-members) · [Scoped review](../../docs/releases/2026-12-06-esperance-current-roster.md) · [Prior snapshots](../../content/places/history/esperance-current-roster-before-2026-12-06.json).
