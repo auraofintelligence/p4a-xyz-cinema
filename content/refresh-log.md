@@ -728,3 +728,9 @@ Five prior source revisions completed exact-head Pages, Civic and Storage checks
 The fresh Shire of Esperance Elected Members directory and all nine linked profiles list Ron Chambers as Shire President, Wes Graham as Deputy Shire President, and Michael Hart in Town Ward. Six listed members have explicit Town labels and two Rural labels; the President has no printed ward label. Three prior council/ward snapshots are archived. This verifies the current-designated website listing, without establishing a source as-at date, oath, individual commencement or leadership-change effective date. All election, candidate, declared-result and timing records retain their earlier evidence.
 
 [Official Elected Members directory](https://www.esperance.wa.gov.au/profiles/elected-members) · [Scoped review](../docs/releases/2026-12-06-esperance-current-roster.md) · [Prior snapshots](places/history/esperance-current-roster-before-2026-12-06.json).
+
+## 6 December 2026 - final daily election publication receipts
+
+One prior Esperance current-roster source revision completed exact-head Pages, Civic and Storage checks and byte verification of every changed file. Nine commission scopes retain their bounded source gaps. Earlier observations and the 5 December source records remain intact. This metadata adds no new source review or browser acceptance.
+
+[Final report](../docs/releases/2026-12-06-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-06.json) · [Publication ledger](history/site-publications.json).
