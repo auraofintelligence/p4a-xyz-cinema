@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-07",
+  "authority": "NSW Electoral Commission",
+  "sourceId": "election-review-tenterfield-nominations-20261207",
+  "placeId": "nsw-council-17400",
+  "eventId": "tenterfield-a-ward-vacancy-2026-10-31",
+  "nominationLodgement": {
+    "status": "open",
+    "generalNominationsOpen": {
+      "date": "2026-12-07",
+      "time": null,
+      "timezone": null
+    },
+    "closes": {
+      "date": "2026-12-16",
+      "time": "12:00",
+      "timezone": null
+    },
+    "inPerson": {
+      "venueName": "Tenterfield Shire Council",
+      "address": "247 Rouse Street, Tenterfield NSW 2372",
+      "fromDate": "2026-12-07",
+      "firstDayOpeningTime": null,
+      "timezone": null,
+      "noticeOfficeHours": {
+        "opens": "09:00",
+        "closes": "16:30",
+        "timezone": null,
+        "sourceUrl": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2"
+      },
+      "eventPageFirstDayOpeningTime": "09:30",
+      "sourceUrl": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+      "closingDayCutoff": "12:00 on 16 December 2026 overrides the ordinary published office window"
+    },
+    "returningOfficerOffice": {
+      "open": false,
+      "acceptsNominations": false,
+      "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election"
+    },
+    "deposit": {
+      "amount": 125,
+      "currency": "AUD",
+      "mustBePaidInPersonByClose": true,
+      "publishedPaymentMethods": [
+        "cash",
+        "bank cheque",
+        "building society cheque",
+        "credit union cheque"
+      ]
+    },
+    "emailedFormOffered": true,
+    "emailDestinationVerified": false,
+    "formsUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election/becoming-a-candidate#nominations",
+    "formsLinkTargetRead": false,
+    "candidateInformationSheetRequired": true,
+    "checked": "2026-12-07",
+    "sourceId": "election-review-tenterfield-nominations-20261207",
+    "sourceUrl": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+    "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+    "announcementUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/nominations-open-by-elections-kempsey-shire-tenterfield-shire-walcha-council",
+    "limits": [
+      "The council-office hours describe in-person lodgement, not a verified exact opening instant for all nomination methods. Source timezone is not printed.",
+      "The notice allows emailed forms, but its native email address is obfuscated. No destination was decoded, guessed or contacted. A form alone does not complete acceptance before the in-person deposit is paid.",
+      "No candidate nomination acceptance, ballot order, uncontested result or current-office transition is established by opening nominations."
+    ],
+    "openingTimeDiscrepancy": {
+      "noticeOfficeWindowStarts": "09:00",
+      "eventPageFirstDayAcceptanceStarts": "09:30",
+      "singleReconciledTime": null,
+      "timezone": null,
+      "noticeSourceUrl": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+      "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+      "effect": "Both published values are retained. No single first-day council opening time or new clock is assigned."
+    }
+  },
+  "primarySources": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+      "statusCode": 200,
+      "observedAt": "2026-12-07T07:01:14.4020567Z",
+      "startedAt": "2026-12-07T07:01:14.2895966Z",
+      "bytes": 116864,
+      "sha256": "c10ffd0331d7a396d5968e747555e9c730d2dc77f465d11c622259b1e13ac262"
+    },
+    {
+      "url": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+      "statusCode": 200,
+      "observedAt": "2026-12-07T07:02:49.2204950Z",
+      "startedAt": "2026-12-07T07:02:49.1245653Z",
+      "bytes": 94413,
+      "sha256": "0bc6264549ad22e918fb763317808008afa1ec3db9d8ea9370239cee66c6b050"
+    },
+    {
+      "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/nominations-open-by-elections-kempsey-shire-tenterfield-shire-walcha-council",
+      "statusCode": 200,
+      "observedAt": "2026-12-07T07:02:50.5856925Z",
+      "startedAt": "2026-12-07T07:02:49.9251519Z",
+      "bytes": 90765,
+      "sha256": "b8d6e3ade6b41f378742ffc3583fb9be63aead893976fb5c4bff8bee32806188"
+    }
+  ],
+  "sourceMethod": "Fresh ordinary PowerShell Invoke-WebRequest HTTPS GET with default client and normal TLS; exact original response hashes. No custom headers, access bypass, forms, registration or contact.",
+  "sourceTimezone": null,
+  "rights": "Original publisher rights retained; minimal normalized official civic facts only. Full native bodies remain private external evidence.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

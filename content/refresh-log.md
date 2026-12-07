@@ -752,3 +752,9 @@ Moree Plains Shire Council’s 25 November 2026 notice confirms Peter Mailler re
 Walcha Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed.
 
 [Official source](https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2) · [Scoped review](../docs/releases/2026-12-07-walcha-nomination-lodgement.md) · [Prior records](places/history/walcha-nomination-lodgement-before-2026-12-07.json).
+
+## 7 December 2026 - Tenterfield Shire Council nomination lodgement details
+
+Tenterfield Shire Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed. Notice 2 lists 9 am to 4:30 pm, while the event page gives 9:30 am for first-day council acceptance; both values remain source-labelled and the single reconciled opening time stays null.
+
+[Official source](https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2) · [Scoped review](../docs/releases/2026-12-07-tenterfield-nomination-lodgement.md) · [Prior records](places/history/tenterfield-nomination-lodgement-before-2026-12-07.json).
