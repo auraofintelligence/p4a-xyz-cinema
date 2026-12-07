@@ -33,7 +33,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-11-20"
+      "2026-12-07"
     ]
   },
   "routes": [
@@ -83,7 +83,9 @@
           "council-sa-2022-candidate-and-historical-elected-master",
           "council-sa-2022-sa-council-40220-results",
           "council-sa-lga-current-leaders-2026-09-23",
-          "election-review-sa-periodic-timetable-20261120"
+          "election-review-sa-periodic-timetable-20261120",
+          "election-review-sa-2027-candidate-sessions-20261207-40220",
+          "election-review-sa-2027-candidate-sessions-20261207-47700"
         ],
         "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
         "representatives": [
@@ -156,7 +158,41 @@
               }
             ],
             "sourceId": "election-review-sa-periodic-timetable-20261120",
-            "checked": "2026-11-20"
+            "checked": "2026-11-20",
+            "contestantNote": "Candidate information session checked 7 December 2026: Alexandrina Council advertises 9 December 2026 at its Community Chambers, Wal Yuntu Warrin, 11 Cadell Street, Goolwa. Registration is 17:30 for an 18:00 start; the event header ends 19:30. Use the election email address on the official invitation to register. No session timezone is printed, so no session countdown is introduced. This is information for prospective candidates, not accepted nomination; no contestant roster is entered for the election here.",
+            "informationSessions": [
+              {
+                "id": "sa-council-40220-candidate-information-2026-12-09",
+                "date": "2026-12-09",
+                "registrationTime": "17:30",
+                "time": "18:00",
+                "endTime": "19:30",
+                "timezone": null,
+                "dateTime": null,
+                "status": "advertised",
+                "mode": "In person",
+                "venue": "Alexandrina Council Community Chambers, Wal Yuntu Warrin",
+                "address": "11 Cadell Street, Goolwa",
+                "timeBasis": "The event header advertises 17:30-19:30; the invitation body specifies registration 17:30 for 18:00 start.",
+                "registrationMethod": "Email the election address printed on the official council event invitation.",
+                "registrationInstructionsUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+                "registrationTargetDetailsVerified": false,
+                "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+                "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+                "checked": "2026-12-07"
+              }
+            ],
+            "sessionReview": {
+              "checked": "2026-12-07",
+              "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+              "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+              "reviewKind": "candidate-information-calendar-addition",
+              "sourceNativeStatus": 403,
+              "retrievedCopyAge": "last week",
+              "publishedSessionTimezone": null,
+              "registrationTargetDetailsVerified": false,
+              "reviewNote": "Session sources do not print a timezone; no offset-bearing session instant or countdown is proposed. Registration destinations, capacity, continued acceptance and form/privacy details were not tested. No registration, contact, nomination or accepted-candidate claim is made."
+            }
           },
           {
             "id": "sa-council-40220-ordinary-2022-mayor",

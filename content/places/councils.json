@@ -9461,6 +9461,28 @@
       "rawFile": "content/places/sources/tenterfield-nomination-lodgement-2026-12-07.json",
       "sha256": "de93856c36d918e01e9aa0fed107acc8fab58881790153a71b6fa104945e0d7f",
       "bytes": 5363
+    },
+    {
+      "id": "election-review-sa-2027-candidate-sessions-20261207-40220",
+      "title": "Alexandrina Council 9 December 2026 candidate information session, checked 7 December 2026",
+      "url": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+      "checked": "2026-12-07",
+      "verificationMethod": "Official primary event invitation retrieved by ordinary web reader. Native GET 403 retained separately; advertised dates/times/venue/method read. Session timezone not printed; no session instant or form/registration acceptance inferred.",
+      "licence": "Original publisher rights retained. Minimal normalized public facts only; no raw pages, imagery, personal contacts or local-cache paths.",
+      "rawFile": "content/places/sources/sa-2027-candidate-information-sessions-2026-12-07.json",
+      "sha256": "0e09002d5acd31dfad3ddc968dc7cb333d6d09995224bb08ef03dedb8f0a7832",
+      "bytes": 9692
+    },
+    {
+      "id": "election-review-sa-2027-candidate-sessions-20261207-47700",
+      "title": "Tea Tree Gully 16 December 2026 and 20 January 2027 candidate briefings, checked 7 December 2026",
+      "url": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+      "checked": "2026-12-07",
+      "verificationMethod": "Official primary event invitation retrieved by ordinary web reader. Native GET 403 retained separately; advertised dates/times/venue/method read. Session timezone not printed; no session instant or form/registration acceptance inferred.",
+      "licence": "Original publisher rights retained. Minimal normalized public facts only; no raw pages, imagery, personal contacts or local-cache paths.",
+      "rawFile": "content/places/sources/sa-2027-candidate-information-sessions-2026-12-07.json",
+      "sha256": "0e09002d5acd31dfad3ddc968dc7cb333d6d09995224bb08ef03dedb8f0a7832",
+      "bytes": 9692
     }
   ],
   "layers": [
@@ -166654,7 +166676,9 @@
         "council-sa-2022-candidate-and-historical-elected-master",
         "council-sa-2022-sa-council-40220-results",
         "council-sa-lga-current-leaders-2026-09-23",
-        "election-review-sa-periodic-timetable-20261120"
+        "election-review-sa-periodic-timetable-20261120",
+        "election-review-sa-2027-candidate-sessions-20261207-40220",
+        "election-review-sa-2027-candidate-sessions-20261207-47700"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -166727,7 +166751,41 @@
             }
           ],
           "sourceId": "election-review-sa-periodic-timetable-20261120",
-          "checked": "2026-11-20"
+          "checked": "2026-11-20",
+          "contestantNote": "Candidate information session checked 7 December 2026: Alexandrina Council advertises 9 December 2026 at its Community Chambers, Wal Yuntu Warrin, 11 Cadell Street, Goolwa. Registration is 17:30 for an 18:00 start; the event header ends 19:30. Use the election email address on the official invitation to register. No session timezone is printed, so no session countdown is introduced. This is information for prospective candidates, not accepted nomination; no contestant roster is entered for the election here.",
+          "informationSessions": [
+            {
+              "id": "sa-council-40220-candidate-information-2026-12-09",
+              "date": "2026-12-09",
+              "registrationTime": "17:30",
+              "time": "18:00",
+              "endTime": "19:30",
+              "timezone": null,
+              "dateTime": null,
+              "status": "advertised",
+              "mode": "In person",
+              "venue": "Alexandrina Council Community Chambers, Wal Yuntu Warrin",
+              "address": "11 Cadell Street, Goolwa",
+              "timeBasis": "The event header advertises 17:30-19:30; the invitation body specifies registration 17:30 for 18:00 start.",
+              "registrationMethod": "Email the election address printed on the official council event invitation.",
+              "registrationInstructionsUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+              "registrationTargetDetailsVerified": false,
+              "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+              "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+              "checked": "2026-12-07"
+            }
+          ],
+          "sessionReview": {
+            "checked": "2026-12-07",
+            "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+            "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+            "reviewKind": "candidate-information-calendar-addition",
+            "sourceNativeStatus": 403,
+            "retrievedCopyAge": "last week",
+            "publishedSessionTimezone": null,
+            "registrationTargetDetailsVerified": false,
+            "reviewNote": "Session sources do not print a timezone; no offset-bearing session instant or countdown is proposed. Registration destinations, capacity, continued acceptance and form/privacy details were not tested. No registration, contact, nomination or accepted-candidate claim is made."
+          }
         },
         {
           "id": "sa-council-40220-ordinary-2022-mayor",
@@ -186786,7 +186844,9 @@
         "council-sa-2022-candidate-and-historical-elected-master",
         "council-sa-2022-sa-council-47700-results",
         "council-sa-lga-current-leaders-2026-09-23",
-        "election-review-sa-periodic-timetable-20261120"
+        "election-review-sa-periodic-timetable-20261120",
+        "election-review-sa-2027-candidate-sessions-20261207-47700",
+        "election-review-sa-2027-candidate-sessions-20261207-40220"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -186859,7 +186919,59 @@
             }
           ],
           "sourceId": "election-review-sa-periodic-timetable-20261120",
-          "checked": "2026-11-20"
+          "checked": "2026-11-20",
+          "contestantNote": "Candidate briefings checked 7 December 2026: Tea Tree Gully advertises 16 December 2026 and 20 January 2027, each 18:00-19:00, in the Banksia Room, Civic Centre, 571 Montague Road, Modbury. Both free sessions cover the same content; use the official page Eventbrite registration link to choose one. The linked election page has a conflicting lower 20 January 2026 line; the dedicated event and upper list advertise 20 January 2027. No session timezone is printed, so no session countdown is introduced. These briefings do not establish accepted nomination; no contestant roster is entered for the election here.",
+          "informationSessions": [
+            {
+              "id": "sa-council-47700-candidate-briefing-2026-12-16",
+              "date": "2026-12-16",
+              "time": "18:00",
+              "endTime": "19:00",
+              "timezone": null,
+              "dateTime": null,
+              "status": "advertised",
+              "mode": "In person",
+              "venue": "Banksia Room, Civic Centre",
+              "address": "571 Montague Road, Modbury SA 5092",
+              "registrationMethod": "Use the Register on Eventbrite link on the official council event page; both dates cover the same content and the council asks attendees to choose one.",
+              "registrationInstructionsUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+              "registrationTargetUrl": null,
+              "registrationTargetDetailsVerified": false,
+              "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+              "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+              "checked": "2026-12-07"
+            },
+            {
+              "id": "sa-council-47700-candidate-briefing-2027-01-20",
+              "date": "2027-01-20",
+              "time": "18:00",
+              "endTime": "19:00",
+              "timezone": null,
+              "dateTime": null,
+              "status": "advertised",
+              "mode": "In person",
+              "venue": "Banksia Room, Civic Centre",
+              "address": "571 Montague Road, Modbury SA 5092",
+              "registrationMethod": "Use the Register on Eventbrite link on the official council event page; both dates cover the same content and the council asks attendees to choose one.",
+              "registrationInstructionsUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+              "registrationTargetUrl": null,
+              "registrationTargetDetailsVerified": false,
+              "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+              "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+              "checked": "2026-12-07"
+            }
+          ],
+          "sessionReview": {
+            "checked": "2026-12-07",
+            "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+            "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+            "reviewKind": "candidate-information-calendar-addition",
+            "sourceNativeStatus": 403,
+            "retrievedCopyAge": "today",
+            "publishedSessionTimezone": null,
+            "registrationTargetDetailsVerified": false,
+            "reviewNote": "Session sources do not print a timezone; no offset-bearing session instant or countdown is proposed. Registration destinations, capacity, continued acceptance and form/privacy details were not tested. No registration, contact, nomination or accepted-candidate claim is made."
+          }
         },
         {
           "id": "sa-council-47700-ordinary-2022-mayor",

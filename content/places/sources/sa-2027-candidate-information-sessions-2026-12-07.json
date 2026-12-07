@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-07",
+  "reviewBaselineCommit": "7238eab03f23c69c286ea5ae1f33d86f2153223c",
+  "scope": "One coherent 2027 SA council candidate-information round, with separate primary council invitations and advertised session dates. This is separate from nomination and accepted candidacy.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+      "retrievedOn": "2026-12-07",
+      "reportedCrawlAge": "today",
+      "access": "Complete official event text returned by the ordinary web reader; native GET returned403.",
+      "facts": [
+        "Two same-content candidate briefings advertised 16 December 2026 and 20 January 2027, each 18:00-19:00.",
+        "Banksia Room, Civic Centre, 571 Montague Road, Modbury SA 5092.",
+        "Free; interested prospective candidates asked to register for one session through the official page Eventbrite link. No printed timezone."
+      ]
+    },
+    {
+      "url": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+      "retrievedOn": "2026-12-07",
+      "reportedCrawlAge": "last week",
+      "access": "Complete primary council event text returned by the ordinary web reader; native GET returned403.",
+      "facts": [
+        "9 December 2026, registration 17:30 for 18:00 start; event header ends 19:30.",
+        "Alexandrina Council Community Chambers Wal Yuntu Warrin, 11 Cadell Street, Goolwa.",
+        "Registration by the election email address printed on the invitation; no printed timezone."
+      ]
+    },
+    {
+      "url": "https://www.yankalilla.sa.gov.au/news-and-events/latest-news/2026/fleurieu-peninsula-community-encouraged-to-take-part-in-2027-council-elections",
+      "retrievedOn": "2026-12-07",
+      "reportedCrawlAge": "3 weeks ago",
+      "publishedDate": "2026-11-16",
+      "access": "Exact official indexed article returned in full by search; direct reader open and native GET unavailable403.",
+      "facts": [
+        "Joint Fleurieu election campaign corroborates the Alexandrina 9 December date, 17:30 registration/18:00 start, 11 Cadell StreetGoolwa and election-email registration.",
+        "Earlier VictorHarbor 24 November andYankalilla 1 December sessions are historical advertised events, not imported as upcoming or assumed to have occurred."
+      ]
+    },
+    {
+      "url": "https://www.teatreegully.sa.gov.au/council/election",
+      "retrievedOn": "2026-12-07",
+      "reportedCrawlAge": "today",
+      "access": "Official linked election page returned by the reader; native GET returned403.",
+      "facts": [
+        "Upper public-event list corroborates 16 December 2026 and 20 January 2027.",
+        "A lower candidate subsection instead prints 20 January 2026. The dedicated future-event listing and upper list supply 20 January 2027; the conflicting lower year is retained here and not adopted."
+      ]
+    }
+  ],
+  "nativeAccess": [
+    {
+      "url": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+      "observedAt": "2026-12-07T07:02:39.569607+00:00",
+      "method": "Ordinary default urllib HTTPS GET; normal TLS, no custom headers or bypass.",
+      "statusCode": 403,
+      "bytes": 5318,
+      "sha256": "d7389ccabdcb363bd42bd11b4e7951b3f4dae243d5e3c26b2c6c187a3780f4ee"
+    },
+    {
+      "url": "https://www.yankalilla.sa.gov.au/news-and-events/latest-news/2026/fleurieu-peninsula-community-encouraged-to-take-part-in-2027-council-elections",
+      "observedAt": "2026-12-07T07:02:39.570716+00:00",
+      "method": "Ordinary default urllib HTTPS GET; normal TLS, no custom headers or bypass.",
+      "statusCode": 403,
+      "bytes": 5521,
+      "sha256": "b02991ec5f95f9d8a3b6508a79823f347daffc7fb657a2c9e1455a490b3b8296"
+    },
+    {
+      "url": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+      "observedAt": "2026-12-07T07:05:32.884201+00:00",
+      "method": "Ordinary default urllib HTTPS GET; normal TLS, no custom headers or bypass.",
+      "statusCode": 403,
+      "bytes": 5291,
+      "sha256": "90b2808b3250f344ec582cd143bdf7423a3cd5e4382f010890b9454c204eb0d4"
+    },
+    {
+      "url": "https://www.teatreegully.sa.gov.au/council/election",
+      "observedAt": "2026-12-07T07:05:33.000482+00:00",
+      "method": "Ordinary default urllib HTTPS GET; normal TLS, no custom headers or bypass.",
+      "statusCode": 403,
+      "bytes": 5132,
+      "sha256": "d4ae78e82f710c909ac46f3e25c734c4809d181a95b8591a6b473dd7f14ad33d"
+    }
+  ],
+  "councils": [
+    {
+      "placeId": "sa-council-40220",
+      "name": "Alexandrina",
+      "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+      "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+      "sessions": [
+        {
+          "id": "sa-council-40220-candidate-information-2026-12-09",
+          "date": "2026-12-09",
+          "registrationTime": "17:30",
+          "time": "18:00",
+          "endTime": "19:30",
+          "timezone": null,
+          "dateTime": null,
+          "status": "advertised",
+          "mode": "In person",
+          "venue": "Alexandrina Council Community Chambers, Wal Yuntu Warrin",
+          "address": "11 Cadell Street, Goolwa",
+          "timeBasis": "The event header advertises 17:30-19:30; the invitation body specifies registration 17:30 for 18:00 start.",
+          "registrationMethod": "Email the election address printed on the official council event invitation.",
+          "registrationInstructionsUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+          "registrationTargetDetailsVerified": false,
+          "sourceUrl": "https://www.alexandrina.sa.gov.au/discover/events/events/2026/candidate-information-session",
+          "sourceId": "election-review-sa-2027-candidate-sessions-20261207-40220",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "placeId": "sa-council-47700",
+      "name": "Tea Tree Gully",
+      "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+      "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+      "sessions": [
+        {
+          "id": "sa-council-47700-candidate-briefing-2026-12-16",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "endTime": "19:00",
+          "timezone": null,
+          "dateTime": null,
+          "status": "advertised",
+          "mode": "In person",
+          "venue": "Banksia Room, Civic Centre",
+          "address": "571 Montague Road, Modbury SA 5092",
+          "registrationMethod": "Use the Register on Eventbrite link on the official council event page; both dates cover the same content and the council asks attendees to choose one.",
+          "registrationInstructionsUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+          "registrationTargetUrl": null,
+          "registrationTargetDetailsVerified": false,
+          "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+          "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+          "checked": "2026-12-07"
+        },
+        {
+          "id": "sa-council-47700-candidate-briefing-2027-01-20",
+          "date": "2027-01-20",
+          "time": "18:00",
+          "endTime": "19:00",
+          "timezone": null,
+          "dateTime": null,
+          "status": "advertised",
+          "mode": "In person",
+          "venue": "Banksia Room, Civic Centre",
+          "address": "571 Montague Road, Modbury SA 5092",
+          "registrationMethod": "Use the Register on Eventbrite link on the official council event page; both dates cover the same content and the council asks attendees to choose one.",
+          "registrationInstructionsUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+          "registrationTargetUrl": null,
+          "registrationTargetDetailsVerified": false,
+          "sourceUrl": "https://www.teatreegully.sa.gov.au/community-and-recreation/events/eventbrite/candidate-briefing",
+          "sourceId": "election-review-sa-2027-candidate-sessions-20261207-47700",
+          "checked": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Session sources do not print a timezone; no offset-bearing session instant or countdown is proposed. Registration destinations, capacity, continued acceptance and form/privacy details were not tested. No registration, contact, nomination or accepted-candidate claim is made.",
+    "Native 403 is not represented as native success; retrieved-copy ages and the older Yankalilla corroboration are separate.",
+    "Tea Tree Gully linked election page contains a lower 20 January 2026 year conflict; the dedicated invitation and upper list consistently advertise 20 January 2027.",
+    "A public candidates-speaking meeting on the Tea Tree Gully election page is dateTBC and is not given a calendar date here.",
+    "All 66 existingSA 2027 poll/timetable records, their previous source checks and published-timezone gaps remain unchanged."
+  ],
+  "rights": "Original publisher rights retained. Minimal normalized public facts; no full pages, imagery, personal contacts, form submissions or local-cache paths.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
