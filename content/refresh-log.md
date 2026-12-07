@@ -770,3 +770,8 @@ Alexandrina Council advertises a candidate information session on 9 December 202
 Five prior source revisions for Kempsey, Moree Plains, Walcha, Tenterfield and two SA councils completed exact-head Pages, Civic and Storage checks and byte verification of every changed file. Nine commission scopes and a targeted Moree vacancy supplement retain their bounded source gaps. Earlier observations and existing source records remain intact. The actual post-live cloud browser outcome is recorded in the report and normalized audit. This metadata adds no new source review and makes no receipt claim for its own later revision.
 
 [Final report](../docs/releases/2026-12-07-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-07.json) · [Publication ledger](history/site-publications.json).
+
+
+## 7 December 2026 — Victoria results presentation
+
+Event `vic-2026-general`, Assembly and Council on retained 2022 boundaries. Replaced the homepage pre-poll card with a dated ABC projection, linked VEC count status and verified the 30 November Premier appointment against Gazette S 728 and Parliament. Canonical snapshot: `content/elections/vic-2026-results.json`. Pre-election members, candidates, composition and all geometry retained with explicit archive labels. New member roster and final Council seat totals remain unverified. See `docs/releases/2026-12-07-victoria-results.md` for checks and delivery. Next trigger: updated count, official declarations or published new roster.

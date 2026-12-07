@@ -194,7 +194,7 @@
       footerLabel: 'Australia',
       footerLinks: STATES.map((state) => ({ href: `states/${state.slug}/index.html`, title: state.name })),
       links: [
-        { href: 'states/vic/election/index.html', title: 'Victoria election 2026', note: 'Dates, participation routes and sourced candidate announcements.' },
+        { href: 'states/vic/election/index.html', title: 'Victoria election 2026', note: 'Seat projections, official counting status and archived campaign records.' },
         { href: 'states/vic/map/index.html?chamber=firstpeoples&recognition=rap,rsa', title: 'Victoria First Peoples recognition', note: 'Community sources, RAP and settlement recognition; not a complete map of Country.' },
         { href: 'states/vic/map/index.html', title: 'Victoria state electorate atlas', note: 'Official districts and upper-house regions, with sourced statistics and public member records.' },
         { href: 'pages/states.html', title: 'National state map', note: 'All eight portals from one map.' },

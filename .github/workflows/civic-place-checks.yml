@@ -61,6 +61,7 @@ jobs:
           python tools/verify-discovery.py
       - name: Check the existing Victoria atlas
         run: |
+          python tools/verify-vic-results.py
           python tools/verify-vic-map.py
           python tools/verify-vic-numbers.py
           python tools/verify-vic-councils.py

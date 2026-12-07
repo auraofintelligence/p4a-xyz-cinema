@@ -1,3 +1,4 @@
+from vic_results import archive_notice
 from public_punctuation import public_punctuation
 from web_link_policy import external_links
 """Build the Victoria atlas from reviewed local records. No network access."""
@@ -41,9 +42,10 @@ def build():
     portal=(ROOT/'states/vic/index.html').read_text(encoding='utf-8')
     header=re.search(r'<header class="site-header">.*?</header>',portal,re.S).group(0).replace('../../','../../../')
     page=(ROOT/'tools/templates/vic-map.html').read_text(encoding='utf-8').replace('@@HEADER@@',header).replace('@@DIRECTORY@@','\n'.join(records))
+    page=page.replace('@@RESULTS_NOTICE@@', archive_notice())
     page=external_links(public_punctuation(page))
     dest=ROOT/'states/vic/map';dest.mkdir(parents=True,exist_ok=True)
-    (dest/'index.html').write_text(page,encoding='utf-8')
+    (dest/'index.html').write_bytes(page.replace('\r\n','\n').encode('utf-8'))
     (ROOT/'assets/vic-electorates.js').write_text('window.P4A_VIC_ELECTORATES = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
     print('Generated atlas: 96 state electorates, 79 councils + 8 unincorporated areas, 467 ward/electoral-structure records.')
 if __name__=='__main__':build()

@@ -1,0 +1,23 @@
+.vic-results{color:#f8efff;font-size:1rem;line-height:1.6;min-width:0}
+.vic-results h3{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;text-transform:none;letter-spacing:normal;margin:.4rem 0}
+.vic-results p{max-width:75ch;margin:.8rem 0;color:#e2d5ec}
+.vic-results a{color:#f4d98c;text-underline-offset:.2em}
+.vic-results a:focus-visible{outline:3px solid #f4d98c;outline-offset:4px}
+.vic-results .vr-kicker{color:#f4d98c;font-size:.875rem;font-weight:700}
+.vr-bar{display:flex;gap:3px;height:20px;margin:1.4rem 0 1rem;overflow:hidden;border-radius:5px}
+.vr-bar span{background:var(--seat-colour);flex-basis:0;min-width:3px}
+.vr-coalition{--seat-colour:#79b8ff}.vr-greens{--seat-colour:#7cdca5}.vr-labor{--seat-colour:#ff8a9a}.vr-one-nation{--seat-colour:#ffbe74}.vr-others{--seat-colour:#c4a7f5}.vr-doubt{--seat-colour:#d5cadc}
+.vr-seats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:0}
+.vr-seat{border-top:3px solid var(--seat-colour);padding:.6rem 0;min-width:0}
+.vr-seat dt{font-size:.875rem;color:#e2d5ec;overflow-wrap:normal}
+.vr-seat dd{margin:0;font-size:2rem;font-weight:800;line-height:1.3;color:#fff5ff}
+.vic-results .vr-date,.vic-results .vr-note{font-size:.875rem}
+.vr-official{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #9873bd66;margin-top:1.5rem;padding-top:1.5rem}
+.vr-official h3{font-size:1.25rem}
+.vr-archive{padding:20px;border:1px solid #9873bd;border-radius:14px;background:#241336;margin:20px 0}
+.vr-archive h2{font-size:1.4rem;line-height:1.3;text-transform:none;letter-spacing:normal}
+.vic-home-card.vic-home-results{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px}
+.vic-home-results .vic-results{align-self:center}
+.vic-home-results h2{font-size:clamp(2rem,3.4vw,3.3rem)}
+@media(max-width:1000px){.vic-home-card.vic-home-results{grid-template-columns:1fr}.vr-seats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.vr-official{grid-template-columns:1fr}.vr-seats{gap:12px}.vr-seat dd{font-size:1.8rem}}

@@ -59,7 +59,10 @@ assert.equal(redland.general.date,'2028-03-25');
 assert.equal(redland.general.timingStatus,'awaiting-confirmation');
 console.log('PASS: 489 indicative national events, four state-calendar waiting dates, confirmed dates, date-only DST boundaries, exact deadline expiry and Redland ordinary waiting.');
 const vicTemplate = read('tools/templates/vic-election.html');
-assert.ok(vicTemplate.includes('<strong data-election-days>28 Nov</strong>'));
+assert.ok(vicTemplate.includes('@@ELECTION_STATUS@@'));
+assert.ok(vicTemplate.includes('Voting has ended.'));
+assert.ok(!vicTemplate.includes('data-election-days'));
+assert.ok(!vicTemplate.includes('data-vic-early-clock'));
 const vicSource = read('assets/vic-election.js');
 const vicStart = vicSource.indexOf(' function updateElectionDays()');
 const vicEnd = vicSource.indexOf('\n updateElectionDays();',vicStart);
@@ -71,7 +74,10 @@ for (const [now,number,label] of [['2026-11-27T12:59:59Z',1,'calendar days to po
  assert.equal(nodes['[data-election-days]'].textContent,number);
  assert.equal(nodes['[data-election-day-label]'].textContent,label);
 }
-console.log('PASS: Victoria neutral no-JavaScript fallback and before/on/after polling-day labels.');
+vm.runInNewContext(vicSource.slice(vicStart,vicEnd)+'\nupdateElectionDays();', {
+ document:{querySelector:()=>null}
+});
+console.log('PASS: Victoria results template omits expired clocks; optional before/on/after labels and missing-clock guard work.');
 const qldSupplement = JSON.parse(read('content/places/state-qld-details.json'));
 let qldRuleCount = 0;
 for (const place of qldSupplement.places) for (const event of place.elections) {

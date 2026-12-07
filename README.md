@@ -146,7 +146,7 @@ P4A is currently a proposed movement and drafting project, not a registered poli
 
 ## Victoria workbench - implemented October 2026
 
-Start at the [Victoria portal](https://p4a.xyz/states/vic/), [electorate atlas](https://p4a.xyz/states/vic/map/) or [2026 election guide](https://p4a.xyz/states/vic/election/). The [homepage](https://p4a.xyz/) includes a Melbourne-calendar countdown to 28 November 2026 with election-day and post-election wording. [About](https://p4a.xyz/pages/about.html) separates working tools from proposals and gaps; the [site map](https://p4a.xyz/pages/site-map.html) lists the public rooms.
+Start at the [Victoria portal](https://p4a.xyz/states/vic/), [electorate atlas](https://p4a.xyz/states/vic/map/) or [2026 election guide](https://p4a.xyz/states/vic/election/). The [homepage](https://p4a.xyz/) displays a dated 2026 results tally, with ABC projections distinguished from official declarations. [About](https://p4a.xyz/pages/about.html) separates working tools from proposals and gaps; the [site map](https://p4a.xyz/pages/site-map.html) lists the public rooms.
 
 - Atlas: 88 Assembly districts, eight Council regions, 79 councils, eight unincorporated areas and 467 ward/electoral-structure records. Exact sourced geometry, search, map picking, public representative details and source-derived chamber seating work via `file://` and HTTP.
 - Election directory: **495 earlier announcement/preselection records** - 408 Assembly and 87 Council across 15 affiliations. Baseline checked 2 October 2026; 12 Australian Democrats announcements and Toby Wooldridge checked and added 1 November. Other records retain their own dates. Announced/preselected status is not formal VEC nomination. Source conflicts and unknown coverage are retained; no incumbent recontest or Council ticket order is inferred. The separately recorded VEC aggregate of 1,037 official candidates (734 Assembly, 303 Council) was checked on 13 November; the earlier directory is not the complete official ballot.
@@ -287,3 +287,7 @@ Editorial preference: do not use "bloody" or "bloody hell" as colloquialisms in 
 Public prose uses ordinary ASCII hyphens (-), never en or em dashes, including HTML entities. Prefer natural sentence punctuation. Preserve URLs, code operators, source quotations and historical archives. Run `python tools/publication-qa/punctuation-qa.py` after generators.
 
 The complete policy directory and every-page site inventory are generated from `content/twinkle-policy-drafts.json` by `tools/build-rabbit-hole-policies.py`. `tools/build-p4a-connections.py` also refreshes that directory; it preserves the earlier civic journey at `pages/civic-pathway.html`. Bare policy-room routes display their connected proposals; a `?twinkle=slug` route focuses one proposal.
+
+### Victorian results refresh — 7 December 2026
+
+`content/elections/vic-2026-results.json` holds the dated results snapshot. Run `python tools/build-vic-results.py` and `python tools/build-vic-election.py` after verifying updated counts; the state builder also refreshes the home/portal panels. `python tools/verify-vic-results.py` checks reconciliation and affected links. Older state-member, chamber and campaign records remain pre-election archives. See `docs/releases/2026-12-07-victoria-results.md`.

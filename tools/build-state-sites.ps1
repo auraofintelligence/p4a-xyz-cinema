@@ -66,6 +66,9 @@ function Write-Utf8NoBom {
       $Value = $Value.Replace("state-data.js?v=20260509-pills", "state-data.js?v=20261102-confirmed-clocks")
     }
   }
+  $useCrLf = (Test-Path -LiteralPath $Path) -and ([System.IO.File]::ReadAllText($Path).Contains("`r`n"))
+  $Value = $Value.Replace("`r`n", "`n")
+  if ($useCrLf) { $Value = $Value.Replace("`n", "`r`n") }
   $encoding = New-Object System.Text.UTF8Encoding($false)
   $Value = [regex]::Replace($Value, '(?m)^[\t ]+(?=\r?$)', '')
   [System.IO.File]::WriteAllText($Path, $Value, $encoding)
@@ -254,7 +257,7 @@ function Get-SiteLayerStrip {
   <span>You are inside the $safeName clone. The national map is one level up; council and local layers come next.</span>
   $stateArchitectureLink
   $stateConstitutionLink
-  $(if ($StateSlug -eq "vic") { "<a href=""${Prefix}states/vic/map/index.html"">Electorate atlas</a><a href=""${Prefix}states/vic/election/index.html"">2026 election guide</a>" })
+  $(if ($StateSlug -eq "vic") { "<a href=""${Prefix}states/vic/map/index.html"">Electorate atlas</a><a href=""${Prefix}states/vic/election/index.html"">2026 election results</a>" })
   <a href="${Prefix}pages/states.html">National state map</a>
   <a href="${Prefix}index.html">National home</a>
 </div>
@@ -1322,7 +1325,7 @@ foreach ($state in $states) {
   $sourceMarkdown = Escape-Html $state.sourceMarkdown
   $stateMapLink = "../$slug/index.html"
 
-  $electionDoor = if ($slug -eq "vic") { '<p class="state-election-door"><a class="button" href="election/index.html">Victoria election 2026: dates, candidates and ways to take part</a></p>' } else { "" }
+  $electionDoor = if ($slug -eq "vic") { '<p class="state-election-door"><a class="button" href="election/index.html">Victoria election 2026: results and seat count</a></p>' } else { "" }
   $stateHtml = @"
 <!doctype html>
 <html lang="en-AU">
@@ -1555,3 +1558,8 @@ if (Test-Path -LiteralPath (Join-Path $root 'content/places/route-registry.json'
   if ($LASTEXITCODE -ne 0) { throw 'National place entry-link restoration failed.' }
 }
 
+
+if (-not $StateSlug -or $StateSlug -eq 'vic') {
+  python (Join-Path $scriptDir 'build-vic-results.py')
+  if ($LASTEXITCODE -ne 0) { throw 'Victoria results build failed.' }
+}

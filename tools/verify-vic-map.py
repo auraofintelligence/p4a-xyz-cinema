@@ -17,7 +17,11 @@ def main():
   assert ids=={r['id'] for r in data[layer]}
  assert [r['name'] for r in data['assembly'] if r['vacancy']]==['Brunswick']
  assert all(len(r['districts'])==11 for r in data['council'])
- assert state['government']['leader']=='Ben Carroll' and state['researchTimezone']=='Australia/Melbourne'
+ from vic_results import load as load_results
+ results=load_results()
+ assert state['government']['leader']==results['government']['leader']
+ assert state['government']['source']==results['sources']['appointment']
+ assert state['researchTimezone']=='Australia/Melbourne'
  assert sum(r['seats'] for r in state['chambers'][0]['composition'])==88
  assert sum(r['seats'] for r in state['chambers'][1]['composition'])==40
  browser_data=json.loads((ROOT/'assets/state-data.js').read_text(encoding='utf-8').split('=',1)[1].strip().rstrip(';'))

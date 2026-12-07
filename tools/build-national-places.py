@@ -165,6 +165,8 @@ def header(page):
 
 
 def shell(page, title, body, description=None):
+    from vic_results import national_archive_body
+    body = national_archive_body(page, body)
     page_updated = PAGE_REVIEW_DATES.get(page, UPDATED)
     return f'''<!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#30104c"><title>{esc(title)} | P4A</title><meta name="description" content="{esc(description or title + ': boundaries, public representatives, election history and sources.')}"><link rel="icon" href="{rel(page,'assets/favicon.svg')}"><link rel="stylesheet" href="{rel(page,'styles.css')}?v=20261017"><link rel="stylesheet" href="{rel(page,'assets/civic-places.css')}?v=20261017"><script src="{rel(page,'assets/civic-places.js')}?v=20261017" defer></script><script src="{rel(page,'assets/site-nav.js')}?v=20261017" defer></script><script src="{rel(page,'assets/external-links.js')}?v=20261017" defer></script></head><body data-theme="royal"><a class="skip-link" href="#main">Skip to content</a>{header(page)}<main id="main" class="civic-main">{body}<footer class="civic-footer"><p>Page implementation updated <time datetime="{page_updated}">{page_updated}</time>. Facts, roles and boundaries keep their own source dates. This is a static public workbench; use the responsible electoral authority for official address and voting enquiries.</p><p>{link(page,'pages/site-map.html','Site map')} · {link(page,'LICENCE.md','Project licence and third-party rights')} · <a href="#main">Back to top ↑</a></p></footer></main></body></html>'''

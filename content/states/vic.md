@@ -10,14 +10,16 @@
   "stateType": "State",
   "researchRun": "2026-10-31",
   "researchTimezone": "Australia/Melbourne",
-  "researchStatus": "Focused 28 November state-election review: the VEC confirms counting is underway and publishes separate provisional Assembly and Council results. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews.",
+  "researchStatus": "7 December: leadership and results snapshot reviewed. Jess Wilson is Premier; ABC projects a Coalition majority. VEC district and region counts remain in progress. Pre-election chamber composition is retained as an October archive, not the new Parliament. Focused 28 November state-election review: the VEC confirms counting is underway and publishes separate provisional Assembly and Council results. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews.",
   "government": {
     "leaderTitle": "Premier",
-    "leader": "Ben Carroll",
-    "party": "Australian Labor Party",
-    "arrangement": "Majority government",
-    "inPowerSince": "2026-07-28",
-    "note": "Ben Carroll was sworn in as Premier on 28 July 2026. Voting for the state election took place on 28 November 2026; the VEC has begun counting. This is not a fresh leadership or composition review."
+    "leader": "Jess Wilson",
+    "party": "Liberal–Nationals Coalition",
+    "arrangement": "Majority government; final seat count pending",
+    "inPowerSince": "2026-11-30",
+    "note": "Jess Wilson was appointed Premier on 30 November 2026 (Government Gazette S 728); Parliament confirms her role. Leadership checked 7 December. ABC projects a Coalition majority; final parliamentary composition remains subject to counting and declarations.",
+    "source": "https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026S728.pdf",
+    "checked": "2026-12-07"
   },
   "elections": [
     {
@@ -26,14 +28,14 @@
       "kind": "State general election",
       "scope": "general",
       "status": "Counting in progress",
-      "note": "Voting for the 2026 Victorian state election took place on 28 November. The VEC has begun counting and publishes progressive results. These are provisional; declared results and current office require separate verification. Earlier nomination totals, candidate directory and timetable retain their separate source dates.",
-      "source": "https://www.vec.vic.gov.au/voting/2026-state-election",
+      "note": "Voting ended on 28 November. ABC projects a Coalition majority. VEC counting and declarations remain in progress. See the Victoria election results page for a dated tally and official district and region links.",
+      "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
       "dayMetrics": {
         "displayDaysUntil": true,
         "displayDaysSince": true,
-        "daysSinceDate": "2022-11-26T08:00:00+11:00",
-        "daysSinceLabel": "Previous Victorian State election polling day",
-        "daysSinceSource": "https://www.parliament.vic.gov.au/election",
+        "daysSinceDate": "2026-11-28T08:00:00+11:00",
+        "daysSinceLabel": "2026 Victorian State election polling day",
+        "daysSinceSource": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
         "archiveDaysSince": true,
         "cycleKey": "vic-2026-general",
         "archiveWithCycle": "next-higher-order-cycle-after-vic-2026-general",
@@ -69,7 +71,7 @@
       "type": "Lower house",
       "seats": 88,
       "majority": 45,
-      "note": "87 sitting members and one vacancy. Brunswick is vacant following Tim Read’s death on 19 September 2026; official Assembly list dated 21 September and member directory checked 2 October 2026.",
+      "note": "PRE-ELECTION ARCHIVE — checked 2 October 2026, not the new Parliament or 2026 results. 87 members in that snapshot and one vacancy. Brunswick is vacant following Tim Read’s death on 19 September 2026; official Assembly list dated 21 September and member directory checked 2 October 2026.",
       "source": "https://www.parliament.vic.gov.au/contacting-members/download-member-contacts/",
       "composition": [
         {
@@ -120,7 +122,7 @@
       "type": "Upper house",
       "seats": 40,
       "majority": 21,
-      "note": "Current membership from Parliament CSV checked 2 October 2026, cross-checked with the 30 September Council list. Moira Deeming is Family First Victoria; Rikkie-Lee Tyrrell is One Nation Victoria; Adem Somyurek is independent. The old textual seating page is stale.",
+      "note": "PRE-ELECTION ARCHIVE — checked 2 October 2026, not the new Parliament or 2026 results. Membership snapshot from Parliament CSV checked 2 October 2026, cross-checked with the 30 September Council list. Moira Deeming is Family First Victoria; Rikkie-Lee Tyrrell is One Nation Victoria; Adem Somyurek is independent. The old textual seating page is stale.",
       "source": "https://www.parliament.vic.gov.au/contacting-members/download-member-contacts/",
       "composition": [
         {
@@ -268,6 +270,22 @@
       "label": "VEC Council progressive results",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
       "note": "Scoped counting-status review, 28 November 2026; progressive results remain provisional."
+    },
+    {
+      "label": "2026 results: official districts",
+      "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+    },
+    {
+      "label": "2026 results: official regions",
+      "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page"
+    },
+    {
+      "label": "Premier appointment, 30 November 2026",
+      "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026S728.pdf"
+    },
+    {
+      "label": "Premier Jess Wilson: Parliament profile",
+      "url": "https://www.parliament.vic.gov.au/members/jess-wilson"
     }
   ],
   "previousResearchRun": "2026-10-29",
