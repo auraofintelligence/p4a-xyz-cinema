@@ -17,6 +17,7 @@
   "coverageNotes": [
     "Published NSW OLG directory checked17October2026; not an independent verification of each councillor profile. Individual profile links and later changes require council source reconciliation.",
     "ABS statistical geometry is exact to its source but is not a gazetted legal boundary. Previous contestants and legal ward geometry require reconciliation.",
+    "Scoped 7 December 2026 vacancy check: Council’s 25 November notice confirms Peter Mailler resigned effective immediately. His prior roster record is retained as a former representative. The councillors page still names him in its listing while its detailed heading marks him resigned in November 2026; the official honour roll corroborates the resignation. The other eight serving entries retain their 17 October checks and have not received a fresh roster certification. Council states a by-election will be held within three months, but no exact polling date, nominations or voting timetable is verified. Existing ordinary-election events and 2024 contestants are unchanged.",
     "Declared scope is this place route, visible implementation date, breadcrumbs, choices and canonical place identity/boundary pins only.",
     "This manifest does not claim a complete civic journey, current source/legal correctness, full biographies or full historical contestant coverage.",
     "Geometry, people, candidate measures and timing received only the actual checks recorded in the linked national report; their missing coverage remains explicit there.",
@@ -29,7 +30,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-11-09"
+      "2026-12-07"
     ]
   },
   "routes": [
@@ -73,7 +74,8 @@
           "council-abs-2026-lga",
           "council-nsw-olg-directory",
           "council-nsw-legal-boundaries",
-          "council-nsw-2024-moree-plains-councillors"
+          "council-nsw-2024-moree-plains-councillors",
+          "election-review-moree-vacancy-20261207"
         ],
         "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
         "representatives": [
@@ -115,15 +117,6 @@
           },
           {
             "name": "Kelly James",
-            "role": "Councillor",
-            "profileUrl": "https://www.olg.nsw.gov.au/public/local-government-directory/",
-            "website": "https://www.mpsc.nsw.gov.au",
-            "sourceId": "council-nsw-olg-directory",
-            "checked": "2026-10-17",
-            "profileType": "official published councillor directory"
-          },
-          {
-            "name": "Peter Mailler",
             "role": "Councillor",
             "profileUrl": "https://www.olg.nsw.gov.au/public/local-government-directory/",
             "website": "https://www.mpsc.nsw.gov.au",
@@ -328,11 +321,27 @@
                 "profileUrl": "https://vtr.elections.nsw.gov.au/LG2401/moree-plains/councillor"
               }
             ]
+          },
+          {
+            "id": "nsw-council-15300-vacancy-2026-11-25",
+            "label": "Moree Plains councillor vacancy and by-election process",
+            "kind": "vacancy",
+            "status": "Vacancy confirmed; by-election date and timetable unconfirmed",
+            "date": null,
+            "timezone": "Australia/Sydney",
+            "timingStatus": "awaiting-confirmation",
+            "waitingLabel": "Awaiting official by-election date and timetable",
+            "dateBasis": "Council notice published 25 November 2026 says Peter Mailler resigned effective immediately and states that the vacancy will be filled by a by-election within the next three months. No exact polling date, nominations or voting timetable is supplied; no date is calculated from that relative statement.",
+            "sourceUrl": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+            "sourceId": "election-review-moree-vacancy-20261207",
+            "checked": "2026-12-07",
+            "candidates": []
           }
         ],
         "coverageNotes": [
           "Published NSW OLG directory checked17October2026; not an independent verification of each councillor profile. Individual profile links and later changes require council source reconciliation.",
-          "ABS statistical geometry is exact to its source but is not a gazetted legal boundary. Previous contestants and legal ward geometry require reconciliation."
+          "ABS statistical geometry is exact to its source but is not a gazetted legal boundary. Previous contestants and legal ward geometry require reconciliation.",
+          "Scoped 7 December 2026 vacancy check: Council’s 25 November notice confirms Peter Mailler resigned effective immediately. His prior roster record is retained as a former representative. The councillors page still names him in its listing while its detailed heading marks him resigned in November 2026; the official honour roll corroborates the resignation. The other eight serving entries retain their 17 October checks and have not received a fresh roster certification. Council states a by-election will be held within three months, but no exact polling date, nominations or voting timetable is verified. Existing ordinary-election events and 2024 contestants are unchanged."
         ],
         "mapRefs": [
           {
@@ -340,7 +349,33 @@
             "featureId": "15300",
             "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)"
           }
-        ]
+        ],
+        "formerRepresentatives": [
+          {
+            "name": "Peter Mailler",
+            "role": "Councillor",
+            "profileUrl": "https://www.olg.nsw.gov.au/public/local-government-directory/",
+            "website": "https://www.mpsc.nsw.gov.au",
+            "sourceId": "council-nsw-olg-directory",
+            "checked": "2026-10-17",
+            "profileType": "official published councillor directory",
+            "endDate": "2026-11-25",
+            "status": "Resigned",
+            "endSourceUrl": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+            "endChecked": "2026-12-07",
+            "endDateBasis": "Council notice published 25 November 2026 says the resignation is effective immediately. No effective time or timezone is printed."
+          }
+        ],
+        "vacancyReview": {
+          "checked": "2026-12-07",
+          "sourceId": "election-review-moree-vacancy-20261207",
+          "sourceUrl": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+          "noticePublished": "2026-11-25",
+          "formerRepresentative": "Peter Mailler",
+          "status": "Resignation confirmed; replacement by-election timetable unconfirmed",
+          "otherRepresentativesFreshlyVerified": false,
+          "note": "Only Peter Mailler is removed from the serving roster. The other eight entries retain their 17 October 2026 source checks. The councillors page still lists his name but its detailed heading marks him resigned in November 2026; the honour roll separately marks him resigned. No new officeholder or nomination is inferred."
+        }
       }
     }
   ],
