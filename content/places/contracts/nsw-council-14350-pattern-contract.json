@@ -31,7 +31,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-11-28"
+      "2026-12-07"
     ]
   },
   "routes": [
@@ -80,7 +80,8 @@
           "election-review-kempsey-selby-20261104",
           "election-review-kempsey-by-election-20261113",
           "election-review-kempsey-nonresidential-20261122",
-          "election-review-kempsey-timetable-20261128"
+          "election-review-kempsey-timetable-20261128",
+          "election-review-kempsey-nominations-20261207"
         ],
         "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
         "representatives": [
@@ -499,9 +500,9 @@
             "id": "nsw-council-14350-by-election-2027-01-16",
             "label": "2027 Kempsey Shire Council by-election",
             "kind": "by-election",
-            "status": "Scheduled - NSWEC detailed timetable published; nominations open 7 December",
+            "status": "Nominations open - close at noon on 16 December 2026",
             "date": "2027-01-16",
-            "dateBasis": "Kempsey Shire Council confirms the polling date. The countdown marks the start of 16 January in Sydney. Council gives a non-residential-roll application deadline of 6 pm on Monday 7 December 2026. This applies only to the two non-residential rolls, not the general electoral roll or candidate nominations. The source does not print a timezone for this deadline. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. Nominations open 7 December and close 16 December at noon; no opening hour is printed. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Early voting opens 9 January and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately.",
+            "dateBasis": "Kempsey Shire Council confirms the polling date. The countdown marks the start of 16 January in Sydney. Council gives a non-residential-roll application deadline of 6 pm on Monday 7 December 2026. This applies only to the two non-residential rolls, not the general electoral roll or candidate nominations. The source does not print a timezone for this deadline. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. The 28 November timetable gives nominations from 7 to 16 December, closing at noon; that timetable did not print a general opening hour. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Early voting opens 9 January and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately. NSWEC nomination update checked 7 December 2026: nominations are now open and close at noon on 16 December. In-person forms and the $125 deposit are lodged at Kempsey Shire Council, 22 Tozer Street, West Kempsey NSW 2440. Notice 2 gives office hours of 9 am to 4:30 pm from 7 December, subject to the noon cutoff on 16 December. The event page also states first-day council acceptance from 9 am. The listed Returning Officer office is not open and does not receive nominations. An emailed form still requires the deposit to be paid in person before close. Source documents do not print a timezone. These physical-lodgement details supersede the earlier absence of office-opening information; other timetable observations retain their recorded dates.",
             "timezone": "Australia/Sydney",
             "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
             "sourceId": "election-review-kempsey-timetable-20261128",
@@ -751,7 +752,67 @@
                 "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
                 "checked": "2026-11-28"
               }
-            ]
+            ],
+            "nominationLodgement": {
+              "status": "open",
+              "generalNominationsOpen": {
+                "date": "2026-12-07",
+                "time": null,
+                "timezone": null
+              },
+              "closes": {
+                "date": "2026-12-16",
+                "time": "12:00",
+                "timezone": null
+              },
+              "inPerson": {
+                "venueName": "Kempsey Shire Council",
+                "address": "22 Tozer Street, West Kempsey NSW 2440",
+                "fromDate": "2026-12-07",
+                "firstDayOpeningTime": "09:00",
+                "timezone": null,
+                "noticeOfficeHours": {
+                  "opens": "09:00",
+                  "closes": "16:30",
+                  "timezone": null,
+                  "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-2"
+                },
+                "eventPageFirstDayOpeningTime": "09:00",
+                "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-2",
+                "closingDayCutoff": "12:00 on 16 December 2026 overrides the ordinary published office window"
+              },
+              "returningOfficerOffice": {
+                "open": false,
+                "acceptsNominations": false,
+                "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election"
+              },
+              "deposit": {
+                "amount": 125,
+                "currency": "AUD",
+                "mustBePaidInPersonByClose": true,
+                "publishedPaymentMethods": [
+                  "cash",
+                  "bank cheque",
+                  "building society cheque",
+                  "credit union cheque"
+                ]
+              },
+              "emailedFormOffered": true,
+              "emailDestinationVerified": false,
+              "formsUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election/becoming-a-candidate#nominations",
+              "formsLinkTargetRead": false,
+              "candidateInformationSheetRequired": true,
+              "checked": "2026-12-07",
+              "sourceId": "election-review-kempsey-nominations-20261207",
+              "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-2",
+              "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+              "announcementUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/nominations-open-by-elections-kempsey-shire-tenterfield-shire-walcha-council",
+              "limits": [
+                "The council-office hours describe in-person lodgement, not a verified exact opening instant for all nomination methods. Source timezone is not printed.",
+                "The notice allows emailed forms, but its native email address is obfuscated. No destination was decoded, guessed or contacted. A form alone does not complete acceptance before the in-person deposit is paid.",
+                "No candidate nomination acceptance, ballot order, uncontested result or current-office transition is established by opening nominations."
+              ]
+            }
           }
         ],
         "coverageNotes": [

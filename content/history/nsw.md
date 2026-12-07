@@ -328,3 +328,9 @@ The event and ballot-source checks remain 13 November. [Scoped review](../../doc
 Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.
 
 The event and ballot-source checks remain 13 November. [Scoped review](../../docs/releases/2026-12-02-hunters-hill-early-voting-venue.md) · [Source observations](../places/sources/hunters-hill-early-voting-venue-2026-12-02.json) · [Exact prior place](../places/history/hunters-hill-early-voting-venue-before-2026-12-02.json).
+
+## 7 December 2026 - Kempsey Shire Council nomination lodgement details
+
+Kempsey Shire Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed.
+
+[Official source](https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-2) · [Scoped review](../../docs/releases/2026-12-07-kempsey-nomination-lodgement.md) · [Prior records](../../content/places/history/kempsey-nomination-lodgement-before-2026-12-07.json).

@@ -734,3 +734,9 @@ The fresh Shire of Esperance Elected Members directory and all nine linked profi
 One prior Esperance current-roster source revision completed exact-head Pages, Civic and Storage checks and byte verification of every changed file. Nine commission scopes retain their bounded source gaps. Earlier observations and the 5 December source records remain intact. This metadata adds no new source review or browser acceptance.
 
 [Final report](../docs/releases/2026-12-06-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-06.json) · [Publication ledger](history/site-publications.json).
+
+## 7 December 2026 - Kempsey Shire Council nomination lodgement details
+
+Kempsey Shire Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed.
+
+[Official source](https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-2) · [Scoped review](../docs/releases/2026-12-07-kempsey-nomination-lodgement.md) · [Prior records](places/history/kempsey-nomination-lodgement-before-2026-12-07.json).
