@@ -9439,6 +9439,17 @@
       "rawFile": "content/places/sources/moree-vacancy-2026-12-07.json",
       "sha256": "4692a0bbd8bcdbe0f4717ee63fda6b8226dd43a7be41fb40cf280adb40029dd6",
       "bytes": 3808
+    },
+    {
+      "id": "election-review-walcha-nominations-20261207",
+      "title": "NSWEC Walcha Council by-election nomination lodgement details",
+      "url": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2",
+      "checked": "2026-12-07",
+      "verificationMethod": "Fresh native HTTP 200 event page, newly published notice 2 and nominations-open announcement. Council physical-lodgement hours are separate from general nomination-opening time; source timezone remains null.",
+      "licence": "Original publisher rights retained; minimal normalized civic facts only.",
+      "rawFile": "content/places/sources/walcha-nomination-lodgement-2026-12-07.json",
+      "sha256": "6ad017ec674b8c506b1ec7a448f9895a5a81aa337e90b7887704723288731f1c",
+      "bytes": 4686
     }
   ],
   "layers": [
@@ -159232,7 +159243,8 @@
         "election-review-walcha-date-endorsement-20261116",
         "election-review-walcha-date-20261120",
         "election-review-walcha-timetable-20261128",
-        "election-review-walcha-voting-20261201"
+        "election-review-walcha-voting-20261201",
+        "election-review-walcha-nominations-20261207"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -159333,12 +159345,12 @@
           "id": "nsw-council-17850-vacancy-2026-10-23",
           "label": "Walcha councillor by-election following Adam Iuston resignation",
           "kind": "by-election",
-          "status": "Scheduled - NSWEC detailed timetable published; nominations open 7 December",
+          "status": "Nominations open - close at noon on 16 December 2026",
           "date": "2027-01-16",
           "dateTime": null,
           "nominationsOpen": null,
           "nominationsClose": null,
-          "dateBasis": "Adam Iuston resigned effective 23 October 2026. Walcha Council’s 28 October draft minutes endorsed the NSW Electoral Commission’s preferred date of 16 January 2027. The NSWEC expenditure-cap schedule, updated 19 November 2026, now lists Walcha’s by-election date as 16 January 2027. The date-only clock marks the start of that date in Sydney. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. Nominations open 7 December and close 16 December at noon; no opening hour is printed. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Walcha voting-session update checked 1 December 2026: Nowendoc mobile voting is 9 January from 10 am to 2 pm. Early voting opens 11 January at 8:30 am and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately.",
+          "dateBasis": "Adam Iuston resigned effective 23 October 2026. Walcha Council’s 28 October draft minutes endorsed the NSW Electoral Commission’s preferred date of 16 January 2027. The NSWEC expenditure-cap schedule, updated 19 November 2026, now lists Walcha’s by-election date as 16 January 2027. The date-only clock marks the start of that date in Sydney. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. The 28 November timetable gives nominations from 7 to 16 December, closing at noon; that timetable did not print a general opening hour. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Walcha voting-session update checked 1 December 2026: Nowendoc mobile voting is 9 January from 10 am to 2 pm. Early voting opens 11 January at 8:30 am and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately. NSWEC nomination update checked 7 December 2026: nominations are now open and close at noon on 16 December. In-person forms and the $125 deposit are lodged at Walcha Council, 2W Hamilton Street, Walcha NSW 2354. Notice 2 gives office hours of 9 am to 4:30 pm from 7 December, subject to the noon cutoff on 16 December. The listed Returning Officer office is not open and does not receive nominations. An emailed form still requires the deposit to be paid in person before close. Source documents do not print a timezone. These physical-lodgement details supersede the earlier absence of office-opening information; other timetable observations retain their recorded dates.",
           "timezone": "Australia/Sydney",
           "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
           "sourceId": "election-review-walcha-voting-20261201",
@@ -159593,7 +159605,67 @@
               "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
               "checked": "2026-12-01"
             }
-          ]
+          ],
+          "nominationLodgement": {
+            "status": "open",
+            "generalNominationsOpen": {
+              "date": "2026-12-07",
+              "time": null,
+              "timezone": null
+            },
+            "closes": {
+              "date": "2026-12-16",
+              "time": "12:00",
+              "timezone": null
+            },
+            "inPerson": {
+              "venueName": "Walcha Council",
+              "address": "2W Hamilton Street, Walcha NSW 2354",
+              "fromDate": "2026-12-07",
+              "firstDayOpeningTime": "09:00",
+              "timezone": null,
+              "noticeOfficeHours": {
+                "opens": "09:00",
+                "closes": "16:30",
+                "timezone": null,
+                "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2"
+              },
+              "eventPageFirstDayOpeningTime": null,
+              "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2",
+              "closingDayCutoff": "12:00 on 16 December 2026 overrides the ordinary published office window"
+            },
+            "returningOfficerOffice": {
+              "open": false,
+              "acceptsNominations": false,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election"
+            },
+            "deposit": {
+              "amount": 125,
+              "currency": "AUD",
+              "mustBePaidInPersonByClose": true,
+              "publishedPaymentMethods": [
+                "cash",
+                "bank cheque",
+                "building society cheque",
+                "credit union cheque"
+              ]
+            },
+            "emailedFormOffered": true,
+            "emailDestinationVerified": false,
+            "formsUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election/becoming-a-candidate#nominations",
+            "formsLinkTargetRead": false,
+            "candidateInformationSheetRequired": true,
+            "checked": "2026-12-07",
+            "sourceId": "election-review-walcha-nominations-20261207",
+            "sourceUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2",
+            "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+            "announcementUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/nominations-open-by-elections-kempsey-shire-tenterfield-shire-walcha-council",
+            "limits": [
+              "The council-office hours describe in-person lodgement, not a verified exact opening instant for all nomination methods. Source timezone is not printed.",
+              "The notice allows emailed forms, but its native email address is obfuscated. No destination was decoded, guessed or contacted. A form alone does not complete acceptance before the in-person deposit is paid.",
+              "No candidate nomination acceptance, ballot order, uncontested result or current-office transition is established by opening nominations."
+            ]
+          }
         }
       ],
       "coverageNotes": [

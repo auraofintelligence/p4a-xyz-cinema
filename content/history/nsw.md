@@ -340,3 +340,9 @@ Kempsey Shire Council nominations are now open and close at noon on 16 December 
 Moree Plains Shire Council’s 25 November 2026 notice confirms Peter Mailler resigned effective immediately. Only his serving-roster entry is removed and retained as a former representative with the dated notice basis. Council says a by-election will be held within three months; the poll date and timetable remain unconfirmed. The other eight source checks, two existing election events and 2024 contestants are preserved. The NSW summary appends the same sourced vacancy and unknown-date process.
 
 [Official source](https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler) · [Scoped review](../../docs/releases/2026-12-07-moree-vacancy.md) · [Prior records](../../content/places/history/moree-vacancy-before-2026-12-07.json).
+
+## 7 December 2026 - Walcha Council nomination lodgement details
+
+Walcha Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed.
+
+[Official source](https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-2) · [Scoped review](../../docs/releases/2026-12-07-walcha-nomination-lodgement.md) · [Prior records](../../content/places/history/walcha-nomination-lodgement-before-2026-12-07.json).
