@@ -289,6 +289,8 @@ const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
 const money = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0}).format(value);
+const periodLabel = value => {const m=String(value).match(/^(20\d{2})[-–](\d{2})(?:$| )/);return m?'1 July '+m[1]+' to 30 June '+m[1].slice(0,2)+m[2]:String(value).replace('election return','election donation report');};
+const cashLabel = value => value===null?'Not sourced':money(value);
 const exact = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',minimumFractionDigits:2}).format(value);
 const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const source = id => sources.find(s=>s.id===id);
@@ -321,10 +323,10 @@ if($('#presence-choices')){
   if(saved){
    if(Array.isArray(saved.places))applyLines('place',available,saved.places);
    if(saved.gear)applyLines('gear',equipmentItems,saved.gear);
-   for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(saved[id]!==undefined&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];
+   for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(saved[id]!==undefined&&saved[id]!==''&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];
   }else{
    const old=JSON.parse(localStorage.getItem('p4a-simple-funding-v2')||'null');
-   if(old){if(available.some(s=>s.id===old.scenario))applyLines('place',available,[{id:old.scenario,quantity:1}]);applyLines('gear',equipmentItems,legacyKit(old['rally-kit']||'existing'));for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(old[id]!==undefined&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===old[id])))$('#'+id).value=old[id];}
+   if(old){if(available.some(s=>s.id===old.scenario))applyLines('place',available,[{id:old.scenario,quantity:1}]);applyLines('gear',equipmentItems,legacyKit(old['rally-kit']||'existing'));for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(old[id]!==undefined&&old[id]!==''&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===old[id])))$('#'+id).value=old[id];}
   }
  }catch{}
  const params=new URLSearchParams(location.search);
@@ -334,7 +336,8 @@ if($('#presence-choices')){
  else if(rallyKits.some(k=>k.id===params.get('kit')))applyLines('gear',equipmentItems,legacyKit(params.get('kit')));
  for(const [param,id] of [['staffing','staffing'],['months','months'],['days','mobile-days'],['teams','kit-teams']])if($('#'+id)&&[...$('#'+id).options].some(o=>o.value===params.get(param)))$('#'+id).value=params.get(param);
  let current,volunteerRoster;
- const values=()=>({...Object.fromEntries(['staffing','months','mobile-days','kit-teams','sales','margin'].map(id=>[id,$('#'+id)?.value||''])),places:selectLines('place',available),gear:selectLines('gear',equipmentItems)});
+ let retainedInputs={};try{retainedInputs=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch{}
+ const values=()=>({...retainedInputs,...Object.fromEntries(['staffing','months','mobile-days','kit-teams','sales','margin'].filter(id=>$('#'+id)).map(id=>[id,$('#'+id).value])),places:selectLines('place',available),gear:selectLines('gear',equipmentItems)});
  function renderPlan(){
   try{
    for(const input of document.querySelectorAll('#presence-choices input[type=number],#equipment-choices input[type=number],#sales,#margin'))if(!input.disabled&&(input.value===''||!input.validity.valid))throw new Error('Check the quantities, sales and margin.');
@@ -383,12 +386,12 @@ $('#annual-year').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.ye
 function renderAnnuals(){
   const p=$('#annual-party').value,y=$('#annual-year').value;
   const rows=annuals.filter(a=>(p==='all'||a.party===p)&&(y==='all'||a.year===y)).sort((a,b)=>b.year.localeCompare(a.year));
-  $('#annual-rows').innerHTML=rows.map(a=>'<tr><th scope="row">'+esc(a.year)+'<small>'+esc(a.entity)+'</small></th><td class="num">'+(a.note?.startsWith('Approximately')?'About ':'')+money(a.payments)+'</td><td><a href="'+a.url+'">'+(a.secondary?'Secondary report':'AEC record')+'</a>'+(a.note?'<small>'+esc(a.note)+'</small>':'')+'</td></tr>').join('')||empty(3,'No sampled return for this selection.');
+  $('#annual-rows').innerHTML=rows.map(a=>'<tr><th scope="row">'+esc(periodLabel(a.year))+'<small>'+esc(a.entity)+'</small></th><td class="num">'+cashLabel(a.receipts)+'</td><td class="num">'+(a.note?.startsWith('Approximately')?'About ':'')+money(a.payments)+'</td><td><a href="'+a.url+'">'+(a.secondary?'Report based on AEC figures':'Original AEC report')+'</a>'+(a.note?'<small>'+esc(a.note)+'</small>':'')+'</td></tr>').join('')||empty(4,'No yearly report added for this selection.');
 }
 for(const id of ['annual-party','annual-year'])$('#'+id).addEventListener('change',renderAnnuals);renderAnnuals();
 }
 if($('#independent-rows'))$('#independent-rows').innerHTML=independentCampaigns.map(c=>'<tr><th scope="row">'+esc(c.name)+'<small>'+esc(c.electorate)+' · '+c.year+'</small></th><td class="num">'+money(c.expenditure)+'</td><td>'+sourceLink(c.source)+'</td></tr>').join('');
-function renderFlows(){const group=$('#flow-group').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(f.period)+'<small>'+esc(f.metric)+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
+function renderFlows(){const group=$('#flow-group').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(periodLabel(f.period))+'<small>'+esc(f.metric.startsWith('Donations received')?'Gift received by the named recipient':f.metric.includes('annual category')?'Gifts paid to other campaign organisations':'Gifts paid to campaigns')+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
 if($('#flow-group')){$('#flow-group').addEventListener('change',renderFlows);renderFlows();}
 if($('#election-party')){
 $('#election-party').insertAdjacentHTML('beforeend',[...new Set(elections.flatMap(e=>e.recipients.map(([name])=>recipientGroup(name))))].map(option).join(''));
@@ -407,9 +410,10 @@ if($('#compare-choices')){
     const year=Number($('#compare-year').value),groups=checks.filter(c=>c.checked).map(c=>c.value);
     const rows=comparisonPayments.filter(r=>r.year===year&&groups.includes(r.group));
     const largest=Math.max(1,...rows.map(r=>r.amount));
+    say('compare-period',periodLabel((year-1)+'-'+String(year).slice(-2))+'. Covers the whole financial year, including ordinary running costs.');
     $('#comparison-rows').innerHTML=rows.map(r=>'<tr><th scope="row">'+esc(r.group)+'<small>'+esc(r.entity)+' · '+(year-1)+'–'+String(year).slice(-2)+'</small></th><td class="num comparison-amount">'+(r.rounded?'About ':'')+money(r.amount)+'<span class="comparison-bar" style="width:'+(r.amount/largest*100)+'%" aria-hidden="true"></span></td><td>'+sourceLink(r.source)+'</td></tr>').join('')||empty(3,groups.length?'No figure in this year’s selected records.':'Choose organisations to compare.');
     const absent=groups.filter(g=>!rows.some(r=>r.group===g));
-    $('#comparison-coverage').textContent=absent.length?'Not yet sourced for '+year+': '+absent.join(', ')+'. Missing is not zero.':rows.length+' selected record'+(rows.length===1?'':'s')+'. Figures retain each source’s grouping; party branch totals and a funding body’s accounts serve different roles.';
+    $('#comparison-coverage').textContent=absent.length?'No figure added for this year: '+absent.join(', ')+'. An absent figure does not mean zero.':rows.length+' listed organisation'+(rows.length===1?'':'s')+'. The smaller text names the party branches or organisation covered.';
   }
   function choose(groups){for(const c of checks)c.checked=groups.includes(c.value);renderComparison();}
   for(const c of checks)c.addEventListener('change',renderComparison);
