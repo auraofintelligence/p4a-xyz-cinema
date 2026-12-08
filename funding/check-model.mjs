@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget,selectDonorFlows} from './model.mjs';
-import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits,equipmentItems,donorGroups} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget,selectDonorFlows,combinedPeople,incomeBudget} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits,equipmentItems,donorGroups,peopleOptions,incomeOptions,incomeMixes} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -97,3 +97,18 @@ assert.deepEqual(selectDonorFlows(fundingFlows,[],'2024-25',3),[]);
 assert.equal(selectDonorFlows(fundingFlows,['One Nation'],'2024-25','all').reduce((n,f)=>n+f.amount,0),152000);
 for(const f of fundingFlows)assert.ok(sources.some(s=>s.id===f.source));
 console.log('PASS: seven donor choices, short defaults, multiple selections and One Nation gifts separated from other receipts.');
+
+const role=id=>peopleOptions.find(r=>r.id===id);
+const mixedPeople=combinedPeople([{role:role('part-time'),quantity:1},{role:role('retirees'),quantity:2},{role:role('volunteer-team'),quantity:4},{role:role('course-placement'),quantity:1}],18,wageBenchmark);
+assert.equal(mixedPeople.volunteers,6);assert.equal(mixedPeople.volunteerWeekly,20);assert.equal(mixedPeople.volunteerTotal,1560);assert.equal(mixedPeople.learningHours,96);assert.equal(mixedPeople.supervisorHours,24);
+assert.ok(Math.abs(mixedPeople.total-(staffBudget(role('part-time'),18,wageBenchmark).total+staffBudget(role('course-placement'),18,wageBenchmark).total))<.001);
+assert.equal(combinedPeople([{role:role('part-time'),quantity:2}],18,wageBenchmark).volunteers,0);
+assert.equal(combinedPeople([{role:role('work-experience'),quantity:2}],18,wageBenchmark).learningHours,40);
+assert.equal(combinedPeople([],18,wageBenchmark).total,0);
+const incomeItem=id=>incomeOptions.find(i=>i.id===id);
+const localIncome=incomeBudget(incomeMixes.local.map(l=>({...l,item:incomeItem(l.id)})));
+assert.equal(localIncome.available,1200);
+assert.equal(incomeBudget([{item:incomeItem('merch'),amount:1000,margin:30},{item:incomeItem('services'),amount:1000,margin:60},{item:incomeItem('gifts'),amount:200}]).available,1100);
+assert.equal(incomeBudget([{item:incomeItem('merch'),amount:1000,margin:0}]).available,0);
+assert.throws(()=>incomeBudget([{item:incomeItem('books'),amount:100,margin:101}]));
+console.log('PASS: combined staff/volunteer counts, finite learning and supervision, independent income margins and direct contributions.');

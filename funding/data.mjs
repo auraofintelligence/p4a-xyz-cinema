@@ -199,3 +199,26 @@ fundingFlows.push(
  {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia - NSW',metric:'Donations received',amount:22000,source:'manildraGifts25',note:'Gift reported received by the NSW branch.'},
  {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia (federal)',metric:'Donations made',amount:9900,source:'manildraGifts25',note:'Gift reported by the donor on 31 March 2025 to the federal party.'}
 );
+
+export const peopleOptions=staffingOptions.map(t=>{
+ const voluntary=['member','volunteer-team','retirees'].includes(t.id);
+ const names={member:'Member organiser - 6 voluntary hours/week','volunteer-team':'Volunteers - 3 hours each/week',retirees:'Retired or semi-retired volunteers - 4 hours each/week',example:'Original premises staffing allowance'};
+ const notes={member:'Each member-organiser gives six voluntary hours a week.','volunteer-team':'Each selected volunteer gives three hours a week.',retirees:'Each willing retired or semi-retired volunteer gives four hours a week.','part-time':'Each paid organiser works twelve hours a week; add volunteers separately.','single-paid':'Each paid organiser works thirty-eight hours a week; add volunteers separately.'};
+ return {...t,name:names[t.id]||t.name,note:notes[t.id]||t.note,volunteers:voluntary?1:0,hours:voluntary?t.hours:0,advanced:!!t.weeks||!!t.useExample};
+});
+export const incomeOptions=[
+ {id:'hygiene',name:'Purple lavender hygiene products and piss mats',amount:2000,margin:25,note:'The purple lavender anti-splash urinal mat and other useful hygiene products.'},
+ {id:'merch',name:'Merchandise',amount:1000,margin:30,note:'Clothing, flags and other merchandise.'},
+ {id:'books',name:'Books and publications',amount:250,margin:40,note:'Books, guides and other paid publications.'},
+ {id:'services',name:'Strange But True node services',amount:1000,margin:60,note:'Grant writing, AI implementation and training, and helping community groups access funding and improve productivity.'},
+ {id:'speaking',name:'Speaking and appearances',amount:500,margin:70,note:'Average monthly speaking fees after allowing for quiet months.'},
+ {id:'fundraising',name:'Fundraisers and events',amount:1000,margin:30,note:'Average monthly takings; the margin is what remains after event costs.'},
+ {id:'escape',name:'Escape-room business',amount:2000,margin:25,note:'Use the margin remaining after operating costs and money kept in the business.'},
+ {id:'business-support',name:'Agreed business contributions',amount:500,direct:true,note:'Money available after the contributing business has met its own costs and reserves.'},
+ {id:'gifts',name:'Donations received',amount:200,direct:true,note:'Average monthly gifts available to fund this plan.'}
+];
+export const incomeMixes={
+ local:[{id:'hygiene',amount:2000,margin:25},{id:'services',amount:1000,margin:60},{id:'books',amount:250,margin:40}],
+ products:[{id:'hygiene',amount:4000,margin:25},{id:'merch',amount:1000,margin:30}],
+ events:[{id:'speaking',amount:500,margin:70},{id:'fundraising',amount:1000,margin:30},{id:'books',amount:250,margin:40}]
+};

@@ -107,3 +107,27 @@ export function selectDonorFlows(rows,groups,period,limit=3){
  if(limit!=='all'&&(!Number.isInteger(limit)||limit<1))throw new Error('Choose a valid donor limit.');
  return groups.flatMap(group=>{const list=rows.filter(r=>r.group===group&&(period==='all'||r.period===period)).sort((a,b)=>b.amount-a.amount);return limit==='all'?list:list.slice(0,limit);});
 }
+
+export function combinedPeople(lines,months,wage,exampleStaff=0){
+ const result={monthly:0,total:0,paidHours:0,supervisorHours:0,learningHours:0,volunteers:0,volunteerWeekly:0,volunteerTotal:0,paidPeople:0,learners:0};
+ if(lines.some(l=>l.role.useExample)&&lines.some(l=>l.role.paidHours||l.role.supervisorHours))throw new Error('Choose the original staffing allowance or itemised paid roles.');
+ for(const {role,quantity} of lines){
+  if(!Number.isInteger(quantity)||quantity<1||quantity>1000||(role.useExample&&quantity!==1))throw new Error('Use whole people counts from 1 to 1,000.');
+  const b=staffBudget(role,months,wage,exampleStaff);
+  for(const key of ['monthly','total','paidHours','supervisorHours','learningHours'])result[key]+=b[key]*quantity;
+  result.volunteers+=(role.volunteers||0)*quantity;result.volunteerWeekly+=(role.volunteers||0)*(role.hours||0)*quantity;
+  if(role.paidHours)result.paidPeople+=quantity;if(role.placementHours)result.learners+=quantity;
+ }
+ result.volunteerTotal=result.volunteerWeekly*months*52/12;
+ return result;
+}
+export function incomeBudget(lines){
+ let sales=0,earned=0,direct=0;
+ const contributions=lines.map(({item,amount,margin})=>{
+  if(!Number.isFinite(amount)||amount<0||(!item.direct&&(!Number.isFinite(margin)||margin<0||margin>100)))throw new Error('Use income of zero or more and margins from 0 to 100%.');
+  const available=item.direct?amount:amount*margin/100;
+  if(item.direct)direct+=available;else{sales+=amount;earned+=available;}
+  return {id:item.id,name:item.name,amount,margin:item.direct?null:margin,available};
+ });
+ return {sales,earned,direct,available:earned+direct,contributions};
+}

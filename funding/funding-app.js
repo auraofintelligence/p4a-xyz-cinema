@@ -203,6 +203,29 @@ fundingFlows.push(
  {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia (federal)',metric:'Donations made',amount:9900,source:'manildraGifts25',note:'Gift reported by the donor on 31 March 2025 to the federal party.'}
 );
 
+const peopleOptions=staffingOptions.map(t=>{
+ const voluntary=['member','volunteer-team','retirees'].includes(t.id);
+ const names={member:'Member organiser - 6 voluntary hours/week','volunteer-team':'Volunteers - 3 hours each/week',retirees:'Retired or semi-retired volunteers - 4 hours each/week',example:'Original premises staffing allowance'};
+ const notes={member:'Each member-organiser gives six voluntary hours a week.','volunteer-team':'Each selected volunteer gives three hours a week.',retirees:'Each willing retired or semi-retired volunteer gives four hours a week.','part-time':'Each paid organiser works twelve hours a week; add volunteers separately.','single-paid':'Each paid organiser works thirty-eight hours a week; add volunteers separately.'};
+ return {...t,name:names[t.id]||t.name,note:notes[t.id]||t.note,volunteers:voluntary?1:0,hours:voluntary?t.hours:0,advanced:!!t.weeks||!!t.useExample};
+});
+const incomeOptions=[
+ {id:'hygiene',name:'Purple lavender hygiene products and piss mats',amount:2000,margin:25,note:'The purple lavender anti-splash urinal mat and other useful hygiene products.'},
+ {id:'merch',name:'Merchandise',amount:1000,margin:30,note:'Clothing, flags and other merchandise.'},
+ {id:'books',name:'Books and publications',amount:250,margin:40,note:'Books, guides and other paid publications.'},
+ {id:'services',name:'Strange But True node services',amount:1000,margin:60,note:'Grant writing, AI implementation and training, and helping community groups access funding and improve productivity.'},
+ {id:'speaking',name:'Speaking and appearances',amount:500,margin:70,note:'Average monthly speaking fees after allowing for quiet months.'},
+ {id:'fundraising',name:'Fundraisers and events',amount:1000,margin:30,note:'Average monthly takings; the margin is what remains after event costs.'},
+ {id:'escape',name:'Escape-room business',amount:2000,margin:25,note:'Use the margin remaining after operating costs and money kept in the business.'},
+ {id:'business-support',name:'Agreed business contributions',amount:500,direct:true,note:'Money available after the contributing business has met its own costs and reserves.'},
+ {id:'gifts',name:'Donations received',amount:200,direct:true,note:'Average monthly gifts available to fund this plan.'}
+];
+const incomeMixes={
+ local:[{id:'hygiene',amount:2000,margin:25},{id:'services',amount:1000,margin:60},{id:'books',amount:250,margin:40}],
+ products:[{id:'hygiene',amount:4000,margin:25},{id:'merch',amount:1000,margin:30}],
+ events:[{id:'speaking',amount:500,margin:70},{id:'fundraising',amount:1000,margin:30},{id:'books',amount:250,margin:40}]
+};
+
 function monthsBetween(start, end) {
   const [sy, sm] = start.split('-').map(Number), [ey, em] = end.split('-').map(Number);
   const count = (ey - sy) * 12 + em - sm + 1;
@@ -313,6 +336,30 @@ function selectDonorFlows(rows,groups,period,limit=3){
  return groups.flatMap(group=>{const list=rows.filter(r=>r.group===group&&(period==='all'||r.period===period)).sort((a,b)=>b.amount-a.amount);return limit==='all'?list:list.slice(0,limit);});
 }
 
+function combinedPeople(lines,months,wage,exampleStaff=0){
+ const result={monthly:0,total:0,paidHours:0,supervisorHours:0,learningHours:0,volunteers:0,volunteerWeekly:0,volunteerTotal:0,paidPeople:0,learners:0};
+ if(lines.some(l=>l.role.useExample)&&lines.some(l=>l.role.paidHours||l.role.supervisorHours))throw new Error('Choose the original staffing allowance or itemised paid roles.');
+ for(const {role,quantity} of lines){
+  if(!Number.isInteger(quantity)||quantity<1||quantity>1000||(role.useExample&&quantity!==1))throw new Error('Use whole people counts from 1 to 1,000.');
+  const b=staffBudget(role,months,wage,exampleStaff);
+  for(const key of ['monthly','total','paidHours','supervisorHours','learningHours'])result[key]+=b[key]*quantity;
+  result.volunteers+=(role.volunteers||0)*quantity;result.volunteerWeekly+=(role.volunteers||0)*(role.hours||0)*quantity;
+  if(role.paidHours)result.paidPeople+=quantity;if(role.placementHours)result.learners+=quantity;
+ }
+ result.volunteerTotal=result.volunteerWeekly*months*52/12;
+ return result;
+}
+function incomeBudget(lines){
+ let sales=0,earned=0,direct=0;
+ const contributions=lines.map(({item,amount,margin})=>{
+  if(!Number.isFinite(amount)||amount<0||(!item.direct&&(!Number.isFinite(margin)||margin<0||margin>100)))throw new Error('Use income of zero or more and margins from 0 to 100%.');
+  const available=item.direct?amount:amount*margin/100;
+  if(item.direct)direct+=available;else{sales+=amount;earned+=available;}
+  return {id:item.id,name:item.name,amount,margin:item.direct?null:margin,available};
+ });
+ return {sales,earned,direct,available:earned+direct,contributions};
+}
+
 const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
@@ -329,84 +376,85 @@ const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+
 function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
 if($('#presence-choices')){
- const page=document.body.dataset.fundingPage,mobileOnly=page==='mobile.html',salesOnly=page==='sales.html';
- const available=locationScenarios;
+ const page=document.body.dataset.fundingPage,mobileOnly=page==='mobile.html',salesOnly=page==='sales.html',available=locationScenarios;
  const inPage=s=>salesOnly||(mobileOnly?!!s.mobile:!s.mobile);
- const choiceRow=(item,prefix,price='')=>'<div class="choice-row"><label><input type="checkbox" id="'+prefix+'-'+item.id+'" value="'+item.id+'"> <span>'+esc(item.name)+(price?'<small>'+price+'</small>':'')+'</span></label><label class="choice-quantity" for="'+prefix+'-qty-'+item.id+'">Quantity<input id="'+prefix+'-qty-'+item.id+'" type="number" min="1" max="20" step="1" value="1" disabled></label></div>';
+ const choiceRow=(item,prefix,small='')=>'<div class="choice-row"><label><input type="checkbox" id="'+prefix+'-'+item.id+'" value="'+item.id+'"> <span>'+esc(item.name)+(small?'<small>'+small+'</small>':'')+'</span></label><label class="choice-quantity" for="'+prefix+'-qty-'+item.id+'">'+(prefix==='staff'?'People':'Quantity')+'<input id="'+prefix+'-qty-'+item.id+'" type="number" min="1" max="'+(prefix==='staff'?(item.useExample?1:1000):20)+'" step="1" value="1" disabled></label></div>';
  const visible=available.filter(inPage);
  $('#presence-choices').innerHTML=(mobileOnly?visible.map(s=>choiceRow(s,'place')).join(''):[...new Set(visible.map(s=>s.tier||'Rented-space benchmarks'))].map(group=>'<details'+(group==='Start small'?' open':'')+'><summary>'+group+'</summary>'+visible.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>choiceRow(s,'place')).join('')+'</details>').join(''))+'<div hidden>'+available.filter(s=>!inPage(s)).map(s=>choiceRow(s,'place')).join('')+'</div>';
  $('#equipment-choices').innerHTML=equipmentItems.map(item=>choiceRow(item,'gear',item.cash?money(item.cash)+' each; allowance':'No new purchase')).join('');
- $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
- $('#staffing').value='volunteer-team';
+ $('#staff-choices').innerHTML=peopleOptions.filter(r=>!r.advanced).map(r=>choiceRow(r,'staff')).join('')+'<details><summary>Students, placements and original staffing allowance</summary>'+peopleOptions.filter(r=>r.advanced).map(r=>choiceRow(r,'staff')).join('')+'</details>';
+ say('people-benchmark','Pay benchmark: '+exact(wageBenchmark.base)+'/hour permanent or '+exact(wageBenchmark.casual)+'/hour casual, plus '+wageBenchmark.superPercent+'% super and a '+wageBenchmark.otherPercent+'% employer-cost allowance. Student programmes include their own supervision.');
  const selectLines=(prefix,items)=>items.filter(s=>$('#'+prefix+'-'+s.id).checked).map(s=>({id:s.id,quantity:Number($('#'+prefix+'-qty-'+s.id).value)}));
- const applyLines=(prefix,items,lines)=>{for(const item of items){const line=lines.find(l=>l.id===item.id),check=$('#'+prefix+'-'+item.id),qty=$('#'+prefix+'-qty-'+item.id);check.checked=!!line;qty.disabled=!line;if(line)qty.value=line.quantity;}};
- const parseLines=text=>(text||'').split(',').map(v=>{const [id,n]=v.split(':');return {id,quantity:Number(n||1)};}).filter(l=>Number.isInteger(l.quantity)&&l.quantity>=1&&l.quantity<=20);
+ const applyLines=(prefix,items,lines)=>{for(const item of items){const line=lines.find(l=>l.id===item.id),check=$('#'+prefix+'-'+item.id),qty=$('#'+prefix+'-qty-'+item.id);check.checked=!!line;qty.disabled=!line;if(line){qty.value=line.quantity;if(prefix==='staff'&&check.closest('details'))check.closest('details').open=true;}}};
+ const parseLines=(text,max=20)=>(text||'').split(',').map(v=>{const [id,n]=v.split(':');return {id,quantity:Number(n||1)};}).filter(l=>Number.isInteger(l.quantity)&&l.quantity>=1&&l.quantity<=max);
  const encode=lines=>lines.map(l=>l.id+':'+l.quantity).join(',');
+ const legacyPeople=id=>{const r=staffingOptions.find(t=>t.id===id)||staffingOptions.find(t=>t.id==='volunteer-team');return ['member','volunteer-team','retirees'].includes(r.id)?[{id:r.id,quantity:r.volunteers}]:[{id:r.id,quantity:1},...(r.volunteers?[{id:'volunteer-team',quantity:r.volunteers}]:[])];};
  const legacyKit=id=>id==='existing'?[{id:'owned',quantity:1}]:[{id:'speaker',quantity:2},...['audio','flags','stall'].map(id=>({id,quantity:1})),...(id==='led-small'?[{id:'screen-small',quantity:1}]:id==='led-large'?[{id:'screen-large',quantity:1}]:[])];
- applyLines('place',available,[{id:mobileOnly?'mobile-van-loan':'donated-room',quantity:1}]);
- applyLines('gear',equipmentItems,[{id:'owned',quantity:1}]);
- const key='p4a-simple-funding-v3';
- try{
-  const saved=JSON.parse(localStorage.getItem(key)||'null');
-  if(saved){
-   if(Array.isArray(saved.places))applyLines('place',available,saved.places);
-   if(saved.gear)applyLines('gear',equipmentItems,saved.gear);
-   for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(saved[id]!==undefined&&saved[id]!==''&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];
-  }else{
-   const old=JSON.parse(localStorage.getItem('p4a-simple-funding-v2')||'null');
-   if(old){if(available.some(s=>s.id===old.scenario))applyLines('place',available,[{id:old.scenario,quantity:1}]);applyLines('gear',equipmentItems,legacyKit(old['rally-kit']||'existing'));for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(old[id]!==undefined&&old[id]!==''&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===old[id])))$('#'+id).value=old[id];}
-  }
- }catch{}
+ const key='p4a-simple-funding-v4';let retained={};
+ try{retained=JSON.parse(localStorage.getItem(key)||localStorage.getItem('p4a-simple-funding-v3')||localStorage.getItem('p4a-simple-funding-v2')||'{}')||{};}catch{}
+ applyLines('place',available,Array.isArray(retained.places)?retained.places:[{id:available.some(p=>p.id===retained.scenario)?retained.scenario:mobileOnly?'mobile-van-loan':'donated-room',quantity:1}]);
+ applyLines('gear',equipmentItems,retained.gear||legacyKit(retained['rally-kit']||'existing'));
+ applyLines('staff',peopleOptions,retained.people||legacyPeople(retained.staffing||'volunteer-team'));
+ for(const id of ['months','mobile-days','kit-teams'])if([...$('#'+id).options].some(o=>o.value===retained[id]))$('#'+id).value=retained[id];
  const params=new URLSearchParams(location.search);
- if(params.has('places'))applyLines('place',available,parseLines(params.get('places')));
- else if(available.some(s=>s.id===params.get('scenario')))applyLines('place',available,[{id:params.get('scenario'),quantity:1}]);
- if(params.has('gear'))applyLines('gear',equipmentItems,parseLines(params.get('gear')));
- else if(rallyKits.some(k=>k.id===params.get('kit')))applyLines('gear',equipmentItems,legacyKit(params.get('kit')));
- for(const [param,id] of [['staffing','staffing'],['months','months'],['days','mobile-days'],['teams','kit-teams']])if($('#'+id)&&[...$('#'+id).options].some(o=>o.value===params.get(param)))$('#'+id).value=params.get(param);
- let current,volunteerRoster;
- let retainedInputs={};try{retainedInputs=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch{}
- const values=()=>({...retainedInputs,...Object.fromEntries(['staffing','months','mobile-days','kit-teams','sales','margin'].filter(id=>$('#'+id)).map(id=>[id,$('#'+id).value])),places:selectLines('place',available),gear:selectLines('gear',equipmentItems)});
- function renderPlan(){
-  try{
-   for(const input of document.querySelectorAll('#presence-choices input[type=number],#equipment-choices input[type=number],#sales,#margin'))if(!input.disabled&&(input.value===''||!input.validity.valid))throw new Error('Check the quantities, sales and margin.');
-   const inputs=values();try{localStorage.setItem(key,JSON.stringify(inputs));}catch{}
-   const lines=inputs.places.map(l=>({s:available.find(s=>s.id===l.id),quantity:l.quantity})).filter(l=>inPage(l.s)),gear=inputs.gear.map(l=>({item:equipmentItems.find(i=>i.id===l.id),quantity:l.quantity})),days=Number($('#mobile-days').value),months=Number($('#months').value),teams=Number($('#kit-teams').value);
-   const premise=lines.length?combinePresence(lines,days):salesOnly?{name:'Rally and event gear',rent:0,outgoings:0,staff:0,volunteerSupport:0,central:0,monthlyAds:0,fitout:0,bond:0,purchase:0,signage:0,campaignAds:0,busHire:0,busWrap:0}:combinePresence([],days),kit=salesOnly?equipmentBudget(gear,teams):{pool:0,share:0,teams},team=staffingOptions.find(t=>t.id===$('#staffing').value),staffing=staffBudget(lines.length?team:{},months,wageBenchmark,premise.staff);
-   const s={...premise,staff:staffing.monthly,sharedKitCash:kit.share},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
-   current={s,team,staffing,months,r,inputs};say('plan-error','');
-   $('#mobile-frequency').hidden=!lines.some(l=>l.s.mobile);
-   say('scenario-description',s.name+'.'+(lines.some(l=>l.s.mobile)?' Each selected vehicle: '+days+' public days/month, 100 km/day.':''));
-   say('kit-summary','Full equipment pool: '+money(kit.pool)+'. This team’s share: '+money(kit.share)+' across '+teams+' team'+(teams===1?'':'s')+'. Each checked line is added once at its selected quantity.');
-   say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; its cost is spread across the period.':'')+' One people arrangement covers the combined plan.');
-   const editQuery=new URLSearchParams({places:encode(inputs.places),gear:encode(inputs.gear),staffing:team.id,months,days,teams});for(const [id,url] of [['edit-offices','offices.html'],['edit-mobile','mobile.html'],['edit-gear','gear.html']])if($('#'+id))$('#'+id).href=url+'?'+editQuery;
-   say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
-   if($('#fund-this-office')){const query=new URLSearchParams({places:encode(inputs.places),gear:encode(inputs.gear),staffing:team.id,months,days,teams});$('#fund-this-office').href='sales.html?'+query;}
-   put('office-stats',stat('Getting started',r.upfront,'Setup, equipment share and bonds')+stat('Average monthly budget',r.monthly,'One team; all selected places and vehicles')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and campaign allowance'));
-   put('scenario-basis',lines.map(({s,quantity})=>'<p><strong>'+quantity+' x '+esc(s.name)+'</strong>: '+esc(s.basis)+(s.source?' '+sourceLink(s.source):'')+'.</p>').join('')+gear.map(({item,quantity})=>'<p>'+quantity+' x '+esc(item.name)+': '+esc(item.note)+'</p>').join(''));
-   const costs=[['Rent and vehicle hire',s.rent,'Monthly, all selected units'],['Bills and vehicle running',s.outgoings,'Monthly, all selected units'],['People and supervision',s.staff,'One people arrangement'],['Volunteer support and outreach',s.volunteerSupport,'One shared allowance'],['Administration',s.central,'One shared allowance'],['Ongoing advertising',s.monthlyAds,'One shared allowance'],['Purchase, fit-out and signs',s.purchase+s.fitout+s.signage,'Once; all selected units'],['Shared equipment',kit.share,'Full pool '+money(kit.pool)+' divided by '+teams],['Bonds',s.bond,'Locked cash, if required'],['Campaign allowance',r.campaign,'One shared allowance']];
-   put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+basis+'</td></tr>').join(''));
-   say('staffing-cost-basis',team.paidHours||team.supervisorHours?'Pay example: '+money(staffing.total)+' across '+Math.round(staffing.weeks)+' weeks, including 12% super and a 5% employer-cost allowance. Adult July 2026 benchmarks; actual award and duties determine pay.':'Paid allowance: '+money(staffing.total)+'.');
-   if(staffing.learningHours)say('staffing-cost-basis',$('#staffing-cost-basis')?.textContent+' Student learning: '+staffing.learningHours+' hours; supervision: '+staffing.supervisorHours+' paid hours.');
-   if($('#office-volunteer-count')){
-    const roster=encode(inputs.places)+'/'+team.id;
-    if(volunteerRoster!==roster){$('#office-volunteer-count').value=team.volunteers===null?premise.volunteers:team.volunteers;$('#office-volunteer-hours').value=team.hours===null?premise.hours:team.hours;volunteerRoster=roster;}
-    if($('#office-volunteer-count').value===''||$('#office-volunteer-hours').value===''||!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid)throw new Error('Check volunteer numbers and weekly hours.');
-    const v=volunteerEffort(Number($('#office-volunteer-count').value),Number($('#office-volunteer-hours').value),months*52/12);
-    say('office-volunteers','Combined voluntary contribution: '+v.weekly+' hours/week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
-   }
-   const comparison=items=>items.map(p=>{const v=combinePresence([{s:p,quantity:1}],days),b=staffBudget(team,months,wageBenchmark,p.staff),t=simpleFunding({...v,staff:b.monthly,sharedKitCash:kit.share},months,0,25);return {p,t};});
-   put('mobile-comparison',comparison(locationScenarios.filter(p=>p.mobile)).map(({p,t})=>'<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.upfront)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>').join(''));
-   put('pathway-rows',comparison(locationScenarios.filter(p=>p.tier==='Start small')).map(({p,t})=>'<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.monthly)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>').join(''));
-   put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this plan still to fund.</p>');
-   say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund this plan.':'To fund this '+months+'-month plan, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month at this margin. Setup cash is needed before later sales arrive.');
-  }catch(e){current=null;say('plan-error',e.message==='Choose at least one place or vehicle.'?(mobileOnly?'Choose one or more vehicles.':'Choose one or more places.'):e.message);for(const id of ['office-stats','profit-results','sales-target','sales-context','scenario-costs','scenario-description','office-volunteers'])say(id,'');}
+ if(params.has('places'))applyLines('place',available,parseLines(params.get('places')));else if(available.some(s=>s.id===params.get('scenario')))applyLines('place',available,[{id:params.get('scenario'),quantity:1}]);
+ if(params.has('gear'))applyLines('gear',equipmentItems,parseLines(params.get('gear')));else if(rallyKits.some(k=>k.id===params.get('kit')))applyLines('gear',equipmentItems,legacyKit(params.get('kit')));
+ if(params.has('people'))applyLines('staff',peopleOptions,parseLines(params.get('people'),1000));else if(params.has('staffing'))applyLines('staff',peopleOptions,legacyPeople(params.get('staffing')));
+ for(const [param,id] of [['months','months'],['days','mobile-days'],['teams','kit-teams']])if([...$('#'+id).options].some(o=>o.value===params.get(param)))$('#'+id).value=params.get(param);
+ let incomeSelections=Array.isArray(retained.incomes)?retained.incomes:incomeMixes.local;
+ function applyIncome(lines){
+  for(const item of incomeOptions){const line=lines.find(l=>l.id===item.id),c=$('#income-'+item.id),amount=$('#income-amount-'+item.id),margin=$('#income-margin-'+item.id);c.checked=!!line;amount.disabled=!line;amount.value=line?.amount??item.amount;if(margin){margin.disabled=!line;margin.value=line?.margin??item.margin;}}
  }
- for(const container of ['presence-choices','equipment-choices'])$('#'+container).addEventListener('input',event=>{if(event.target.type==='checkbox'){$('#'+(container==='presence-choices'?'place':'gear')+'-qty-'+event.target.value).disabled=!event.target.checked;}renderPlan();});
- for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
- if($('#save-plan'))$('#save-plan').onclick=()=>{if(current)try{localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}catch{say('plan-status','Use Download to keep a copy.');}};
- if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-combined-plan.json',{version:5,reviewed,...current});};
+ if(salesOnly){
+  $('#income-choices').innerHTML=incomeOptions.map(item=>'<article class="income-row"><label><input type="checkbox" id="income-'+item.id+'" value="'+item.id+'"> '+esc(item.name)+'</label><div class="income-fields funding-controls"><label for="income-amount-'+item.id+'">'+(item.direct?'Monthly amount available':'Average monthly sales / takings')+' (A$)<input id="income-amount-'+item.id+'" type="number" min="0" max="1000000000" step="any" value="'+item.amount+'" disabled></label>'+(item.direct?'':'<label for="income-margin-'+item.id+'">Net margin (%)<input id="income-margin-'+item.id+'" type="number" min="0" max="100" step="any" value="'+item.margin+'" disabled></label>')+'<p class="mini-note">'+esc(item.note)+'</p></div></article>').join('');
+  applyIncome(incomeSelections);
+ }
+ const values=()=>({...retained,...Object.fromEntries(['months','mobile-days','kit-teams'].map(id=>[id,$('#'+id).value])),places:selectLines('place',available),gear:selectLines('gear',equipmentItems),people:selectLines('staff',peopleOptions),incomes:salesOnly?incomeOptions.filter(i=>$('#income-'+i.id).checked).map(i=>({id:i.id,amount:Number($('#income-amount-'+i.id).value),...(i.direct?{}:{margin:Number($('#income-margin-'+i.id).value)})})):incomeSelections});
+ const roleLines=inputs=>inputs.people.map(l=>({role:peopleOptions.find(r=>r.id===l.id),quantity:l.quantity}));
+ function renderBenchmarks(inputs){
+  const months=Number(inputs.months),days=Number(inputs['mobile-days']),people=roleLines(inputs);
+  const comparison=items=>items.map(p=>{const v=combinePresence([{s:p,quantity:1}],days),b=combinedPeople(people,months,wageBenchmark,p.staff),t=simpleFunding({...v,staff:b.monthly},months,0,0);return {p,t};});
+  put('mobile-comparison',comparison(locationScenarios.filter(p=>p.mobile)).map(({p,t})=>'<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.upfront)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>').join(''));
+  put('pathway-rows',comparison(locationScenarios.filter(p=>p.tier==='Start small')).map(({p,t})=>'<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.monthly)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>').join(''));
+  say('benchmark-context',months+' months with your selected people. Each row is a single alternative; event gear is separate.');
+ }
+ let current;
+ function renderPlan(){try{
+  for(const input of document.querySelectorAll('#presence-choices input[type=number],#equipment-choices input[type=number],#staff-choices input[type=number],#income-choices input[type=number]'))if(!input.disabled&&(input.value===''||!input.validity.valid))throw new Error('Check the selected quantities, income amounts and margins.');
+  const inputs=values(),people=roleLines(inputs),months=Number(inputs.months),days=Number(inputs['mobile-days']),teams=Number(inputs['kit-teams']);
+  renderBenchmarks(inputs);
+  try{localStorage.setItem(key,JSON.stringify(inputs));}catch{}
+  const allLines=inputs.places.map(l=>({s:available.find(s=>s.id===l.id),quantity:l.quantity})),lines=allLines.filter(l=>inPage(l.s));
+  const premise=lines.length?combinePresence(lines,days):salesOnly?{name:'People and event gear',rent:0,outgoings:0,staff:0,volunteerSupport:0,central:0,monthlyAds:0,fitout:0,bond:0,purchase:0,signage:0,campaignAds:0,busHire:0,busWrap:0}:combinePresence([],days);
+  const kit=salesOnly?equipmentBudget(inputs.gear.map(l=>({item:equipmentItems.find(i=>i.id===l.id),quantity:l.quantity})),teams):{pool:0,share:0};
+  const staffing=combinedPeople(people,months,wageBenchmark,premise.staff),s={...premise,staff:staffing.monthly,sharedKitCash:kit.share};
+  const income=incomeBudget(inputs.incomes.map(l=>({item:incomeOptions.find(i=>i.id===l.id),amount:l.amount,margin:l.margin}))),r=simpleFunding(s,months,0,0);
+  r.profit=income.available;r.gap=Math.max(0,r.cashRequired-income.available*months);
+  current={s,people,staffing,months,r,income,inputs};say('plan-error','');
+  $('#mobile-frequency').hidden=!lines.some(l=>l.s.mobile);
+  say('scenario-description',s.name+'.'+(lines.some(l=>l.s.mobile)?' Each selected vehicle: '+days+' public days/month, 100 km/day.':''));
+  say('staffing-summary',people.map(l=>l.quantity+' x '+l.role.name).join('; ')||'No people added yet.');
+  say('office-volunteers',staffing.volunteers+' volunteers: '+staffing.volunteerWeekly+' hours/week, about '+Math.round(staffing.volunteerTotal).toLocaleString('en-AU')+' hours over '+months+' months. '+(staffing.paidPeople?staffing.paidPeople+' paid role'+(staffing.paidPeople===1?'':'s')+'. ':'')+(staffing.learningHours?staffing.learningHours+' student learning hours.':''));
+  say('staffing-cost-basis','Paid work and supervision: '+money(staffing.total)+' across this plan. '+Math.round(staffing.paidHours)+' employee hours and '+Math.round(staffing.supervisorHours)+' additional supervision hours. Student learning: '+staffing.learningHours+' hours. Pay uses the benchmark above; short programmes stop after their stated weeks.');
+  const query=new URLSearchParams({places:encode(inputs.places),gear:encode(inputs.gear),people:encode(inputs.people),months,days,teams});
+  for(const [id,url] of [['edit-offices','offices.html'],['edit-mobile','mobile.html'],['edit-gear','gear.html'],['fund-this-office','sales.html']])if($('#'+id))$('#'+id).href=url+'?'+query;
+  say('sales-context',s.name+': '+money(r.cashRequired)+' across '+months+' months, including your combined team and equipment share.');
+  put('office-stats',stat('Getting started',r.upfront,'Setup and bonds; event gear is separate')+stat('Average monthly budget',r.monthly,'All selected people and local running costs')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and campaign allowance'));
+  put('scenario-basis',lines.map(({s,quantity})=>'<p><strong>'+quantity+' x '+esc(s.name)+'</strong>: '+esc(s.basis)+(s.source?' '+sourceLink(s.source):'')+'.</p>').join('')+people.map(({role,quantity})=>'<p>'+quantity+' x '+esc(role.name)+': '+esc(role.note)+'</p>').join(''));
+  const costs=[['Rent and vehicle hire',s.rent,'Monthly, selected units'],['Bills and vehicle running',s.outgoings,'Monthly, selected units'],['People and supervision',s.staff,'Combined paid roles and supervision'],['Volunteer support',s.volunteerSupport,'One shared allowance'],['Administration',s.central,'One shared allowance'],['Ongoing advertising',s.monthlyAds,'One shared allowance'],['Purchase, fit-out and signs',s.purchase+s.fitout+s.signage,'Once'],['Shared equipment',kit.share,'This team’s share'],['Bonds',s.bond,'Locked cash, if required'],['Campaign allowance',r.campaign,'Once']];
+  put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+basis+'</td></tr>').join(''));
+  put('profit-results','<p class="profit-line">Your mix leaves <strong>'+money(income.available)+'</strong> available each month.</p><p>Over '+months+' months, <strong>'+money(r.gap)+'</strong> of this plan remains to fund.</p>');
+  say('sales-target','This plan needs an average '+money(r.cashRequired/months)+' per month. Setup cash is needed before later income arrives.');
+  put('income-breakdown',income.contributions.map(c=>'<tr><th scope="row">'+esc(c.name)+'</th><td class="num">'+money(c.available)+'</td></tr>').join('')||empty(2,'Choose income sources above.'));
+ }catch(e){current=null;say('plan-error',e.message==='Choose at least one place or vehicle.'?(mobileOnly?'Choose one or more vehicles.':'Choose one or more places.'):e.message);for(const id of ['office-stats','profit-results','sales-target','sales-context','scenario-costs','scenario-description','office-volunteers'])say(id,'');}}
+ for(const [container,prefix] of [['presence-choices','place'],['equipment-choices','gear'],['staff-choices','staff']])$('#'+container).addEventListener('input',event=>{if(event.target.type==='checkbox')$('#'+prefix+'-qty-'+event.target.value).disabled=!event.target.checked;renderPlan();});
+ for(const id of ['months','mobile-days','kit-teams'])$('#'+id).addEventListener('input',renderPlan);
+ if(salesOnly){$('#income-choices').addEventListener('input',event=>{if(event.target.type==='checkbox'){const id=event.target.value;$('#income-amount-'+id).disabled=!event.target.checked;if($('#income-margin-'+id))$('#income-margin-'+id).disabled=!event.target.checked;}renderPlan();});for(const mix of ['local','products','events'])$('#mix-'+mix).onclick=()=>{applyIncome(incomeMixes[mix]);renderPlan();};}
+ if($('#save-plan'))$('#save-plan').onclick=()=>{if(current){localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}};
+ if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-combined-plan.json',{version:6,reviewed,...current});};
  renderPlan();
 }
+
 
 if($('#annual-party')){
 $('#annual-party').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.party))].map(option).join(''));
@@ -499,11 +547,11 @@ if($('#people-choices')){
 
 
 if($('#gear-page')){
- const key='p4a-simple-funding-v3';let plan={places:[],gear:[{id:'owned',quantity:1}]};
- try{plan=JSON.parse(localStorage.getItem(key)||'null')||plan;}catch{}
+ const key='p4a-simple-funding-v4';let plan={places:[],gear:[{id:'owned',quantity:1}]};
+ try{plan=JSON.parse(localStorage.getItem(key)||localStorage.getItem('p4a-simple-funding-v3')||'null')||plan;}catch{}
  const params=new URLSearchParams(location.search),parse=text=>(text||'').split(',').filter(Boolean).map(v=>{const [id,q]=v.split(':');return {id,quantity:Number(q||1)};});
  if(params.has('places'))plan.places=parse(params.get('places'));
- if(params.has('gear'))plan.gear=parse(params.get('gear'));
+ if(params.has('gear'))plan.gear=parse(params.get('gear'));if(params.has('people'))plan.people=parse(params.get('people'));
  for(const [param,id] of [['staffing','staffing'],['months','months'],['days','mobile-days'],['teams','kit-teams']])if(params.has(param))plan[id]=params.get(param);
  $('#event-choices').innerHTML=equipmentItems.map(item=>{const line=plan.gear?.find(l=>l.id===item.id);return '<div class="choice-row"><label><input type="checkbox" id="event-'+item.id+'" value="'+item.id+'"'+(line?' checked':'')+'> <span>'+esc(item.name)+'<small>'+(item.cash?money(item.cash)+' each; allowance':'No new purchase')+'</small></span></label><label class="choice-quantity" for="event-qty-'+item.id+'">Quantity<input id="event-qty-'+item.id+'" type="number" min="1" max="20" step="1" value="'+(line?.quantity||1)+'"'+(line?'':' disabled')+'></label></div>';}).join('');
  if(['1','2','3','4'].includes(plan['kit-teams']))$('#event-teams').value=plan['kit-teams'];
@@ -514,7 +562,7 @@ if($('#gear-page')){
   try{localStorage.setItem(key,JSON.stringify(plan));}catch{}
   put('event-stats',stat('Full equipment pool',b.pool,'Purchase counted once')+stat('This team’s share',b.share,teams+' collaborating team'+(teams===1?'':'s')));
   say('event-error','');put('event-basis',lines.map(({item,quantity})=>'<p>'+quantity+' x '+esc(item.name)+': '+esc(item.note)+'</p>').join(''));
-  const query=new URLSearchParams({places:(plan.places||[]).map(l=>l.id+':'+l.quantity).join(','),gear:plan.gear.map(l=>l.id+':'+l.quantity).join(','),teams,staffing:plan.staffing||'volunteer-team',months:plan.months||'18',days:plan['mobile-days']||'4'});$('#fund-event-gear').href='sales.html?'+query;
+  const query=new URLSearchParams({places:(plan.places||[]).map(l=>l.id+':'+l.quantity).join(','),gear:plan.gear.map(l=>l.id+':'+l.quantity).join(','),teams,...(Array.isArray(plan.people)?{people:plan.people.map(l=>l.id+':'+l.quantity).join(',')}:{staffing:plan.staffing||'volunteer-team'}),months:plan.months||'18',days:plan['mobile-days']||'4'});$('#fund-event-gear').href='sales.html?'+query;
  }catch(e){say('event-error',e.message);say('event-stats','');}}
  $('#event-choices').addEventListener('input',event=>{if(event.target.type==='checkbox')$('#event-qty-'+event.target.value).disabled=!event.target.checked;renderGear();});$('#event-teams').addEventListener('input',renderGear);renderGear();
 }

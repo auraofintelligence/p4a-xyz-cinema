@@ -46,3 +46,6 @@ Checkboxes and quantities replace mutually exclusive place/vehicle and equipment
 
 ## Separate planners
 Offices shows premises only; Mobile offices shows vehicles only; Rally and event gear owns equipment selection. Sales displays the combined plan without duplicating the place/vehicle builder. Valid edits save automatically to the shared v3 browser plan, preserving the other pages' selections. Each premises/vehicle page previews its own component; Sales counts the shared people and overheads once and adds equipment. An equipment-only plan can be funded without an office or vehicle.
+
+## Combined people, visible benchmarks and income mixes
+v4 plans preserve multiple people roles and headcounts. Volunteers are explicit per-person choices; paid roles never silently add volunteers. Student learning and supervisor hours remain separate and finite. Original staffing allowances cannot be combined with itemised paid roles. Legacy staffing links and v2/v3 saves map to explicit people choices; old storage is retained. Premises, vehicle and gear benchmarks now appear above their calculators, and pay benchmarks appear above people choices. Sales uses independent income sources and margins, plus direct net contributions. Three illustrative mixes support quick starts. v4 saves carry choices across premises, vehicles, gear and sales.
