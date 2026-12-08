@@ -6,7 +6,9 @@ The first release includes sourced 2019, 2022 and 2025 public funding; selected 
 
 ## Preview and checks
 
-From this directory: `python -m http.server 8765 --bind 127.0.0.1`
+Open `index.html` directly, or serve this directory: `python -m http.server 8765 --bind 127.0.0.1`.
+
+After editing `data.mjs`, `model.mjs` or `app.mjs`, run `node build.mjs`. Commit the generated `funding-app.js` with its sources. The page uses this classic script so browsers can load the figures and planner even from a `file://` URL. The election party dropdown groups branch recipients without combining their individual figures.
 
 Run `node check-model.mjs`, `node --check app.mjs` and `node --check assets/site-nav.js`. Browser review must include office timing, business transfers, JSON round-trip, CSV export, filtering, shared Index, narrow screens and invalid inputs.
 

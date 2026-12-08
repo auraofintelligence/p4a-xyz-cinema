@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#3f0f75">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="funding.css">
-  <script src="assets/site-nav.js" defer></script><script type="module" src="app.mjs"></script>
+  <script src="assets/site-nav.js" defer></script><script src="funding-app.js" defer></script>
 </head>
 <body data-theme="royal" data-page="funding">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,7 +25,7 @@
     <section class="funding-section" id="benchmarks">
       <p class="eyebrow">01 / Public funding</p><h2>Three elections. Traceable money.</h2><p>These are AEC election funding payments, including automatic payments. They are one source of party income. They do not measure total campaign spending, party wealth or the AEC’s cost of running an election.</p>
       <div id="election-stats" class="funding-deck"><p class="funding-loading">Loading sourced election figures…</p></div>
-      <div class="funding-controls"><label>Election<select id="election-year"><option>2025</option><option>2022</option><option>2019</option></select></label><label>Recipient name<input type="search" id="recipient-search" placeholder="Labor, Liberal, Greens, Nationals…"></label></div>
+      <div class="funding-controls"><label for="election-year">Election<select id="election-year"><option>2025</option><option>2022</option><option>2019</option></select></label><label for="election-party">Party<select id="election-party"><option value="all">All sampled parties</option><option>Labor</option><option>Liberal</option><option>Nationals</option><option>Country Liberals</option><option>Greens</option><option>One Nation</option></select></label></div>
       <div class="funding-scroll"><table class="funding-table"><caption>Selected major-party recipients, kept under their reported entities. Other parties and independents are included in the election-wide totals above.</caption><thead><tr><th scope="col">AEC recipient</th><th scope="col" class="num">Public funding paid</th><th scope="col">Evidence</th></tr></thead><tbody id="election-rows"></tbody></table></div>
       <p class="funding-note">The 2019 report revised the total to A$69,622,617.44 after variations. Using only the earlier A$68.6 million headline would miss those revisions. None of these historical payments is promised income for P4A.</p>
     </section>
