@@ -25,3 +25,9 @@ for name,page in pages.items():
         if u.fragment and target in pages:assert u.fragment in pages[target].ids,f'Missing anchor: {name} -> {link}'
 assert len(pages)==7
 print('PASS: seven pages, unique IDs, headings, local resources and cross-page links.')
+
+for path in root.rglob('*'):
+    if path.suffix in ('.html','.mjs','.js','.md'):
+        text=path.read_text(encoding='utf-8-sig')
+        assert not any(mark in text for mark in ('\u2014','&mdash;','&#8212;','&#x2014;')),f'Em dash in {path.name}'
+print('PASS: no em dashes in shipped copy or shared navigation.')

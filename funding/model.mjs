@@ -10,7 +10,7 @@ export function monthsBetween(start, end) {
 export function simpleFunding(scenario, months, sales, margin) {
   if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
   const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
-  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0);
+  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0) + (scenario.sharedKitCash||0);
   const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
   const cashRequired = monthly * months + upfront + campaign;
   const profit = sales * margin / 100;
@@ -68,4 +68,11 @@ export function forecast(p) {
 export function mobileScenario(s,days=4){
   if(![2,4,8].includes(days))throw new Error('Choose 2, 4 or 8 public days per month.');
   return {...s,days,rent:s.hireDaily*days,outgoings:s.vehicleFixed+s.travelDaily*days};
+}
+
+export function sharedEquipment(s,kit,teams=1){
+ if(![1,2,3,4].includes(teams))throw new Error('Choose one to four collaborating teams.');
+ // Only the pooled equipment is divided. Each local vehicle/office remains its own budget.
+ const setup=s.mobile&&s.id!=='mobile-bus-buy'?0:s.fitout;
+ return {...s,fitout:setup,sharedKitCash:kit.cash/teams,kitId:kit.id,kitPoolCash:kit.cash,kitTeams:teams};
 }

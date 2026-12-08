@@ -155,3 +155,14 @@ sources.push(
   {id:'vehicleLicence',title:'Queensland vehicle licence classes',url:'https://www.qld.gov.au/transport/licensing/driver-licensing/types',date:null,note:'Queensland class C covers vehicles up to 4.5t GVM fitted for no more than 12 adults including the driver. Match the actual vehicle and driver licence; do not infer the class from the word minibus or RV.'},
   {id:'vehicleMods',title:'Queensland vehicle modifications',url:'https://www.tmr.qld.gov.au/safety/vehicle-standards-and-safety/vehicle-modifications',date:null,note:'Vehicle body and other complex modifications require approved certification. Establish the conversion and access requirements before budgeting a walk-in office.'}
 );
+
+export const rallyKits = [
+ {id:'existing',name:'Reuse existing PA, flags and market kit',cash:0,note:'No new kit purchase. Arrange the loan and record who owns it, who stores it and who covers loss or damage.'},
+ {id:'rally',name:'Buy a portable rally kit - $2,500',cash:2500,note:'Worked allowance: two battery speakers $1,200, microphones/stands/leads $400, flags/banners $400, table/shade/charging/storage $500. The $600 speaker anchor is the founder’s reported Alto TX412B purchase, not a current supplier quote.'},
+ {id:'led-small',name:'Rally kit + 2 m x 1 m LED - $6,500',cash:6500,note:'$2,500 rally kit plus a $4,000 direct-from-China LED system allowance. Eight 500 x 500 mm cabinets or four 500 x 1000 mm cabinets. Includes a working allowance for controller, power/data leads, ground support, spares and delivery; replace with an itemised delivered quote.'},
+ {id:'led-large',name:'Rally kit + 3 m x 2 m LED - $11,500',cash:11500,note:'$2,500 rally kit plus a $9,000 direct-from-China LED system allowance. Twenty-four 500 x 500 mm cabinets or twelve 500 x 1000 mm cabinets. Includes controller, leads, ground support, spares and delivery allowances. These are planning budgets, not verified factory prices.'}
+];
+sources.push(
+ {id:'modularLED',title:'EagerLED: compatible 500 x 500 and 500 x 1000 outdoor cabinets',url:'https://www.eagerled.com/products/ea500h9-rental-led-board/',date:null,note:'Manufacturer example, not a purchase recommendation or price quote. Matched H9 cabinets can join; outdoor specification varies by model. Published outdoor power: 170-240 W/m2 average, 500-720 W/m2 maximum; 7.5 kg per 500 x 500 cabinet. Verify the selected configuration and both front and rear weather ratings.'},
+ {id:'altoBattery',title:'Alto TX412B user guide',url:'https://imagescdn.juno.co.uk/manual/1072843-01U.pdf',date:null,note:'Manufacturer guide hosted by a retailer: battery life up to 10 hours at 70% volume. The founder reports already buying a speaker for A$600. That purchase price is a user-supplied example, not a live price or an acquired P4A asset.'}
+);

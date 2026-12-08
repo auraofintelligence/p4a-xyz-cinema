@@ -159,6 +159,17 @@ sources.push(
   {id:'vehicleMods',title:'Queensland vehicle modifications',url:'https://www.tmr.qld.gov.au/safety/vehicle-standards-and-safety/vehicle-modifications',date:null,note:'Vehicle body and other complex modifications require approved certification. Establish the conversion and access requirements before budgeting a walk-in office.'}
 );
 
+const rallyKits = [
+ {id:'existing',name:'Reuse existing PA, flags and market kit',cash:0,note:'No new kit purchase. Arrange the loan and record who owns it, who stores it and who covers loss or damage.'},
+ {id:'rally',name:'Buy a portable rally kit - $2,500',cash:2500,note:'Worked allowance: two battery speakers $1,200, microphones/stands/leads $400, flags/banners $400, table/shade/charging/storage $500. The $600 speaker anchor is the founder’s reported Alto TX412B purchase, not a current supplier quote.'},
+ {id:'led-small',name:'Rally kit + 2 m x 1 m LED - $6,500',cash:6500,note:'$2,500 rally kit plus a $4,000 direct-from-China LED system allowance. Eight 500 x 500 mm cabinets or four 500 x 1000 mm cabinets. Includes a working allowance for controller, power/data leads, ground support, spares and delivery; replace with an itemised delivered quote.'},
+ {id:'led-large',name:'Rally kit + 3 m x 2 m LED - $11,500',cash:11500,note:'$2,500 rally kit plus a $9,000 direct-from-China LED system allowance. Twenty-four 500 x 500 mm cabinets or twelve 500 x 1000 mm cabinets. Includes controller, leads, ground support, spares and delivery allowances. These are planning budgets, not verified factory prices.'}
+];
+sources.push(
+ {id:'modularLED',title:'EagerLED: compatible 500 x 500 and 500 x 1000 outdoor cabinets',url:'https://www.eagerled.com/products/ea500h9-rental-led-board/',date:null,note:'Manufacturer example, not a purchase recommendation or price quote. Matched H9 cabinets can join; outdoor specification varies by model. Published outdoor power: 170-240 W/m2 average, 500-720 W/m2 maximum; 7.5 kg per 500 x 500 cabinet. Verify the selected configuration and both front and rear weather ratings.'},
+ {id:'altoBattery',title:'Alto TX412B user guide',url:'https://imagescdn.juno.co.uk/manual/1072843-01U.pdf',date:null,note:'Manufacturer guide hosted by a retailer: battery life up to 10 hours at 70% volume. The founder reports already buying a speaker for A$600. That purchase price is a user-supplied example, not a live price or an acquired P4A asset.'}
+);
+
 function monthsBetween(start, end) {
   const [sy, sm] = start.split('-').map(Number), [ey, em] = end.split('-').map(Number);
   const count = (ey - sy) * 12 + em - sm + 1;
@@ -171,7 +182,7 @@ function monthsBetween(start, end) {
 function simpleFunding(scenario, months, sales, margin) {
   if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
   const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
-  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0);
+  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0) + (scenario.sharedKitCash||0);
   const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
   const cashRequired = monthly * months + upfront + campaign;
   const profit = sales * margin / 100;
@@ -231,6 +242,13 @@ function mobileScenario(s,days=4){
   return {...s,days,rent:s.hireDaily*days,outgoings:s.vehicleFixed+s.travelDaily*days};
 }
 
+function sharedEquipment(s,kit,teams=1){
+ if(![1,2,3,4].includes(teams))throw new Error('Choose one to four collaborating teams.');
+ // Only the pooled equipment is divided. Each local vehicle/office remains its own budget.
+ const setup=s.mobile&&s.id!=='mobile-bus-buy'?0:s.fitout;
+ return {...s,fitout:setup,sharedKitCash:kit.cash/teams,kitId:kit.id,kitPoolCash:kit.cash,kitTeams:teams};
+}
+
 const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
@@ -250,6 +268,7 @@ if($('#scenario')){
   $('#scenario').value=$('#mobile-comparison')?'mobile-van-loan':'donated-room';
   $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
   $('#staffing').value='volunteer-team';
+  $('#rally-kit').innerHTML=rallyKits.map(k=>'<option value="'+k.id+'">'+esc(k.name)+'</option>').join('');
   let current,volunteerScenario;
   function renderPlan(){
     try{
@@ -258,16 +277,19 @@ if($('#scenario')){
       const mobileDays=Number($('#mobile-days')?.value||4);
       if(premise.mobile)premise=mobileScenario(premise,mobileDays);
       if($('#mobile-frequency'))$('#mobile-frequency').hidden=!premise.mobile;
+      const kit=rallyKits.find(k=>k.id===$('#rally-kit').value),teams=Number($('#kit-teams').value);
+      premise=sharedEquipment(premise,kit,teams);
+      say('kit-summary',kit.note+' Full pool: '+money(kit.cash)+'. This team’s '+(teams===1?'whole budget':'1/'+teams+' share')+': '+money(kit.cash/teams)+'. Vehicle and office costs stay separate.');
       const team=staffingOptions.find(t=>t.id===$('#staffing').value),months=Number($('#months').value);
       const staffing=staffBudget(team,months,wageBenchmark,premise.staff);
       const s={...premise,staff:staffing.monthly},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
       current={s,team,staffing,months,r};say('plan-error','');
       say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
-      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months+(s.mobile?'&days='+s.days:'');
+      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months+(s.mobile?'&days='+s.days:'')+'&kit='+kit.id+'&teams='+teams;
       say('scenario-description',s.place+'. '+s.area+'.'+(s.mobile?' '+s.days+' public days a month; 100 km per day assumed.':''));
       say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; the budget spreads its cost across the selected period.':''));
       put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Cash amounts are worked allowances.'));
-      put('office-stats',stat('Getting started',r.upfront,s.mobile?'Vehicle, signs, kit and any bond':'Portable kit / fit-out plus any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
+      put('office-stats',stat('Getting started',r.upfront,'Setup, shared equipment and any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
       if($('#office-volunteer-count')){
         const roster=s.id+'/'+team.id;
         if(volunteerScenario!==roster){$('#office-volunteer-count').value=team.volunteers===null?premise.volunteers:team.volunteers;$('#office-volunteer-hours').value=team.hours===null?premise.hours:team.hours;volunteerScenario=roster;}
@@ -275,23 +297,24 @@ if($('#scenario')){
         const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
         say('office-volunteers','Voluntary contribution: '+count+' '+(count===1?'person':'people')+' × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
       }
-      const costs=[...(s.mobile?[['Vehicle purchase',s.purchase,'Once; worked allowance'],['Signs / graphics',s.signage,'Once; worked allowance'],['Vehicle hire',s.rent,s.days+' days/month × '+money(s.hireDaily)+'; '+(s.source?'supplier price anchor':'worked allowance')],['Vehicle running and standing costs',s.outgoings,money(s.vehicleFixed)+'/month fixed + '+money(s.travelDaily)+'/public day; fuel, upkeep, insurance and parking allowances']]:[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance']]),['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Portable kit / fit-out',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
+      const costs=[...(s.mobile?[['Vehicle purchase',s.purchase,'Once; worked allowance'],['Signs / graphics',s.signage,'Once; worked allowance'],['Vehicle hire',s.rent,s.days+' days/month × '+money(s.hireDaily)+'; '+(s.source?'supplier price anchor':'worked allowance')],['Vehicle running and standing costs',s.outgoings,money(s.vehicleFixed)+'/month fixed + '+money(s.travelDaily)+'/public day; fuel, upkeep, insurance and parking allowances']]:[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance']]),['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Vehicle / premises setup',s.fitout,'Once; allowance; separate from the pooled kit'],['Shared rally equipment',s.sharedKitCash,kit.name+'; full pool '+money(kit.cash)+' divided by '+teams],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
       put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
       const wageText=team.useExample?'The rented example’s staffing allowance is retained.':team.paidHours||team.supervisorHours?'Pay example: '+money(staffing.total)+' across '+Math.round(staffing.weeks)+' weeks. It includes 12% super and a 5% employer-cost allowance. Adult national benchmarks from July 2026 are used; the actual award and duties determine pay.':'No paid employee is included in this arrangement.';
       say('staffing-cost-basis',wageText+(staffing.learningHours?' Student learning time: '+staffing.learningHours+' hours, kept separate from voluntary and paid hours.':''));
-      if($('#pathway-rows'))$('#pathway-rows').innerHTML=locationScenarios.filter(p=>p.tier==='Start small').map(p=>{const b=staffBudget(team,months,wageBenchmark,p.staff),r=simpleFunding({...p,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(r.monthly)+'</td><td class="num">'+money(r.cashRequired)+'</td></tr>';}).join('');
-      if($('#mobile-comparison'))put('mobile-comparison',locationScenarios.filter(p=>p.mobile).map(p=>{const v=mobileScenario(p,mobileDays),b=staffBudget(team,months,wageBenchmark,p.staff),t=simpleFunding({...v,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.upfront)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>';}).join(''));
+      if($('#pathway-rows'))$('#pathway-rows').innerHTML=locationScenarios.filter(p=>p.tier==='Start small').map(p=>{const b=staffBudget(team,months,wageBenchmark,p.staff),r=simpleFunding(sharedEquipment({...p,staff:b.monthly},kit,teams),months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(r.monthly)+'</td><td class="num">'+money(r.cashRequired)+'</td></tr>';}).join('');
+      if($('#mobile-comparison'))put('mobile-comparison',locationScenarios.filter(p=>p.mobile).map(p=>{const v=mobileScenario(p,mobileDays),b=staffBudget(team,months,wageBenchmark,p.staff),t=simpleFunding(sharedEquipment({...v,staff:b.monthly},kit,teams),months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.upfront)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>';}).join(''));
       put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this example still to fund.</p>');
       say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund this example.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
     }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
   }
-  for(const id of ['scenario','staffing','months','mobile-days','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
-  const values=()=>Object.fromEntries(['scenario','staffing','months','mobile-days','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+  for(const id of ['scenario','staffing','months','mobile-days','rally-kit','kit-teams','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
+  const values=()=>Object.fromEntries(['scenario','staffing','months','mobile-days','rally-kit','kit-teams','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
   const key='p4a-simple-funding-v2';
   if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}catch{say('plan-status','Use Download to keep a copy.');}};
   if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-presence-example.json',{version:4,reviewed,inputs:values(),premises:current.s,people:current.team,peopleBudget:current.staffing,results:current.r});};
-  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','mobile-days','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id)&&(!['scenario','mobile-days'].includes(id)||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];}catch{}
+  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','mobile-days','rally-kit','kit-teams','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id)&&(!['scenario','mobile-days','rally-kit','kit-teams'].includes(id)||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];}catch{}
   const params=new URLSearchParams(location.search);if([...$('#scenario').options].some(o=>o.value===params.get('scenario')))$('#scenario').value=params.get('scenario');if(staffingOptions.some(t=>t.id===params.get('staffing')))$('#staffing').value=params.get('staffing');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');if($('#mobile-days')&&['2','4','8'].includes(params.get('days')))$('#mobile-days').value=params.get('days');
+  if(rallyKits.some(k=>k.id===params.get('kit')))$('#rally-kit').value=params.get('kit');if(['1','2','3','4'].includes(params.get('teams')))$('#kit-teams').value=params.get('teams');
   renderPlan();
 }
 
@@ -315,7 +338,7 @@ function renderElections(){const e=elections.find(e=>e.year===Number($('#electio
 for(const id of ['election-year','election-party'])$('#'+id).addEventListener('change',renderElections);renderElections();
 }
 if($('#source-list'))$('#source-list').innerHTML=sources.map(s=>'<details class="funding-source"><summary>'+esc(s.title)+'</summary><p>'+esc(s.note)+'</p><p>'+(s.date?'Source edition: '+esc(s.date)+' · ':'')+'Reviewed '+reviewed+'</p><a href="'+s.url+'">Open source</a></details>').join('');
-if($('#download-evidence'))$('#download-evidence').onclick=()=>download('p4a-funding-research.json',{reviewed,sources,elections,annuals,fundingFlows,independentCampaigns,evidence});
+if($('#download-evidence'))$('#download-evidence').onclick=()=>download('p4a-funding-research.json',{reviewed,sources,elections,annuals,fundingFlows,independentCampaigns,evidence,plannedMobileOptions:mobileOptions,plannedSharedEquipment:rallyKits});
 
 
 if($('#compare-choices')){
@@ -355,7 +378,7 @@ if($('#people-choices')){
     $('#people-error').textContent=valid?'':'Enter weekly hours from 0 to 168 and weeks from 0 to 520.';
     $('#people-rows').innerHTML=groups.map(group=>{
       const record=volunteerRecords.find(r=>r.year===year&&r.group===group);
-      return '<tr><th scope="row">'+esc(group)+(record?'<small>'+esc(record.scope)+' · '+year+'</small>':'')+'</th><td class="num">'+(record?record.count.toLocaleString('en-AU'):'Not established')+'</td><td class="num">'+(record&&valid?Math.round(volunteerEffort(record.count,hours,weeks).total).toLocaleString('en-AU'):'—')+'</td><td>'+(record?sourceLink(record.source)+'<small>Self-reported headcount; hours are a worked estimate.</small>':'No sourced headcount in this release.')+'</td></tr>';
+      return '<tr><th scope="row">'+esc(group)+(record?'<small>'+esc(record.scope)+' · '+year+'</small>':'')+'</th><td class="num">'+(record?record.count.toLocaleString('en-AU'):'Not established')+'</td><td class="num">'+(record&&valid?Math.round(volunteerEffort(record.count,hours,weeks).total).toLocaleString('en-AU'):' - ')+'</td><td>'+(record?sourceLink(record.source)+'<small>Self-reported headcount; hours are a worked estimate.</small>':'No sourced headcount in this release.')+'</td></tr>';
     }).join('')||empty(4,'Choose organisations to compare.');
   }
   for(const c of peopleChecks)c.addEventListener('change',renderPeople);

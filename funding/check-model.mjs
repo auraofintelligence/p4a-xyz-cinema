@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario} from './model.mjs';
-import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -65,3 +65,13 @@ assert.equal(simpleFunding(locationScenarios.find(s=>s.id==='mobile-van-loan'),1
 assert.throws(()=>mobileScenario(hireVan,0));
 assert.equal(hireVan.days,4);
 console.log('PASS: mobile hire/travel scaling, fixed costs, purchase/signage/bond cash and unchanged source presets.');
+
+const pool=rallyKits.find(k=>k.id==='led-small');
+const teamGear=sharedEquipment(van4,pool,3);
+assert.equal(teamGear.sharedKitCash*3,pool.cash);
+assert.equal(teamGear.fitout,0);
+assert.equal(teamGear.rent,van4.rent);
+assert.equal(sharedEquipment(locationScenarios.find(s=>s.id==='mobile-bus-buy'),pool,3).fitout,15000);
+assert.equal(simpleFunding(sharedEquipment(van4,rallyKits[0],1),18,0,25).cashRequired,14964);
+assert.throws(()=>sharedEquipment(van4,pool,0));
+console.log('PASS: one equipment pool, exact shared allocation, no repeated portable kit purchase, vehicle costs retained.');
