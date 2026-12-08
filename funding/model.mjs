@@ -20,6 +20,14 @@ export function volunteerEffort(count,hoursPerWeek,weeks){
   if(!Number.isInteger(count)||count<0||!Number.isFinite(hoursPerWeek)||hoursPerWeek<0||hoursPerWeek>168||!Number.isFinite(weeks)||weeks<0||weeks>520)throw new Error('Use a whole volunteer count and valid hours and weeks.');
   return {weekly:count*hoursPerWeek,total:count*hoursPerWeek*weeks};
 }
+export function staffBudget(team,months,wage,exampleStaff=0){
+  const weeks=team.weeks===undefined?months*52/12:Math.min(team.weeks,months*52/12);
+  const multiplier=1+(wage.superPercent+wage.otherPercent)/100;
+  const employeeWeekly=(team.paidHours||0)*(team.casual?wage.casual:(wage.weekly?wage.weekly/38:wage.base));
+  const supervisorWeekly=(team.supervisorHours||0)*wage.casual;
+  const total=team.useExample?exampleStaff*months:(employeeWeekly+supervisorWeekly)*multiplier*weeks;
+  return {monthly:total/months,total,weeks,paidHours:(team.paidHours||0)*weeks,supervisorHours:(team.supervisorHours||0)*weeks,learningHours:(team.placementHours||0)*weeks};
+}
 export function businessContribution(stream) {
   if ('sales' in stream) {
     const operating = stream.sales * stream.margin / 100;

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort} from './model.mjs';
-import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -38,4 +38,18 @@ assert.throws(()=>volunteerEffort(8,169,6));
 assert.equal(recipientGroup('Independent: Monique Ryan'),'Independents (selected)');assert.equal(recipientGroup('Trumpet of Patriots'),'Trumpet of Patriots');
 for(const f of fundingFlows)assert.ok(sources.some(s=>s.id===f.source));
 for(const s of locationScenarios){assert.ok(!/Minjerribah/.test(s.name));assert.ok(Number.isFinite(simpleFunding(s,18,20000,25).cashRequired));}
-console.log('PASS: simple sales/margin calculation, scenario cash requirements, source reconciliation and legacy monthly model.');
+const donated=locationScenarios.find(s=>s.id==='donated-room');
+assert.equal(simpleFunding(donated,18,0,25).cashRequired,6900);
+const volunteerStaff=staffBudget(staffingOptions.find(t=>t.id==='retirees'),18,wageBenchmark);
+assert.equal(volunteerStaff.total,0);
+const intern=staffBudget(staffingOptions.find(t=>t.id==='university-paid'),18,wageBenchmark);
+assert.equal(intern.weeks,12);assert.equal(intern.paidHours,96);assert.equal(intern.supervisorHours,24);
+assert.ok(Math.abs(intern.total-33.05*10*12*1.17)<.001);
+const placement=staffBudget(staffingOptions.find(t=>t.id==='course-placement'),18,wageBenchmark);
+assert.equal(placement.learningHours,96);assert.equal(placement.paidHours,0);assert.equal(placement.supervisorHours,24);assert.ok(placement.total>0);
+const school=staffBudget(staffingOptions.find(t=>t.id==='work-experience'),18,wageBenchmark);
+assert.equal(school.learningHours,20);assert.equal(school.weeks,1);assert.equal(school.supervisorHours,3);
+const fulltime=staffBudget(staffingOptions.find(t=>t.id==='single-paid'),12,wageBenchmark);
+assert.ok(Math.abs(fulltime.total-1004.90*52*1.17)<.001);
+assert.equal(staffBudget(staffingOptions.find(t=>t.id==='example'),18,wageBenchmark,7000).total,126000);
+console.log('PASS: affordable pathways, paid/supervision/learning hours, finite placements, wage benchmarks, simple sales and source reconciliation.');

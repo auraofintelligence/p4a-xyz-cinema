@@ -31,3 +31,6 @@ The main p4a.xyz site is unchanged. Earlier browser plans under the old storage 
 
 Preserve LICENCE.md and third-party source rights. Research snapshot: 8 December 2026, Australia/Brisbane.
 
+
+## Affordable pathways
+The starter defaults to donated room use plus a volunteer team. Premises and staffing are independent choices. Alternatives include portable sessions, hired rooms, member-led activity, willing retirees, paid part-time or single-person roles, paid student internships, approved course placements, paid after-school work and school work experience. Paid examples use the July 2026 adult national wage benchmark, 12% super and a separately labelled 5% employer-cost buffer. Actual award coverage and classification are not inferred. Short programmes are costed only for their stated weeks; supervision is included. Average monthly figures spread the programme cost over the chosen horizon. Learning, voluntary and paid hours remain separate. New selections save under p4a-simple-funding-v2; older browser plans are retained under their existing keys.

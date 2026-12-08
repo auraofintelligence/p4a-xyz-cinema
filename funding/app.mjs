@@ -1,5 +1,5 @@
-import {sources, elections, annuals, evidence, reviewed, recipientGroup, fundingFlows, independentCampaigns, locationScenarios, comparisonGroups, comparisonPayments, volunteerRecords} from './data.mjs';
-import {simpleFunding,volunteerEffort} from './model.mjs';
+import {sources, elections, annuals, evidence, reviewed, recipientGroup, fundingFlows, independentCampaigns, locationScenarios, comparisonGroups, comparisonPayments, volunteerRecords, staffingOptions, wageBenchmark} from './data.mjs';
+import {simpleFunding,volunteerEffort,staffBudget} from './model.mjs';
 const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
@@ -14,39 +14,51 @@ const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+
 function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
 if($('#scenario')){
-$('#scenario').innerHTML=locationScenarios.map(s=>'<option value="'+s.id+'"'+(s.id==='redlands'?' selected':'')+'>'+esc(s.name)+'</option>').join('');
-let current;
-let volunteerScenario;
-function renderPlan(){
-  try{
-    for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
-    const s=locationScenarios.find(s=>s.id===$('#scenario').value),months=Number($('#months').value);
-    const r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
-    current={s,months,r};say('plan-error','');say('sales-context',s.name+': '+money(r.cashRequired)+' over '+months+' months.');if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&months='+months;
-    say('scenario-description',s.place+'. '+s.area+'.');
-    put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Rent is a worked allowance to replace with a local quote.'));
-    put('office-stats',stat('Getting the door open',r.upfront,'Fit-out plus a refundable bond')+stat('Keeping it running',r.monthly,'Per month, including the staffing allowance')+stat('Cash for '+months+' months',r.cashRequired,'Includes setup, bond and the campaign allowance'));
-    if($('#office-volunteer-count')){
-      if(volunteerScenario!==s.id){$('#office-volunteer-count').value=s.volunteers;$('#office-volunteer-hours').value=s.hours;volunteerScenario=s.id;}
-      if(!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid||$('#office-volunteer-count').value===''||$('#office-volunteer-hours').value==='')throw new Error('Check volunteer numbers and weekly hours.');
-      const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
-      say('office-volunteers','Volunteer example: '+count+' people × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
-    }
-    const costs=[['Rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['Paid staffing',s.staff,'Monthly allowance'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Fit-out and signs',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash; allowance'],['Additional campaign budget',r.campaign,'Once; allowance']];
-    put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
-    put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this office example still to fund.</p>');
-    say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund the office.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
-  }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+  const renderLocations=group=>locationScenarios.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>'<option value="'+s.id+'">'+esc(s.name)+'</option>').join('');
+  $('#scenario').innerHTML='<optgroup label="Start small">'+renderLocations('Start small')+'</optgroup><optgroup label="Rented-space benchmarks">'+renderLocations('Rented-space benchmarks')+'</optgroup>';
+  $('#scenario').value='donated-room';
+  $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
+  $('#staffing').value='volunteer-team';
+  let current,volunteerScenario;
+  function renderPlan(){
+    try{
+      for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
+      const premise=locationScenarios.find(s=>s.id===$('#scenario').value),team=staffingOptions.find(t=>t.id===$('#staffing').value),months=Number($('#months').value);
+      const staffing=staffBudget(team,months,wageBenchmark,premise.staff);
+      const s={...premise,staff:staffing.monthly},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
+      current={s,team,staffing,months,r};say('plan-error','');
+      say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
+      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months;
+      say('scenario-description',s.place+'. '+s.area+'.');
+      say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; the budget spreads its cost across the selected period.':''));
+      put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Cash amounts are worked allowances.'));
+      put('office-stats',stat('Getting started',r.upfront,'Portable kit / fit-out plus any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
+      if($('#office-volunteer-count')){
+        const roster=s.id+'/'+team.id;
+        if(volunteerScenario!==roster){$('#office-volunteer-count').value=team.volunteers===null?premise.volunteers:team.volunteers;$('#office-volunteer-hours').value=team.hours===null?premise.hours:team.hours;volunteerScenario=roster;}
+        if(!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid||$('#office-volunteer-count').value===''||$('#office-volunteer-hours').value==='')throw new Error('Check volunteer numbers and weekly hours.');
+        const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
+        say('office-volunteers','Voluntary contribution: '+count+' '+(count===1?'person':'people')+' × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
+      }
+      const costs=[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Portable kit / fit-out',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
+      put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
+      const wageText=team.useExample?'The rented example’s staffing allowance is retained.':team.paidHours||team.supervisorHours?'Pay example: '+money(staffing.total)+' across '+Math.round(staffing.weeks)+' weeks. It includes 12% super and a 5% employer-cost allowance. Adult national benchmarks from July 2026 are used; the actual award and duties determine pay.':'No paid employee is included in this arrangement.';
+      say('staffing-cost-basis',wageText+(staffing.learningHours?' Student learning time: '+staffing.learningHours+' hours, kept separate from voluntary and paid hours.':''));
+      if($('#pathway-rows'))$('#pathway-rows').innerHTML=locationScenarios.filter(p=>p.tier==='Start small').map(p=>{const b=staffBudget(team,months,wageBenchmark,p.staff),r=simpleFunding({...p,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(r.monthly)+'</td><td class="num">'+money(r.cashRequired)+'</td></tr>';}).join('');
+      put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this example still to fund.</p>');
+      say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund this example.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
+    }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+  }
+  for(const id of ['scenario','staffing','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
+  const values=()=>Object.fromEntries(['scenario','staffing','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+  const key='p4a-simple-funding-v2';
+  if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}catch{say('plan-status','Use Download to keep a copy.');}};
+  if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-presence-example.json',{version:4,reviewed,inputs:values(),premises:current.s,people:current.team,peopleBudget:current.staffing,results:current.r});};
+  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}catch{}
+  const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(staffingOptions.some(t=>t.id===params.get('staffing')))$('#staffing').value=params.get('staffing');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
+  renderPlan();
 }
-for(const id of ['scenario','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
-const values=()=>Object.fromEntries(['scenario','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
-const key='p4a-simple-funding-v1';
-if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));$('#plan-status').textContent='Saved in this browser.';}catch{$('#plan-status').textContent='Use Download to keep a copy.';}};
-if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-office-example.json',{version:3,reviewed,inputs:values(),assumptions:current.s,results:current.r});};
-try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&['12','18','24'].includes(saved.months)){for(const id of ['scenario','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}}catch{}
-const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
-renderPlan();
-}
+
 
 if($('#annual-party')){
 $('#annual-party').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.party))].map(option).join(''));

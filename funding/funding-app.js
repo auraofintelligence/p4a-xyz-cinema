@@ -93,11 +93,34 @@ const comparisonPayments = [
   {year:2025,group:'Climate 200',entity:'Climate 200 Pty Limited',amount:25868532,source:'c20025',rounded:false}
 ];
 const locationScenarios = [
+  {id:'member-popups',name:'Portable table + regular public sessions',tier:'Start small',place:'Market table, borrowed meeting room and booked public appointments',area:'Regular local presence without a standing lease',basis:'Worked low-cost example; public sessions and permissions need arranging',rent:100,outgoings:40,staff:0,volunteerSupport:50,fitout:250,bond:0,central:30,monthlyAds:30,campaignAds:300,busHire:0,busWrap:0,volunteers:1,hours:6,source:null},
+  {id:'donated-room',name:'Donated room or shop-counter space',tier:'Start small',place:'Supporter-provided space in an accessible mainland or service-town location',area:'Agreed public sessions and a small sign; use is donated',basis:'Worked example with no cash rent or bond; record the provider, period and value of donated use',rent:0,outgoings:100,staff:0,volunteerSupport:100,fitout:500,bond:0,central:50,monthlyAds:50,campaignAds:1000,busHire:0,busWrap:0,volunteers:4,hours:3,source:null},
+  {id:'shared-room',name:'Shared room hired for regular sessions',tier:'Start small',place:'Community hall, co-operative or local business space',area:'Part-time room access, shared facilities and portable signs',basis:'Worked hire allowance; no dedicated shopfront lease',rent:250,outgoings:75,staff:0,volunteerSupport:100,fitout:750,bond:0,central:50,monthlyAds:75,campaignAds:1000,busHire:0,busWrap:0,volunteers:4,hours:3,source:null},
   {id:'sydney-cbd',name:'Sydney CBD office',place:'Capital-city CBD',area:'100 m² assumed; office floor, street frontage unconfirmed',basis:'Worked allowance, not a market quote',rent:7500,outgoings:1500,staff:12000,volunteerSupport:500,fitout:30000,bond:22500,central:1500,monthlyAds:2000,campaignAds:30000,busHire:0,busWrap:0,volunteers:10,hours:3,source:null},
   {id:'redlands',name:'Mainland Redlands shopfront',place:'Cleveland service centre',area:'110 m² advertised office / retail',basis:'Advertised rent $50,000/year + GST; other amounts are worked allowances',rent:50000/12,outgoings:900,staff:7000,volunteerSupport:400,fitout:15000,bond:12500,central:700,monthlyAds:800,campaignAds:12000,busHire:0,busWrap:0,volunteers:8,hours:3,source:'clevelandRent'},
   {id:'toowoomba',name:'Regional town shopfront',place:'Toowoomba city centre',area:'55 m² advertised retail',basis:'Observed listing rent $13,200/year + GST; other amounts are worked allowances',rent:1100,outgoings:600,staff:5500,volunteerSupport:350,fitout:10000,bond:3300,central:500,monthlyAds:500,campaignAds:8000,busHire:0,busWrap:0,volunteers:6,hours:3,source:'regionalRent'},
   {id:'rural-hub',name:'Rural electorate service-town hub',place:'Shared public space in a service town; location to select',area:'40 m² shared-space allowance; travel and outreach required',basis:'Worked allowance, not a market quote',rent:600,outgoings:350,staff:3000,volunteerSupport:650,fitout:5000,bond:1800,central:350,monthlyAds:350,campaignAds:6000,busHire:0,busWrap:0,volunteers:5,hours:4,source:null}
 ];
+const wageBenchmark={base:26.44,weekly:1004.90,casual:33.05,superPercent:12,otherPercent:5,effective:'2026-07-01'};
+const staffingOptions=[
+  {id:'member',name:'One member, voluntary',paidHours:0,volunteers:1,hours:6,note:'A member coordinates bookings and regular public sessions; six voluntary hours a week is the worked example.'},
+  {id:'volunteer-team',name:'Small volunteer team',paidHours:0,volunteers:4,hours:3,note:'Four people sharing twelve hours a week across public sessions, organising and outreach.'},
+  {id:'retirees',name:'Retiree / semi-retiree volunteer roster',paidHours:0,volunteers:3,hours:4,note:'Three willing people each giving four hours a week. Availability is agreed individually.'},
+  {id:'part-time',name:'One part-time organiser · 12 paid hours/week',paidHours:12,casual:false,volunteers:2,hours:3,note:'An ongoing part-time role. It can suit a semi-retired person, parent, student or another local member.'},
+  {id:'single-paid',name:'One paid organiser · 38 hours/week',paidHours:38,casual:false,volunteers:2,hours:3,note:'A single ongoing paid role, with voluntary support alongside it.'},
+  {id:'university-paid',name:'Paid university internship · 8 hours/week, 12 weeks',paidHours:8,casual:true,weeks:12,supervisorHours:2,volunteers:2,hours:3,placementHours:0,note:'A paid project in administration, research, design or technology; two paid supervisor hours a week are included.'},
+  {id:'course-placement',name:'University course placement · 8 hours/week, 12 weeks',paidHours:0,weeks:12,supervisorHours:2,volunteers:2,hours:3,placementHours:8,note:'A required, approved course placement with a learning plan and supervision. Twelve weeks of learning hours; two paid supervisor hours a week are budgeted.'},
+  {id:'school-paid',name:'Paid after-school assistant · 6 hours/week, 12 weeks',paidHours:6,casual:true,weeks:12,supervisorHours:1,volunteers:2,hours:3,placementHours:0,note:'For an eligible school student, outside school hours. Uses the adult casual benchmark for budgeting; one paid supervisor hour a week is included.'},
+  {id:'work-experience',name:'School work experience · one week',paidHours:0,weeks:1,supervisorHours:3,volunteers:2,hours:3,placementHours:20,note:'Twenty learning hours in a school-arranged work-experience week, with three paid supervisor hours budgeted. The school agrees the activities, supervision and cover.'},
+  {id:'example',name:'Staffing allowance from the rented example',useExample:true,volunteers:null,hours:null,note:'Keeps the original staffing allowance used in the selected premises example.'}
+];
+sources.push(
+  {id:'minimumWage',title:'Fair Work: minimum wages from July 2026',url:'https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/july-2026/20260701-minimum-wage-increase-media-release',date:'2026-07-01',note:'Adult national benchmark $26.44/hour; adult casual benchmark $33.05 including 25% loading. Award coverage and classification determine actual pay. These are a dated budgeting basis, not an assumed award classification.'},
+  {id:'placements',title:'Fair Work: student placements',url:'https://www.fairwork.gov.au/starting-employment/unpaid-work/student-placements',date:null,note:'Explains required and approved vocational placements and the conditions for unpaid course placements.'},
+  {id:'internships',title:'Fair Work: work experience and internships',url:'https://www.fairwork.gov.au/starting-employment/unpaid-work/work-experience-and-internships',date:null,note:'An internship that is employment is paid work. Learning placements and ordinary productive employment have different treatment.'},
+  {id:'youngWorkers',title:'Fair Work: young workers and minimum working age',url:'https://www.fairwork.gov.au/find-help-for/young-workers-and-students/minimum-working-age',date:null,note:'Minimum ages, school-hour restrictions and child employment rules depend on state or territory. The example does not assume one nationwide minimum age.'},
+  {id:'super',title:'ATO: super guarantee rates',url:'https://www.ato.gov.au/rates/key-superannuation-rates-and-thresholds/?anchor=Superguarantee',date:null,note:'The examples allow 12% super plus a separate 5% employer-cost buffer. The buffer is an assumption, not a published insurance, payroll tax or leave-cover rate.'}
+);
 sources.push(
   {id:'influence',title:'Grattan Institute: Who’s in the room?',url:'https://grattan.edu.au/report/whos-in-the-room/',date:'2018-09-23',note:'Research on unequal access to decision makers, organised interests and influence in Australian politics.'},
   {id:'partyHistory',title:'Parliamentary Education Office: origins of the major parties',url:'https://peo.gov.au/understand-our-parliament/your-questions-on-notice/questions/have-we-always-had-liberal-and-labor-as-the-major-parties',date:null,note:'Labor emerged from the trade union movement in the 1890s; the Liberal Party was founded in 1944.'},
@@ -142,6 +165,14 @@ function simpleFunding(scenario, months, sales, margin) {
 function volunteerEffort(count,hoursPerWeek,weeks){
   if(!Number.isInteger(count)||count<0||!Number.isFinite(hoursPerWeek)||hoursPerWeek<0||hoursPerWeek>168||!Number.isFinite(weeks)||weeks<0||weeks>520)throw new Error('Use a whole volunteer count and valid hours and weeks.');
   return {weekly:count*hoursPerWeek,total:count*hoursPerWeek*weeks};
+}
+function staffBudget(team,months,wage,exampleStaff=0){
+  const weeks=team.weeks===undefined?months*52/12:Math.min(team.weeks,months*52/12);
+  const multiplier=1+(wage.superPercent+wage.otherPercent)/100;
+  const employeeWeekly=(team.paidHours||0)*(team.casual?wage.casual:(wage.weekly?wage.weekly/38:wage.base));
+  const supervisorWeekly=(team.supervisorHours||0)*wage.casual;
+  const total=team.useExample?exampleStaff*months:(employeeWeekly+supervisorWeekly)*multiplier*weeks;
+  return {monthly:total/months,total,weeks,paidHours:(team.paidHours||0)*weeks,supervisorHours:(team.supervisorHours||0)*weeks,learningHours:(team.placementHours||0)*weeks};
 }
 function businessContribution(stream) {
   if ('sales' in stream) {
@@ -194,39 +225,51 @@ const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+
 function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
 if($('#scenario')){
-$('#scenario').innerHTML=locationScenarios.map(s=>'<option value="'+s.id+'"'+(s.id==='redlands'?' selected':'')+'>'+esc(s.name)+'</option>').join('');
-let current;
-let volunteerScenario;
-function renderPlan(){
-  try{
-    for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
-    const s=locationScenarios.find(s=>s.id===$('#scenario').value),months=Number($('#months').value);
-    const r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
-    current={s,months,r};say('plan-error','');say('sales-context',s.name+': '+money(r.cashRequired)+' over '+months+' months.');if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&months='+months;
-    say('scenario-description',s.place+'. '+s.area+'.');
-    put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Rent is a worked allowance to replace with a local quote.'));
-    put('office-stats',stat('Getting the door open',r.upfront,'Fit-out plus a refundable bond')+stat('Keeping it running',r.monthly,'Per month, including the staffing allowance')+stat('Cash for '+months+' months',r.cashRequired,'Includes setup, bond and the campaign allowance'));
-    if($('#office-volunteer-count')){
-      if(volunteerScenario!==s.id){$('#office-volunteer-count').value=s.volunteers;$('#office-volunteer-hours').value=s.hours;volunteerScenario=s.id;}
-      if(!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid||$('#office-volunteer-count').value===''||$('#office-volunteer-hours').value==='')throw new Error('Check volunteer numbers and weekly hours.');
-      const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
-      say('office-volunteers','Volunteer example: '+count+' people × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
-    }
-    const costs=[['Rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['Paid staffing',s.staff,'Monthly allowance'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Fit-out and signs',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash; allowance'],['Additional campaign budget',r.campaign,'Once; allowance']];
-    put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
-    put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this office example still to fund.</p>');
-    say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund the office.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
-  }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+  const renderLocations=group=>locationScenarios.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>'<option value="'+s.id+'">'+esc(s.name)+'</option>').join('');
+  $('#scenario').innerHTML='<optgroup label="Start small">'+renderLocations('Start small')+'</optgroup><optgroup label="Rented-space benchmarks">'+renderLocations('Rented-space benchmarks')+'</optgroup>';
+  $('#scenario').value='donated-room';
+  $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
+  $('#staffing').value='volunteer-team';
+  let current,volunteerScenario;
+  function renderPlan(){
+    try{
+      for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
+      const premise=locationScenarios.find(s=>s.id===$('#scenario').value),team=staffingOptions.find(t=>t.id===$('#staffing').value),months=Number($('#months').value);
+      const staffing=staffBudget(team,months,wageBenchmark,premise.staff);
+      const s={...premise,staff:staffing.monthly},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
+      current={s,team,staffing,months,r};say('plan-error','');
+      say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
+      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months;
+      say('scenario-description',s.place+'. '+s.area+'.');
+      say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; the budget spreads its cost across the selected period.':''));
+      put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Cash amounts are worked allowances.'));
+      put('office-stats',stat('Getting started',r.upfront,'Portable kit / fit-out plus any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
+      if($('#office-volunteer-count')){
+        const roster=s.id+'/'+team.id;
+        if(volunteerScenario!==roster){$('#office-volunteer-count').value=team.volunteers===null?premise.volunteers:team.volunteers;$('#office-volunteer-hours').value=team.hours===null?premise.hours:team.hours;volunteerScenario=roster;}
+        if(!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid||$('#office-volunteer-count').value===''||$('#office-volunteer-hours').value==='')throw new Error('Check volunteer numbers and weekly hours.');
+        const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
+        say('office-volunteers','Voluntary contribution: '+count+' '+(count===1?'person':'people')+' × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
+      }
+      const costs=[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Portable kit / fit-out',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
+      put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
+      const wageText=team.useExample?'The rented example’s staffing allowance is retained.':team.paidHours||team.supervisorHours?'Pay example: '+money(staffing.total)+' across '+Math.round(staffing.weeks)+' weeks. It includes 12% super and a 5% employer-cost allowance. Adult national benchmarks from July 2026 are used; the actual award and duties determine pay.':'No paid employee is included in this arrangement.';
+      say('staffing-cost-basis',wageText+(staffing.learningHours?' Student learning time: '+staffing.learningHours+' hours, kept separate from voluntary and paid hours.':''));
+      if($('#pathway-rows'))$('#pathway-rows').innerHTML=locationScenarios.filter(p=>p.tier==='Start small').map(p=>{const b=staffBudget(team,months,wageBenchmark,p.staff),r=simpleFunding({...p,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(r.monthly)+'</td><td class="num">'+money(r.cashRequired)+'</td></tr>';}).join('');
+      put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this example still to fund.</p>');
+      say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund this example.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
+    }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+  }
+  for(const id of ['scenario','staffing','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
+  const values=()=>Object.fromEntries(['scenario','staffing','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+  const key='p4a-simple-funding-v2';
+  if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}catch{say('plan-status','Use Download to keep a copy.');}};
+  if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-presence-example.json',{version:4,reviewed,inputs:values(),premises:current.s,people:current.team,peopleBudget:current.staffing,results:current.r});};
+  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}catch{}
+  const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(staffingOptions.some(t=>t.id===params.get('staffing')))$('#staffing').value=params.get('staffing');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
+  renderPlan();
 }
-for(const id of ['scenario','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
-const values=()=>Object.fromEntries(['scenario','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
-const key='p4a-simple-funding-v1';
-if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));$('#plan-status').textContent='Saved in this browser.';}catch{$('#plan-status').textContent='Use Download to keep a copy.';}};
-if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-office-example.json',{version:3,reviewed,inputs:values(),assumptions:current.s,results:current.r});};
-try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&['12','18','24'].includes(saved.months)){for(const id of ['scenario','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}}catch{}
-const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
-renderPlan();
-}
+
 
 if($('#annual-party')){
 $('#annual-party').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.party))].map(option).join(''));
