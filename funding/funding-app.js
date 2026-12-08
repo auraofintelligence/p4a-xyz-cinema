@@ -319,7 +319,7 @@ if($('#presence-choices')){
  try{
   const saved=JSON.parse(localStorage.getItem(key)||'null');
   if(saved){
-   if(saved.places?.some(l=>available.some(s=>s.id===l.id)))applyLines('place',available,saved.places);
+   if(Array.isArray(saved.places))applyLines('place',available,saved.places);
    if(saved.gear)applyLines('gear',equipmentItems,saved.gear);
    for(const id of ['staffing','months','mobile-days','kit-teams','sales','margin'])if(saved[id]!==undefined&&$('#'+id)&&(!$('#'+id).options||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];
   }else{
