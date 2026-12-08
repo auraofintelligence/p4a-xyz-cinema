@@ -176,3 +176,4 @@ export const equipmentItems = [
  {id:'screen-small',name:'2 m x 1 m modular LED system',cash:4000,note:'Eight 500 x 500 or four 500 x 1000 cabinets, controller, leads, support, spares and delivery. Direct-import allowance, not a factory quote.'},
  {id:'screen-large',name:'3 m x 2 m modular LED system',cash:9000,note:'Twenty-four 500 x 500 or twelve 500 x 1000 cabinets, controller, leads, support, spares and delivery. Direct-import allowance, not a factory quote.'}
 ];
+sources.push({id:'donorBlocks',title:'DonationWatch: free donor and industry visualisations, 2025 view',url:'https://donation.watch/en/australia/2025/donors',date:null,note:'External coloured treemaps name donors and recipients, with a separate industry view. Reviewed 8 December 2026 without a subscription. Uses its own year filters and coverage rules; industry categories are an enriched overlay on AEC data. Linked as a visual explorer, not added to the workbench totals.'});
