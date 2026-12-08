@@ -1,11 +1,12 @@
 # P4A funding
-A short public story, worked local-office examples and a simple sales-to-profit calculation.
+A short public story, worked local-office and volunteer examples and a simple sales-to-profit calculation.
 
 ## Pages
 - index.html: the story, from a Twinkle gripe to a public presence
 - offices.html: CBD, mainland suburban, regional and rural service-town examples
 - sales.html: monthly sales × net profit margin, with the selected office carried across
 - money.html: include/exclude comparisons, Palmer-backed parties, Climate 200, selected independent campaigns and public funding
+- people.html: reported volunteer headcounts and editable hours estimates
 - sources.html: sources and assumptions
 
 ## Data

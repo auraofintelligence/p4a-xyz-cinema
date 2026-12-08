@@ -16,6 +16,10 @@ export function simpleFunding(scenario, months, sales, margin) {
   const profit = sales * margin / 100;
   return {monthly, upfront, campaign, cashRequired, profit, gap:Math.max(0,cashRequired-profit*months), salesRequired:margin > 0 ? cashRequired / months / (margin/100) : null};
 }
+export function volunteerEffort(count,hoursPerWeek,weeks){
+  if(!Number.isInteger(count)||count<0||!Number.isFinite(hoursPerWeek)||hoursPerWeek<0||hoursPerWeek>168||!Number.isFinite(weeks)||weeks<0||weeks>520)throw new Error('Use a whole volunteer count and valid hours and weeks.');
+  return {weekly:count*hoursPerWeek,total:count*hoursPerWeek*weeks};
+}
 export function businessContribution(stream) {
   if ('sales' in stream) {
     const operating = stream.sales * stream.margin / 100;

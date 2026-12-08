@@ -80,6 +80,8 @@ export const independentCampaigns = [
   ['Allegra Spender','Wentworth',1927906,2124058],['Monique Ryan','Kooyong',1841237,2122231],['Zoe Daniel','Goldstein',1745039,1594345],['Sophie Scamps','Mackellar',1558960,1542030],['Kylea Tink','North Sydney',1825072,1379196],['Kate Chaney','Curtin',1333093,973224],['Zali Steggall','Warringah',888279,768323],['Helen Haines','Indi',366236,341870]
 ].map(([name,electorate,receipts,expenditure])=>({name,electorate,year:2022,receipts,expenditure,source:'ind22'}));
 export const comparisonGroups = ['Labor','Coalition','Greens','One Nation','Palmer-backed parties','Climate 200'];
+sources.push({id:'c200volunteers',title:'Climate 200: 2022 election recap and volunteer numbers',url:'https://www.climate200.com.au/2022-election',date:null,note:'Self-reported network figure: 18,953 volunteers, 166,086 doors knocked and 62,858 calls. These are separate activity measures. The page does not supply a total volunteer-hours figure or a unique-person counting method.'});
+export const volunteerRecords = [{year:2022,group:'Climate 200',scope:'Supported independent campaign network',count:18953,actualHours:null,source:'c200volunteers'}];
 export const comparisonPayments = [
   {year:2019,group:'Palmer-backed parties',entity:'United Australia Party',amount:89000000,source:'grattan25',rounded:true},
   {year:2022,group:'Palmer-backed parties',entity:'United Australia Party',amount:123492603,source:'uap22',rounded:false},

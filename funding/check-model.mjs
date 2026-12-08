@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding} from './model.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort} from './model.mjs';
 import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
@@ -32,6 +32,9 @@ assert.equal(simple.monthly,4000);assert.equal(simple.upfront,7000);assert.equal
 assert.equal(simpleFunding(locationScenarios[0],18,20000,0).salesRequired,null);
 assert.throws(()=>simpleFunding(locationScenarios[0],18,100,-1));
 assert.throws(()=>simpleFunding(locationScenarios[0],0,100,25));
+assert.deepEqual(volunteerEffort(8,3,78),{weekly:24,total:1872});
+assert.equal(volunteerEffort(18953,3,6).total,341154);
+assert.throws(()=>volunteerEffort(8,169,6));
 assert.equal(recipientGroup('Independent: Monique Ryan'),'Independents (selected)');assert.equal(recipientGroup('Trumpet of Patriots'),'Trumpet of Patriots');
 for(const f of fundingFlows)assert.ok(sources.some(s=>s.id===f.source));
 for(const s of locationScenarios){assert.ok(!/Minjerribah/.test(s.name));assert.ok(Number.isFinite(simpleFunding(s,18,20000,25).cashRequired));}

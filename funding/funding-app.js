@@ -83,6 +83,8 @@ const independentCampaigns = [
   ['Allegra Spender','Wentworth',1927906,2124058],['Monique Ryan','Kooyong',1841237,2122231],['Zoe Daniel','Goldstein',1745039,1594345],['Sophie Scamps','Mackellar',1558960,1542030],['Kylea Tink','North Sydney',1825072,1379196],['Kate Chaney','Curtin',1333093,973224],['Zali Steggall','Warringah',888279,768323],['Helen Haines','Indi',366236,341870]
 ].map(([name,electorate,receipts,expenditure])=>({name,electorate,year:2022,receipts,expenditure,source:'ind22'}));
 const comparisonGroups = ['Labor','Coalition','Greens','One Nation','Palmer-backed parties','Climate 200'];
+sources.push({id:'c200volunteers',title:'Climate 200: 2022 election recap and volunteer numbers',url:'https://www.climate200.com.au/2022-election',date:null,note:'Self-reported network figure: 18,953 volunteers, 166,086 doors knocked and 62,858 calls. These are separate activity measures. The page does not supply a total volunteer-hours figure or a unique-person counting method.'});
+const volunteerRecords = [{year:2022,group:'Climate 200',scope:'Supported independent campaign network',count:18953,actualHours:null,source:'c200volunteers'}];
 const comparisonPayments = [
   {year:2019,group:'Palmer-backed parties',entity:'United Australia Party',amount:89000000,source:'grattan25',rounded:true},
   {year:2022,group:'Palmer-backed parties',entity:'United Australia Party',amount:123492603,source:'uap22',rounded:false},
@@ -137,6 +139,10 @@ function simpleFunding(scenario, months, sales, margin) {
   const profit = sales * margin / 100;
   return {monthly, upfront, campaign, cashRequired, profit, gap:Math.max(0,cashRequired-profit*months), salesRequired:margin > 0 ? cashRequired / months / (margin/100) : null};
 }
+function volunteerEffort(count,hoursPerWeek,weeks){
+  if(!Number.isInteger(count)||count<0||!Number.isFinite(hoursPerWeek)||hoursPerWeek<0||hoursPerWeek>168||!Number.isFinite(weeks)||weeks<0||weeks>520)throw new Error('Use a whole volunteer count and valid hours and weeks.');
+  return {weekly:count*hoursPerWeek,total:count*hoursPerWeek*weeks};
+}
 function businessContribution(stream) {
   if ('sales' in stream) {
     const operating = stream.sales * stream.margin / 100;
@@ -190,6 +196,7 @@ function download(name,data){const url=URL.createObjectURL(new Blob([JSON.string
 if($('#scenario')){
 $('#scenario').innerHTML=locationScenarios.map(s=>'<option value="'+s.id+'"'+(s.id==='redlands'?' selected':'')+'>'+esc(s.name)+'</option>').join('');
 let current;
+let volunteerScenario;
 function renderPlan(){
   try{
     for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
@@ -199,13 +206,19 @@ function renderPlan(){
     say('scenario-description',s.place+'. '+s.area+'.');
     put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Rent is a worked allowance to replace with a local quote.'));
     put('office-stats',stat('Getting the door open',r.upfront,'Fit-out plus a refundable bond')+stat('Keeping it running',r.monthly,'Per month, including the staffing allowance')+stat('Cash for '+months+' months',r.cashRequired,'Includes setup, bond and the campaign allowance'));
+    if($('#office-volunteer-count')){
+      if(volunteerScenario!==s.id){$('#office-volunteer-count').value=s.volunteers;$('#office-volunteer-hours').value=s.hours;volunteerScenario=s.id;}
+      if(!$('#office-volunteer-count').validity.valid||!$('#office-volunteer-hours').validity.valid||$('#office-volunteer-count').value===''||$('#office-volunteer-hours').value==='')throw new Error('Check volunteer numbers and weekly hours.');
+      const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
+      say('office-volunteers','Volunteer example: '+count+' people × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
+    }
     const costs=[['Rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['Paid staffing',s.staff,'Monthly allowance'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Fit-out and signs',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash; allowance'],['Additional campaign budget',r.campaign,'Once; allowance']];
     put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
     put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this office example still to fund.</p>');
     say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund the office.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
   }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
 }
-for(const id of ['scenario','months','sales','margin'])$('#'+id)?.addEventListener('input',renderPlan);
+for(const id of ['scenario','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
 const values=()=>Object.fromEntries(['scenario','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
 const key='p4a-simple-funding-v1';
 if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));$('#plan-status').textContent='Saved in this browser.';}catch{$('#plan-status').textContent='Use Download to keep a copy.';}};
@@ -262,6 +275,24 @@ document.querySelectorAll('.funding-nav a').forEach(a=>{if(a.getAttribute('href'
 if(currentFile==='index.html'){
   const oldRoutes={'#benchmarks':'money.html','#annuals':'money.html','#assets':'money.html','#sources':'sources.html','#branch-offices':'offices.html','#offices':'offices.html','#business':'sales.html'};
   if(oldRoutes[location.hash])location.replace(oldRoutes[location.hash]);
+}
+
+
+if($('#people-choices')){
+  $('#people-choices').innerHTML=comparisonGroups.map((group,i)=>'<label for="people-group-'+i+'"><input id="people-group-'+i+'" type="checkbox" value="'+esc(group)+'"'+(['Palmer-backed parties','Climate 200'].includes(group)?' checked':'')+'>'+esc(group)+'</label>').join('');
+  const peopleChecks=[...$('#people-choices').querySelectorAll('input')];
+  function renderPeople(){
+    const year=Number($('#people-year').value),hours=Number($('#people-hours').value),weeks=Number($('#people-weeks').value),groups=peopleChecks.filter(c=>c.checked).map(c=>c.value);
+    const valid=$('#people-hours').value!==''&&$('#people-weeks').value!==''&&$('#people-hours').validity.valid&&$('#people-weeks').validity.valid;
+    $('#people-error').textContent=valid?'':'Enter weekly hours from 0 to 168 and weeks from 0 to 520.';
+    $('#people-rows').innerHTML=groups.map(group=>{
+      const record=volunteerRecords.find(r=>r.year===year&&r.group===group);
+      return '<tr><th scope="row">'+esc(group)+(record?'<small>'+esc(record.scope)+' · '+year+'</small>':'')+'</th><td class="num">'+(record?record.count.toLocaleString('en-AU'):'Not established')+'</td><td class="num">'+(record&&valid?Math.round(volunteerEffort(record.count,hours,weeks).total).toLocaleString('en-AU'):'—')+'</td><td>'+(record?sourceLink(record.source)+'<small>Self-reported headcount; hours are a worked estimate.</small>':'No sourced headcount in this release.')+'</td></tr>';
+    }).join('')||empty(4,'Choose organisations to compare.');
+  }
+  for(const c of peopleChecks)c.addEventListener('change',renderPeople);
+  for(const id of ['people-year','people-hours','people-weeks'])$('#'+id).addEventListener('input',renderPeople);
+  renderPeople();
 }
 
 
