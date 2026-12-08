@@ -166,3 +166,13 @@ sources.push(
  {id:'modularLED',title:'EagerLED: compatible 500 x 500 and 500 x 1000 outdoor cabinets',url:'https://www.eagerled.com/products/ea500h9-rental-led-board/',date:null,note:'Manufacturer example, not a purchase recommendation or price quote. Matched H9 cabinets can join; outdoor specification varies by model. Published outdoor power: 170-240 W/m2 average, 500-720 W/m2 maximum; 7.5 kg per 500 x 500 cabinet. Verify the selected configuration and both front and rear weather ratings.'},
  {id:'altoBattery',title:'Alto TX412B user guide',url:'https://imagescdn.juno.co.uk/manual/1072843-01U.pdf',date:null,note:'Manufacturer guide hosted by a retailer: battery life up to 10 hours at 70% volume. The founder reports already buying a speaker for A$600. That purchase price is a user-supplied example, not a live price or an acquired P4A asset.'}
 );
+
+export const equipmentItems = [
+ {id:'owned',name:'Existing or borrowed equipment',cash:0,note:'Reuse the PA, flags and market kit already available by agreement.'},
+ {id:'speaker',name:'Battery PA speaker',cash:600,note:'Per speaker. Founder’s reported Alto purchase price used as an allowance.'},
+ {id:'audio',name:'Microphones, stands and leads',cash:400,note:'One accessory pack; worked allowance.'},
+ {id:'flags',name:'Flags and banners',cash:400,note:'One reusable set; worked allowance.'},
+ {id:'stall',name:'Table, shade, charging and storage',cash:500,note:'One portable set; worked allowance.'},
+ {id:'screen-small',name:'2 m x 1 m modular LED system',cash:4000,note:'Eight 500 x 500 or four 500 x 1000 cabinets, controller, leads, support, spares and delivery. Direct-import allowance, not a factory quote.'},
+ {id:'screen-large',name:'3 m x 2 m modular LED system',cash:9000,note:'Twenty-four 500 x 500 or twelve 500 x 1000 cabinets, controller, leads, support, spares and delivery. Direct-import allowance, not a factory quote.'}
+];

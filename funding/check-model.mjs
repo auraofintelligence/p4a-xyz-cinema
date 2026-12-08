@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment} from './model.mjs';
-import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits,equipmentItems} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -75,3 +75,15 @@ assert.equal(sharedEquipment(locationScenarios.find(s=>s.id==='mobile-bus-buy'),
 assert.equal(simpleFunding(sharedEquipment(van4,rallyKits[0],1),18,0,25).cashRequired,14964);
 assert.throws(()=>sharedEquipment(van4,pool,0));
 console.log('PASS: one equipment pool, exact shared allocation, no repeated portable kit purchase, vehicle costs retained.');
+
+const loan=locationScenarios.find(s=>s.id==='mobile-van-loan');
+const mixed=combinePresence([{s:loan,quantity:2},{s:hireVan,quantity:1}],4);
+assert.equal(mixed.rent,260);assert.equal(mixed.outgoings,308*2+288);
+assert.equal(mixed.central,50);assert.equal(mixed.volunteerSupport,100);
+assert.equal(mixed.signage,1500);assert.equal(mixed.fitout,0);
+assert.equal(simpleFunding(mixed,18,0,25).cashRequired,27052);
+const mixedGear=equipmentBudget([{item:equipmentItems.find(i=>i.id==='speaker'),quantity:2},{item:equipmentItems.find(i=>i.id==='flags'),quantity:1}],3);
+assert.equal(mixedGear.pool,1600);assert.equal(mixedGear.share*3,1600);
+assert.throws(()=>combinePresence([],4));assert.throws(()=>combinePresence([{s:loan,quantity:0}],4));
+assert.throws(()=>equipmentBudget([{item:equipmentItems[0],quantity:1.5}],1));
+console.log('PASS: combined vehicles, quantities, one shared overhead and independently selected equipment.');

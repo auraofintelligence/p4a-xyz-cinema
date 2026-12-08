@@ -76,3 +76,29 @@ export function sharedEquipment(s,kit,teams=1){
  const setup=s.mobile&&s.id!=='mobile-bus-buy'?0:s.fitout;
  return {...s,fitout:setup,sharedKitCash:kit.cash/teams,kitId:kit.id,kitPoolCash:kit.cash,kitTeams:teams};
 }
+
+export function combinePresence(lines,days=4){
+ if(!lines.length)throw new Error('Choose at least one place or vehicle.');
+ const result={name:[],mobile:false,volunteers:0,hours:0};
+ const summed=['rent','outgoings','staff','fitout','bond','purchase','signage','busHire','busWrap'];
+ for(const k of [...summed,'volunteerSupport','central','monthlyAds','campaignAds'])result[k]=0;
+ for(const {s,quantity} of lines){
+  if(!Number.isInteger(quantity)||quantity<1||quantity>20)throw new Error('Use quantities from 1 to 20.');
+  const v=s.mobile?mobileScenario(s,days):s;
+  result.name.push((quantity>1?quantity+' x ':'')+v.name);
+  for(const k of summed)result[k]+=((k==='fitout'&&v.mobile&&v.id!=='mobile-bus-buy')?0:(v[k]||0))*quantity;
+  for(const k of ['volunteerSupport','central','monthlyAds','campaignAds'])result[k]=Math.max(result[k],v[k]||0);
+  result.volunteers=Math.max(result.volunteers,v.volunteers||0);result.hours=Math.max(result.hours,v.hours||0);
+ }
+ result.name=result.name.join(' + ');
+ return result;
+}
+export function equipmentBudget(lines,teams=1){
+ if(![1,2,3,4].includes(teams))throw new Error('Choose one to four collaborating teams.');
+ let pool=0;
+ for(const {item,quantity} of lines){
+  if(!Number.isInteger(quantity)||quantity<1||quantity>20)throw new Error('Use quantities from 1 to 20.');
+  pool+=item.cash*quantity;
+ }
+ return {pool,share:pool/teams,teams};
+}
