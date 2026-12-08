@@ -31,7 +31,7 @@ def verify(root=ROOT):
     paths = [row["path"] for row in inventory["pages"]]
     expected = {"https://p4a.xyz/" if path == "index.html" else "https://p4a.xyz/" + quote(path, safe="/.-_~") for path in paths}
     check(len(paths) == len(set(paths)) == inventory["pageCount"], "Inventory count or uniqueness differs")
-    actual = {"index.html"} | {path.relative_to(root).as_posix() for folder in ("pages", "states") for path in (root/folder).rglob("*.html")}
+    actual = {"index.html"} | {path.relative_to(root).as_posix() for folder in ("pages", "states", "funding") for path in (root/folder).rglob("*.html")}
     check(set(paths) == actual, "Public HTML routes changed; rebuild the human sitemap and discovery files")
     check((root/"pages/site-map.html").read_bytes() == (root/"content/rooms/site-map.html").read_bytes(), "Human sitemap source and public copy differ")
 

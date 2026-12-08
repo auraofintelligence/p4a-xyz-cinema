@@ -18,7 +18,7 @@ class Icons(HTMLParser):
             self.hrefs.append(attrs.get('href', ''))
 
 def verify(root=ROOT):
-    public = {'index.html'} | {p.relative_to(root).as_posix() for folder in ('pages', 'states') for p in (root/folder).rglob('*.html')}
+    public = {'index.html'} | {p.relative_to(root).as_posix() for folder in ('pages', 'states', 'funding') for p in (root/folder).rglob('*.html')}
     sources = {p.relative_to(root).as_posix() for p in (root/'content/rooms').glob('*.html')}
     errors = []
     assets = set()

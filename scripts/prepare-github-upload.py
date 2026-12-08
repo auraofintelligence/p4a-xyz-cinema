@@ -24,7 +24,7 @@ ROOT_FILES = {
     'LICENCE.md', 'LOCALISE_WITH_AN_AGENT.md', 'REFRESH_WITH_AN_AGENT.md',
     'SUPPLIER-INTAKE.md', 'robots.txt', 'sitemap.xml', 'llms.txt',
 }
-PUBLIC_DIRS = ('.github', 'assets', 'backend', 'content', 'documents', 'docs', 'pages',
+PUBLIC_DIRS = ('.github', 'assets', 'backend', 'content', 'documents', 'docs', 'funding', 'pages',
                'scripts', 'states', 'tools', 'qa/redland-20261017')
 BLOCKED_DIRS = {'.git', '__pycache__', 'node_modules', 'public-polish-browser',
                 'browser-profile', 'user-data-dir', 'tmp', 'upload-ready'}

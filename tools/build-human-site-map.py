@@ -4,7 +4,7 @@ from datetime import date
 import html, json, re, runpy
 
 ROOT = Path(__file__).resolve().parents[1]
-UPDATED = '2026-10-23'
+UPDATED = '2026-12-08'
 UPDATED_LABEL = date.fromisoformat(UPDATED).strftime('%d %B %Y').lstrip('0')
 STATE_NAMES = {'act':'Australian Capital Territory','nsw':'New South Wales','nt':'Northern Territory','qld':'Queensland','sa':'South Australia','tas':'Tasmania','vic':'Victoria','wa':'Western Australia'}
 GROUPS = {
@@ -20,6 +20,7 @@ GROUPS = {
  'systems': ('Systems and shared possibilities', 'How local questions connect to wider civic and economic patterns.'),
  'tools': ('Build, contribute and take part', 'Practical guides and browser-local drafting tools.'),
  'culture': ('Origins, music and imagination', 'Stories, lyric meanings and the ideas behind the project.'),
+ 'funding': ('Funding the work', 'Political money, office and mobile options, event equipment, people and income.'),
  'support': ('Support and design', 'Support options, gear and visual experiments.'),
  'state-rooms': ('State and territory rooms', 'Portals, histories, architecture and rulebooks. Victoria also has an electorate atlas and election guide.')
 }
@@ -32,6 +33,15 @@ EXPLICIT = {
  'support': ['colour-panel','deployment-gear','gear-store','test-store1']
 }
 LABELS = {
+ 'funding/index.html':'Funding',
+ 'funding/political-money.html':'Political money',
+ 'funding/offices.html':'Offices',
+ 'funding/mobile-offices.html':'Mobile offices',
+ 'funding/event-gear.html':'Rally and event gear',
+ 'funding/sales.html':'Sales and income',
+ 'funding/people.html':'People',
+ 'funding/sources.html':'Sources',
+
  'pages/your-relevance.html':'Start your P4A law map', 'index.html':'Home', 'pages/site-map.html':'Site map', 'pages/maps.html':'Geographic maps',
  'pages/states.html':'States and territories', 'pages/twinkle.html':'Twinkle hub and format rules',
  'pages/rabbit-hole.html':'Policy ideas: the full directory',
@@ -55,6 +65,7 @@ def clean(value):
  return html.unescape(re.sub('<[^>]+>', '', value)).strip()
 
 def group(path):
+ if path.startswith('funding/'): return 'funding'
  if '/redland/divisions/' in path and not path.endswith('/divisions/index.html'): return 'divisions'
  if path.startswith('states/qld/councils/redland/'): return 'redland'
  if path == 'states/qld/councils/index.html': return 'places'
@@ -69,7 +80,7 @@ def group(path):
   if stem in stems: return key
  return 'policies'
 
-routes = [ROOT/'index.html'] + sorted((ROOT/'pages').rglob('*.html')) + sorted((ROOT/'states').rglob('*.html'))
+routes = [ROOT/'index.html'] + sorted((ROOT/'pages').rglob('*.html')) + sorted((ROOT/'states').rglob('*.html')) + sorted((ROOT/'funding').glob('*.html'))
 inventory = []
 for file in routes:
  path = file.relative_to(ROOT).as_posix()

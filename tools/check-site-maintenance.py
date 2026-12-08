@@ -43,7 +43,10 @@ def main():
             assert len({p['id'] for p in report['routePartition']}) == len(report['routePartition'])
             # Historical audit totals remain historical; compare only latest audit to current inventory.
             if item is index['wholeSiteAudits'][-1]:
-                assert report['publicRouteCount'] == inventory['pageCount']
+                additions = [route for update in index['scopedUpdates'] if update['date'] > item['date'] for route in update.get('publicRoutesAdded', [])]
+                assert len(additions) == len(set(additions)), 'Repeated scoped route addition'
+                assert set(additions) <= set(routes), 'Scoped added route missing from inventory'
+                assert report['publicRouteCount'] + len(additions) == inventory['pageCount']
             def references(value):
                 if isinstance(value, dict):
                     for k, v in value.items():

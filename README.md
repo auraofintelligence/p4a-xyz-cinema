@@ -71,6 +71,7 @@ Start with the [human-readable site map](pages/site-map.html). It groups the who
 
 | I want to… | Start here |
 | --- | --- |
+| Plan how to fund the work | [Funding: political money, offices, people and income](funding/index.html) |
 | Find my place | [Councils and electorates](pages/places.html) → choose a jurisdiction and institution |
 | Explore the full local example | [Redlands](states/qld/councils/redland/index.html) → [choose a division](states/qld/councils/redland/divisions/index.html) |
 | Follow a connection | [Connected systems and public evidence](states/qld/councils/redland/explore/index.html) |

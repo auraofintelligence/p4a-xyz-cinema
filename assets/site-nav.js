@@ -171,6 +171,7 @@
       blurb: 'Where it becomes real: local builders, the L1 outreach kit and visible support.',
       links: [
         { href: 'pages/your-relevance.html', title: 'Start your law map', note: 'A private first step for prospective members: your life, laws and civic areas.' },
+        { href: 'funding/index.html', title: 'Funding', note: 'Political money, local offices, people and income to fund the work.' },
         { href: 'pages/starter-field-kit.html', title: 'Starter field kit', note: 'Market table, signs, QR trails, organiser basics.' },
         { href: 'pages/civic-twin-builders.html', title: 'Civic twin builders', note: 'L0 profiles, L1 meshes, L2 civic fronts.' },
         { href: 'pages/p4a-builder.html', title: 'P4A local builder', note: 'Build a self-similar local version of this site.' },
@@ -405,19 +406,20 @@
   };
   const isHome = norm(P + 'index.html') === here;
   const onStatePage = document.body.dataset.statePage || here.includes('/states/');
-  const found = findPage();
+  const fundingPage = here.startsWith(norm(P + 'funding/'));
+  const found = findPage() || (fundingPage ? {section: SECTIONS.find(s => s.id === 'ground'), link: {title: document.body.dataset.fundingTitle || 'Funding'}} : null);
   if (!isHome && !onStatePage && header) {
     const crumb = document.createElement('nav');
     crumb.className = 'crumb-strip';
     crumb.setAttribute('aria-label', 'You are here');
     const sectionLabel = found ? found.section.label : 'Rooms';
-    const pageLabel = found ? found.link.title : (document.querySelector('h1')?.textContent || document.title);
+    const pageLabel = fundingPage ? (document.body.dataset.fundingTitle || 'Funding') : found ? found.link.title : (document.querySelector('h1')?.textContent || document.title);
     crumb.innerHTML = `
       <a href="${P}index.html">Home</a>
       <span aria-hidden="true">/</span>
       <button type="button" data-crumb-index>${sectionLabel}</button>
       <span aria-hidden="true">/</span>
-      <strong aria-current="page">${pageLabel}</strong>`;
+      ${fundingPage && !isCurrent('funding/index.html') ? `<a href="${P}funding/index.html">Funding</a><span aria-hidden="true">/</span>` : ''}<strong aria-current="page">${pageLabel}</strong>`;
     header.insertAdjacentElement('afterend', crumb);
     crumb.querySelector('[data-crumb-index]').addEventListener('click', openIndex);
   }
@@ -447,6 +449,17 @@
       </div>`;
     }).join('');
     footer.insertAdjacentElement('afterbegin', explore);
+  });
+
+  /* Funding is a normal part of the public site, on every shared header. */
+  document.querySelectorAll('.site-nav').forEach(nav => {
+    let link = [...nav.querySelectorAll('a')].find(a => norm(a.href) === norm(P + 'funding/index.html'));
+    if (!link) {
+      link = document.createElement('a'); link.href = P + 'funding/index.html'; link.textContent = 'Funding';
+      const gear = [...nav.querySelectorAll('a')].find(a => norm(a.href) === norm(P + 'pages/deployment-gear.html'));
+      gear ? gear.before(link) : nav.append(link);
+    }
+    if (fundingPage) link.setAttribute('aria-current', 'page');
   });
 
   /* ---------- Mark current page in the static header nav ---------- */

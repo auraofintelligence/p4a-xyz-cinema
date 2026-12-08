@@ -33,6 +33,7 @@ GROUPS = OrderedDict([
     ("systems", ("Systems and shared possibilities", "Connect local questions to wider civic, economic and information systems.")),
     ("tools", ("Build, contribute and take part", "Guides and browser-local drafting tools; check each tool's own scope.")),
     ("culture", ("Origins, music and imagination", "Stories, lyric meanings and ideas behind the project.")),
+    ("funding", ("Funding the work", "Political money, offices, people, shared equipment and income.")),
     ("support", ("Support and design", "Support options, gear and visual experiments.")),
     ("state-rooms", ("State and territory rooms", "Portals, histories and rulebooks, including Victoria's existing atlas and election guide.")),
 ])
@@ -54,7 +55,7 @@ def public_inventory(root=ROOT):
         parts = PurePosixPath(path).parts
         if (path.startswith("/") or ".." in parts or "\\" in path
                 or "?" in path or "#" in path or not path.endswith(".html")
-                or not (path == "index.html" or parts[0] in ("pages", "states"))):
+                or not (path == "index.html" or parts[0] in ("pages", "states", "funding"))):
             raise ValueError("Not an explicit public HTML route: " + path)
         if not (root / path).is_file():
             raise ValueError("Public route does not exist: " + path)
