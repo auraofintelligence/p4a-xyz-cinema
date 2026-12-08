@@ -7,7 +7,20 @@ export function monthsBetween(start, end) {
     return d.toISOString().slice(0, 7);
   });
 }
+export function simpleFunding(scenario, months, sales, margin) {
+  if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
+  const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
+  const upfront = scenario.fitout + scenario.bond;
+  const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
+  const cashRequired = monthly * months + upfront + campaign;
+  const profit = sales * margin / 100;
+  return {monthly, upfront, campaign, cashRequired, profit, gap:Math.max(0,cashRequired-profit*months), salesRequired:margin > 0 ? cashRequired / months / (margin/100) : null};
+}
 export function businessContribution(stream) {
+  if ('sales' in stream) {
+    const operating = stream.sales * stream.margin / 100;
+    return {gross:stream.sales,operating,retained:0,transfer:Math.max(0,operating)};
+  }
   const gross = stream.units * stream.price;
   const operating = gross - stream.units * stream.unitCost - gross * stream.fee / 100 - stream.fixed;
   const available = Math.max(0, operating - stream.reserve);

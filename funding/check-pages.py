@@ -1,0 +1,27 @@
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+
+root=Path(__file__).parent
+class Page(HTMLParser):
+    def __init__(self,text):
+        super().__init__(); self.ids=[]; self.links=[]; self.headings=0; self.feed(text)
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if 'id' in a:self.ids.append(a['id'])
+        if tag=='h1':self.headings+=1
+        for key in ('src','href'):
+            if key in a:self.links.append(a[key])
+
+pages={p.name:Page(p.read_text(encoding='utf-8-sig')) for p in root.glob('*.html') if p.name in ('index.html','offices.html','sales.html','money.html','sources.html')}
+for name,page in pages.items():
+    assert len(page.ids)==len(set(page.ids)),f'Duplicate ID in {name}'
+    assert page.headings==1,f'Expected one main heading in {name}'
+    for link in page.links:
+        u=urlsplit(link)
+        if u.scheme or u.netloc:continue
+        target=unquote(u.path) or name
+        assert (root/target).exists(),f'Missing local target: {name} -> {target}'
+        if u.fragment and target in pages:assert u.fragment in pages[target].ids,f'Missing anchor: {name} -> {link}'
+assert len(pages)==5
+print('PASS: five pages, unique IDs, headings, local resources and cross-page links.')

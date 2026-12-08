@@ -1,66 +1,92 @@
-import {sources, elections, annuals, evidence, streamDefinitions, reviewed} from './data.mjs';
-import {forecast} from './model.mjs';
-const $=s=>document.querySelector(s);
-const money=n=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0}).format(n);
-const exact=n=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',minimumFractionDigits:2}).format(n);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const source=id=>sources.find(s=>s.id===id);
-const sourceLink=id=>`<a href="${source(id).url}">${esc(source(id).title)}</a>`;
-const empty=(n,text)=>`<tr><td colspan="${n}">${text}</td></tr>`;
-$('#election-stats').innerHTML=elections.map(e=>`<article class="funding-stat"><span>${e.year} · all eligible recipients</span><strong>${money(e.total)}</strong><span>${exact(e.total)} · ${sourceLink(e.source)}</span></article>`).join('');
-const recipientParty=name=>name.includes('Greens')?'Greens':name.startsWith('Nationals')?'Nationals':name.startsWith('Country Liberals')?'Country Liberals':name.split(' (')[0];
-function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value));const party=$('#election-party').value;const rows=e.recipients.filter(([name])=>party==='all'||recipientParty(name)===party);$('#election-rows').innerHTML=rows.map(([n,v])=>`<tr><th scope="row">${esc(n)}</th><td class="num">${exact(v)}<span class="bar" style="width:${100*v/Math.max(...e.recipients.map(x=>x[1]))}%" aria-hidden="true"></span></td><td>${sourceLink(e.source)}</td></tr>`).join('')||empty(3,'No matching recipient in this selected sample.');}
-$('#election-year').addEventListener('change',renderElections);$('#election-party').addEventListener('change',renderElections);renderElections();
-$('#annual-year').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.year))].map(y=>`<option>${y}</option>`).join(''));
-function renderAnnuals(){const p=$('#annual-party').value,y=$('#annual-year').value;$('#annual-rows').innerHTML=annuals.filter(a=>(p==='all'||a.party===p)&&(y==='all'||a.year===y)).map(a=>`<tr><th scope="row">${a.year}<small>${esc(a.entity)}</small></th><td class="num">${money(a.receipts)}</td><td class="num">${money(a.payments)}</td><td class="num">${money(a.debts)}</td><td><a href="${a.url}">AEC return</a></td></tr>`).join('')||empty(5,'No return sampled for this selection. This is a coverage gap.');}
-$('#annual-party').addEventListener('change',renderAnnuals);$('#annual-year').addEventListener('change',renderAnnuals);renderAnnuals();
-$('#asset-category').insertAdjacentHTML('beforeend',[...new Set(evidence.map(e=>e.category))].map(c=>`<option>${esc(c)}</option>`).join(''));
-function renderAssets(){const c=$('#asset-category').value,s=$('#asset-status').value,q=$('#asset-search').value.toLowerCase();const rows=evidence.filter(e=>(c==='all'||e.category===c)&&(s==='all'||e.status===s)&&JSON.stringify(e).toLowerCase().includes(q));$('#asset-count').textContent=`${rows.length} of ${evidence.length} initial research records`;$('#asset-rows').innerHTML=rows.map(e=>`<tr><th scope="row">${esc(e.party)}<small>${esc(e.category)}</small>${esc(e.item)}</th><td>${esc(e.period)}<small>Tenure: ${esc(e.tenure)}</small></td><td><span class="funding-badge">${esc(e.status)}</span><p>${e.amount===null?'Not established':money(e.amount)}</p>${sourceLink(e.source)}</td><td>${esc(e.gap)}</td></tr>`).join('')||empty(4,'No matching research record.');}
-['asset-category','asset-status','asset-search'].forEach(id=>$('#'+id).addEventListener('input',renderAssets));renderAssets();
-$('#source-list').innerHTML=sources.map(s=>`<details class="funding-source"><summary>${esc(s.title)}</summary><p>${s.date?'Source edition: '+esc(s.date):'Source publication date not asserted'} · Reviewed ${reviewed}</p><p>${esc(s.note)}</p><a href="${s.url}">Open source</a></details>`).join('');
+import {sources, elections, annuals, evidence, reviewed, recipientGroup, fundingFlows, independentCampaigns, locationScenarios, comparisonGroups, comparisonPayments} from './data.mjs';
+import {simpleFunding} from './model.mjs';
+const $ = selector => document.querySelector(selector);
+const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
+const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
+const money = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0}).format(value);
+const exact = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',minimumFractionDigits:2}).format(value);
+const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const source = id => sources.find(s=>s.id===id);
+const sourceLink = id => '<a href="'+source(id).url+'">'+esc(source(id).title)+'</a>';
+const option = value => '<option>'+esc(value)+'</option>';
+const empty = (columns,text) => '<tr><td colspan="'+columns+'">'+text+'</td></tr>';
+const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+'</span><strong>'+money(value)+'</strong><span>'+note+'</span></article>';
+function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
-const fields={
- 'period-fields':[
- ['start','Plan starts','month','2026-12'],['end','Plan ends / campaign surge','month','2028-05'],['officeOpen','Public offices open','month','2027-01'],['cash','Starting P4A cash (A$)','number','', 'Cash actually available; leave blank if unknown.']],
- 'office-fields':[
- ['offices','Number of public offices','number',1,'Editable planning quantity, not a commitment.'],['fitout','Fit-out / signage per office (A$)','number',''],['bond','Refundable bond per office (A$)','number',''],['rent','Monthly rent per office (A$)','number',''],['outgoings','Monthly utilities / insurance / IT per office (A$)','number',''],['staff','Monthly fully loaded paid staffing per office (A$)','number','','Include super, leave, payroll costs and coverage; award inputs are not supplied.'],['volunteerSupport','Monthly volunteer support per office (A$)','number','','Training, access, travel reimbursement and coordination.']],
- 'campaign-fields':[
- ['central','Monthly central admin / professional costs (A$)','number',''],['monthlyAds','Monthly standing advertising (A$)','number',''],['campaignAds','Additional campaign advertising / production (A$)','number',''],['busHire','Campaign bus hire, total (A$)','number',''],['busWrap','Campaign bus signage / wrap, total (A$)','number','']],
- 'receipt-fields':[
- ['donations','Monthly eligible donations (A$)','number',''],['membership','Monthly membership receipts (A$)','number',''],['fundraising','Monthly net fundraising receipts (A$)','number',''],['volunteers','Volunteer people across all offices','number',''],['hours','Hours per person per week','number','']]
-};
-const field=([id,label,type,value,note],stream=false)=>`<label for="${id}">${esc(label)}<input id="${id}" name="${id}" type="${type}" value="${value}" ${type==='number'?`min="0" max="${id.endsWith('-share')||id.endsWith('-fee')?100:1000000000}" step="${id==='offices'||id==='volunteers'?'1':'any'}" inputmode="decimal"`:'min="2026-12" max="2036-11"'} ${note?`aria-describedby="${id}-note"`:''}>${note?`<small id="${id}-note">${esc(note)}</small>`:''}</label>`;
-for(const [container,defs] of Object.entries(fields))$('#'+container).innerHTML=defs.map(f=>field(f)).join('');
-$('#business-fields').innerHTML=streamDefinitions.map((s,i)=>`<details ${i===0?'open':''}><summary>${esc(s.name)}</summary><p>${esc(s.note)} ${s.url?`<a href="${s.url}">Open associated planner</a>`:''}</p><div class="funding-fields">${[
- ['units',`Monthly ${s.unit}`,0],['price','Selling price per unit (A$)',''],['unitCost','Landed / variable cost per unit (A$)',''],['fee','Payment fees (%)',''],['fixed','Monthly business fixed costs (A$)',''],['reserve','Monthly tax / renewal / working-capital reserve (A$)',''],['share','Share of available surplus to P4A (%)',0]
- ].map(([key,label,v])=>field([s.id+'-'+key,label,'number',v])).join('')}</div></details>`).join('');
-const allInputs=[...$('#plan-form').querySelectorAll('input')];
-const defaults=Object.fromEntries(allInputs.map(i=>[i.id,i.value]));
-const numeric=id=>Number($('#'+id).value||0);
-function collect(){const p=Object.fromEntries(Object.values(fields).flat().map(([id,,type])=>[id,type==='month'?$('#'+id).value:numeric(id)]));p.streams=streamDefinitions.map(s=>Object.fromEntries(['units','price','unitCost','fee','fixed','reserve','share'].map(k=>[k,numeric(s.id+'-'+k)])));return p;}
-let latest;
-function renderPlan(){latest=null;try{
- for(const input of allInputs){if(!input.validity.valid)throw new Error('Check '+input.labels[0].textContent.trim()+': enter a valid non-negative value within the allowed range.');if(input.type==='number'&&input.value!==''&&!Number.isFinite(Number(input.value)))throw new Error('Enter finite numbers.');}
- if(!Number.isInteger(numeric('offices'))||!Number.isInteger(numeric('volunteers')))throw new Error('Office and volunteer counts must be whole numbers.');
- const p=collect(),r=forecast(p); latest={p,r};$('#plan-error').textContent='';
- const blanks=allInputs.filter(i=>i.value==='').length;
- const losing=r.streams.map((s,i)=>s.operating<0?streamDefinitions[i].name:null).filter(Boolean);
- $('#plan-completeness').textContent=(blanks?`${blanks} financial or activity inputs are blank. Totals are incomplete; blanks are treated as zero for calculation. `:'All inputs are filled, but remain unverified planning assumptions. ')+(p.offices===0?'No public offices are funded in this scenario. ':'')+(losing.length?`Business losses require separate funding: ${losing.join(', ')}. `:'')+'2028 timing is illustrative and editable. No public-election reimbursement is assumed.';
- $('#plan-results').innerHTML=[['Additional cash needed',r.extraCash,'Amount needed to keep every month at or above zero'],['Public office costs',r.officeCost,`${p.offices} office(s) × ${r.officeMonths} open month(s), plus fit-out`],['Monthly business transfers',r.monthlyTransfer,'After costs, reserves and your transfer shares']].map(([label,n,note])=>`<article class="funding-stat"><span>${label}</span><strong>${money(n)}</strong><span>${note}</span></article>`).join('');
- $('#office-results').innerHTML=`<p>Plan: <strong>${p.start} to ${p.end}</strong> (${r.rows.length} months). Offices open <strong>${p.officeOpen}</strong>, ${r.officeMonths-1} months before the final planning month.</p><p>Total modelled P4A costs: <strong>${money(r.totalCosts)}</strong>. Refundable bonds locked separately: <strong>${money(r.bondLocked)}</strong>. Closing P4A cash: <strong class="${r.closing<0?'negative':''}">${money(r.closing)}</strong>.</p><p>Security deposits are cash requirements, not operating expenses. No bond recovery, resale, loan, public funding, or unconfirmed grant is assumed. Exit and make-good costs remain to be quoted.</p>`;
- $('#business-results').innerHTML=r.streams.map((b,i)=>`<p><strong>${esc(streamDefinitions[i].name)}</strong><br>Sales ${money(b.gross)} / operating result <span class="${b.operating<0?'negative':''}">${money(b.operating)}</span> / transfer ${money(b.transfer)} per month.</p>`).join('')+`<p>Volunteer contribution: <strong>${Math.round(r.volunteerHours).toLocaleString('en-AU')} hours</strong> during office operation. No monetary value assigned. Public outcomes and actual opening hours still need records.</p>`;
- $('#cash-rows').innerHTML=r.rows.map(row=>`<tr><th scope="row">${row.month}</th>${['opening','income','costs','bond','closing'].map(k=>`<td class="num ${row[k]<0?'negative':''}">${money(row[k])}</td>`).join('')}</tr>`).join('');
- }catch(e){$('#plan-error').textContent=e.message;$('#plan-results').innerHTML='';$('#cash-rows').innerHTML='';$('#office-results').textContent='Correct the input error to calculate.';$('#business-results').textContent='';$('#plan-completeness').textContent='Calculation paused until the inputs are valid.';}}
-$('#plan-form').addEventListener('submit',e=>e.preventDefault());$('#plan-form').addEventListener('input',renderPlan);
-const storageKey='p4a-funding-v1';
-const status=text=>$('#plan-status').textContent=text;
-const snapshot=()=>({version:1,savedAt:new Date().toISOString(),assumptions:Object.fromEntries(allInputs.map(i=>[i.id,i.value]))});
-function restore(data){if(data.version!==1||!data.assumptions||typeof data.assumptions!=='object')throw new Error('This is not a version 1 P4A funding plan.');const values=Object.fromEntries(allInputs.map(i=>{const v=data.assumptions[i.id];if(typeof v!=='string')throw new Error('Plan is missing a valid input: '+i.id);if(i.type==='month'&&!/^20\d{2}-(0[1-9]|1[0-2])$/.test(v))throw new Error('Invalid planning month.');if(i.type==='number'&&v!==''&&(!Number.isFinite(Number(v))||Number(v)<0||Number(v)>Number(i.max)))throw new Error('Invalid amount: '+i.id);return [i.id,v];}));for(const input of allInputs)input.value=values[input.id];renderPlan();}
-function download(name,data,type='application/json'){const blob=new Blob([typeof data==='string'?data:JSON.stringify(data,null,2)],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-$('#save-plan').onclick=()=>{if(!latest)return status('Correct the input error before saving.');try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));status('Saved on this browser. Download a copy for a portable record.');}catch{status('Browser storage is unavailable; use Download plan JSON.');}};
-$('#export-plan').onclick=()=>{if(!latest)return status('Correct the input error before downloading.');download('p4a-funding-plan.json',snapshot());status('Downloaded editable planning assumptions.');};
-$('#import-plan').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>100000)throw new Error('Plan file is too large.');restore(JSON.parse(await f.text()));status('Imported plan. Review inputs, then Save if you want to keep it in this browser.');}catch(err){status(err.message);}finally{e.target.value='';}};
-$('#reset-plan').onclick=()=>{for(const input of allInputs)input.value=defaults[input.id];try{localStorage.removeItem(storageKey);}catch{}renderPlan();status('Reset to the initial zero-income plan. Saved browser copy removed.');};
-$('#download-months').onclick=()=>{if(!latest)return status('Correct the input error before exporting.');download('p4a-monthly-cash.csv','Month,Opening AUD,Receipts AUD,Costs AUD,Bond locked AUD,Closing AUD\r\n'+latest.r.rows.map(r=>[r.month,...['opening','income','costs','bond','closing'].map(k=>r[k].toFixed(2))].join(',')).join('\r\n'),'text/csv');};
-$('#download-evidence').onclick=()=>download('p4a-political-funding-evidence.json',{version:1,reviewed,sources,elections,annuals,evidence});
-try{const saved=localStorage.getItem(storageKey);if(saved){restore(JSON.parse(saved));status('Restored your saved browser plan. These remain editable assumptions.');}else renderPlan();}catch{renderPlan();status('Saved browser data could not be restored. Default inputs loaded.');}
+if($('#scenario')){
+$('#scenario').innerHTML=locationScenarios.map(s=>'<option value="'+s.id+'"'+(s.id==='redlands'?' selected':'')+'>'+esc(s.name)+'</option>').join('');
+let current;
+function renderPlan(){
+  try{
+    for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
+    const s=locationScenarios.find(s=>s.id===$('#scenario').value),months=Number($('#months').value);
+    const r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
+    current={s,months,r};say('plan-error','');say('sales-context',s.name+': '+money(r.cashRequired)+' over '+months+' months.');if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&months='+months;
+    say('scenario-description',s.place+'. '+s.area+'.');
+    put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Rent is a worked allowance to replace with a local quote.'));
+    put('office-stats',stat('Getting the door open',r.upfront,'Fit-out plus a refundable bond')+stat('Keeping it running',r.monthly,'Per month, including the staffing allowance')+stat('Cash for '+months+' months',r.cashRequired,'Includes setup, bond and the campaign allowance'));
+    const costs=[['Rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['Paid staffing',s.staff,'Monthly allowance'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Fit-out and signs',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash; allowance'],['Additional campaign budget',r.campaign,'Once; allowance']];
+    put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
+    put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this office example still to fund.</p>');
+    say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund the office.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
+  }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+}
+for(const id of ['scenario','months','sales','margin'])$('#'+id)?.addEventListener('input',renderPlan);
+const values=()=>Object.fromEntries(['scenario','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+const key='p4a-simple-funding-v1';
+if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));$('#plan-status').textContent='Saved in this browser.';}catch{$('#plan-status').textContent='Use Download to keep a copy.';}};
+if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-office-example.json',{version:3,reviewed,inputs:values(),assumptions:current.s,results:current.r});};
+try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&['12','18','24'].includes(saved.months)){for(const id of ['scenario','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}}catch{}
+const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
+renderPlan();
+}
+
+if($('#annual-party')){
+$('#annual-party').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.party))].map(option).join(''));
+$('#annual-year').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.year))].sort().map(option).join(''));
+function renderAnnuals(){
+  const p=$('#annual-party').value,y=$('#annual-year').value;
+  const rows=annuals.filter(a=>(p==='all'||a.party===p)&&(y==='all'||a.year===y)).sort((a,b)=>b.year.localeCompare(a.year));
+  $('#annual-rows').innerHTML=rows.map(a=>'<tr><th scope="row">'+esc(a.year)+'<small>'+esc(a.entity)+'</small></th><td class="num">'+(a.note?.startsWith('Approximately')?'About ':'')+money(a.payments)+'</td><td><a href="'+a.url+'">'+(a.secondary?'Secondary report':'AEC record')+'</a>'+(a.note?'<small>'+esc(a.note)+'</small>':'')+'</td></tr>').join('')||empty(3,'No sampled return for this selection.');
+}
+for(const id of ['annual-party','annual-year'])$('#'+id).addEventListener('change',renderAnnuals);renderAnnuals();
+}
+if($('#independent-rows'))$('#independent-rows').innerHTML=independentCampaigns.map(c=>'<tr><th scope="row">'+esc(c.name)+'<small>'+esc(c.electorate)+' · '+c.year+'</small></th><td class="num">'+money(c.expenditure)+'</td><td>'+sourceLink(c.source)+'</td></tr>').join('');
+function renderFlows(){const group=$('#flow-group').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(f.period)+'<small>'+esc(f.metric)+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
+if($('#flow-group')){$('#flow-group').addEventListener('change',renderFlows);renderFlows();}
+if($('#election-party')){
+$('#election-party').insertAdjacentHTML('beforeend',[...new Set(elections.flatMap(e=>e.recipients.map(([name])=>recipientGroup(name))))].map(option).join(''));
+function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value)),party=$('#election-party').value;$('#election-rows').innerHTML=e.recipients.filter(([name])=>party==='all'||recipientGroup(name)===party).map(([name,amount])=>'<tr><th scope="row">'+esc(name)+'</th><td class="num">'+exact(amount)+'</td><td>'+sourceLink(e.source)+'</td></tr>').join('')||empty(3,'No recipient in this year’s selected sample.');}
+for(const id of ['election-year','election-party'])$('#'+id).addEventListener('change',renderElections);renderElections();
+}
+if($('#source-list'))$('#source-list').innerHTML=sources.map(s=>'<details class="funding-source"><summary>'+esc(s.title)+'</summary><p>'+esc(s.note)+'</p><p>'+(s.date?'Source edition: '+esc(s.date)+' · ':'')+'Reviewed '+reviewed+'</p><a href="'+s.url+'">Open source</a></details>').join('');
+if($('#download-evidence'))$('#download-evidence').onclick=()=>download('p4a-funding-research.json',{reviewed,sources,elections,annuals,fundingFlows,independentCampaigns,evidence});
+
+
+if($('#compare-choices')){
+  const selected=new Set(['Palmer-backed parties','Climate 200']);
+  $('#compare-choices').innerHTML=comparisonGroups.map((group,i)=>'<label for="group-'+i+'"><input type="checkbox" id="group-'+i+'" value="'+esc(group)+'"'+(selected.has(group)?' checked':'')+'>'+esc(group)+'</label>').join('');
+  const checks=[...$('#compare-choices').querySelectorAll('input')];
+  function renderComparison(){
+    const year=Number($('#compare-year').value),groups=checks.filter(c=>c.checked).map(c=>c.value);
+    const rows=comparisonPayments.filter(r=>r.year===year&&groups.includes(r.group));
+    const largest=Math.max(1,...rows.map(r=>r.amount));
+    $('#comparison-rows').innerHTML=rows.map(r=>'<tr><th scope="row">'+esc(r.group)+'<small>'+esc(r.entity)+' · '+(year-1)+'–'+String(year).slice(-2)+'</small></th><td class="num comparison-amount">'+(r.rounded?'About ':'')+money(r.amount)+'<span class="comparison-bar" style="width:'+(r.amount/largest*100)+'%" aria-hidden="true"></span></td><td>'+sourceLink(r.source)+'</td></tr>').join('')||empty(3,groups.length?'No figure in this year’s selected records.':'Choose organisations to compare.');
+    const absent=groups.filter(g=>!rows.some(r=>r.group===g));
+    $('#comparison-coverage').textContent=absent.length?'Not yet sourced for '+year+': '+absent.join(', ')+'. Missing is not zero.':rows.length+' selected record'+(rows.length===1?'':'s')+'. Figures retain each source’s grouping; party branch totals and a funding body’s accounts serve different roles.';
+  }
+  function choose(groups){for(const c of checks)c.checked=groups.includes(c.value);renderComparison();}
+  for(const c of checks)c.addEventListener('change',renderComparison);
+  $('#compare-year').addEventListener('change',renderComparison);
+  $('#compare-majors').onclick=()=>choose(['Labor','Coalition']);
+  $('#compare-palmer-climate').onclick=()=>choose(['Palmer-backed parties','Climate 200']);
+  $('#compare-clear').onclick=()=>choose([]);
+  renderComparison();
+}
+const currentFile=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.funding-nav a').forEach(a=>{if(a.getAttribute('href')===currentFile)a.setAttribute('aria-current','page');});
+if(currentFile==='index.html'){
+  const oldRoutes={'#benchmarks':'money.html','#annuals':'money.html','#assets':'money.html','#sources':'sources.html','#branch-offices':'offices.html','#offices':'offices.html','#business':'sales.html'};
+  if(oldRoutes[location.hash])location.replace(oldRoutes[location.hash]);
+}
+

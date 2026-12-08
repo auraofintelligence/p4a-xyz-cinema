@@ -1,31 +1,32 @@
-# P4A political funding workbench
+# P4A funding
+A short public story, worked local-office examples and a simple sales-to-profit calculation.
 
-Specialist branch of P4A the Purple Party for Australia. Built from `p4a-xyz-cinema` commit `4b1a5ac8`. The standalone static output is this `funding/` directory. The original P4A homepage and unrelated pages remain intact.
+## Pages
+- index.html: the story, from a Twinkle gripe to a public presence
+- offices.html: CBD, mainland suburban, regional and rural service-town examples
+- sales.html: monthly sales × net profit margin, with the selected office carried across
+- money.html: include/exclude comparisons, Palmer-backed parties, Climate 200, selected independent campaigns and public funding
+- sources.html: sources and assumptions
 
-The first release includes sourced 2019, 2022 and 2025 public funding; selected federal annual returns; a searchable asset and expenditure research register; and a monthly office/business funding planner. Early public branch offices are an explicit user requirement. The editable 2028 planning month is not an asserted election date.
+## Data
+data.mjs preserves entity names, reporting periods and source types. Party-wide comparison figures from Grattan are rounded and attributed. They are separate from the sampled federal-entity returns. Climate 200 is a significant third party, not a party or the sum of all independent campaigns. Donations, payments and public reimbursements are not added together.
 
-## Preview and checks
+The 2021–22 Climate 200 figures use the AEC review’s amended totals. 2024–25 Climate 200 and Australian Federation Party figures from Political Tracker are labelled secondary AEC-derived reports. Missing data is not zero.
 
-Open `index.html` directly, or serve this directory: `python -m http.server 8765 --bind 127.0.0.1`.
+Office examples contain advertised-rent snapshots for Cleveland and Toowoomba; other amounts are worked allowances. Sydney CBD and rural shared-space rents are assumptions. Office selection is based on access across an electorate, not the founder’s home. No Minjerribah office is proposed.
 
-After editing `data.mjs`, `model.mjs` or `app.mjs`, run `node build.mjs`. Commit the generated `funding-app.js` with its sources. The page uses this classic script so browsers can load the figures and planner even from a `file://` URL. The election party dropdown groups branch recipients without combining their individual figures.
+## Calculation
+simpleFunding in model.mjs calculates setup plus bond, recurring costs and a campaign allowance over the selected months. Bonds are cash tied up, not an operating expense. Sales × margin estimates profit available to P4A. The remaining amount is a funding gap across the period, not a month-by-month solvency forecast. Setup money is needed before later profits arrive. The margin input incorporates business costs and any profit kept by the business.
 
-Run `node check-model.mjs`, `node --check app.mjs` and `node --check assets/site-nav.js`. Browser review must include office timing, business transfers, JSON round-trip, CSV export, filtering, shared Index, narrow screens and invalid inputs.
+## Build and verify
+Run node build.mjs after editing data.mjs, model.mjs or app.mjs.
+Run node check-model.mjs, node --check funding-app.js and python check-pages.py.
+The generated classic script supports direct local-file loading as well as hosting. Browser-control policy prevents automated file:// review; live HTTP pages are browser-tested.
 
-## Data and money
+## Design and hosting
+styles.css and fonts remain copied from p4a-xyz-cinema commit 4b1a5ac8. funding.css adds this site’s layout. The shared P4A navigation retains its themes, shortcuts and eight-state footer; only the family URL prefix is adapted.
+Cloudflare Pages project: p4a-funding; branch: codex/political-funding-2028; build output: funding; no build command or dependencies needed.
+The main p4a.xyz site is unchanged. Earlier browser plans under the old storage key are not erased. New simple examples save under p4a-simple-funding-v1.
 
-`data.mjs` contains the reviewed numerical sample, source register and explicit evidence gaps. `model.mjs` owns calculations. `app.mjs` manages the UI. Unknown research amounts stay `null`. Blank planning amounts are visibly incomplete and temporarily calculated as zero. No assumed business sales, political gifts or public reimbursement is preloaded.
+Preserve LICENCE.md and third-party source rights. Research snapshot: 8 December 2026, Australia/Brisbane.
 
-P4A cash records business transfers once, after commercial costs, reserves and the selected transfer share. Bonds are locked cash, not operating costs. Business losses remain obligations of the business and are flagged separately. No bond recovery is assumed within the plan. The planner has flat monthly streams, with office setup in its opening month and the campaign surge in the final month. It is not a full inventory, payroll, tax or multi-entity accounting system. Quotes, monthly historical invoices, consolidated party figures and operating evidence still need collection.
-
-## Design and navigation
-
-`styles.css` and the two variable fonts are copied byte-for-byte from the source commit. `funding.css` only adds the specialist layout. `assets/site-nav.js` is the shared family navigation, with its single destination prefix changed to `https://p4a.xyz/`. Its themes, order, shortcuts, search and eight-state footer remain inherited. `assets/external-links.js` is inherited unchanged. Future shared style or nav updates should be copied deliberately and reviewed, not fetched invisibly at runtime.
-
-## Hosting
-
-Cloudflare Pages: build command empty, build output directory `funding`, production branch `codex/political-funding-2028`. This creates a separate funding site. Do not change the p4a.xyz custom domain or the main site's branch. No dependencies, API keys, backend or paid service is required. Use only the deployable files; exclude this README and check script from the upload if doing a manual direct upload.
-
-## Rights
-
-Preserve `LICENCE.md`, the Strange But True Public Source Licence, and third-party source rights. Review snapshot: 8 December 2026, Australia/Brisbane. Primary numerical sources include the AEC; annual-return amendments and rules may change after this snapshot.

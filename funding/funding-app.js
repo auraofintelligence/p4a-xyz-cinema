@@ -18,6 +18,34 @@ const details = {
   2022:[['Labor (Federal)',27104944.03],['Liberal (Federal)',26550112.02],['Nationals NSW',2401012.16],['Nationals Victoria',1044340.71],['Nationals WA',26692.24],['Country Liberals NT',182154.14],['Greens Victoria',3023677.14],['Greens NSW',2961026.14],['Queensland Greens',2204033.40],['Greens Federal',1401351.35],['Greens WA',1170451.81],['One Nation',3003118.86]],
   2025:[['Labor (Federal)',36999384.08],['Liberal (Federal)',28235699.46],['Nationals NSW',2429326.33],['Nationals Victoria',1462229.34],['Nationals WA',155965.93],['Country Liberals NT',239522.25],['Greens Victoria',3569616.01],['Greens NSW',3670962.37],['Queensland Greens',2397487.77],['Greens Federal',1668519.22],['Greens WA',1353438.38],['One Nation',6078750.36]]
 };
+sources.push(
+  {id:'uap22',title:'AEC: United Australia Party 2021–22 annual return',url:'https://transparency.aec.gov.au/AnnualPoliticalParty/ReturnDetail?returnId=64219',date:null,note:'Primary return: gross annual payments $123,492,603. This is not its $1,925,262.31 public funding reimbursement.'},
+  {id:'grattan25',title:'Grattan Institute: Election 2025, where the money came from',url:'https://grattan.edu.au/news/election-2025-where-the-money-came-from/',date:'2026-02-02',note:'Secondary analysis of AEC data. Reports rounded Palmer-backed party expenditure of $89m (2019), $123m (2022), and $53m (2025). Preserve the financial-year basis; these are not itemised advertising invoices.'},
+  {id:'afp25',title:'Political Tracker: Australian Federation Party 2024–25',url:'https://political-tracker.com/donations/recipients/Australian%20Federation%20Party',date:null,note:'Secondary AEC-derived annual-return figures. Historical recipient name is preserved; the 2025 campaign used Trumpet of Patriots. Primary return and amendment reconciliation remains to be linked.'},
+  {id:'c200audit',title:'AEC: Climate 200 2021–22 compliance review',url:'https://www.aec.gov.au/Parties_and_Representatives/compliance/files/2025/Compliance-Review-Report-2021-2022-Climate-200-Pty-Limited.pdf',date:'2025-09',note:'Printed page 6 specifies amended receipts $13,570,755 and payments $12,797,184, replacing earlier $12.97m / $12.92m headlines. Debt was not extracted here.'},
+  {id:'c20022',title:'AEC: Climate 200 2022 election donor return',url:'https://transparency.aec.gov.au/Donor/ReturnDetail?eventId=27966&returnId=62811',date:null,note:'Election-return donations made and received have a different scope from annual totals. Do not add them to annual payments.'},
+  {id:'c20025election',title:'AEC: Climate 200 2025 election donor return',url:'https://transparency.aec.gov.au/Donor/ReturnDetail?eventId=31496&returnId=80329',date:null,note:'Election donor return: donations made $10,857,934; received $9,458,559. These are not a combined teal campaign spending total.'},
+  {id:'c20025annual',title:'AEC: Climate 200 2024–25 annual donor return',url:'https://transparency.aec.gov.au/AnnualDonor/ReturnDetail?returnId=83219',date:null,note:'Records $2,709,200 in donations to significant third parties. This annual donor category is not the whole election candidate-support total.'},
+  {id:'c20025',title:'Political Tracker: Climate 200 2024–25 annual finances and donors',url:'https://political-tracker.com/donations/recipients/Climate%20200%20Pty%20Limited',date:null,note:'Secondary AEC-derived receipt-side figures, including named donors. Do not combine with donor-side reports or allocate an individual donor’s money to a candidate without transaction evidence.'},
+  {id:'ind22',title:'Parliamentary Library: 2022 independent candidate receipts and expenditure',url:'https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Research_Papers/2024-25/2022_Australian_Federal_Election',date:null,note:'Table 16 reproduces AEC candidate returns. Candidate electoral expenditure is a different metric and reporting scope from gross party annual payments.'},
+  {id:'c200faq',title:'Climate 200: funding and organisational explanation',url:'https://www.climate200.com.au/contact',date:null,note:'Organisation’s own description: a fundraising and support body, not a political party; describes contributions from thousands of people and matched campaign funding. “Teal” is a descriptive label, not one registered party.'},
+  {id:'mapsProperty',title:'Department of Finance: parliamentary office property management',url:'https://maps.finance.gov.au/offices-resources-and-budgets/office-management-property',date:null,note:'MaPS manages Commonwealth leases for electorate and other parliamentary offices. These are distinct from a party branch’s own premises.'},
+  {id:'nswAccounts',title:'NSW Electoral Commission: registered parties and audited accounts',url:'https://elections.nsw.gov.au/political-participants/political-parties/what-is-a-party/registered-political-parties',date:null,note:'Describes audited annual financial statement requirements and exceptions. State accounts can provide asset and lease leads; they do not prove the title to each occupied office.'},
+  {id:'partyBusiness',title:'European Political Science Review: parties’ commercial activities',url:'https://www.cambridge.org/core/journals/european-political-science-review/article/new-old-ways-of-financing-the-party-exploring-the-commercial-activities-of-modern-political-parties/605F85668AA708DF6471008C85841B7F',date:'2024',note:'Historical research includes Labor’s John Curtin House investment vehicle and property activity. This is not a current title register or a valuation of every party property.'},
+  {id:'clevelandRent',title:'Advertised Cleveland office / retail lease, 2/32 Middle Street',url:'https://www.lease.com.au/listing/offices-2-32-middle-street-cleveland-qld-4163-85203',date:null,note:'Observed 8 December 2026: 110 m², advertised $50,000 per year plus GST. Source editions show differing update dates. Availability, permitted political use, outgoings and final lease terms are unconfirmed.'},
+  {id:'regionalRent',title:'Go Regional: regional retail asking-rent examples',url:'https://goregional.com.au/for-rent/property-type/retail?page=3&type%5B0%5D=ret',date:null,note:'Observed listing page showed Shop 4/12 Russell Street, Toowoomba, 55 m² at $13,200 yearly plus GST; a search edition showed $13,800. Example uses $13,200. These are asking-rent snapshots, not a quotation or availability confirmation.'}
+);
+details[2019].push(['United Australia Party',638802],['Independent: Zali Steggall',110333.70],['Independent: Helen Haines',90021.98]);
+details[2022].push(['United Australia Party',1925262.31],['David Pocock (registered party)',176023.08],['Independent: Zali Steggall',121898.45],['Independent: Helen Haines',120403.57],['Independent: Monique Ryan',120356.91],['Independent: Sophie Scamps',109927.74],['Independent: Zoe Daniel',98536.91],['Independent: Allegra Spender',92694.34],['Independent: Kate Chaney',90164.99],['Independent: Kylea Tink',71325.98]);
+details[2025].push(['Trumpet of Patriots',262865.34],['David Pocock (registered party)',389102],['Independent: Zali Steggall',154367.74],['Independent: Helen Haines',151432.08],['Independent: Sophie Scamps',143844.05],['Independent: Allegra Spender',136401.62],['Independent: Monique Ryan',131901.63],['Independent: Zoe Daniel',120314.74],['Independent: Kate Chaney',114961.47],['Independent: Nicolette Boele',102626.27],['Independent: Jessie Price',91828.32]);
+function recipientGroup(name){
+  if(name.startsWith('Independent:'))return 'Independents (selected)';
+  if(name.includes('Greens'))return 'Greens';
+  if(name.startsWith('Nationals'))return 'Nationals';
+  if(name.startsWith('Country Liberals'))return 'Country Liberals';
+  if(name.startsWith('David Pocock'))return 'David Pocock';
+  return name.split(' (')[0];
+}
 const elections = [
   {year:2019,date:'2019-05-18',total:69622617.44,parties:68610761.40,independents:1011856.04,source:'aec19'},
   {year:2022,date:'2022-05-21',total:75876944.42,parties:73984748.25,independents:1892196.17,source:'aec22'},
@@ -34,10 +62,49 @@ const annuals = [
   {year:'2024-25',party:'Labor',entity:'Australian Labor Party (ALP), federal entity',receipts:71858506,payments:71117925,debts:216864,url:ret(80596)},
   {year:'2024-25',party:'Liberal',entity:'Liberal Party of Australia, federal entity',receipts:53226829,payments:52781603,debts:3075900,url:ret(83679)}
 ];
+annuals.push(
+  {year:'2018-19',party:'United Australia Party',entity:'United Australia Party; rounded secondary report',receipts:null,payments:89000000,debts:null,url:sourceUrl('grattan25'),note:'Approximately $89m; Grattan’s rounded AEC-based report. Not an exact invoice total.',secondary:true},
+  {year:'2021-22',party:'United Australia Party',entity:'United Australia Party',receipts:116857807,payments:123492603,debts:10082222,url:ret(64219)},
+  {year:'2024-25',party:'Trumpet of Patriots',entity:'Australian Federation Party; 2025 campaign name Trumpet of Patriots',receipts:54081977,payments:53430463,debts:1220594,url:sourceUrl('afp25'),note:'Secondary AEC-derived figures; historical entity name retained.',secondary:true},
+  {year:'2021-22',party:'Climate 200',entity:'Climate 200 Pty Limited; significant third party',receipts:13570755,payments:12797184,debts:null,url:sourceUrl('c200audit'),note:'Amended totals specified by the AEC’s September 2025 review; debt not extracted.'},
+  {year:'2022-23',party:'Climate 200',entity:'Climate 200 Pty Limited; significant third party',receipts:4692390,payments:3546326,debts:74765,url:'https://transparency.aec.gov.au/AnnualSignificantThirdParty/ReturnDetail?returnId=66106'},
+  {year:'2023-24',party:'Climate 200',entity:'Climate 200 Pty Limited; significant third party',receipts:5990106,payments:4607225,debts:79361,url:'https://transparency.aec.gov.au/AnnualSignificantThirdParty/ReturnDetail?returnId=69717'},
+  {year:'2024-25',party:'Climate 200',entity:'Climate 200 Pty Limited; significant third party',receipts:23601925,payments:25868532,debts:1206673,url:sourceUrl('c20025'),note:'Secondary AEC-derived annual figures. Payments include more than candidate gifts.',secondary:true}
+);
+function sourceUrl(id){return sources.find(s=>s.id===id).url;}
+const fundingFlows = [
+  {group:'Palmer-backed parties',period:'2024-25',from:'Mineralogy Pty Ltd',to:'Australian Federation Party / Trumpet of Patriots',metric:'Donations received by party',amount:54079910,source:'afp25',note:'Secondary, receipt-side sum. This overlaps the party’s annual receipts and is not extra expenditure.'},
+  ...[['Scott Farquhar',1500000],['Michael Cannon-Brookes',1300000],['Keldoulis Investments Pty Ltd',1554216],['Clifford Obrecht',500000]].map(([from,amount])=>({group:'Climate 200 & independents',period:'2024-25',from,to:'Climate 200 Pty Limited',metric:'Donations received',amount,source:'c20025',note:'Secondary AEC-derived receipt-side figure. Not all Climate 200 donors are shown; onward use by a particular candidate is not established.'})),
+  {group:'Climate 200 & independents',period:'2022 election return',from:'Climate 200 Pty Limited',to:'Recipients in its election donor return',metric:'Donations made',amount:5958496,source:'c20022',note:'Election-return total; overlaps annual accounts. Do not add to annual payments.'},
+  {group:'Climate 200 & independents',period:'2025 election return',from:'Climate 200 Pty Limited',to:'Recipients in its election donor return',metric:'Donations made',amount:10857934,source:'c20025election',note:'Election-return total. Not the combined spending of all teal or independent campaigns.'},
+  {group:'Climate 200 & independents',period:'2024-25 annual donor return',from:'Climate 200 Pty Limited',to:'Significant third parties',metric:'Donations made, annual category',amount:2709200,source:'c20025annual',note:'Different category and reporting scope from the election donor total; no combined grand total is calculated.'}
+];
+const independentCampaigns = [
+  ['Allegra Spender','Wentworth',1927906,2124058],['Monique Ryan','Kooyong',1841237,2122231],['Zoe Daniel','Goldstein',1745039,1594345],['Sophie Scamps','Mackellar',1558960,1542030],['Kylea Tink','North Sydney',1825072,1379196],['Kate Chaney','Curtin',1333093,973224],['Zali Steggall','Warringah',888279,768323],['Helen Haines','Indi',366236,341870]
+].map(([name,electorate,receipts,expenditure])=>({name,electorate,year:2022,receipts,expenditure,source:'ind22'}));
+const comparisonGroups = ['Labor','Coalition','Greens','One Nation','Palmer-backed parties','Climate 200'];
+const comparisonPayments = [
+  {year:2019,group:'Palmer-backed parties',entity:'United Australia Party',amount:89000000,source:'grattan25',rounded:true},
+  {year:2022,group:'Palmer-backed parties',entity:'United Australia Party',amount:123492603,source:'uap22',rounded:false},
+  {year:2022,group:'Climate 200',entity:'Climate 200 Pty Limited',amount:12797184,source:'c200audit',rounded:false},
+  ...[['Labor','Labor party branches',160000000],['Coalition','Liberal / National coalition parties',212000000],['Greens','Greens party branches',40000000],['One Nation','One Nation',3000000],['Palmer-backed parties','Trumpet of Patriots',53000000]].map(([group,entity,amount])=>({year:2025,group,entity,amount,source:'grattan25',rounded:true})),
+  {year:2025,group:'Climate 200',entity:'Climate 200 Pty Limited',amount:25868532,source:'c20025',rounded:false}
+];
+const locationScenarios = [
+  {id:'sydney-cbd',name:'Sydney CBD office',place:'Capital-city CBD',area:'100 m² assumed; office floor, street frontage unconfirmed',basis:'Worked allowance, not a market quote',rent:7500,outgoings:1500,staff:12000,volunteerSupport:500,fitout:30000,bond:22500,central:1500,monthlyAds:2000,campaignAds:30000,busHire:0,busWrap:0,volunteers:10,hours:3,source:null},
+  {id:'redlands',name:'Mainland Redlands shopfront',place:'Cleveland service centre',area:'110 m² advertised office / retail',basis:'Advertised rent $50,000/year + GST; other amounts are worked allowances',rent:50000/12,outgoings:900,staff:7000,volunteerSupport:400,fitout:15000,bond:12500,central:700,monthlyAds:800,campaignAds:12000,busHire:0,busWrap:0,volunteers:8,hours:3,source:'clevelandRent'},
+  {id:'toowoomba',name:'Regional town shopfront',place:'Toowoomba city centre',area:'55 m² advertised retail',basis:'Observed listing rent $13,200/year + GST; other amounts are worked allowances',rent:1100,outgoings:600,staff:5500,volunteerSupport:350,fitout:10000,bond:3300,central:500,monthlyAds:500,campaignAds:8000,busHire:0,busWrap:0,volunteers:6,hours:3,source:'regionalRent'},
+  {id:'rural-hub',name:'Rural electorate service-town hub',place:'Shared public space in a service town; location to select',area:'40 m² shared-space allowance; travel and outreach required',basis:'Worked allowance, not a market quote',rent:600,outgoings:350,staff:3000,volunteerSupport:650,fitout:5000,bond:1800,central:350,monthlyAds:350,campaignAds:6000,busHire:0,busWrap:0,volunteers:5,hours:4,source:null}
+];
+sources.push(
+  {id:'influence',title:'Grattan Institute: Who’s in the room?',url:'https://grattan.edu.au/report/whos-in-the-room/',date:'2018-09-23',note:'Research on unequal access to decision makers, organised interests and influence in Australian politics.'},
+  {id:'partyHistory',title:'Parliamentary Education Office: origins of the major parties',url:'https://peo.gov.au/understand-our-parliament/your-questions-on-notice/questions/have-we-always-had-liberal-and-labor-as-the-major-parties',date:null,note:'Labor emerged from the trade union movement in the 1890s; the Liberal Party was founded in 1944.'},
+  {id:'fundingHistory',title:'Parliamentary inquiry: public funding and disclosure history',url:'https://www.aph.gov.au/Parliamentary_Business/Committees/House_of_Representatives_Committees?url=em%2Fpolitical+funding%2Freport%2Ffinal+report.pdf',date:null,note:'Records the introduction of Commonwealth election public funding and disclosure in 1984.'}
+);
 const evidence = [
   {party:'Liberal',category:'Offices',item:'Federal Secretariat, R.G. Menzies House',period:'Standing organisation; historical source reviewed 2026',status:'Use evidenced',amount:null,tenure:'Unknown',source:'libOffice',gap:'Obtain title/lease, owning legal entity, value, annual occupancy and staffing costs. This is party HQ, not a parliamentary electorate office.'},
   {party:'Liberal',category:'Buses & vehicles',item:'2025 campaign bus',period:'2025 campaign',status:'Use evidenced',amount:null,tenure:'Unknown',source:'bus',gap:'Obtain hire contract or asset record, signage/wrap, driver, fuel, insurance and travel costs. Appearance proves use only.'},
-  ...['Labor','Liberal','Nationals / LNP / CLP','Greens'].flatMap(party=>[
+  ...['Labor','Liberal','Nationals / LNP / CLP','Greens','United Australia Party / Trumpet of Patriots','Climate 200 / independent campaigns'].flatMap(party=>[
     {party,category:'Offices',item:'Public branches, permanent HQ and temporary campaign rooms',period:'2016–2028 research queue',status:'Evidence gap',amount:null,tenure:'Unknown',source:'annual',gap:'Separate party premises from taxpayer-funded MP offices. Identify legal occupier, owned/rented/donated use, opening/closing months, bond, fit-out, rent and outgoings.'},
     {party,category:'Staff & volunteers',item:'Employees, contractors and voluntary work',period:'2016–2028 research queue',status:'Evidence gap',amount:null,tenure:'Not applicable',source:'annual',gap:'Record FTE, employment period, salary, on-costs and contractors. Keep consented volunteer hours separate from cash and from paid work.'},
     {party,category:'Advertising',item:'TV, radio, print, outdoor, digital and production',period:'2019 / 2022 / 2025; monthly timing pending',status:'Evidence gap',amount:null,tenure:'Not applicable',source:'annual',gap:'Reconcile media invoices and platform libraries; ranges and estimates stay labelled. Do not add ad-library estimates to already inclusive party payments.'},
@@ -61,7 +128,20 @@ function monthsBetween(start, end) {
     return d.toISOString().slice(0, 7);
   });
 }
+function simpleFunding(scenario, months, sales, margin) {
+  if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
+  const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
+  const upfront = scenario.fitout + scenario.bond;
+  const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
+  const cashRequired = monthly * months + upfront + campaign;
+  const profit = sales * margin / 100;
+  return {monthly, upfront, campaign, cashRequired, profit, gap:Math.max(0,cashRequired-profit*months), salesRequired:margin > 0 ? cashRequired / months / (margin/100) : null};
+}
 function businessContribution(stream) {
+  if ('sales' in stream) {
+    const operating = stream.sales * stream.margin / 100;
+    return {gross:stream.sales,operating,retained:0,transfer:Math.max(0,operating)};
+  }
   const gross = stream.units * stream.price;
   const operating = gross - stream.units * stream.unitCost - gross * stream.fee / 100 - stream.fixed;
   const available = Math.max(0, operating - stream.reserve);
@@ -94,69 +174,95 @@ function forecast(p) {
     volunteerHours: p.volunteers * p.hours * 52 / 12 * months.filter(m=>m >= p.officeOpen).length};
 }
 
-const $=s=>document.querySelector(s);
-const money=n=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0}).format(n);
-const exact=n=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',minimumFractionDigits:2}).format(n);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const source=id=>sources.find(s=>s.id===id);
-const sourceLink=id=>`<a href="${source(id).url}">${esc(source(id).title)}</a>`;
-const empty=(n,text)=>`<tr><td colspan="${n}">${text}</td></tr>`;
-$('#election-stats').innerHTML=elections.map(e=>`<article class="funding-stat"><span>${e.year} · all eligible recipients</span><strong>${money(e.total)}</strong><span>${exact(e.total)} · ${sourceLink(e.source)}</span></article>`).join('');
-const recipientParty=name=>name.includes('Greens')?'Greens':name.startsWith('Nationals')?'Nationals':name.startsWith('Country Liberals')?'Country Liberals':name.split(' (')[0];
-function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value));const party=$('#election-party').value;const rows=e.recipients.filter(([name])=>party==='all'||recipientParty(name)===party);$('#election-rows').innerHTML=rows.map(([n,v])=>`<tr><th scope="row">${esc(n)}</th><td class="num">${exact(v)}<span class="bar" style="width:${100*v/Math.max(...e.recipients.map(x=>x[1]))}%" aria-hidden="true"></span></td><td>${sourceLink(e.source)}</td></tr>`).join('')||empty(3,'No matching recipient in this selected sample.');}
-$('#election-year').addEventListener('change',renderElections);$('#election-party').addEventListener('change',renderElections);renderElections();
-$('#annual-year').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.year))].map(y=>`<option>${y}</option>`).join(''));
-function renderAnnuals(){const p=$('#annual-party').value,y=$('#annual-year').value;$('#annual-rows').innerHTML=annuals.filter(a=>(p==='all'||a.party===p)&&(y==='all'||a.year===y)).map(a=>`<tr><th scope="row">${a.year}<small>${esc(a.entity)}</small></th><td class="num">${money(a.receipts)}</td><td class="num">${money(a.payments)}</td><td class="num">${money(a.debts)}</td><td><a href="${a.url}">AEC return</a></td></tr>`).join('')||empty(5,'No return sampled for this selection. This is a coverage gap.');}
-$('#annual-party').addEventListener('change',renderAnnuals);$('#annual-year').addEventListener('change',renderAnnuals);renderAnnuals();
-$('#asset-category').insertAdjacentHTML('beforeend',[...new Set(evidence.map(e=>e.category))].map(c=>`<option>${esc(c)}</option>`).join(''));
-function renderAssets(){const c=$('#asset-category').value,s=$('#asset-status').value,q=$('#asset-search').value.toLowerCase();const rows=evidence.filter(e=>(c==='all'||e.category===c)&&(s==='all'||e.status===s)&&JSON.stringify(e).toLowerCase().includes(q));$('#asset-count').textContent=`${rows.length} of ${evidence.length} initial research records`;$('#asset-rows').innerHTML=rows.map(e=>`<tr><th scope="row">${esc(e.party)}<small>${esc(e.category)}</small>${esc(e.item)}</th><td>${esc(e.period)}<small>Tenure: ${esc(e.tenure)}</small></td><td><span class="funding-badge">${esc(e.status)}</span><p>${e.amount===null?'Not established':money(e.amount)}</p>${sourceLink(e.source)}</td><td>${esc(e.gap)}</td></tr>`).join('')||empty(4,'No matching research record.');}
-['asset-category','asset-status','asset-search'].forEach(id=>$('#'+id).addEventListener('input',renderAssets));renderAssets();
-$('#source-list').innerHTML=sources.map(s=>`<details class="funding-source"><summary>${esc(s.title)}</summary><p>${s.date?'Source edition: '+esc(s.date):'Source publication date not asserted'} · Reviewed ${reviewed}</p><p>${esc(s.note)}</p><a href="${s.url}">Open source</a></details>`).join('');
+const $ = selector => document.querySelector(selector);
+const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
+const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
+const money = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:0}).format(value);
+const exact = value => new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',minimumFractionDigits:2}).format(value);
+const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const source = id => sources.find(s=>s.id===id);
+const sourceLink = id => '<a href="'+source(id).url+'">'+esc(source(id).title)+'</a>';
+const option = value => '<option>'+esc(value)+'</option>';
+const empty = (columns,text) => '<tr><td colspan="'+columns+'">'+text+'</td></tr>';
+const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+'</span><strong>'+money(value)+'</strong><span>'+note+'</span></article>';
+function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
-const fields={
- 'period-fields':[
- ['start','Plan starts','month','2026-12'],['end','Plan ends / campaign surge','month','2028-05'],['officeOpen','Public offices open','month','2027-01'],['cash','Starting P4A cash (A$)','number','', 'Cash actually available; leave blank if unknown.']],
- 'office-fields':[
- ['offices','Number of public offices','number',1,'Editable planning quantity, not a commitment.'],['fitout','Fit-out / signage per office (A$)','number',''],['bond','Refundable bond per office (A$)','number',''],['rent','Monthly rent per office (A$)','number',''],['outgoings','Monthly utilities / insurance / IT per office (A$)','number',''],['staff','Monthly fully loaded paid staffing per office (A$)','number','','Include super, leave, payroll costs and coverage; award inputs are not supplied.'],['volunteerSupport','Monthly volunteer support per office (A$)','number','','Training, access, travel reimbursement and coordination.']],
- 'campaign-fields':[
- ['central','Monthly central admin / professional costs (A$)','number',''],['monthlyAds','Monthly standing advertising (A$)','number',''],['campaignAds','Additional campaign advertising / production (A$)','number',''],['busHire','Campaign bus hire, total (A$)','number',''],['busWrap','Campaign bus signage / wrap, total (A$)','number','']],
- 'receipt-fields':[
- ['donations','Monthly eligible donations (A$)','number',''],['membership','Monthly membership receipts (A$)','number',''],['fundraising','Monthly net fundraising receipts (A$)','number',''],['volunteers','Volunteer people across all offices','number',''],['hours','Hours per person per week','number','']]
-};
-const field=([id,label,type,value,note],stream=false)=>`<label for="${id}">${esc(label)}<input id="${id}" name="${id}" type="${type}" value="${value}" ${type==='number'?`min="0" max="${id.endsWith('-share')||id.endsWith('-fee')?100:1000000000}" step="${id==='offices'||id==='volunteers'?'1':'any'}" inputmode="decimal"`:'min="2026-12" max="2036-11"'} ${note?`aria-describedby="${id}-note"`:''}>${note?`<small id="${id}-note">${esc(note)}</small>`:''}</label>`;
-for(const [container,defs] of Object.entries(fields))$('#'+container).innerHTML=defs.map(f=>field(f)).join('');
-$('#business-fields').innerHTML=streamDefinitions.map((s,i)=>`<details ${i===0?'open':''}><summary>${esc(s.name)}</summary><p>${esc(s.note)} ${s.url?`<a href="${s.url}">Open associated planner</a>`:''}</p><div class="funding-fields">${[
- ['units',`Monthly ${s.unit}`,0],['price','Selling price per unit (A$)',''],['unitCost','Landed / variable cost per unit (A$)',''],['fee','Payment fees (%)',''],['fixed','Monthly business fixed costs (A$)',''],['reserve','Monthly tax / renewal / working-capital reserve (A$)',''],['share','Share of available surplus to P4A (%)',0]
- ].map(([key,label,v])=>field([s.id+'-'+key,label,'number',v])).join('')}</div></details>`).join('');
-const allInputs=[...$('#plan-form').querySelectorAll('input')];
-const defaults=Object.fromEntries(allInputs.map(i=>[i.id,i.value]));
-const numeric=id=>Number($('#'+id).value||0);
-function collect(){const p=Object.fromEntries(Object.values(fields).flat().map(([id,,type])=>[id,type==='month'?$('#'+id).value:numeric(id)]));p.streams=streamDefinitions.map(s=>Object.fromEntries(['units','price','unitCost','fee','fixed','reserve','share'].map(k=>[k,numeric(s.id+'-'+k)])));return p;}
-let latest;
-function renderPlan(){latest=null;try{
- for(const input of allInputs){if(!input.validity.valid)throw new Error('Check '+input.labels[0].textContent.trim()+': enter a valid non-negative value within the allowed range.');if(input.type==='number'&&input.value!==''&&!Number.isFinite(Number(input.value)))throw new Error('Enter finite numbers.');}
- if(!Number.isInteger(numeric('offices'))||!Number.isInteger(numeric('volunteers')))throw new Error('Office and volunteer counts must be whole numbers.');
- const p=collect(),r=forecast(p); latest={p,r};$('#plan-error').textContent='';
- const blanks=allInputs.filter(i=>i.value==='').length;
- const losing=r.streams.map((s,i)=>s.operating<0?streamDefinitions[i].name:null).filter(Boolean);
- $('#plan-completeness').textContent=(blanks?`${blanks} financial or activity inputs are blank. Totals are incomplete; blanks are treated as zero for calculation. `:'All inputs are filled, but remain unverified planning assumptions. ')+(p.offices===0?'No public offices are funded in this scenario. ':'')+(losing.length?`Business losses require separate funding: ${losing.join(', ')}. `:'')+'2028 timing is illustrative and editable. No public-election reimbursement is assumed.';
- $('#plan-results').innerHTML=[['Additional cash needed',r.extraCash,'Amount needed to keep every month at or above zero'],['Public office costs',r.officeCost,`${p.offices} office(s) × ${r.officeMonths} open month(s), plus fit-out`],['Monthly business transfers',r.monthlyTransfer,'After costs, reserves and your transfer shares']].map(([label,n,note])=>`<article class="funding-stat"><span>${label}</span><strong>${money(n)}</strong><span>${note}</span></article>`).join('');
- $('#office-results').innerHTML=`<p>Plan: <strong>${p.start} to ${p.end}</strong> (${r.rows.length} months). Offices open <strong>${p.officeOpen}</strong>, ${r.officeMonths-1} months before the final planning month.</p><p>Total modelled P4A costs: <strong>${money(r.totalCosts)}</strong>. Refundable bonds locked separately: <strong>${money(r.bondLocked)}</strong>. Closing P4A cash: <strong class="${r.closing<0?'negative':''}">${money(r.closing)}</strong>.</p><p>Security deposits are cash requirements, not operating expenses. No bond recovery, resale, loan, public funding, or unconfirmed grant is assumed. Exit and make-good costs remain to be quoted.</p>`;
- $('#business-results').innerHTML=r.streams.map((b,i)=>`<p><strong>${esc(streamDefinitions[i].name)}</strong><br>Sales ${money(b.gross)} / operating result <span class="${b.operating<0?'negative':''}">${money(b.operating)}</span> / transfer ${money(b.transfer)} per month.</p>`).join('')+`<p>Volunteer contribution: <strong>${Math.round(r.volunteerHours).toLocaleString('en-AU')} hours</strong> during office operation. No monetary value assigned. Public outcomes and actual opening hours still need records.</p>`;
- $('#cash-rows').innerHTML=r.rows.map(row=>`<tr><th scope="row">${row.month}</th>${['opening','income','costs','bond','closing'].map(k=>`<td class="num ${row[k]<0?'negative':''}">${money(row[k])}</td>`).join('')}</tr>`).join('');
- }catch(e){$('#plan-error').textContent=e.message;$('#plan-results').innerHTML='';$('#cash-rows').innerHTML='';$('#office-results').textContent='Correct the input error to calculate.';$('#business-results').textContent='';$('#plan-completeness').textContent='Calculation paused until the inputs are valid.';}}
-$('#plan-form').addEventListener('submit',e=>e.preventDefault());$('#plan-form').addEventListener('input',renderPlan);
-const storageKey='p4a-funding-v1';
-const status=text=>$('#plan-status').textContent=text;
-const snapshot=()=>({version:1,savedAt:new Date().toISOString(),assumptions:Object.fromEntries(allInputs.map(i=>[i.id,i.value]))});
-function restore(data){if(data.version!==1||!data.assumptions||typeof data.assumptions!=='object')throw new Error('This is not a version 1 P4A funding plan.');const values=Object.fromEntries(allInputs.map(i=>{const v=data.assumptions[i.id];if(typeof v!=='string')throw new Error('Plan is missing a valid input: '+i.id);if(i.type==='month'&&!/^20\d{2}-(0[1-9]|1[0-2])$/.test(v))throw new Error('Invalid planning month.');if(i.type==='number'&&v!==''&&(!Number.isFinite(Number(v))||Number(v)<0||Number(v)>Number(i.max)))throw new Error('Invalid amount: '+i.id);return [i.id,v];}));for(const input of allInputs)input.value=values[input.id];renderPlan();}
-function download(name,data,type='application/json'){const blob=new Blob([typeof data==='string'?data:JSON.stringify(data,null,2)],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-$('#save-plan').onclick=()=>{if(!latest)return status('Correct the input error before saving.');try{localStorage.setItem(storageKey,JSON.stringify(snapshot()));status('Saved on this browser. Download a copy for a portable record.');}catch{status('Browser storage is unavailable; use Download plan JSON.');}};
-$('#export-plan').onclick=()=>{if(!latest)return status('Correct the input error before downloading.');download('p4a-funding-plan.json',snapshot());status('Downloaded editable planning assumptions.');};
-$('#import-plan').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>100000)throw new Error('Plan file is too large.');restore(JSON.parse(await f.text()));status('Imported plan. Review inputs, then Save if you want to keep it in this browser.');}catch(err){status(err.message);}finally{e.target.value='';}};
-$('#reset-plan').onclick=()=>{for(const input of allInputs)input.value=defaults[input.id];try{localStorage.removeItem(storageKey);}catch{}renderPlan();status('Reset to the initial zero-income plan. Saved browser copy removed.');};
-$('#download-months').onclick=()=>{if(!latest)return status('Correct the input error before exporting.');download('p4a-monthly-cash.csv','Month,Opening AUD,Receipts AUD,Costs AUD,Bond locked AUD,Closing AUD\r\n'+latest.r.rows.map(r=>[r.month,...['opening','income','costs','bond','closing'].map(k=>r[k].toFixed(2))].join(',')).join('\r\n'),'text/csv');};
-$('#download-evidence').onclick=()=>download('p4a-political-funding-evidence.json',{version:1,reviewed,sources,elections,annuals,evidence});
-try{const saved=localStorage.getItem(storageKey);if(saved){restore(JSON.parse(saved));status('Restored your saved browser plan. These remain editable assumptions.');}else renderPlan();}catch{renderPlan();status('Saved browser data could not be restored. Default inputs loaded.');}
+if($('#scenario')){
+$('#scenario').innerHTML=locationScenarios.map(s=>'<option value="'+s.id+'"'+(s.id==='redlands'?' selected':'')+'>'+esc(s.name)+'</option>').join('');
+let current;
+function renderPlan(){
+  try{
+    for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
+    const s=locationScenarios.find(s=>s.id===$('#scenario').value),months=Number($('#months').value);
+    const r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
+    current={s,months,r};say('plan-error','');say('sales-context',s.name+': '+money(r.cashRequired)+' over '+months+' months.');if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&months='+months;
+    say('scenario-description',s.place+'. '+s.area+'.');
+    put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Rent is a worked allowance to replace with a local quote.'));
+    put('office-stats',stat('Getting the door open',r.upfront,'Fit-out plus a refundable bond')+stat('Keeping it running',r.monthly,'Per month, including the staffing allowance')+stat('Cash for '+months+' months',r.cashRequired,'Includes setup, bond and the campaign allowance'));
+    const costs=[['Rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['Paid staffing',s.staff,'Monthly allowance'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Fit-out and signs',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash; allowance'],['Additional campaign budget',r.campaign,'Once; allowance']];
+    put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
+    put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this office example still to fund.</p>');
+    say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund the office.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
+  }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
+}
+for(const id of ['scenario','months','sales','margin'])$('#'+id)?.addEventListener('input',renderPlan);
+const values=()=>Object.fromEntries(['scenario','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+const key='p4a-simple-funding-v1';
+if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));$('#plan-status').textContent='Saved in this browser.';}catch{$('#plan-status').textContent='Use Download to keep a copy.';}};
+if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-office-example.json',{version:3,reviewed,inputs:values(),assumptions:current.s,results:current.r});};
+try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&['12','18','24'].includes(saved.months)){for(const id of ['scenario','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}}catch{}
+const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
+renderPlan();
+}
+
+if($('#annual-party')){
+$('#annual-party').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.party))].map(option).join(''));
+$('#annual-year').insertAdjacentHTML('beforeend',[...new Set(annuals.map(a=>a.year))].sort().map(option).join(''));
+function renderAnnuals(){
+  const p=$('#annual-party').value,y=$('#annual-year').value;
+  const rows=annuals.filter(a=>(p==='all'||a.party===p)&&(y==='all'||a.year===y)).sort((a,b)=>b.year.localeCompare(a.year));
+  $('#annual-rows').innerHTML=rows.map(a=>'<tr><th scope="row">'+esc(a.year)+'<small>'+esc(a.entity)+'</small></th><td class="num">'+(a.note?.startsWith('Approximately')?'About ':'')+money(a.payments)+'</td><td><a href="'+a.url+'">'+(a.secondary?'Secondary report':'AEC record')+'</a>'+(a.note?'<small>'+esc(a.note)+'</small>':'')+'</td></tr>').join('')||empty(3,'No sampled return for this selection.');
+}
+for(const id of ['annual-party','annual-year'])$('#'+id).addEventListener('change',renderAnnuals);renderAnnuals();
+}
+if($('#independent-rows'))$('#independent-rows').innerHTML=independentCampaigns.map(c=>'<tr><th scope="row">'+esc(c.name)+'<small>'+esc(c.electorate)+' · '+c.year+'</small></th><td class="num">'+money(c.expenditure)+'</td><td>'+sourceLink(c.source)+'</td></tr>').join('');
+function renderFlows(){const group=$('#flow-group').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(f.period)+'<small>'+esc(f.metric)+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
+if($('#flow-group')){$('#flow-group').addEventListener('change',renderFlows);renderFlows();}
+if($('#election-party')){
+$('#election-party').insertAdjacentHTML('beforeend',[...new Set(elections.flatMap(e=>e.recipients.map(([name])=>recipientGroup(name))))].map(option).join(''));
+function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value)),party=$('#election-party').value;$('#election-rows').innerHTML=e.recipients.filter(([name])=>party==='all'||recipientGroup(name)===party).map(([name,amount])=>'<tr><th scope="row">'+esc(name)+'</th><td class="num">'+exact(amount)+'</td><td>'+sourceLink(e.source)+'</td></tr>').join('')||empty(3,'No recipient in this year’s selected sample.');}
+for(const id of ['election-year','election-party'])$('#'+id).addEventListener('change',renderElections);renderElections();
+}
+if($('#source-list'))$('#source-list').innerHTML=sources.map(s=>'<details class="funding-source"><summary>'+esc(s.title)+'</summary><p>'+esc(s.note)+'</p><p>'+(s.date?'Source edition: '+esc(s.date)+' · ':'')+'Reviewed '+reviewed+'</p><a href="'+s.url+'">Open source</a></details>').join('');
+if($('#download-evidence'))$('#download-evidence').onclick=()=>download('p4a-funding-research.json',{reviewed,sources,elections,annuals,fundingFlows,independentCampaigns,evidence});
+
+
+if($('#compare-choices')){
+  const selected=new Set(['Palmer-backed parties','Climate 200']);
+  $('#compare-choices').innerHTML=comparisonGroups.map((group,i)=>'<label for="group-'+i+'"><input type="checkbox" id="group-'+i+'" value="'+esc(group)+'"'+(selected.has(group)?' checked':'')+'>'+esc(group)+'</label>').join('');
+  const checks=[...$('#compare-choices').querySelectorAll('input')];
+  function renderComparison(){
+    const year=Number($('#compare-year').value),groups=checks.filter(c=>c.checked).map(c=>c.value);
+    const rows=comparisonPayments.filter(r=>r.year===year&&groups.includes(r.group));
+    const largest=Math.max(1,...rows.map(r=>r.amount));
+    $('#comparison-rows').innerHTML=rows.map(r=>'<tr><th scope="row">'+esc(r.group)+'<small>'+esc(r.entity)+' · '+(year-1)+'–'+String(year).slice(-2)+'</small></th><td class="num comparison-amount">'+(r.rounded?'About ':'')+money(r.amount)+'<span class="comparison-bar" style="width:'+(r.amount/largest*100)+'%" aria-hidden="true"></span></td><td>'+sourceLink(r.source)+'</td></tr>').join('')||empty(3,groups.length?'No figure in this year’s selected records.':'Choose organisations to compare.');
+    const absent=groups.filter(g=>!rows.some(r=>r.group===g));
+    $('#comparison-coverage').textContent=absent.length?'Not yet sourced for '+year+': '+absent.join(', ')+'. Missing is not zero.':rows.length+' selected record'+(rows.length===1?'':'s')+'. Figures retain each source’s grouping; party branch totals and a funding body’s accounts serve different roles.';
+  }
+  function choose(groups){for(const c of checks)c.checked=groups.includes(c.value);renderComparison();}
+  for(const c of checks)c.addEventListener('change',renderComparison);
+  $('#compare-year').addEventListener('change',renderComparison);
+  $('#compare-majors').onclick=()=>choose(['Labor','Coalition']);
+  $('#compare-palmer-climate').onclick=()=>choose(['Palmer-backed parties','Climate 200']);
+  $('#compare-clear').onclick=()=>choose([]);
+  renderComparison();
+}
+const currentFile=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.funding-nav a').forEach(a=>{if(a.getAttribute('href')===currentFile)a.setAttribute('aria-current','page');});
+if(currentFile==='index.html'){
+  const oldRoutes={'#benchmarks':'money.html','#annuals':'money.html','#assets':'money.html','#sources':'sources.html','#branch-offices':'offices.html','#offices':'offices.html','#business':'sales.html'};
+  if(oldRoutes[location.hash])location.replace(oldRoutes[location.hash]);
+}
+
 
 })();

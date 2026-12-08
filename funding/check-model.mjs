@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast} from './model.mjs';
-import {elections,annuals,evidence,sources} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -23,8 +23,16 @@ assert.throws(()=>forecast({...base,officeOpen:'2027-04'}));
 // A later recovery does not erase a funding shortfall in an earlier month.
 const recovered=forecast({...base,officeOpen:'2027-01',rent:0,outgoings:0,staff:0,central:0,campaignAds:0,busHire:0,busWrap:0,fitout:1000,bond:0,streams:[trade],cash:0});
 assert.equal(recovered.extraCash,1500);assert.equal(recovered.closing,-500);
-for(const e of elections){assert.ok(Math.abs(e.total-e.parties-e.independents)<.01);assert.ok(e.recipients.reduce((s,x)=>s+x[1],0)<=e.parties);assert.ok(sources.some(s=>s.id===e.source));}
+for(const e of elections){assert.ok(Math.abs(e.total-e.parties-e.independents)<.01);assert.ok(e.recipients.filter(([n])=>!n.startsWith('Independent:')).reduce((s,x)=>s+x[1],0)<=e.parties);assert.ok(e.recipients.filter(([n])=>n.startsWith('Independent:')).reduce((s,x)=>s+x[1],0)<=e.independents);assert.ok(sources.some(s=>s.id===e.source));}
 assert.equal(elections[0].total,69622617.44);
-for(const a of annuals){assert.ok(a.receipts>0&&a.payments>0&&a.debts>=0);assert.ok(a.url.startsWith('https://transparency.aec.gov.au/'));}
+for(const a of annuals){assert.ok(a.payments>0);assert.ok(a.receipts===null||a.receipts>0);assert.ok(a.debts===null||a.debts>=0);assert.ok(a.url.startsWith('https://'));if(a.secondary)assert.ok(a.note);}
 for(const e of evidence){assert.equal(e.amount,null);assert.ok(sources.some(s=>s.id===e.source));}
-console.log('PASS: office timing, bonds, monthly cash shortfalls, business costs/reserves/transfers, period boundaries and source-data reconciliation.');
+const simple=simpleFunding({...locationScenarios[0],rent:1000,outgoings:200,staff:2000,volunteerSupport:100,central:200,monthlyAds:500,fitout:4000,bond:3000,campaignAds:6000},18,20000,25);
+assert.equal(simple.monthly,4000);assert.equal(simple.upfront,7000);assert.equal(simple.cashRequired,85000);assert.equal(simple.profit,5000);assert.equal(simple.gap,0);assert.equal(simple.salesRequired,85000/18/.25);
+assert.equal(simpleFunding(locationScenarios[0],18,20000,0).salesRequired,null);
+assert.throws(()=>simpleFunding(locationScenarios[0],18,100,-1));
+assert.throws(()=>simpleFunding(locationScenarios[0],0,100,25));
+assert.equal(recipientGroup('Independent: Monique Ryan'),'Independents (selected)');assert.equal(recipientGroup('Trumpet of Patriots'),'Trumpet of Patriots');
+for(const f of fundingFlows)assert.ok(sources.some(s=>s.id===f.source));
+for(const s of locationScenarios){assert.ok(!/Minjerribah/.test(s.name));assert.ok(Number.isFinite(simpleFunding(s,18,20000,25).cashRequired));}
+console.log('PASS: simple sales/margin calculation, scenario cash requirements, source reconciliation and legacy monthly model.');
