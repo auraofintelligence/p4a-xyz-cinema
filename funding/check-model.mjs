@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget} from './model.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario} from './model.mjs';
 import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
@@ -27,7 +27,7 @@ for(const e of elections){assert.ok(Math.abs(e.total-e.parties-e.independents)<.
 assert.equal(elections[0].total,69622617.44);
 for(const a of annuals){assert.ok(a.payments>0);assert.ok(a.receipts===null||a.receipts>0);assert.ok(a.debts===null||a.debts>=0);assert.ok(a.url.startsWith('https://'));if(a.secondary)assert.ok(a.note);}
 for(const e of evidence){assert.equal(e.amount,null);assert.ok(sources.some(s=>s.id===e.source));}
-const simple=simpleFunding({...locationScenarios[0],rent:1000,outgoings:200,staff:2000,volunteerSupport:100,central:200,monthlyAds:500,fitout:4000,bond:3000,campaignAds:6000},18,20000,25);
+const simple=simpleFunding({...locationScenarios.find(s=>s.id==='member-popups'),rent:1000,outgoings:200,staff:2000,volunteerSupport:100,central:200,monthlyAds:500,fitout:4000,bond:3000,campaignAds:6000},18,20000,25);
 assert.equal(simple.monthly,4000);assert.equal(simple.upfront,7000);assert.equal(simple.cashRequired,85000);assert.equal(simple.profit,5000);assert.equal(simple.gap,0);assert.equal(simple.salesRequired,85000/18/.25);
 assert.equal(simpleFunding(locationScenarios[0],18,20000,0).salesRequired,null);
 assert.throws(()=>simpleFunding(locationScenarios[0],18,100,-1));
@@ -53,3 +53,15 @@ const fulltime=staffBudget(staffingOptions.find(t=>t.id==='single-paid'),12,wage
 assert.ok(Math.abs(fulltime.total-1004.90*52*1.17)<.001);
 assert.equal(staffBudget(staffingOptions.find(t=>t.id==='example'),18,wageBenchmark,7000).total,126000);
 console.log('PASS: affordable pathways, paid/supervision/learning hours, finite placements, wage benchmarks, simple sales and source reconciliation.');
+const hireVan=locationScenarios.find(s=>s.id==='mobile-van-hire');
+const van4=mobileScenario(hireVan,4),van8=mobileScenario(hireVan,8);
+assert.equal(van4.rent,260);assert.equal(van8.rent,520);
+assert.equal(van4.outgoings,288);assert.equal(van8.outgoings,376);
+assert.equal(simpleFunding(van4,18,0,25).upfront,1850);
+assert.equal(simpleFunding(van4,18,0,25).cashRequired,15814);
+assert.equal(simpleFunding(van8,18,0,25).cashRequired-simpleFunding(van4,18,0,25).cashRequired,348*18);
+assert.equal(simpleFunding(locationScenarios.find(s=>s.id==='mobile-bus-buy'),18,0,25).upfront,66000);
+assert.equal(simpleFunding(locationScenarios.find(s=>s.id==='mobile-van-loan'),18,0,25).cashRequired,10994);
+assert.throws(()=>mobileScenario(hireVan,0));
+assert.equal(hireVan.days,4);
+console.log('PASS: mobile hire/travel scaling, fixed costs, purchase/signage/bond cash and unchanged source presets.');

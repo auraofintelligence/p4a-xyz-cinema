@@ -10,7 +10,7 @@ export function monthsBetween(start, end) {
 export function simpleFunding(scenario, months, sales, margin) {
   if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
   const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
-  const upfront = scenario.fitout + scenario.bond;
+  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0);
   const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
   const cashRequired = monthly * months + upfront + campaign;
   const profit = sales * margin / 100;
@@ -63,4 +63,9 @@ export function forecast(p) {
     officeMonths: months.filter(m => m >= p.officeOpen).length,
     bondLocked: p.offices * p.bond, totalCosts: rows.reduce((s,r)=>s+r.costs,0), closing: cash,
     volunteerHours: p.volunteers * p.hours * 52 / 12 * months.filter(m=>m >= p.officeOpen).length};
+}
+
+export function mobileScenario(s,days=4){
+  if(![2,4,8].includes(days))throw new Error('Choose 2, 4 or 8 public days per month.');
+  return {...s,days,rent:s.hireDaily*days,outgoings:s.vehicleFixed+s.travelDaily*days};
 }

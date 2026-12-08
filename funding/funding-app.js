@@ -92,7 +92,15 @@ const comparisonPayments = [
   ...[['Labor','Labor party branches',160000000],['Coalition','Liberal / National coalition parties',212000000],['Greens','Greens party branches',40000000],['One Nation','One Nation',3000000],['Palmer-backed parties','Trumpet of Patriots',53000000]].map(([group,entity,amount])=>({year:2025,group,entity,amount,source:'grattan25',rounded:true})),
   {year:2025,group:'Climate 200',entity:'Climate 200 Pty Limited',amount:25868532,source:'c20025',rounded:false}
 ];
+const mobileOptions = [
+  {id:'mobile-van-loan',name:'Borrowed minivan + portable signs',place:'Member or supporter vehicle, lent for scheduled sessions',area:'A table and shade beside the vehicle; no interior conversion',basis:'Worked allowances; vehicle use donated, fuel and wear reimbursed',purchase:0,signage:500,fitout:850,bond:0,hireDaily:0,vehicleFixed:160,travelDaily:37,source:null},
+  {id:'mobile-van-hire',name:'Hired van + portable signs',place:'Book a van for public sessions, return it afterwards',area:'Portable table, shade and signs; no permanent modifications',basis:'Hire anchor $65/day and $500 bond from a Brisbane supplier; other amounts are allowances. Separate single-day bookings assumed, not continuous possession',purchase:0,signage:500,fitout:850,bond:500,hireDaily:65,vehicleFixed:200,travelDaily:22,source:'vanHire'},
+  {id:'mobile-rv-loan',name:'Borrowed RV / motorhome',place:'Retired or semi-retired supporter lends an existing RV',area:'Existing seating and shelter, with an accessible table outside',basis:'Worked allowances; no RV purchase or interior conversion included. Owner agrees the dates and permitted use',purchase:0,signage:700,fitout:1200,bond:0,hireDaily:0,vehicleFixed:300,travelDaily:65,source:null},
+  {id:'mobile-bus-buy',name:'Buy and fit out a used minibus',place:'One vehicle shared across nearby electorate teams',area:'Small bus with a meeting area, external table and larger signage',basis:'Worked purchase allowance $45,000, not a vehicle listing or valuation. Fit-out $15,000 includes a $3,000 inspection, transfer and approval allowance; signage $6,000 is also an allowance',purchase:45000,signage:6000,fitout:15000,bond:0,hireDaily:0,vehicleFixed:650,travelDaily:65,source:null},
+  {id:'mobile-truck-hire',name:'Hired small truck + portable display',place:'Occasional larger public events and regional visits',area:'Carries a display and shelter; public sessions at ground level',basis:'Worked hire allowance $150/day and bond $1,000, not a supplier quote. A standard moving truck is not assumed to be an approved walk-in public office',purchase:0,signage:700,fitout:1500,bond:1000,hireDaily:150,vehicleFixed:200,travelDaily:40,source:null}
+];
 const locationScenarios = [
+  ...mobileOptions.map(m=>({...m,tier:'Mobile offices',mobile:true,days:4,rent:m.hireDaily*4,outgoings:m.vehicleFixed+m.travelDaily*4,staff:0,volunteerSupport:100,central:50,monthlyAds:50,campaignAds:500,busHire:0,busWrap:0,volunteers:4,hours:3})),
   {id:'member-popups',name:'Portable table + regular public sessions',tier:'Start small',place:'Market table, borrowed meeting room and booked public appointments',area:'Regular local presence without a standing lease',basis:'Worked low-cost example; public sessions and permissions need arranging',rent:100,outgoings:40,staff:0,volunteerSupport:50,fitout:250,bond:0,central:30,monthlyAds:30,campaignAds:300,busHire:0,busWrap:0,volunteers:1,hours:6,source:null},
   {id:'donated-room',name:'Donated room or shop-counter space',tier:'Start small',place:'Supporter-provided space in an accessible mainland or service-town location',area:'Agreed public sessions and a small sign; use is donated',basis:'Worked example with no cash rent or bond; record the provider, period and value of donated use',rent:0,outgoings:100,staff:0,volunteerSupport:100,fitout:500,bond:0,central:50,monthlyAds:50,campaignAds:1000,busHire:0,busWrap:0,volunteers:4,hours:3,source:null},
   {id:'shared-room',name:'Shared room hired for regular sessions',tier:'Start small',place:'Community hall, co-operative or local business space',area:'Part-time room access, shared facilities and portable signs',basis:'Worked hire allowance; no dedicated shopfront lease',rent:250,outgoings:75,staff:0,volunteerSupport:100,fitout:750,bond:0,central:50,monthlyAds:75,campaignAds:1000,busHire:0,busWrap:0,volunteers:4,hours:3,source:null},
@@ -144,6 +152,13 @@ const streamDefinitions = [
   {id:'middle',name:'Installing the Missing Middle financing',unit:'paid service units',note:'Only contracted service surplus available for transfer. Borrowing, investor capital, grants with restrictions, C-Hours and community project funds are not free campaign income.',url:'https://auraofintelligence.github.io/missing-middle-financing/'}
 ];
 
+sources.push(
+  {id:'vanHire',title:'CarStrike: Brisbane van hire price snapshot',url:'https://carstrike.com.au/rentals',date:'2026-12-08',note:'2007 and 2015 Hiace vans displayed $65/day and a $500 bond; both unavailable for the dates shown. This is a price anchor, not reserved availability. Four separately booked single days are assumed; confirm minimum hire, insurance, permitted political use and signage. Fuel and other costs are separate allowances.'},
+  {id:'vehicleSigns',title:'StuckOn: 2026 vehicle signage price guide',url:'https://www.stuckonaustralia.com/services/vehicle-signage-wraps/',date:'2026',note:'Standard vans: door logos from $350 + GST, partial wrap from $2,000 + GST, full wrap from $6,000 + GST. Design, print and installation included. Not a bus, truck or removable-sign quote. Calculator signage budgets are separate worked allowances.'},
+  {id:'vehicleLicence',title:'Queensland vehicle licence classes',url:'https://www.qld.gov.au/transport/licensing/driver-licensing/types',date:null,note:'Queensland class C covers vehicles up to 4.5t GVM fitted for no more than 12 adults including the driver. Match the actual vehicle and driver licence; do not infer the class from the word minibus or RV.'},
+  {id:'vehicleMods',title:'Queensland vehicle modifications',url:'https://www.tmr.qld.gov.au/safety/vehicle-standards-and-safety/vehicle-modifications',date:null,note:'Vehicle body and other complex modifications require approved certification. Establish the conversion and access requirements before budgeting a walk-in office.'}
+);
+
 function monthsBetween(start, end) {
   const [sy, sm] = start.split('-').map(Number), [ey, em] = end.split('-').map(Number);
   const count = (ey - sy) * 12 + em - sm + 1;
@@ -156,7 +171,7 @@ function monthsBetween(start, end) {
 function simpleFunding(scenario, months, sales, margin) {
   if (!Number.isInteger(months) || months < 1 || months > 120 || !Number.isFinite(sales) || sales < 0 || !Number.isFinite(margin) || margin < 0 || margin > 100) throw new Error('Choose valid months, sales and a margin from 0 to 100%.');
   const monthly = scenario.rent + scenario.outgoings + scenario.staff + scenario.volunteerSupport + scenario.central + scenario.monthlyAds;
-  const upfront = scenario.fitout + scenario.bond;
+  const upfront = scenario.fitout + scenario.bond + (scenario.purchase||0) + (scenario.signage||0);
   const campaign = scenario.campaignAds + scenario.busHire + scenario.busWrap;
   const cashRequired = monthly * months + upfront + campaign;
   const profit = sales * margin / 100;
@@ -211,6 +226,11 @@ function forecast(p) {
     volunteerHours: p.volunteers * p.hours * 52 / 12 * months.filter(m=>m >= p.officeOpen).length};
 }
 
+function mobileScenario(s,days=4){
+  if(![2,4,8].includes(days))throw new Error('Choose 2, 4 or 8 public days per month.');
+  return {...s,days,rent:s.hireDaily*days,outgoings:s.vehicleFixed+s.travelDaily*days};
+}
+
 const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
@@ -226,24 +246,28 @@ function download(name,data){const url=URL.createObjectURL(new Blob([JSON.string
 
 if($('#scenario')){
   const renderLocations=group=>locationScenarios.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>'<option value="'+s.id+'">'+esc(s.name)+'</option>').join('');
-  $('#scenario').innerHTML='<optgroup label="Start small">'+renderLocations('Start small')+'</optgroup><optgroup label="Rented-space benchmarks">'+renderLocations('Rented-space benchmarks')+'</optgroup>';
-  $('#scenario').value='donated-room';
+  $('#scenario').innerHTML='<optgroup label="Mobile offices">'+renderLocations('Mobile offices')+'</optgroup>'+($('#mobile-comparison')?'':'<optgroup label="Start small">'+renderLocations('Start small')+'</optgroup><optgroup label="Rented-space benchmarks">'+renderLocations('Rented-space benchmarks')+'</optgroup>');
+  $('#scenario').value=$('#mobile-comparison')?'mobile-van-loan':'donated-room';
   $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
   $('#staffing').value='volunteer-team';
   let current,volunteerScenario;
   function renderPlan(){
     try{
       for(const id of ['sales','margin'])if($('#'+id)&&($('#'+id).value===''||!$('#'+id).validity.valid))throw new Error('Enter sales of zero or more, and a margin between 0 and 100%.');
-      const premise=locationScenarios.find(s=>s.id===$('#scenario').value),team=staffingOptions.find(t=>t.id===$('#staffing').value),months=Number($('#months').value);
+      let premise=locationScenarios.find(s=>s.id===$('#scenario').value);
+      const mobileDays=Number($('#mobile-days')?.value||4);
+      if(premise.mobile)premise=mobileScenario(premise,mobileDays);
+      if($('#mobile-frequency'))$('#mobile-frequency').hidden=!premise.mobile;
+      const team=staffingOptions.find(t=>t.id===$('#staffing').value),months=Number($('#months').value);
       const staffing=staffBudget(team,months,wageBenchmark,premise.staff);
       const s={...premise,staff:staffing.monthly},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
       current={s,team,staffing,months,r};say('plan-error','');
       say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
-      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months;
-      say('scenario-description',s.place+'. '+s.area+'.');
+      if($('#fund-this-office'))$('#fund-this-office').href='sales.html?scenario='+s.id+'&staffing='+team.id+'&months='+months+(s.mobile?'&days='+s.days:'');
+      say('scenario-description',s.place+'. '+s.area+'.'+(s.mobile?' '+s.days+' public days a month; 100 km per day assumed.':''));
       say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; the budget spreads its cost across the selected period.':''));
       put('scenario-basis',esc(s.basis)+'. '+(s.source?sourceLink(s.source):'Cash amounts are worked allowances.'));
-      put('office-stats',stat('Getting started',r.upfront,'Portable kit / fit-out plus any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
+      put('office-stats',stat('Getting started',r.upfront,s.mobile?'Vehicle, signs, kit and any bond':'Portable kit / fit-out plus any bond')+stat('Average monthly budget',r.monthly,'Includes the people arrangement you chose')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and a campaign allowance'));
       if($('#office-volunteer-count')){
         const roster=s.id+'/'+team.id;
         if(volunteerScenario!==roster){$('#office-volunteer-count').value=team.volunteers===null?premise.volunteers:team.volunteers;$('#office-volunteer-hours').value=team.hours===null?premise.hours:team.hours;volunteerScenario=roster;}
@@ -251,22 +275,23 @@ if($('#scenario')){
         const count=Number($('#office-volunteer-count').value),hours=Number($('#office-volunteer-hours').value),v=volunteerEffort(count,hours,months*52/12);
         say('office-volunteers','Voluntary contribution: '+count+' '+(count===1?'person':'people')+' × '+hours+' hours each week = '+v.weekly+' hours a week, or about '+Math.round(v.total).toLocaleString('en-AU')+' hours over '+months+' months.');
       }
-      const costs=[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance'],['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Portable kit / fit-out',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
+      const costs=[...(s.mobile?[['Vehicle purchase',s.purchase,'Once; worked allowance'],['Signs / graphics',s.signage,'Once; worked allowance'],['Vehicle hire',s.rent,s.days+' days/month × '+money(s.hireDaily)+'; '+(s.source?'supplier price anchor':'worked allowance')],['Vehicle running and standing costs',s.outgoings,money(s.vehicleFixed)+'/month fixed + '+money(s.travelDaily)+'/public day; fuel, upkeep, insurance and parking allowances']]:[['Room hire / rent',s.rent,'Monthly; '+(s.source?'advertised rent snapshot':s.rent===0?'donated use assumed':'worked allowance')],['Bills, insurance and IT',s.outgoings,'Monthly allowance']]),['People and supervision',s.staff,team.useExample?'Original monthly allowance':'Average monthly cost of the chosen arrangement'],['Volunteer support and outreach',s.volunteerSupport,'Monthly allowance'],['Administration',s.central,'Monthly allowance'],['Ongoing advertising',s.monthlyAds,'Monthly allowance'],['Portable kit / fit-out',s.fitout,'Once; allowance'],['Bond',s.bond,'Locked cash, if required'],['Additional campaign budget',r.campaign,'Once; allowance']];
       put('scenario-costs',costs.map(([name,value,basis])=>'<tr><th scope="row">'+name+'</th><td class="num">'+money(value)+'</td><td>'+esc(basis)+'</td></tr>').join(''));
       const wageText=team.useExample?'The rented example’s staffing allowance is retained.':team.paidHours||team.supervisorHours?'Pay example: '+money(staffing.total)+' across '+Math.round(staffing.weeks)+' weeks. It includes 12% super and a 5% employer-cost allowance. Adult national benchmarks from July 2026 are used; the actual award and duties determine pay.':'No paid employee is included in this arrangement.';
       say('staffing-cost-basis',wageText+(staffing.learningHours?' Student learning time: '+staffing.learningHours+' hours, kept separate from voluntary and paid hours.':''));
       if($('#pathway-rows'))$('#pathway-rows').innerHTML=locationScenarios.filter(p=>p.tier==='Start small').map(p=>{const b=staffBudget(team,months,wageBenchmark,p.staff),r=simpleFunding({...p,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(r.monthly)+'</td><td class="num">'+money(r.cashRequired)+'</td></tr>';}).join('');
+      if($('#mobile-comparison'))put('mobile-comparison',locationScenarios.filter(p=>p.mobile).map(p=>{const v=mobileScenario(p,mobileDays),b=staffBudget(team,months,wageBenchmark,p.staff),t=simpleFunding({...v,staff:b.monthly},months,0,25);return '<tr><th scope="row">'+esc(p.name)+'</th><td class="num">'+money(t.upfront)+'</td><td class="num">'+money(t.cashRequired)+'</td></tr>';}).join(''));
       put('profit-results','<p class="profit-line">That makes <strong>'+money(r.profit)+'</strong> profit per month.</p><p>Over '+months+' months, that leaves <strong>'+money(r.gap)+'</strong> of this example still to fund.</p>');
       say('sales-target',r.salesRequired===null?'At a 0% margin, sales leave no profit to fund this example.':'To fund the whole '+months+'-month example at this margin, average sales would need to be about '+money(Math.ceil(r.salesRequired))+' per month. Setup cash is needed before later sales arrive.');
     }catch(e){current=null;say('plan-error',e.message);say('profit-results','');say('sales-target','');}
   }
-  for(const id of ['scenario','staffing','months','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
-  const values=()=>Object.fromEntries(['scenario','staffing','months','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
+  for(const id of ['scenario','staffing','months','mobile-days','sales','margin','office-volunteer-count','office-volunteer-hours'])$('#'+id)?.addEventListener('input',renderPlan);
+  const values=()=>Object.fromEntries(['scenario','staffing','months','mobile-days','sales','margin'].map(id=>[id,$('#'+id)?.value||'']));
   const key='p4a-simple-funding-v2';
   if($('#save-plan'))$('#save-plan').onclick=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify(values()));say('plan-status','Saved in this browser.');}catch{say('plan-status','Use Download to keep a copy.');}};
   if($('#export-plan'))$('#export-plan').onclick=()=>{if(current)download('p4a-presence-example.json',{version:4,reviewed,inputs:values(),premises:current.s,people:current.team,peopleBudget:current.staffing,results:current.r});};
-  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id))$('#'+id).value=saved[id];}catch{}
-  const params=new URLSearchParams(location.search);if(locationScenarios.some(s=>s.id===params.get('scenario')))$('#scenario').value=params.get('scenario');if(staffingOptions.some(t=>t.id===params.get('staffing')))$('#staffing').value=params.get('staffing');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');
+  try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&locationScenarios.some(s=>s.id===saved.scenario)&&staffingOptions.some(t=>t.id===saved.staffing)&&['12','18','24'].includes(saved.months))for(const id of ['scenario','staffing','months','mobile-days','sales','margin'])if(typeof saved[id]==='string'&&$('#'+id)&&(!['scenario','mobile-days'].includes(id)||[...$('#'+id).options].some(o=>o.value===saved[id])))$('#'+id).value=saved[id];}catch{}
+  const params=new URLSearchParams(location.search);if([...$('#scenario').options].some(o=>o.value===params.get('scenario')))$('#scenario').value=params.get('scenario');if(staffingOptions.some(t=>t.id===params.get('staffing')))$('#staffing').value=params.get('staffing');if(['12','18','24'].includes(params.get('months')))$('#months').value=params.get('months');if($('#mobile-days')&&['2','4','8'].includes(params.get('days')))$('#mobile-days').value=params.get('days');
   renderPlan();
 }
 
