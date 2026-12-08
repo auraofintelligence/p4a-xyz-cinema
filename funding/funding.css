@@ -1,4 +1,5 @@
 /* Funding-specific layout. styles.css is an unchanged P4A design snapshot. */
+@view-transition{navigation:none}
 .funding-nav{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem max(1rem,calc((100vw - var(--max))/2));border-bottom:1px solid var(--line);background:var(--deep)}
 .funding-nav a{padding:.4rem .8rem;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:.88rem}
 .funding-hero{min-height:0;padding-block:4rem 2rem}.funding-hero h1{font-size:clamp(2.5rem,6vw,5rem);max-width:17ch;line-height:1.05}.funding-hero .hero-content{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:center}.funding-hero p{max-width:65ch}

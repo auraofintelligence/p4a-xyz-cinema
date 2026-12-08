@@ -270,9 +270,9 @@ if($('#compare-choices')){
   $('#compare-clear').onclick=()=>choose([]);
   renderComparison();
 }
-const currentFile=location.pathname.split('/').pop()||'index.html';
-document.querySelectorAll('.funding-nav a').forEach(a=>{if(a.getAttribute('href')===currentFile)a.setAttribute('aria-current','page');});
-if(currentFile==='index.html'){
+const currentFile=(location.pathname.split('/').pop()||'index').replace(/\.html$/,'');
+document.querySelectorAll('.funding-nav a').forEach(a=>{if(a.getAttribute('href').replace(/\.html$/,'')===currentFile)a.setAttribute('aria-current','page');});
+if(currentFile==='index'){
   const oldRoutes={'#benchmarks':'money.html','#annuals':'money.html','#assets':'money.html','#sources':'sources.html','#branch-offices':'offices.html','#offices':'offices.html','#business':'sales.html'};
   if(oldRoutes[location.hash])location.replace(oldRoutes[location.hash]);
 }
