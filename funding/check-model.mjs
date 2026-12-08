@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {monthsBetween,businessContribution,forecast} from './model.mjs';
+import {elections,annuals,evidence,sources} from './data.mjs';
+assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
+assert.throws(()=>monthsBetween('2028-02','2027-12'));
+assert.throws(()=>monthsBetween('2026-01','2037-01'));
+const trade={units:100,price:20,unitCost:5,fee:2,fixed:300,reserve:160,share:50};
+assert.deepEqual(businessContribution(trade),{gross:2000,operating:1160,retained:660,transfer:500});
+assert.equal(businessContribution({...trade,fixed:3000}).transfer,0);
+assert.equal(businessContribution({...trade,reserve:2000}).transfer,0);
+const base={start:'2027-01',end:'2027-03',officeOpen:'2027-02',cash:100,offices:2,rent:100,outgoings:20,staff:80,volunteerSupport:0,fitout:500,bond:200,central:50,monthlyAds:0,campaignAds:200,busHire:100,busWrap:50,donations:0,membership:0,fundraising:0,volunteers:3,hours:2,streams:[]};
+const r=forecast(base);
+assert.equal(r.rows[0].costs,50);assert.equal(r.rows[0].bond,0);
+assert.equal(r.rows[1].costs,1450);assert.equal(r.rows[1].bond,400);
+assert.equal(r.rows[2].costs,800);assert.equal(r.rows[2].bond,0);
+assert.equal(r.officeCost,1800);assert.equal(r.totalCosts,2300);
+assert.equal(r.bondLocked,400);assert.equal(r.extraCash,2600);
+assert.equal(r.closing,-2600);assert.equal(r.officeMonths,2);
+assert.equal(forecast({...base,streams:[trade]}).monthlyTransfer,500);
+assert.equal(forecast({...base,cash:10000}).extraCash,0);
+assert.throws(()=>forecast({...base,officeOpen:'2026-12'}));
+assert.throws(()=>forecast({...base,officeOpen:'2027-04'}));
+// A later recovery does not erase a funding shortfall in an earlier month.
+const recovered=forecast({...base,officeOpen:'2027-01',rent:0,outgoings:0,staff:0,central:0,campaignAds:0,busHire:0,busWrap:0,fitout:1000,bond:0,streams:[trade],cash:0});
+assert.equal(recovered.extraCash,1500);assert.equal(recovered.closing,-500);
+for(const e of elections){assert.ok(Math.abs(e.total-e.parties-e.independents)<.01);assert.ok(e.recipients.reduce((s,x)=>s+x[1],0)<=e.parties);assert.ok(sources.some(s=>s.id===e.source));}
+assert.equal(elections[0].total,69622617.44);
+for(const a of annuals){assert.ok(a.receipts>0&&a.payments>0&&a.debts>=0);assert.ok(a.url.startsWith('https://transparency.aec.gov.au/'));}
+for(const e of evidence){assert.equal(e.amount,null);assert.ok(sources.some(s=>s.id===e.source));}
+console.log('PASS: office timing, bonds, monthly cash shortfalls, business costs/reserves/transfers, period boundaries and source-data reconciliation.');

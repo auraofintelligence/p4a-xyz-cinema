@@ -1,0 +1,41 @@
+export function monthsBetween(start, end) {
+  const [sy, sm] = start.split('-').map(Number), [ey, em] = end.split('-').map(Number);
+  const count = (ey - sy) * 12 + em - sm + 1;
+  if (!Number.isInteger(count) || count < 1 || count > 120) throw new Error('Choose a planning period of 1 to 120 months.');
+  return Array.from({length: count}, (_, i) => {
+    const d = new Date(Date.UTC(sy, sm - 1 + i, 1));
+    return d.toISOString().slice(0, 7);
+  });
+}
+export function businessContribution(stream) {
+  const gross = stream.units * stream.price;
+  const operating = gross - stream.units * stream.unitCost - gross * stream.fee / 100 - stream.fixed;
+  const available = Math.max(0, operating - stream.reserve);
+  return {gross, operating, retained: Math.max(0, operating) - available * stream.share / 100, transfer: available * stream.share / 100};
+}
+export function forecast(p) {
+  const months = monthsBetween(p.start, p.end);
+  if (p.officeOpen < p.start || p.officeOpen > p.end) throw new Error('Office opening month must be within the planning period.');
+  const streams = p.streams.map(businessContribution);
+  const monthlyTransfer = streams.reduce((s, x) => s + x.transfer, 0);
+  let cash = p.cash, minimum = cash, officeCost = 0;
+  const rows = months.map(month => {
+    const officesOpen = month >= p.officeOpen;
+    const first = month === p.officeOpen;
+    const officeOperating = officesOpen ? p.offices * (p.rent + p.outgoings + p.staff + p.volunteerSupport) : 0;
+    const officeSetup = first ? p.offices * p.fitout : 0;
+    const bond = first ? p.offices * p.bond : 0;
+    const campaign = month === p.end ? p.campaignAds + p.busHire + p.busWrap : 0;
+    const costs = officeOperating + officeSetup + p.central + p.monthlyAds + campaign;
+    const income = monthlyTransfer + p.donations + p.membership + p.fundraising;
+    const opening = cash;
+    cash += income - costs - bond;
+    minimum = Math.min(minimum, cash);
+    officeCost += officeOperating + officeSetup;
+    return {month, opening, income, costs, bond, closing: cash, officeOperating, officeSetup};
+  });
+  return {rows, streams, monthlyTransfer, minimum, extraCash: Math.max(0, -minimum), officeCost,
+    officeMonths: months.filter(m => m >= p.officeOpen).length,
+    bondLocked: p.offices * p.bond, totalCosts: rows.reduce((s,r)=>s+r.costs,0), closing: cash,
+    volunteerHours: p.volunteers * p.hours * 52 / 12 * months.filter(m=>m >= p.officeOpen).length};
+}
