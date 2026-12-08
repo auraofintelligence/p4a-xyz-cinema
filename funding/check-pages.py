@@ -13,7 +13,7 @@ class Page(HTMLParser):
         for key in ('src','href'):
             if key in a:self.links.append(a[key])
 
-pages={p.name:Page(p.read_text(encoding='utf-8-sig')) for p in root.glob('*.html') if p.name in ('index.html','offices.html','sales.html','money.html','people.html','sources.html','mobile.html')}
+pages={p.name:Page(p.read_text(encoding='utf-8-sig')) for p in root.glob('*.html') if p.name in ('index.html','offices.html','sales.html','money.html','people.html','sources.html','mobile.html','gear.html')}
 for name,page in pages.items():
     assert len(page.ids)==len(set(page.ids)),f'Duplicate ID in {name}'
     assert page.headings==1,f'Expected one main heading in {name}'
@@ -23,8 +23,8 @@ for name,page in pages.items():
         target=unquote(u.path) or name
         assert (root/target).exists(),f'Missing local target: {name} -> {target}'
         if u.fragment and target in pages:assert u.fragment in pages[target].ids,f'Missing anchor: {name} -> {link}'
-assert len(pages)==7
-print('PASS: seven pages, unique IDs, headings, local resources and cross-page links.')
+assert len(pages)==8
+print('PASS: eight pages, unique IDs, headings, local resources and cross-page links.')
 
 for path in root.rglob('*'):
     if path.suffix in ('.html','.mjs','.js','.md'):

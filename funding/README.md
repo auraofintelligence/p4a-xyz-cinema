@@ -43,3 +43,6 @@ Reuse owned/borrowed kit by default. New rally kit and modular LED presets are w
 
 ## Combined plans
 Checkboxes and quantities replace mutually exclusive place/vehicle and equipment dropdowns. Each selected vehicle uses the chosen public days; all selected units incur their own purchase, hire, running and bond costs. One selected staffing arrangement covers the plan. Common admin, volunteer support, advertising and campaign allowances use the highest selected example once, rather than being multiplied. Equipment lines are independent, not overlapping bundles. Only equipment is divided by collaborating teams. v3 saves preserve selection arrays; old links and v2 plans map to equivalent lines. Empty plans show a prompt and clear previous totals.
+
+## Separate planners
+Offices shows premises only; Mobile offices shows vehicles only; Rally and event gear owns equipment selection. Sales displays the combined plan without duplicating the place/vehicle builder. Valid edits save automatically to the shared v3 browser plan, preserving the other pages' selections. Each premises/vehicle page previews its own component; Sales counts the shared people and overheads once and adds equipment. An equipment-only plan can be funded without an office or vehicle.

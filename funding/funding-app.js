@@ -299,10 +299,12 @@ const stat = (label,value,note) => '<article class="funding-stat"><span>'+label+
 function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
 if($('#presence-choices')){
- const mobileOnly=document.body.dataset.fundingPage==='mobile.html';
- const available=locationScenarios.filter(s=>!mobileOnly||s.mobile);
+ const page=document.body.dataset.fundingPage,mobileOnly=page==='mobile.html',salesOnly=page==='sales.html';
+ const available=locationScenarios;
+ const inPage=s=>salesOnly||(mobileOnly?!!s.mobile:!s.mobile);
  const choiceRow=(item,prefix,price='')=>'<div class="choice-row"><label><input type="checkbox" id="'+prefix+'-'+item.id+'" value="'+item.id+'"> <span>'+esc(item.name)+(price?'<small>'+price+'</small>':'')+'</span></label><label class="choice-quantity" for="'+prefix+'-qty-'+item.id+'">Quantity<input id="'+prefix+'-qty-'+item.id+'" type="number" min="1" max="20" step="1" value="1" disabled></label></div>';
- $('#presence-choices').innerHTML=mobileOnly?available.map(s=>choiceRow(s,'place')).join(''):[...new Set(available.map(s=>s.tier||'Rented-space benchmarks'))].map(group=>'<details'+(group==='Start small'?' open':'')+'><summary>'+group+'</summary>'+available.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>choiceRow(s,'place')).join('')+'</details>').join('');
+ const visible=available.filter(inPage);
+ $('#presence-choices').innerHTML=(mobileOnly?visible.map(s=>choiceRow(s,'place')).join(''):[...new Set(visible.map(s=>s.tier||'Rented-space benchmarks'))].map(group=>'<details'+(group==='Start small'?' open':'')+'><summary>'+group+'</summary>'+visible.filter(s=>(s.tier||'Rented-space benchmarks')===group).map(s=>choiceRow(s,'place')).join('')+'</details>').join(''))+'<div hidden>'+available.filter(s=>!inPage(s)).map(s=>choiceRow(s,'place')).join('')+'</div>';
  $('#equipment-choices').innerHTML=equipmentItems.map(item=>choiceRow(item,'gear',item.cash?money(item.cash)+' each; allowance':'No new purchase')).join('');
  $('#staffing').innerHTML=staffingOptions.map(t=>'<option value="'+t.id+'">'+esc(t.name)+'</option>').join('');
  $('#staffing').value='volunteer-team';
@@ -336,14 +338,16 @@ if($('#presence-choices')){
  function renderPlan(){
   try{
    for(const input of document.querySelectorAll('#presence-choices input[type=number],#equipment-choices input[type=number],#sales,#margin'))if(!input.disabled&&(input.value===''||!input.validity.valid))throw new Error('Check the quantities, sales and margin.');
-   const inputs=values(),lines=inputs.places.map(l=>({s:available.find(s=>s.id===l.id),quantity:l.quantity})),gear=inputs.gear.map(l=>({item:equipmentItems.find(i=>i.id===l.id),quantity:l.quantity})),days=Number($('#mobile-days').value),months=Number($('#months').value),teams=Number($('#kit-teams').value);
-   const premise=combinePresence(lines,days),kit=equipmentBudget(gear,teams),team=staffingOptions.find(t=>t.id===$('#staffing').value),staffing=staffBudget(team,months,wageBenchmark,premise.staff);
+   const inputs=values();try{localStorage.setItem(key,JSON.stringify(inputs));}catch{}
+   const lines=inputs.places.map(l=>({s:available.find(s=>s.id===l.id),quantity:l.quantity})).filter(l=>inPage(l.s)),gear=inputs.gear.map(l=>({item:equipmentItems.find(i=>i.id===l.id),quantity:l.quantity})),days=Number($('#mobile-days').value),months=Number($('#months').value),teams=Number($('#kit-teams').value);
+   const premise=lines.length?combinePresence(lines,days):salesOnly?{name:'Rally and event gear',rent:0,outgoings:0,staff:0,volunteerSupport:0,central:0,monthlyAds:0,fitout:0,bond:0,purchase:0,signage:0,campaignAds:0,busHire:0,busWrap:0}:combinePresence([],days),kit=salesOnly?equipmentBudget(gear,teams):{pool:0,share:0,teams},team=staffingOptions.find(t=>t.id===$('#staffing').value),staffing=staffBudget(lines.length?team:{},months,wageBenchmark,premise.staff);
    const s={...premise,staff:staffing.monthly,sharedKitCash:kit.share},r=simpleFunding(s,months,Number($('#sales')?.value||20000),Number($('#margin')?.value||25));
    current={s,team,staffing,months,r,inputs};say('plan-error','');
    $('#mobile-frequency').hidden=!lines.some(l=>l.s.mobile);
    say('scenario-description',s.name+'.'+(lines.some(l=>l.s.mobile)?' Each selected vehicle: '+days+' public days/month, 100 km/day.':''));
    say('kit-summary','Full equipment pool: '+money(kit.pool)+'. This team’s share: '+money(kit.share)+' across '+teams+' team'+(teams===1?'':'s')+'. Each checked line is added once at its selected quantity.');
    say('staffing-summary',team.note+(team.weeks?' This is a '+team.weeks+'-week arrangement; its cost is spread across the period.':'')+' One people arrangement covers the combined plan.');
+   const editQuery=new URLSearchParams({places:encode(inputs.places),gear:encode(inputs.gear),staffing:team.id,months,days,teams});for(const [id,url] of [['edit-offices','offices.html'],['edit-mobile','mobile.html'],['edit-gear','gear.html']])if($('#'+id))$('#'+id).href=url+'?'+editQuery;
    say('sales-context',s.name+' + '+team.name+': '+money(r.cashRequired)+' over '+months+' months.');
    if($('#fund-this-office')){const query=new URLSearchParams({places:encode(inputs.places),gear:encode(inputs.gear),staffing:team.id,months,days,teams});$('#fund-this-office').href='sales.html?'+query;}
    put('office-stats',stat('Getting started',r.upfront,'Setup, equipment share and bonds')+stat('Average monthly budget',r.monthly,'One team; all selected places and vehicles')+stat('Cash for '+months+' months',r.cashRequired,'Setup, running costs and campaign allowance'));
@@ -440,5 +444,26 @@ if($('#people-choices')){
   renderPeople();
 }
 
+
+if($('#gear-page')){
+ const key='p4a-simple-funding-v3';let plan={places:[],gear:[{id:'owned',quantity:1}]};
+ try{plan=JSON.parse(localStorage.getItem(key)||'null')||plan;}catch{}
+ const params=new URLSearchParams(location.search),parse=text=>(text||'').split(',').filter(Boolean).map(v=>{const [id,q]=v.split(':');return {id,quantity:Number(q||1)};});
+ if(params.has('places'))plan.places=parse(params.get('places'));
+ if(params.has('gear'))plan.gear=parse(params.get('gear'));
+ for(const [param,id] of [['staffing','staffing'],['months','months'],['days','mobile-days'],['teams','kit-teams']])if(params.has(param))plan[id]=params.get(param);
+ $('#event-choices').innerHTML=equipmentItems.map(item=>{const line=plan.gear?.find(l=>l.id===item.id);return '<div class="choice-row"><label><input type="checkbox" id="event-'+item.id+'" value="'+item.id+'"'+(line?' checked':'')+'> <span>'+esc(item.name)+'<small>'+(item.cash?money(item.cash)+' each; allowance':'No new purchase')+'</small></span></label><label class="choice-quantity" for="event-qty-'+item.id+'">Quantity<input id="event-qty-'+item.id+'" type="number" min="1" max="20" step="1" value="'+(line?.quantity||1)+'"'+(line?'':' disabled')+'></label></div>';}).join('');
+ if(['1','2','3','4'].includes(plan['kit-teams']))$('#event-teams').value=plan['kit-teams'];
+ function renderGear(){try{
+  const lines=equipmentItems.filter(i=>$('#event-'+i.id).checked).map(item=>({item,quantity:Number($('#event-qty-'+item.id).value)}));
+  const teams=Number($('#event-teams').value),b=equipmentBudget(lines,teams);
+  plan={...plan,gear:lines.map(l=>({id:l.item.id,quantity:l.quantity})),'kit-teams':String(teams)};
+  try{localStorage.setItem(key,JSON.stringify(plan));}catch{}
+  put('event-stats',stat('Full equipment pool',b.pool,'Purchase counted once')+stat('This team’s share',b.share,teams+' collaborating team'+(teams===1?'':'s')));
+  say('event-error','');put('event-basis',lines.map(({item,quantity})=>'<p>'+quantity+' x '+esc(item.name)+': '+esc(item.note)+'</p>').join(''));
+  const query=new URLSearchParams({places:(plan.places||[]).map(l=>l.id+':'+l.quantity).join(','),gear:plan.gear.map(l=>l.id+':'+l.quantity).join(','),teams,staffing:plan.staffing||'volunteer-team',months:plan.months||'18',days:plan['mobile-days']||'4'});$('#fund-event-gear').href='sales.html?'+query;
+ }catch(e){say('event-error',e.message);say('event-stats','');}}
+ $('#event-choices').addEventListener('input',event=>{if(event.target.type==='checkbox')$('#event-qty-'+event.target.value).disabled=!event.target.checked;renderGear();});$('#event-teams').addEventListener('input',renderGear);renderGear();
+}
 
 })();
