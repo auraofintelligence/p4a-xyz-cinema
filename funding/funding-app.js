@@ -181,6 +181,28 @@ const equipmentItems = [
 ];
 sources.push({id:'donorBlocks',title:'DonationWatch: free donor and industry visualisations, 2025 view',url:'https://donation.watch/en/australia/2025/donors',date:null,note:'External coloured treemaps name donors and recipients, with a separate industry view. Reviewed 8 December 2026 without a subscription. Uses its own year filters and coverage rules; industry categories are an enriched overlay on AEC data. Linked as a visual explorer, not added to the workbench totals.'});
 
+const donorGroups=['Labor','Liberal','Nationals','Greens','One Nation','Palmer-backed parties','Climate 200 & independents'];
+sources.push(
+ {id:'laborGifts25',title:'Labor federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Australian%20Labor%20Party%20(ALP)',date:null,note:'Free AEC-derived recipient report. The selected rows are gifts received by the federal Labor entity, not totals across all state branches.'},
+ {id:'liberalGifts25',title:'Liberal federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Liberal%20Party%20of%20Australia',date:null,note:'Free AEC-derived recipient report. Federal entity only; state branches have separate reports.'},
+ {id:'greensGifts25',title:'Australian Greens federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Australian%20Greens',date:null,note:'Free AEC-derived report matching the Australian Greens federal entity, AEC return 82948. Other Greens branches report separately.'},
+ {id:'oneNationGifts25',title:'One Nation donation records, 2024-25',url:'https://www.australianpoll.com.au/explore/political-money/returns/83227',date:null,note:'Free view of AEC return 83227. Only the three records labelled Donation Received are selected here: William Henderson $100,000, Adgile Investments $27,000 and Jennifer Parsons $25,000. Loans, other receipts and public funding are excluded.'},
+ {id:'manildraGifts25',title:'Manildra gifts to Nationals branches, 2024-25',url:'https://political-tracker.com/donations/donors/manildra-group',date:null,note:'Free AEC-derived donor page. NSW recipient reported $22,000; donor reported $9,900 to the federal National Party. Different recipients and reporting sides are labelled separately.'}
+);
+const donorExamples=(group,to,source,rows)=>rows.map(([from,amount])=>({group,period:'2024-25',from,to,metric:'Donations received',amount,source,note:'Gift reported received by this federal entity. Other branches report separately.'}));
+fundingFlows.push(
+ ...donorExamples('Labor','Australian Labor Party (federal)','laborGifts25',[
+  ['Mining and Energy Union',3000000],['Pratt Holdings',2000000],['United Workers Union',1000000],['Fox Group Holdings Pty Ltd',500000],['Australian Capital Equity Pty Ltd',300000]]),
+ ...donorExamples('Liberal','Liberal Party of Australia (federal)','liberalGifts25',[
+  ['Oryxium Investments Limited',1300000],['Pratt Holdings Pty Ltd',1000000],['DoorDash Technologies Australia Pty Ltd',750000],['Meriton Property Services',500000],['Australian Capital Equity',300000]]),
+ ...donorExamples('Greens','Australian Greens (federal)','greensGifts25',[
+  ['CEPU Electrical Division',600000],['Duncan Turpie',500000],['Norman Pater',300000],['Caroline Margaret Le Couteur',120000],['United Firefighters Union',50000]]),
+ ...donorExamples('One Nation',"Pauline Hanson's One Nation",'oneNationGifts25',[
+  ['William Henderson',100000],['Adgile Investments',27000],['Jennifer Parsons',25000]]),
+ {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia - NSW',metric:'Donations received',amount:22000,source:'manildraGifts25',note:'Gift reported received by the NSW branch.'},
+ {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia (federal)',metric:'Donations made',amount:9900,source:'manildraGifts25',note:'Gift reported by the donor on 31 March 2025 to the federal party.'}
+);
+
 function monthsBetween(start, end) {
   const [sy, sm] = start.split('-').map(Number), [ey, em] = end.split('-').map(Number);
   const count = (ey - sy) * 12 + em - sm + 1;
@@ -284,6 +306,11 @@ function equipmentBudget(lines,teams=1){
   pool+=item.cash*quantity;
  }
  return {pool,share:pool/teams,teams};
+}
+
+function selectDonorFlows(rows,groups,period,limit=3){
+ if(limit!=='all'&&(!Number.isInteger(limit)||limit<1))throw new Error('Choose a valid donor limit.');
+ return groups.flatMap(group=>{const list=rows.filter(r=>r.group===group&&(period==='all'||r.period===period)).sort((a,b)=>b.amount-a.amount);return limit==='all'?list:list.slice(0,limit);});
 }
 
 const $ = selector => document.querySelector(selector);
@@ -394,8 +421,26 @@ $('#annual-party').value='Labor';$('#annual-party').addEventListener('change',se
 }
 function renderIndependent(){if($('#independent-rows'))$('#independent-rows').innerHTML=independentCampaigns.filter(c=>$('#independent-candidate').value==='all'||c.name===$('#independent-candidate').value).map(c=>'<tr><th scope="row">'+esc(c.name)+'<small>'+esc(c.electorate)+' · '+c.year+'</small></th><td class="num">'+money(c.expenditure)+'</td><td>'+sourceLink(c.source)+'</td></tr>').join('');}
 if($('#independent-candidate')){$('#independent-candidate').innerHTML=independentCampaigns.map(c=>option(c.name)).join('')+'<option value="all">Show all listed candidates</option>';$('#independent-candidate').value='Monique Ryan';$('#independent-candidate').addEventListener('change',renderIndependent);renderIndependent();}
-function renderFlows(){const group=$('#flow-group').value,period=$('#flow-period').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>(group==='all'||f.group===group)&&(period==='all'||f.period===period)).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(periodLabel(f.period))+'<small>'+esc(f.metric.startsWith('Donations received')?'Gift received by the named recipient':f.metric.includes('annual category')?'Gifts paid to other campaign organisations':'Gifts paid to campaigns')+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
-if($('#flow-group')){function selectFlowPeriod(){const group=$('#flow-group').value,periods=[...new Set(fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>f.period))].sort().reverse();$('#flow-period').innerHTML=periods.map(p=>'<option value="'+esc(p)+'">'+esc(periodLabel(p))+'</option>').join('')+'<option value="all">Show all periods</option>';$('#flow-period').value=periods.includes('2024-25')?'2024-25':periods[0];renderFlows();}$('#flow-group').value='Palmer-backed parties';$('#flow-group').addEventListener('change',selectFlowPeriod);$('#flow-period').addEventListener('change',renderFlows);selectFlowPeriod();}
+if($('#flow-choices')){
+ $('#flow-choices').innerHTML=donorGroups.map((group,i)=>'<label for="donor-group-'+i+'"><input type="checkbox" id="donor-group-'+i+'" value="'+esc(group)+'"'+(['Labor','Liberal'].includes(group)?' checked':'')+'>'+esc(group)+'</label>').join('');
+ const checks=[...$('#flow-choices').querySelectorAll('input')];
+ const periods=[...new Set(fundingFlows.map(f=>f.period))].sort().reverse();
+ $('#flow-period').innerHTML=periods.map(p=>'<option value="'+esc(p)+'">'+esc(periodLabel(p))+(p.includes('annual donor')?' (campaign-group gifts)':'')+'</option>').join('')+'<option value="all">Show all periods</option>';
+ $('#flow-period').value='2024-25';
+ function renderFlows(){
+  const groups=checks.filter(c=>c.checked).map(c=>c.value),period=$('#flow-period').value,limit=$('#flow-limit').value==='all'?'all':Number($('#flow-limit').value),rows=selectDonorFlows(fundingFlows,groups,period,limit);
+  $('#flow-rows').innerHTML=rows.map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'<small>'+esc(f.group)+'</small></th><td>'+esc(periodLabel(f.period))+'<small>'+esc(f.metric.startsWith('Donations received')?'Gift received by this organisation':f.metric.includes('annual category')?'Gifts paid to other campaign organisations':'Gift reported by the donor')+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('')||empty(4,groups.length?'No gifts added for these organisations in this period.':'Choose organisations to see their donors.');
+  const missing=groups.filter(g=>!rows.some(r=>r.group===g));
+  say('flow-coverage',rows.length+' selected gift records.'+(missing.length?' No records in this period for: '+missing.join(', ')+'.':'')+' Selected published examples; the exact recipient branch is shown.');
+ }
+ function choose(groups){for(const c of checks)c.checked=groups.includes(c.value);renderFlows();}
+ for(const c of checks)c.addEventListener('change',renderFlows);
+ for(const id of ['flow-period','flow-limit'])$('#'+id).addEventListener('change',renderFlows);
+ $('#flow-majors').onclick=()=>choose(['Labor','Liberal','Nationals']);
+ $('#flow-palmer-climate').onclick=()=>choose(['Palmer-backed parties','Climate 200 & independents']);
+ $('#flow-clear').onclick=()=>choose([]);
+ renderFlows();
+}
 if($('#election-party')){
 $('#election-party').insertAdjacentHTML('beforeend',[...new Set(elections.flatMap(e=>e.recipients.map(([name])=>recipientGroup(name))))].map(option).join(''));
 function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value)),party=$('#election-party').value;$('#election-rows').innerHTML=e.recipients.filter(([name])=>party==='all'||recipientGroup(name)===party).map(([name,amount])=>'<tr><th scope="row">'+esc(name)+'</th><td class="num">'+exact(amount)+'</td><td>'+sourceLink(e.source)+'</td></tr>').join('')||empty(3,'No recipient in this year’s selected sample.');}

@@ -102,3 +102,8 @@ export function equipmentBudget(lines,teams=1){
  }
  return {pool,share:pool/teams,teams};
 }
+
+export function selectDonorFlows(rows,groups,period,limit=3){
+ if(limit!=='all'&&(!Number.isInteger(limit)||limit<1))throw new Error('Choose a valid donor limit.');
+ return groups.flatMap(group=>{const list=rows.filter(r=>r.group===group&&(period==='all'||r.period===period)).sort((a,b)=>b.amount-a.amount);return limit==='all'?list:list.slice(0,limit);});
+}

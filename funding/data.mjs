@@ -177,3 +177,25 @@ export const equipmentItems = [
  {id:'screen-large',name:'3 m x 2 m modular LED system',cash:9000,note:'Twenty-four 500 x 500 or twelve 500 x 1000 cabinets, controller, leads, support, spares and delivery. Direct-import allowance, not a factory quote.'}
 ];
 sources.push({id:'donorBlocks',title:'DonationWatch: free donor and industry visualisations, 2025 view',url:'https://donation.watch/en/australia/2025/donors',date:null,note:'External coloured treemaps name donors and recipients, with a separate industry view. Reviewed 8 December 2026 without a subscription. Uses its own year filters and coverage rules; industry categories are an enriched overlay on AEC data. Linked as a visual explorer, not added to the workbench totals.'});
+
+export const donorGroups=['Labor','Liberal','Nationals','Greens','One Nation','Palmer-backed parties','Climate 200 & independents'];
+sources.push(
+ {id:'laborGifts25',title:'Labor federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Australian%20Labor%20Party%20(ALP)',date:null,note:'Free AEC-derived recipient report. The selected rows are gifts received by the federal Labor entity, not totals across all state branches.'},
+ {id:'liberalGifts25',title:'Liberal federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Liberal%20Party%20of%20Australia',date:null,note:'Free AEC-derived recipient report. Federal entity only; state branches have separate reports.'},
+ {id:'greensGifts25',title:'Australian Greens federal donors, 2024-25',url:'https://political-tracker.com/donations/recipients/Australian%20Greens',date:null,note:'Free AEC-derived report matching the Australian Greens federal entity, AEC return 82948. Other Greens branches report separately.'},
+ {id:'oneNationGifts25',title:'One Nation donation records, 2024-25',url:'https://www.australianpoll.com.au/explore/political-money/returns/83227',date:null,note:'Free view of AEC return 83227. Only the three records labelled Donation Received are selected here: William Henderson $100,000, Adgile Investments $27,000 and Jennifer Parsons $25,000. Loans, other receipts and public funding are excluded.'},
+ {id:'manildraGifts25',title:'Manildra gifts to Nationals branches, 2024-25',url:'https://political-tracker.com/donations/donors/manildra-group',date:null,note:'Free AEC-derived donor page. NSW recipient reported $22,000; donor reported $9,900 to the federal National Party. Different recipients and reporting sides are labelled separately.'}
+);
+const donorExamples=(group,to,source,rows)=>rows.map(([from,amount])=>({group,period:'2024-25',from,to,metric:'Donations received',amount,source,note:'Gift reported received by this federal entity. Other branches report separately.'}));
+fundingFlows.push(
+ ...donorExamples('Labor','Australian Labor Party (federal)','laborGifts25',[
+  ['Mining and Energy Union',3000000],['Pratt Holdings',2000000],['United Workers Union',1000000],['Fox Group Holdings Pty Ltd',500000],['Australian Capital Equity Pty Ltd',300000]]),
+ ...donorExamples('Liberal','Liberal Party of Australia (federal)','liberalGifts25',[
+  ['Oryxium Investments Limited',1300000],['Pratt Holdings Pty Ltd',1000000],['DoorDash Technologies Australia Pty Ltd',750000],['Meriton Property Services',500000],['Australian Capital Equity',300000]]),
+ ...donorExamples('Greens','Australian Greens (federal)','greensGifts25',[
+  ['CEPU Electrical Division',600000],['Duncan Turpie',500000],['Norman Pater',300000],['Caroline Margaret Le Couteur',120000],['United Firefighters Union',50000]]),
+ ...donorExamples('One Nation',"Pauline Hanson's One Nation",'oneNationGifts25',[
+  ['William Henderson',100000],['Adgile Investments',27000],['Jennifer Parsons',25000]]),
+ {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia - NSW',metric:'Donations received',amount:22000,source:'manildraGifts25',note:'Gift reported received by the NSW branch.'},
+ {group:'Nationals',period:'2024-25',from:'Manildra Group',to:'National Party of Australia (federal)',metric:'Donations made',amount:9900,source:'manildraGifts25',note:'Gift reported by the donor on 31 March 2025 to the federal party.'}
+);

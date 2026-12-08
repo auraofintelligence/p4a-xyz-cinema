@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget} from './model.mjs';
-import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits,equipmentItems} from './data.mjs';
+import {monthsBetween,businessContribution,forecast,simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget,selectDonorFlows} from './model.mjs';
+import {elections,annuals,evidence,sources,locationScenarios,recipientGroup,fundingFlows,staffingOptions,wageBenchmark,rallyKits,equipmentItems,donorGroups} from './data.mjs';
 assert.deepEqual(monthsBetween('2027-12','2028-02'),['2027-12','2028-01','2028-02']);
 assert.throws(()=>monthsBetween('2028-02','2027-12'));
 assert.throws(()=>monthsBetween('2026-01','2037-01'));
@@ -87,3 +87,13 @@ assert.equal(mixedGear.pool,1600);assert.equal(mixedGear.share*3,1600);
 assert.throws(()=>combinePresence([],4));assert.throws(()=>combinePresence([{s:loan,quantity:0}],4));
 assert.throws(()=>equipmentBudget([{item:equipmentItems[0],quantity:1.5}],1));
 console.log('PASS: combined vehicles, quantities, one shared overhead and independently selected equipment.');
+
+for(const group of donorGroups)assert.ok(fundingFlows.some(f=>f.group===group&&f.period==='2024-25'&&f.amount>0));
+const shortDonors=selectDonorFlows(fundingFlows,['Labor','Liberal'],'2024-25',3);
+assert.equal(shortDonors.length,6);assert.equal(shortDonors.filter(f=>f.group==='Labor').length,3);
+assert.ok(shortDonors.every(f=>['Labor','Liberal'].includes(f.group)));
+assert.ok(selectDonorFlows(fundingFlows,['Labor'],'2024-25','all').length>3);
+assert.deepEqual(selectDonorFlows(fundingFlows,[],'2024-25',3),[]);
+assert.equal(selectDonorFlows(fundingFlows,['One Nation'],'2024-25','all').reduce((n,f)=>n+f.amount,0),152000);
+for(const f of fundingFlows)assert.ok(sources.some(s=>s.id===f.source));
+console.log('PASS: seven donor choices, short defaults, multiple selections and One Nation gifts separated from other receipts.');

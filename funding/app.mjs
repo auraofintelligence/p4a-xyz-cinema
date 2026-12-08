@@ -1,5 +1,5 @@
-import {sources, elections, annuals, evidence, reviewed, recipientGroup, fundingFlows, independentCampaigns, locationScenarios, comparisonGroups, comparisonPayments, volunteerRecords, staffingOptions, wageBenchmark, rallyKits, mobileOptions, equipmentItems} from './data.mjs';
-import {simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget} from './model.mjs';
+import {sources, elections, annuals, evidence, reviewed, recipientGroup, fundingFlows, independentCampaigns, locationScenarios, comparisonGroups, comparisonPayments, volunteerRecords, staffingOptions, wageBenchmark, rallyKits, mobileOptions, equipmentItems, donorGroups} from './data.mjs';
+import {simpleFunding,volunteerEffort,staffBudget,mobileScenario,sharedEquipment,combinePresence,equipmentBudget,selectDonorFlows} from './model.mjs';
 const $ = selector => document.querySelector(selector);
 const put = (id,value) => {const el=$('#'+id);if(el)el.innerHTML=value;};
 const say = (id,value) => {const el=$('#'+id);if(el)el.textContent=value;};
@@ -108,8 +108,26 @@ $('#annual-party').value='Labor';$('#annual-party').addEventListener('change',se
 }
 function renderIndependent(){if($('#independent-rows'))$('#independent-rows').innerHTML=independentCampaigns.filter(c=>$('#independent-candidate').value==='all'||c.name===$('#independent-candidate').value).map(c=>'<tr><th scope="row">'+esc(c.name)+'<small>'+esc(c.electorate)+' · '+c.year+'</small></th><td class="num">'+money(c.expenditure)+'</td><td>'+sourceLink(c.source)+'</td></tr>').join('');}
 if($('#independent-candidate')){$('#independent-candidate').innerHTML=independentCampaigns.map(c=>option(c.name)).join('')+'<option value="all">Show all listed candidates</option>';$('#independent-candidate').value='Monique Ryan';$('#independent-candidate').addEventListener('change',renderIndependent);renderIndependent();}
-function renderFlows(){const group=$('#flow-group').value,period=$('#flow-period').value;$('#flow-rows').innerHTML=fundingFlows.filter(f=>(group==='all'||f.group===group)&&(period==='all'||f.period===period)).map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'</th><td>'+esc(periodLabel(f.period))+'<small>'+esc(f.metric.startsWith('Donations received')?'Gift received by the named recipient':f.metric.includes('annual category')?'Gifts paid to other campaign organisations':'Gifts paid to campaigns')+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('');}
-if($('#flow-group')){function selectFlowPeriod(){const group=$('#flow-group').value,periods=[...new Set(fundingFlows.filter(f=>group==='all'||f.group===group).map(f=>f.period))].sort().reverse();$('#flow-period').innerHTML=periods.map(p=>'<option value="'+esc(p)+'">'+esc(periodLabel(p))+'</option>').join('')+'<option value="all">Show all periods</option>';$('#flow-period').value=periods.includes('2024-25')?'2024-25':periods[0];renderFlows();}$('#flow-group').value='Palmer-backed parties';$('#flow-group').addEventListener('change',selectFlowPeriod);$('#flow-period').addEventListener('change',renderFlows);selectFlowPeriod();}
+if($('#flow-choices')){
+ $('#flow-choices').innerHTML=donorGroups.map((group,i)=>'<label for="donor-group-'+i+'"><input type="checkbox" id="donor-group-'+i+'" value="'+esc(group)+'"'+(['Labor','Liberal'].includes(group)?' checked':'')+'>'+esc(group)+'</label>').join('');
+ const checks=[...$('#flow-choices').querySelectorAll('input')];
+ const periods=[...new Set(fundingFlows.map(f=>f.period))].sort().reverse();
+ $('#flow-period').innerHTML=periods.map(p=>'<option value="'+esc(p)+'">'+esc(periodLabel(p))+(p.includes('annual donor')?' (campaign-group gifts)':'')+'</option>').join('')+'<option value="all">Show all periods</option>';
+ $('#flow-period').value='2024-25';
+ function renderFlows(){
+  const groups=checks.filter(c=>c.checked).map(c=>c.value),period=$('#flow-period').value,limit=$('#flow-limit').value==='all'?'all':Number($('#flow-limit').value),rows=selectDonorFlows(fundingFlows,groups,period,limit);
+  $('#flow-rows').innerHTML=rows.map(f=>'<tr><th scope="row">'+esc(f.from)+' → '+esc(f.to)+'<small>'+esc(f.group)+'</small></th><td>'+esc(periodLabel(f.period))+'<small>'+esc(f.metric.startsWith('Donations received')?'Gift received by this organisation':f.metric.includes('annual category')?'Gifts paid to other campaign organisations':'Gift reported by the donor')+'</small></td><td class="num">'+money(f.amount)+'</td><td>'+sourceLink(f.source)+'<small>'+esc(f.note)+'</small></td></tr>').join('')||empty(4,groups.length?'No gifts added for these organisations in this period.':'Choose organisations to see their donors.');
+  const missing=groups.filter(g=>!rows.some(r=>r.group===g));
+  say('flow-coverage',rows.length+' selected gift records.'+(missing.length?' No records in this period for: '+missing.join(', ')+'.':'')+' Selected published examples; the exact recipient branch is shown.');
+ }
+ function choose(groups){for(const c of checks)c.checked=groups.includes(c.value);renderFlows();}
+ for(const c of checks)c.addEventListener('change',renderFlows);
+ for(const id of ['flow-period','flow-limit'])$('#'+id).addEventListener('change',renderFlows);
+ $('#flow-majors').onclick=()=>choose(['Labor','Liberal','Nationals']);
+ $('#flow-palmer-climate').onclick=()=>choose(['Palmer-backed parties','Climate 200 & independents']);
+ $('#flow-clear').onclick=()=>choose([]);
+ renderFlows();
+}
 if($('#election-party')){
 $('#election-party').insertAdjacentHTML('beforeend',[...new Set(elections.flatMap(e=>e.recipients.map(([name])=>recipientGroup(name))))].map(option).join(''));
 function renderElections(){const e=elections.find(e=>e.year===Number($('#election-year').value)),party=$('#election-party').value;$('#election-rows').innerHTML=e.recipients.filter(([name])=>party==='all'||recipientGroup(name)===party).map(([name,amount])=>'<tr><th scope="row">'+esc(name)+'</th><td class="num">'+exact(amount)+'</td><td>'+sourceLink(e.source)+'</td></tr>').join('')||empty(3,'No recipient in this year’s selected sample.');}
