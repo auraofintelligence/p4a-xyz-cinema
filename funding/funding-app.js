@@ -213,7 +213,7 @@ const incomeOptions=[
  {id:'hygiene',name:'Purple lavender hygiene products and piss mats',amount:2000,margin:25,note:'The purple lavender anti-splash urinal mat and other useful hygiene products.'},
  {id:'merch',name:'Merchandise',amount:1000,margin:30,note:'Clothing, flags and other merchandise.'},
  {id:'books',name:'Books and publications',amount:250,margin:40,note:'Books, guides and other paid publications.'},
- {id:'services',name:'Strange But True node services',amount:1000,margin:60,note:'Grant writing, AI implementation and training, and helping community groups access funding and improve productivity.'},
+ {id:'services',name:'Strange But True node services',amount:1000,margin:60,note:'Grant writing, AI implementation and training: to help community groups access funding and improve productivity.'},
  {id:'speaking',name:'Speaking and appearances',amount:500,margin:70,note:'Average monthly speaking fees after allowing for quiet months.'},
  {id:'fundraising',name:'Fundraisers and events',amount:1000,margin:30,note:'Average monthly takings; the margin is what remains after event costs.'},
  {id:'escape',name:'Escape-room business',amount:2000,margin:25,note:'Use the margin remaining after operating costs and money kept in the business.'},
