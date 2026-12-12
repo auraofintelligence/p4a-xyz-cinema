@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Seven named current-designated website directory entries; source age and oath/current-membership limits explicit.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass.",
+    "reads": [
+      {
+        "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+        "checkedAt": "2026-12-12T07:04:26.271685+00:00",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts",
+      "retrievedOn": "2026-12-12",
+      "crawlAge": "4 days ago",
+      "preciseCrawlTime": null,
+      "contentHash": null
+    }
+  ],
+  "facts": {
+    "directoryMembers": [
+      {
+        "name": "Casey Farrell",
+        "role": "Mayor"
+      },
+      {
+        "name": "Luke Browning",
+        "role": "Deputy Mayor"
+      },
+      {
+        "name": "Ben Shaw",
+        "role": "Councillor"
+      },
+      {
+        "name": "Jess Burns",
+        "role": "Councillor"
+      },
+      {
+        "name": "Julie Triffett",
+        "role": "Councillor"
+      },
+      {
+        "name": "Melinda Pearce",
+        "role": "Councillor"
+      },
+      {
+        "name": "Neil Biggar",
+        "role": "Councillor"
+      }
+    ],
+    "directoryMemberCount": 7,
+    "sourcePublishedAsAt": null,
+    "oathVerified": false
+  },
+  "limits": [
+    "Native source returned HTTP403; the official reader copy is four days old, not fresh origin confirmation.",
+    "Individual profile pages were not refreshed in this review; all names link to the verified roster.",
+    "Complete statutory membership and exact oath or office-commencement dates remain unverified."
+  ],
+  "rights": "Original publisher rights retained. Minimal normalized public civic facts only; full source bodies and contacts are excluded.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

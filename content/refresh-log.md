@@ -826,3 +826,9 @@ The fresh native Coolgardie election page positively welcomes Wade Leeson as its
 Scoped 12 December 2026 Brisbane ward-boundary stage review: ECQ says suggestions were accepted from 16 November at 9am until 7 December at 5pm and the LGCC is considering submissions. Submissions will be published soon; a proposed report, proposed wards and further consultation are expected in early 2027. This explicitly establishes the ended suggestions round. The source prints no timezone for the existing literal opening/closing values and supplies no exact future proposal or determination date. Current mapped boundaries and ward identities retain their existing edition.
 
 [Official source](https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review) · [Scoped review](../docs/releases/2026-12-12-brisbane-boundary-suggestions-closed.md) · [Prior records](places/history/brisbane-boundary-suggestions-closed-before-2026-12-12.json).
+
+## 12 December 2026 - Derwent Valley current-directory member listing
+
+The official current-designated Derwent Valley directory copy retrieved on 12 December lists seven named members, including Councillor Melinda Pearce, Mayor Casey Farrell and Deputy Mayor Luke Browning. The reader reports that it was crawled four days ago; native origin access returned HTTP403. This supplies a positive website listing beyond the earlier result-only placeholder, while exact oath, commencement and complete statutory membership remain unverified. All earlier recount and election records remain unchanged.
+
+[Official source](https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts) · [Scoped review](../docs/releases/2026-12-12-derwent-valley-current-roster.md) · [Prior records](places/history/derwent-valley-current-roster-before-2026-12-12.json).

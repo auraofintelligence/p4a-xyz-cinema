@@ -297,3 +297,9 @@ The TEC's 30 November 2026 release confirms Melinda Pearce elected councillor in
 The official Parliamentary Handbook API now positively records Sarah Courtney as a current Senator for Tasmania, Liberal Party of Australia, with service from 26 November 2026. This replaces the unresolved-status card. The formal selection resolution and oath remain separate source gaps. The other eleven representative records retain their earlier checks; this is not a complete current-roster reconciliation. Historical Duniam resignation evidence, 2025 contests, future election timing and geometry are preserved.
 
 [Official source](https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27325235%27) · [Scoped review](../../docs/releases/2026-12-05-courtney-current-service.md) · [Prior records](../../content/places/history/courtney-current-service-before-2026-12-05.json).
+
+## 12 December 2026 - Derwent Valley current-directory member listing
+
+The official current-designated Derwent Valley directory copy retrieved on 12 December lists seven named members, including Councillor Melinda Pearce, Mayor Casey Farrell and Deputy Mayor Luke Browning. The reader reports that it was crawled four days ago; native origin access returned HTTP403. This supplies a positive website listing beyond the earlier result-only placeholder, while exact oath, commencement and complete statutory membership remain unverified. All earlier recount and election records remain unchanged.
+
+[Official source](https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts) · [Scoped review](../../docs/releases/2026-12-12-derwent-valley-current-roster.md) · [Prior records](../../content/places/history/derwent-valley-current-roster-before-2026-12-12.json).
