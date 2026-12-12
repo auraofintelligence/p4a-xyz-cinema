@@ -19,12 +19,15 @@ def load():
     assert len({item['page'] for item in districts}) == len(districts)
     for item in districts:
         assert (ROOT / item['page']).is_file()
-        assert date.fromisoformat(item['declaredOn']) <= date.fromisoformat(data['checked'])
+        assert date.fromisoformat(item['declaredOn']) <= date.fromisoformat(item['checked']) <= date.fromisoformat(data['checked'])
+    if 'inDoubtDistricts' in assembly:
+        assert len(set(assembly['inDoubtDistricts'])) == assembly['inDoubt']
+        assert not ({item['district'] for item in districts} & set(assembly['inDoubtDistricts']))
     return data
 
 
-def checked_label():
-    checked = date.fromisoformat(load()['checked'])
+def checked_label(value=None):
+    checked = date.fromisoformat(value or load()['checked'])
     return f'{checked.day} {checked:%B %Y}'
 
 
@@ -35,7 +38,7 @@ def district_declaration(page):
             return (f'<p class="vr-declaration"><strong>2026 declared result: {escape(item["elected"])} '
                     f'({escape(item["party"])}).</strong> Declared {declared.day} {declared:%B %Y}. '
                     f'<a href="{escape(item["source"], quote=True)}">Official VEC district result</a>. '
-                    f'Result checked {checked_label()}. Earlier representation below remains an archive.</p>')
+                    f'Result checked {checked_label(item["checked"])}. Earlier representation below remains an archive.</p>')
     return ''
 
 
@@ -52,6 +55,7 @@ def results_html(compact=False):
     )
     declaration_list = ('<details><summary>Declared district results</summary><ul>' + declarations + '</ul>'
                         f'<p><a href="{sources["declarations"]}">VEC completed declarations and schedule</a></p></details>') if declarations else ''
+    in_doubt = ('<p>Still in doubt in ABC projections: ' + escape(', '.join(a['inDoubtDistricts'])) + '.</p>') if a.get('inDoubtDistricts') else ''
     detail = '' if compact else (
         '<div class="vr-official"><article><h3>Official lower-house count</h3>'
         f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> in the VEC snapshot. Counting and rechecks continue.</p>'
@@ -72,7 +76,7 @@ def results_html(compact=False):
         f'<p class="vr-date"><strong>ABC projections</strong> · {a["percentCounted"]}% counted · {escape(a["sourceUpdated"])}.</p>'
         '<p class="vr-note">Dated snapshot, not a live feed. Projected seats are not official declarations.</p>'
         f'<p><a href="{sources["abc"]}">Latest ABC tally</a> · <a href="{sources["assembly"]}">Official VEC results</a></p>'
-        + detail + '</div>'
+        + in_doubt + detail + '</div>'
     )
 
 

@@ -34,6 +34,8 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
     assert 'not a live feed' in page and 'ABC projections' in page, name
     assert data['sources']['abc'] in page and data['sources']['assembly'] in page, name
     assert data['assembly']['sourceUpdated'] in page, name
+    for district in data['assembly'].get('inDoubtDistricts', []):
+        assert district in page, (name, district)
     if name != 'index.html':
         assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
         for district in data['assembly']['declaredDistricts']:
@@ -53,7 +55,7 @@ for name in paths:
     if declared:
         assert declared['elected'] in page and declared['source'] in page, name
         assert page.count('class="vr-declaration"') == 1, name
-        assert f'Result checked {checked_label()}.' in page, name
+        assert f'Result checked {checked_label(declared["checked"])}.' in page, name
     else:
         assert 'class="vr-declaration"' not in page, name
     parser = Links()

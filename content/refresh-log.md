@@ -844,3 +844,14 @@ The official 8 September 2026 Special Council minutes, page 8, establish that th
 Seven prior content revisions completed exact-head Pages, Civic and Storage checks plus raw-byte verification of every changed file. The nine bounded commission scopes retain source-access and current-office gaps. The actual post-live cloud-browser outcome is recorded separately. This metadata adds no new broad source review and excludes its own future deployment receipt.
 
 [Final report](../docs/releases/2026-12-12-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-12.json) · [Publication ledger](history/site-publications.json).
+
+
+## 2026-12-13 — Victoria: one projected Assembly seat remains in doubt
+
+Scope: vic-2026-general, 28 November 2026, 88 Assembly districts and eight Council regions. Clean checkout fast-forwarded to f6a62315d3c59da45772dd3909718ea1fbd6e54e, preserving the separate national election updates. ABC's 13 December 9:03 am tally projects Coalition 73, Greens 9, Labor 3, One Nation 2 and Others 0, with Melton the one seat in doubt; 91.2% counted. These are projections, not VEC declarations.
+
+VEC district and region summaries updated 13 December 09:00:18 (timezone not printed): eight districts declared/final, zero Council regions declared/final, all eight regions counting. The completed declaration schedule remains the same eight districts; future scheduled declarations are not outcomes. No new recount/declaration status is asserted beyond the checked summaries and schedule. Official completion is not met.
+
+Canonical source: content/elections/vic-2026-results.json; prior bytes archived in content/history/vic-2026-results-before-2026-12-13.json. Dependants: home, election page and Victoria portal via tools/vic_results.py and existing builders. Individual elected-member source checks keep 12 December separately from the summary check; historical members, candidates, boundaries, atlas and state-summary archive labels retain their dates. The shared district-notice renderer now uses each declaration's own source-check date, so refreshing aggregate totals does not falsely refresh individual records. The remaining electorate pages link the updated central tally.
+
+Sources: https://www.abc.net.au/news/elections/vic/2026/results ; https://www.vec.vic.gov.au/results/2026-results/district-election-page ; https://www.vec.vic.gov.au/results/2026-results/region-election-page ; https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule . Results, dates, links, Victoria data, navigation, discovery, maintenance, full national structural validation and all 2,081 publication contracts passed. Repeat builds are byte-idempotent; unrelated inputs and all individual electorate pages remain unchanged. Prepared for the authorized normal push with deployment/live-file receipts in this chat. Cloud browser review remains outstanding. Daily monitoring continues.
