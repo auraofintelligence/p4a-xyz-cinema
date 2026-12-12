@@ -838,3 +838,9 @@ The official current-designated Derwent Valley directory copy retrieved on 12 De
 The official 8 September 2026 Special Council minutes, page 8, establish that the Esperance Town Ward vacancy occurred on 25 August 2026. The council website independently dates Gemma Johnston's resignation to that day. A separate vacancy review records the exact historical date while preserving the earlier month-only notice observation. The completed extraordinary election, declared result, current nine-member roster, candidates, voting deadlines and clock fields remain unchanged.
 
 [Official source](https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF) · [Scoped review](../docs/releases/2026-12-12-esperance-resignation-date.md) · [Prior records](places/history/esperance-resignation-date-before-2026-12-12.json).
+
+## 12 December 2026 - final daily election publication receipts
+
+Seven prior content revisions completed exact-head Pages, Civic and Storage checks plus raw-byte verification of every changed file. The nine bounded commission scopes retain source-access and current-office gaps. The actual post-live cloud-browser outcome is recorded separately. This metadata adds no new broad source review and excludes its own future deployment receipt.
+
+[Final report](../docs/releases/2026-12-12-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-12.json) · [Publication ledger](history/site-publications.json).
