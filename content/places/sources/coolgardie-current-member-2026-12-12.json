@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Wade Leeson current-member welcome only, with the older six-name directory gap preserved.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass.",
+    "reads": [
+      {
+        "url": "https://www.coolgardie.wa.gov.au/profiles/elected-members",
+        "checkedAt": "2026-12-12T07:04:26.776784+00:00",
+        "status": 200,
+        "finalUrl": "https://www.coolgardie.wa.gov.au/profiles/elected-members",
+        "bytes": 74697,
+        "sha256": "fda3dc128566ba82176b321653774792e39a1e7b6f65391c76d1c129c10c5bac",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+        "checkedAt": "2026-12-12T07:04:27.022013+00:00",
+        "status": 200,
+        "finalUrl": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+        "bytes": 86541,
+        "sha256": "e3da29653a7cbdc2bcde31aeb05e3b690dbe299c74ff345b717bb6f35f2d9e4d",
+        "contentType": "text/html; charset=utf-8"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [],
+  "facts": {
+    "welcomedNewMember": "Wade Leeson",
+    "role": "Council member",
+    "separateDirectoryListedNames": [
+      "Paul Wilcox",
+      "Tony Ball",
+      "Daphne Simmons",
+      "Tammee Keast",
+      "Julie-Ann Williams",
+      "Ivor Marillier"
+    ],
+    "separateDirectoryIncludesLeeson": false
+  },
+  "limits": [
+    "The separate directory and welcome page are not fully reconciled.",
+    "No exact oath, commencement, term-end or personal profile is established by this welcome.",
+    "All earlier representative checks and historic election data remain exact."
+  ],
+  "rights": "Original publisher rights retained. Minimal normalized public civic facts only; full source bodies and contacts are excluded.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

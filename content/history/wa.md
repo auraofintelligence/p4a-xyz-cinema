@@ -303,3 +303,9 @@ The fresh Shire of Esperance Elected Members directory and all nine linked profi
 Fresh native official Carnarvon sources now list a Shire President and seven councillors and describe elected governance as restored. Burke Maslen is listed as President, with seven councillors explicitly assigned to the four wards. The prior Commissioner snapshot remains archived with its original evidence. Exact oath, first-meeting, individual commencement and Commissioner cessation dates are not established by these directory listings. Declared election results, historical ballots, geometry and all existing election clocks remain unchanged.
 
 [Official source](https://www.carnarvon.wa.gov.au/profiles/councillors) · [Scoped review](../../docs/releases/2026-12-12-carnarvon-current-roster.md) · [Prior records](../../content/places/history/carnarvon-current-roster-before-2026-12-12.json).
+
+## 12 December 2026 - Coolgardie officially welcomes Councillor Wade Leeson
+
+The fresh native Coolgardie election page positively welcomes Wade Leeson as its newest Council member. His named current-member listing is added separately from the already recorded declared election result. The six earlier representatives retain their original 17 October checks; the separate current directory still shows those six and does not yet include Leeson. Complete current statutory membership, individual profile, oath and commencement dates remain unverified.
+
+[Official source](https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx) · [Scoped review](../../docs/releases/2026-12-12-coolgardie-current-member.md) · [Prior records](../../content/places/history/coolgardie-current-member-before-2026-12-12.json).

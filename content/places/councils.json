@@ -9516,6 +9516,17 @@
       "rawFile": "content/places/sources/carnarvon-current-roster-2026-12-12.json",
       "sha256": "37ab579ed4c118b6baa28f5fe9338208168a023e05e5e8f8051af212d8ce4324",
       "bytes": 3186
+    },
+    {
+      "id": "election-review-coolgardie-current-member-20261212",
+      "title": "Coolgardie official new Council member welcome, checked 12 December 2026",
+      "url": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+      "checked": "2026-12-12",
+      "verificationMethod": "Fresh native HTTP200 election page explicitly names the new member; separate directory inconsistency is retained.",
+      "licence": "Source rights retained. Minimal normalized public names, roles and source facts; no contacts, raw pages or local paths.",
+      "rawFile": "content/places/sources/coolgardie-current-member-2026-12-12.json",
+      "sha256": "2e710acd2edb25283aedfb0e7856cb759a751dd69aaac7852e618dc812c57e52",
+      "bytes": 2140
     }
   ],
   "layers": [
@@ -196871,7 +196882,8 @@
         "council-wa-current-roster-51960",
         "refresh-wa-council-51960-december2026",
         "election-review-coolgardie-nominations-20261115",
-        "election-review-coolgardie-results-20261205"
+        "election-review-coolgardie-results-20261205",
+        "election-review-coolgardie-current-member-20261212"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -196934,6 +196946,16 @@
           "checked": "2026-10-17",
           "profileType": "official individual profile",
           "status": "Named in official council directory checked 17 October 2026"
+        },
+        {
+          "name": "Wade Leeson",
+          "role": "Councillor",
+          "profileUrl": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+          "profileType": "official council new-member welcome; not an individual profile",
+          "status": "The official council election page positively welcomes Wade Leeson as its newest Council member; exact oath and commencement date unverified",
+          "sourceId": "election-review-coolgardie-current-member-20261212",
+          "checked": "2026-12-12",
+          "website": "https://www.coolgardie.wa.gov.au"
         }
       ],
       "elections": [
@@ -197048,7 +197070,8 @@
         "Previous2025 local-election contestant ballots remain unintegrated; no historical winner is inferred to hold current office.",
         "Official member directory checked17October2026 lists six named officeholders. It includes Ivor Marillier; his official profile says he joined14July2026. The earlier WALGA March2026 seven-name roster remains a separate historical snapshot. Do not infer an additional vacancy solely from a missing name.",
         "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
-        "23 October review: extraordinary-election process verified. Existing current roster requires follow-up for vacancies and replacements; do not treat the old roster as freshly certified. Individual accepted ballots not yet entered."
+        "23 October review: extraordinary-election process verified. Existing current roster requires follow-up for vacancies and replacements; do not treat the old roster as freshly certified. Individual accepted ballots not yet entered.",
+        "12 December 2026: the official election page names Wade Leeson as the newest Council member. Six previously checked representative records and their dates remain exact; the separate six-name directory has not incorporated this welcome. No oath date or full-current-roster certification is inferred."
       ],
       "rosterHistory": [
         {
@@ -197149,7 +197172,22 @@
           ]
         }
       ],
-      "representationReview": "23 October: an extraordinary vacancy election is confirmed. The retained current-office snapshot has not been reconciled to individual vacancies/replacements; use the official current council roster."
+      "representationReview": "The fresh native Coolgardie election page positively welcomes Wade Leeson as its newest Council member. His named current-member listing is added separately from the already recorded declared election result. The six earlier representatives retain their original 17 October checks; the separate current directory still shows those six and does not yet include Leeson. Complete current statutory membership, individual profile, oath and commencement dates remain unverified.",
+      "currentOfficeReview": {
+        "checked": "2026-12-12",
+        "sourceId": "election-review-coolgardie-current-member-20261212",
+        "sourceUrl": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+        "evidenceFile": "content/places/sources/coolgardie-current-member-2026-12-12.json",
+        "scope": "Positive new-member welcome for Wade Leeson only.",
+        "newMemberNamed": "Wade Leeson",
+        "completeWebsiteDirectoryListingVerified": false,
+        "separateDirectoryMemberCount": 6,
+        "olderRepresentativeRecordsPreserved": 6,
+        "completeStatutoryMembershipVerified": false,
+        "oathVerified": false,
+        "individualCommencementDatesVerified": false,
+        "reviewNote": "The fresh native Coolgardie election page positively welcomes Wade Leeson as its newest Council member. His named current-member listing is added separately from the already recorded declared election result. The six earlier representatives retain their original 17 October checks; the separate current directory still shows those six and does not yet include Leeson. Complete current statutory membership, individual profile, oath and commencement dates remain unverified."
+      }
     },
     {
       "id": "wa-council-52030",
