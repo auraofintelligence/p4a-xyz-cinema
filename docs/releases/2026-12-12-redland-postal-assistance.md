@@ -1,0 +1,7 @@
+# 12 December 2026 - Redland mailed ballot packs and advertised postal-assistance offices
+
+Scoped 12 December 2026 Redland postal-assistance review: ECQ reports ballot packs have been mailed. For replacement-pack help or completed postal-ballot drop-off, it advertises the Returning Officer's office at 233 Middle Street, Cleveland: weekdays 9am to 5pm and Saturday 12 December 8am to 6pm. Island pop-up sessions were advertised for 11 and 12 December, 10am to 4pm, at Coochiemudlo Island Community Hall, Karragarra Island Rural Fire Brigade Training Room, Lamb Island Pioneer Hall, Macleay Island Community Hall, Dunwich Community Hall and Russell Island Recreation Hall. These are advertised assistance hours, not verified live-open status. The source prints no timezone for office sessions. The full-postal election method, previously verified completion and receipt deadlines, candidate records and their original check dates are retained.
+
+[Official source](https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election) · [Source evidence](../../content/places/sources/redland-postal-assistance-2026-12-12.json) · [Prior records](../../content/places/history/redland-postal-assistance-before-2026-12-12.json).
+
+Only the named records and actual generated dependants are in scope. Other source dates, geometry and prior contests are preserved. Publication, exact-commit CI/live verification and cloud browser review are recorded separately.

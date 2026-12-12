@@ -251,6 +251,14 @@
         "checked": "2026-11-19",
         "publisher": "Electoral Commission of Queensland",
         "supports": "The 19 November check at 4:06 pm AEST found twelve ECQ-certified listings, including Kristie Lockhart (The Greens). Nominations closed at noon. Liela D’Rose’s current listing remains unconfirmed. Check ECQ for the final ballot and any updates."
+      },
+      {
+        "id": "election-review-redland-postal-assistance-20261212",
+        "title": "ECQ Redland mailed packs and advertised assistance/drop-off offices, checked 12 December 2026",
+        "url": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+        "publisher": "Electoral Commission of Queensland",
+        "checked": "2026-12-12",
+        "supports": "Mailed ballot packs and advertised Cleveland/six-island postal-assistance dates, hours and locations. No printed office timezone or live-open status verified."
       }
     ],
     "postalVotingProposal": {
@@ -587,9 +595,72 @@
       "source": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
       "published": "2026-11-05",
       "checked": "2026-11-10",
-      "summary": "This is a full postal ballot. ECQ will mail ballot packs after nominations close. Complete the vote by 6pm AEST on 12 December 2026; ECQ must receive it by 5pm AEST on 22 December 2026. These are separate completion and receipt deadlines, not in-person polling hours.",
+      "summary": "This is a full postal ballot. ECQ reports ballot packs have been mailed. For replacement-pack help or completed postal-ballot drop-off, it advertises the Returning Officer's office at 233 Middle Street, Cleveland: weekdays 9am to 5pm and Saturday 12 December 8am to 6pm. Island pop-up sessions were advertised for 11 and 12 December, 10am to 4pm, at Coochiemudlo Island Community Hall, Karragarra Island Rural Fire Brigade Training Room, Lamb Island Pioneer Hall, Macleay Island Community Hall, Dunwich Community Hall and Russell Island Recreation Hall. These are advertised assistance hours, not verified live-open status. The source prints no timezone for office sessions. Complete the vote by 6pm AEST on 12 December 2026; ECQ must receive it by 5pm AEST on 22 December 2026. Completion and receipt are separate deadlines.",
       "completionDeadline": "2026-12-12T18:00:00+10:00",
-      "receiptDeadline": "2026-12-22T17:00:00+10:00"
+      "receiptDeadline": "2026-12-22T17:00:00+10:00",
+      "assistance": {
+        "checked": "2026-12-12",
+        "sourceId": "election-review-redland-postal-assistance-20261212",
+        "sourceUrl": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+        "packStatus": "mailed",
+        "servicePurpose": "Missing ballot packs or hand-delivery of completed postal votes",
+        "returningOfficerOffice": {
+          "address": "233 Middle Street, Cleveland",
+          "weekdays": {
+            "opens": "09:00",
+            "closes": "17:00",
+            "timezone": null
+          },
+          "electionDay": {
+            "date": "2026-12-12",
+            "opens": "08:00",
+            "closes": "18:00",
+            "timezone": null
+          }
+        },
+        "islandPopUpOffices": {
+          "dates": [
+            "2026-12-11",
+            "2026-12-12"
+          ],
+          "opens": "10:00",
+          "closes": "16:00",
+          "timezone": null,
+          "locations": [
+            {
+              "name": "Coochiemudlo Island Community Hall",
+              "address": "346 Victoria Parade South"
+            },
+            {
+              "name": "Karragarra Island Rural Fire Brigade Training Room",
+              "address": "11a Noyes Parade"
+            },
+            {
+              "name": "Lamb Island Pioneer Hall",
+              "address": "125-133 Lucas Dr"
+            },
+            {
+              "name": "Macleay Island Community Hall",
+              "address": "32 High Central Road"
+            },
+            {
+              "name": "Dunwich Community Hall",
+              "address": "4 Ballow Road, North Stradbroke Island"
+            },
+            {
+              "name": "Russell Island Recreation Hall",
+              "address": "1 Alison Crescent"
+            }
+          ]
+        },
+        "nativeStatusCode": null,
+        "retrievedCopyCrawlAge": "today",
+        "printedOfficeTimezone": null,
+        "officeOrFormAcceptanceTested": false,
+        "nativeAccessOutcome": "DNS lookup failed before HTTP; no origin response observed",
+        "advertisedHoursOnly": true,
+        "liveOpenStatusVerified": false
+      }
     },
     "presentationUpdated": "2026-11-10",
     "publicLinksReview": {

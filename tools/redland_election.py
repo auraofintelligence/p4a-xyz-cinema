@@ -185,7 +185,7 @@ def render(page, election, link):
 <p>{notice_copy}</p><p>{nomination_copy}</p>
 <p>{escape(timing_copy)} Each panel uses its own verified milestone. The election-day countdown is to the start of the calendar date. {escape(nomination_clock_copy)}</p>
 <div class="local-grid two">{milestone(bye, 'Election day: full postal ballot', 'poll')}{milestone(bye['nominationDeadline'], 'Candidate nomination deadline', 'nominations')}</div>
-<p class="local-source">All times are Brisbane time (AEST, UTC+10). Check ECQ for enrolment, ballot packs, postal deadlines and any changed notice. A full postal ballot does not imply ordinary in-person polling hours.</p>
+<p class="local-source">Countdown and postal-deadline times are Brisbane time (AEST, UTC+10). Advertised office hours are retained as published; the opened ECQ page prints no timezone for them. Check ECQ for enrolment, ballot packs, postal deadlines and any changed notice. A full postal ballot does not imply ordinary in-person polling hours.</p>
 {candidate_announcements(page, bye, link)}
 <details><summary>How the replacement process works</summary>
 <ol class="local-list"><li><strong>A vacancy, then an election.</strong> A mayoral vacancy in the beginning or middle of a council term is filled by a by-election. In the final part it is filled by appointing a sitting councillor. The final part of this term begins on 16 March 2027, the third anniversary of the 2024 election; the 28 October 2026 vacancy is earlier. The deputy mayor acts during the vacancy. {l('qld-local-government-act', 'Local Government Act 2009, ss 161, 164–165')}.</li>
