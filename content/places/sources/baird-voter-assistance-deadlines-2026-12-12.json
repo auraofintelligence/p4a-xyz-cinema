@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Baird Ward postal-pack redirection and accessible-ballot registration deadlines; parent council and actual ward records only.",
+  "nativeObservation": {
+    "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+    "checkedUTC": "2026-12-12T07:07:12.925711+00:00",
+    "status": 200,
+    "bytes": 158181,
+    "sha256": "d964182ec4acd41f7abef639f1f41366af51eaa79ce2be7413ce48f5f5faf298",
+    "method": "Ordinary native HTTPS GET, default urllib and normal TLS; no forms or registration attempted."
+  },
+  "officialRetrievedCopy": {
+    "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+    "openedOn": "2026-12-12",
+    "crawlAge": "today",
+    "preciseCrawlTime": null
+  },
+  "facts": {
+    "checked": "2026-12-12",
+    "sourceId": "election-review-baird-voter-assistance-20261212",
+    "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+    "redirection": {
+      "closes": {
+        "date": "2026-12-14",
+        "time": "17:00",
+        "timezone": null,
+        "dateTime": null
+      },
+      "eligibility": "Electors away when ballot packs are mailed, or with a changed mailing address since the roll closed.",
+      "instructionsUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "formTargetsRead": false,
+      "requestSubmitted": false
+    },
+    "accessibleBallotPacks": {
+      "formats": [
+        "large print",
+        "braille"
+      ],
+      "registrationCloses": {
+        "date": "2026-12-15",
+        "time": "17:00",
+        "timezone": null,
+        "dateTime": null
+      },
+      "eligibility": "Electors who are blind or have low vision.",
+      "repeatRegistrationRequiredForPreviouslyRegisteredElectors": false,
+      "instructionsUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "registrationAttempted": false
+    },
+    "sourceBasis": "Fresh native HTTP200 official event page, corroborated by a today-crawled official reader copy; the notice section explicitly supplies2026.",
+    "limits": [
+      "No timezone label is printed for these two cutoffs.",
+      "Form destinations, eligibility decisions and continuing operational acceptance were not tested.",
+      "The elapsed8December information-session invitation is retained as an earlier observation, not asserted to be a current live meeting."
+    ]
+  },
+  "rights": "Source rights retained. Minimal normalized public election facts only; no raw bodies or contact targets.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

@@ -29,7 +29,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-02"
+      "2026-12-12"
     ]
   },
   "routes": [
@@ -76,7 +76,8 @@
           "election-review-knox-baird-20261031",
           "election-review-knox-baird-20261107",
           "election-review-baird-session-20261202",
-          "election-review-baird-session-20261202-registration"
+          "election-review-baird-session-20261202-registration",
+          "election-review-baird-voter-assistance-20261212"
         ],
         "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
         "representatives": [],
@@ -159,7 +160,7 @@
             "date": "2027-02-05",
             "dateTime": "2027-02-05T18:00:00+11:00",
             "nominationsClose": "2026-12-22T12:00:00+11:00",
-            "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred. Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged.",
+            "dateBasis": "Official Knox timetable confirms postal by-election day 6 February 2027, with postal voting closing at 6pm AEDT on 5 February. Rolls close 25 November at 4pm AEDT; nominations open 14 December and close 22 December at noon AEDT. VEC close-of-roll notice published 6 November. No candidates or outcome inferred. Scoped 2 December 2026 information-session review: the VEC publishes an online candidate information session at 6 pm on Tuesday 8 December 2026 and now provides a Microsoft Teams registration link, listed under Sources. The source prints no session timezone, so no session countdown is introduced. This is an information session, separate from nomination, accepted candidacy and polling. Existing election milestones and their earlier evidence remain unchanged. Scoped 12 December 2026 voter-assistance review: The VEC Baird Ward page gives two imminent postal-assistance deadlines: ballot-pack redirection applications close at 5 pm on Monday 14 December 2026, and large-print or braille ballot-pack registrations close at 5 pm on Tuesday 15 December 2026. Redirection is offered for electors who will be away when packs are mailed or whose mailing address has changed since the roll closed. Large-print or braille packs are for electors who are blind or have low vision; an existing registration does not need to be repeated. The page prints no timezone for these two cutoffs, so their hours remain literal and receive no new countdown. Existing election and nomination instants, candidates and earlier session observations retain their sources.",
             "timezone": "Australia/Melbourne",
             "sourceUrl": "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027",
             "sourceId": "election-review-knox-baird-20261107",
@@ -180,6 +181,45 @@
               "registrationSourceId": "election-review-baird-session-20261202-registration",
               "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
               "registrationTargetDetailsVerified": false
+            },
+            "voterAssistance": {
+              "checked": "2026-12-12",
+              "sourceId": "election-review-baird-voter-assistance-20261212",
+              "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+              "redirection": {
+                "closes": {
+                  "date": "2026-12-14",
+                  "time": "17:00",
+                  "timezone": null,
+                  "dateTime": null
+                },
+                "eligibility": "Electors away when ballot packs are mailed, or with a changed mailing address since the roll closed.",
+                "instructionsUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+                "formTargetsRead": false,
+                "requestSubmitted": false
+              },
+              "accessibleBallotPacks": {
+                "formats": [
+                  "large print",
+                  "braille"
+                ],
+                "registrationCloses": {
+                  "date": "2026-12-15",
+                  "time": "17:00",
+                  "timezone": null,
+                  "dateTime": null
+                },
+                "eligibility": "Electors who are blind or have low vision.",
+                "repeatRegistrationRequiredForPreviouslyRegisteredElectors": false,
+                "instructionsUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+                "registrationAttempted": false
+              },
+              "sourceBasis": "Fresh native HTTP200 official event page, corroborated by a today-crawled official reader copy; the notice section explicitly supplies2026.",
+              "limits": [
+                "No timezone label is printed for these two cutoffs.",
+                "Form destinations, eligibility decisions and continuing operational acceptance were not tested.",
+                "The elapsed8December information-session invitation is retained as an earlier observation, not asserted to be a current live meeting."
+              ]
             }
           }
         ],
