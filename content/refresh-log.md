@@ -820,3 +820,9 @@ Fresh native official Carnarvon sources now list a Shire President and seven cou
 The fresh native Coolgardie election page positively welcomes Wade Leeson as its newest Council member. His named current-member listing is added separately from the already recorded declared election result. The six earlier representatives retain their original 17 October checks; the separate current directory still shows those six and does not yet include Leeson. Complete current statutory membership, individual profile, oath and commencement dates remain unverified.
 
 [Official source](https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx) · [Scoped review](../docs/releases/2026-12-12-coolgardie-current-member.md) · [Prior records](places/history/coolgardie-current-member-before-2026-12-12.json).
+
+## 12 December 2026 - Brisbane ward-boundary suggestions closed; submissions under consideration
+
+Scoped 12 December 2026 Brisbane ward-boundary stage review: ECQ says suggestions were accepted from 16 November at 9am until 7 December at 5pm and the LGCC is considering submissions. Submissions will be published soon; a proposed report, proposed wards and further consultation are expected in early 2027. This explicitly establishes the ended suggestions round. The source prints no timezone for the existing literal opening/closing values and supplies no exact future proposal or determination date. Current mapped boundaries and ward identities retain their existing edition.
+
+[Official source](https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review) · [Scoped review](../docs/releases/2026-12-12-brisbane-boundary-suggestions-closed.md) · [Prior records](places/history/brisbane-boundary-suggestions-closed-before-2026-12-12.json).

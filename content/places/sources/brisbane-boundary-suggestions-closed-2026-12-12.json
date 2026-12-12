@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Explicit closed suggestions-round and current consideration stage only. Earlier dates/checks, geometry and all election/current-office facts are preserved.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+      "openedOn": "2026-12-12",
+      "crawlAge": "yesterday",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader copy, distinct from native-origin success."
+    }
+  ],
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+        "observedAt": "2026-12-12T07:02:19.815563+00:00",
+        "status": null,
+        "errorType": "URLError",
+        "error": "DNS lookup failed: [Errno 11001] getaddrinfo failed",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; failure before HTTP."
+      }
+    ]
+  },
+  "facts": {
+    "stage": "public suggestions closed; submissions under consideration",
+    "suggestionsAcceptedFrom": {
+      "date": "2026-11-16",
+      "time": "09:00",
+      "timezone": null
+    },
+    "suggestionsAcceptedUntil": {
+      "date": "2026-12-07",
+      "time": "17:00",
+      "timezone": null
+    },
+    "submissionsPublication": "soon",
+    "proposedReportAndBoundariesAndFurtherConsultationExpected": "early 2027",
+    "exactFutureProposalDate": null,
+    "determinedOrEffectiveBoundariesEstablished": false
+  },
+  "limits": [
+    "Native origin was not reached; no HTTP status or origin body hash is claimed.",
+    "Official copy reported crawled yesterday; precise crawl time unavailable.",
+    "No operational-form test; closure is established by explicit official past-tense and consideration-stage wording.",
+    "No final/effective boundary, map edition or officeholder change is inferred."
+  ],
+  "rights": "Source rights retained. Minimal normalized public civic facts; no raw pages, contacts or local paths.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
