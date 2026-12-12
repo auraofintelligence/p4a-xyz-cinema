@@ -1,7 +1,8 @@
 """Refresh the home and state results panels without network requests."""
 import re
-from vic_results import ROOT, results_html
+from vic_results import ROOT, results_html, national_archive_body
 from web_link_policy import external_links
+from page_review_register import reviewed_page_entries
 
 
 def write(path, content):
@@ -41,7 +42,18 @@ def build():
     page = page.replace('Party seats and named crossbench.', 'Pre-election Parliament archive.')
     page = page.replace('These totals are the data layer future agents should refresh when resignations, recounts or by-elections change the map.', 'The October 2026 composition below is historical. It is not the 2026 result or the new Parliament. Use the results panel above for the dated count.')
     write(path, external_links(style(page, '../../')))
-    print('Built dated Victoria results panels: homepage and Victoria portal.')
+    review_dates = {row['path']: row['lastUpdated'] for row in reviewed_page_entries(ROOT)}
+    for path in (ROOT / 'states/vic/electorates').rglob('index.html'):
+        page = path.read_text(encoding='utf-8')
+        notice = national_archive_body(path.relative_to(ROOT).as_posix(), '')
+        page, count = re.subn(r'<!-- vic-result-archive:start -->.*?<!-- vic-result-archive:end -->', notice, page, flags=re.S)
+        assert count == 1, path
+        updated = review_dates[path.relative_to(ROOT).as_posix()]
+        page, count = re.subn(r'Page implementation updated <time datetime="[^"]+">[^<]+</time>',
+                             f'Page implementation updated <time datetime="{updated}">{updated}</time>', page)
+        assert count == 1, path
+        write(path, external_links(page))
+    print('Built dated Victoria results panels and district declaration notices.')
 
 
 if __name__ == '__main__':

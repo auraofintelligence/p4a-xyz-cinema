@@ -3,7 +3,7 @@ import json
 import re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-from vic_results import ROOT, load
+from vic_results import ROOT, load, checked_label
 
 
 class Links(HTMLParser):
@@ -33,16 +33,29 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
         assert f'<dt>{party["name"]}</dt><dd>{party["seats"]}</dd>' in page, (name, party)
     assert 'not a live feed' in page and 'ABC projections' in page, name
     assert data['sources']['abc'] in page and data['sources']['assembly'] in page, name
+    assert data['assembly']['sourceUpdated'] in page, name
+    if name != 'index.html':
+        assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
+        for district in data['assembly']['declaredDistricts']:
+            assert district['source'] in page and district['elected'] in page, (name, district)
     if name == 'index.html':
         for stale in ('data-vic-home-card', 'data-vic-early-clock', 'state election is scheduled', 'your place in the next election'):
             assert stale not in page, (name, stale)
     if name.endswith('election/index.html'):
         assert 'data-election-days' not in page and 'data-vic-early-clock' not in page
+        assert f'Snapshot checked {checked_label()}.' in page
 
 paths = ['index.html', 'states/vic/index.html', 'states/vic/election/index.html', 'states/vic/map/index.html', 'pages/states.html', 'pages/about.html', 'states/vic/places/state/index.html']
 paths += [p.relative_to(ROOT).as_posix() for p in (ROOT / 'states/vic/electorates').rglob('index.html')]
 for name in paths:
     page = (ROOT / name).read_text(encoding='utf-8')
+    declared = next((item for item in data['assembly']['declaredDistricts'] if item['page'] == name), None)
+    if declared:
+        assert declared['elected'] in page and declared['source'] in page, name
+        assert page.count('class="vr-declaration"') == 1, name
+        assert f'Result checked {checked_label()}.' in page, name
+    else:
+        assert 'class="vr-declaration"' not in page, name
     parser = Links()
     parser.feed(page)
     if '/electorates/' in name or name == 'states/vic/places/state/index.html':

@@ -1,4 +1,4 @@
-from vic_results import results_html
+from vic_results import results_html, checked_label
 from public_punctuation import public_punctuation
 from web_link_policy import external_links
 """Generate the source-dated Victoria election page and direct-file browser data."""
@@ -71,12 +71,12 @@ def build():
  status=d.get('countingReview')
  status_html=('<section class="ve-section" aria-labelledby="counting-status"><h2 id="counting-status">Counting in progress</h2><p>'+e(status['note'])+'</p><p>'+ ' · '.join('<a href="'+e(s['url'])+'">'+e(s['label'])+'</a>' for s in status['sources'])+'</p><p>Election-phase check: '+e(status['checked'])+'. Other records retain their own dates.</p></section>') if status else ''
  timeline=''.join(f'<li><time datetime="{e(x["date"])}">{e(x["label"])}</time><div><h3>{e(x["title"])}</h3><p>{e(x["description"])}</p><a href="{e(x["source"])}">Official source ↗</a></div></li>' for x in d['timeline'])
- replacements={'ELECTION_STATUS':'<section class="ve-section" id="results"><h2>Results and seat count</h2>'+results_html()+'</section>','STATUS_OPTIONS':''.join('<option value="'+e(status)+'">'+e({'announced':'Announced','preselected':'Preselected','nominated':'Nominated - VEC verified'}[status])+'</option>' for status in ['announced','preselected','nominated'] if any(c['status']==status for c in d['candidates'])),'HEADER':header,'REQUIREMENTS':d['requirementsHtml'],'TIMELINE':timeline,'COVERAGE':d['coverageHtml'],'COUNT':str(len(d['candidates'])),'CANDIDATES':'\n'.join(cards) or '<p>Source-verified candidate records are being prepared for this local draft.</p>','SOURCES':''.join('<li><a href="'+e(s['url'])+'">'+e(s['label'])+'</a> - '+e(s.get('note',''))+'</li>' for s in d['sources'])}
+ replacements={'RESULTS_CHECKED':checked_label(),'ELECTION_STATUS':'<section class="ve-section" id="results"><h2>Results and seat count</h2>'+results_html()+'</section>','STATUS_OPTIONS':''.join('<option value="'+e(status)+'">'+e({'announced':'Announced','preselected':'Preselected','nominated':'Nominated - VEC verified'}[status])+'</option>' for status in ['announced','preselected','nominated'] if any(c['status']==status for c in d['candidates'])),'HEADER':header,'REQUIREMENTS':d['requirementsHtml'],'TIMELINE':timeline,'COVERAGE':d['coverageHtml'],'COUNT':str(len(d['candidates'])),'CANDIDATES':'\n'.join(cards) or '<p>Source-verified candidate records are being prepared for this local draft.</p>','SOURCES':''.join('<li><a href="'+e(s['url'])+'">'+e(s['label'])+'</a> - '+e(s.get('note',''))+'</li>' for s in d['sources'])}
  page=(R/'tools/templates/vic-election.html').read_text(encoding='utf-8')
  for k,v in replacements.items():page=page.replace('@@'+k+'@@',v)
  ballot=json.loads((R/'content/elections/vic-2026-vec-official-ballots-2026-11-13.json').read_text(encoding='utf-8'))
  page=public_punctuation(page).replace('@@OFFICIAL_BALLOTS@@', render_official_ballots(ballot))
  page=external_links(page)
  assert '@@' not in page
- target=R/'states/vic/election';target.mkdir(exist_ok=True);(target/'index.html').write_bytes(page.replace('\r\n','\n').encode('utf-8'));(R/'assets/vic-election-data.js').write_text('window.P4A_VIC_ELECTION = '+json.dumps(d,ensure_ascii=False)+';\n',encoding='utf-8');print('Built Victoria election page:',len(cards),'dated candidate records')
+ target=R/'states/vic/election';target.mkdir(exist_ok=True);output=target/'index.html';newline='\r\n' if output.exists() and b'\r\n' in output.read_bytes() else '\n';output.write_bytes(page.replace('\r\n','\n').replace('\n',newline).encode('utf-8'));(R/'assets/vic-election-data.js').write_text('window.P4A_VIC_ELECTION = '+json.dumps(d,ensure_ascii=False)+';\n',encoding='utf-8');print('Built Victoria election page:',len(cards),'dated candidate records')
 if __name__=='__main__':build()

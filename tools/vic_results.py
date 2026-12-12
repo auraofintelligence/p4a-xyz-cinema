@@ -1,5 +1,6 @@
 """Shared, static results presentation from the dated Victorian event record."""
 import json
+from datetime import date
 from html import escape
 from pathlib import Path
 
@@ -13,7 +14,29 @@ def load():
     assert all(isinstance(p['seats'], int) and p['seats'] >= 0 for p in assembly['parties'])
     assert 0 <= assembly['declared'] <= assembly['totalSeats']
     assert 0 <= data['council']['regionsDeclared'] <= data['council']['totalRegions']
+    districts = assembly.get('declaredDistricts', [])
+    assert len(districts) == assembly['declared']
+    assert len({item['page'] for item in districts}) == len(districts)
+    for item in districts:
+        assert (ROOT / item['page']).is_file()
+        assert date.fromisoformat(item['declaredOn']) <= date.fromisoformat(data['checked'])
     return data
+
+
+def checked_label():
+    checked = date.fromisoformat(load()['checked'])
+    return f'{checked.day} {checked:%B %Y}'
+
+
+def district_declaration(page):
+    for item in load()['assembly'].get('declaredDistricts', []):
+        if item['page'] == page:
+            declared = date.fromisoformat(item['declaredOn'])
+            return (f'<p class="vr-declaration"><strong>2026 declared result: {escape(item["elected"])} '
+                    f'({escape(item["party"])}).</strong> Declared {declared.day} {declared:%B %Y}. '
+                    f'<a href="{escape(item["source"], quote=True)}">Official VEC district result</a>. '
+                    f'Result checked {checked_label()}. Earlier representation below remains an archive.</p>')
+    return ''
 
 
 def results_html(compact=False):
@@ -22,10 +45,17 @@ def results_html(compact=False):
     rows = a['parties'] + [{'name': 'In doubt', 'seats': a['inDoubt'], 'key': 'doubt'}]
     bars = ''.join(f'<span class="vr-{p["key"]}" style="flex-grow:{p["seats"]}"></span>' for p in rows if p['seats'])
     cards = ''.join(f'<div class="vr-seat vr-{p["key"]}"><dt>{escape(p["name"])}</dt><dd>{p["seats"]}</dd></div>' for p in rows)
+    declarations = ''.join(
+        f'<li><a href="{escape(item["source"], quote=True)}">{escape(item["district"])}</a>: '
+        f'{escape(item["elected"])} ({escape(item["party"])}), declared {escape(item["declaredOn"])}.</li>'
+        for item in a.get('declaredDistricts', [])
+    )
+    declaration_list = ('<details><summary>Declared district results</summary><ul>' + declarations + '</ul>'
+                        f'<p><a href="{sources["declarations"]}">VEC completed declarations and schedule</a></p></details>') if declarations else ''
     detail = '' if compact else (
         '<div class="vr-official"><article><h3>Official lower-house count</h3>'
         f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> in the VEC snapshot. Counting and rechecks continue.</p>'
-        f'<p><a href="{sources["assembly"]}">VEC district results</a></p></article>'
+        f'<p><a href="{sources["assembly"]}">VEC district results</a></p>' + declaration_list + '</article>'
         '<article><h3>Upper house: counting continues</h3>'
         f'<p><strong>{c["regionsCounting"]} regions counting · {c["regionsDeclared"]} declared/final.</strong> The 40 Council seats are separate from the Assembly tally. Final party seat totals are not yet verified here.</p>'
         f'<p><a href="{sources["council"]}">VEC region results</a></p></article></div>'
@@ -68,7 +98,8 @@ def national_archive_body(page, body):
               f'<a href="{target}">See the dated seat tally and official counting status</a>. '
               'The state-member records on this page are retained pre-election records with their original check dates; '
               'they are not a verified roster of the new Parliament. Earlier contestants and results remain historical. '
-              'Follow the official sources for subsequent declarations and appointments.</p></aside><!-- vic-result-archive:end -->')
+              'Follow the official sources for subsequent declarations and appointments.</p>'
+              + district_declaration(page) + '</aside><!-- vic-result-archive:end -->')
     body = re.sub(r'<!-- vic-result-archive:start -->.*?<!-- vic-result-archive:end -->', '', body, flags=re.S)
     body = body.replace('<h2>Current representation</h2>', '<h2>Pre-election representation archive</h2>')
     body = body.replace('Find the boundaries, current representation, previous election contestants', 'Find the boundaries, dated pre-election representation, previous election contestants')

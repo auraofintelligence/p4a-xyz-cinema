@@ -56,7 +56,7 @@ These were updated, rather than newly created.
 | [Maps and places](../../pages/maps.html) | 2026-10-23 | Shared visitor navigation: prominent maps, electorate/council/federal choices and reciprocal routes; no factual source-date refresh. |
 | [Find your way around](../../pages/site-map.html) | 2026-10-23 | Reviewed the national place directory, all public routes and readable sitemap for focused publication. Origins, music and imagination retains its existing group identity and membership. Source observation dates remain unchanged. |
 | [Victoria electorate and council atlas](../../states/vic/map/index.html) | 2026-12-07 | 2026 Victorian results: dated projected seats, official counting status, verified Premier and explicit pre-election archives. Related entry links updated. |
-| [Victoria 2026 candidate directory](../../states/vic/election/index.html) | 2026-12-07 | 2026 Victorian results: dated projected seats, official counting status, verified Premier and explicit pre-election archives. Related entry links updated. |
+| [Victoria 2026 candidate directory](../../states/vic/election/index.html) | 2026-12-12 | Updated dated 2026 Victorian seat projections and verified VEC declaration status; preserved pre-election records. |
 | [Public Noticeboard Builder](../../pages/noticeboard-contract-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
 | [Local Markdown builders](../../pages/p4a-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
 | [Private Civic Profile Builder](../../pages/private-civic-profile-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
@@ -69,7 +69,7 @@ These were updated, rather than newly created.
 | [pages/test-store1.html](../../pages/test-store1.html) | 2026-11-02 | Corrected an operational payment claim: checkout is disabled in this design demo; proposed Stripe design is distinct. |
 | [Gear store proposal](../../pages/gear-store.html) | 2026-11-02 | Qualified the AEC membership threshold for non-parliamentary parties and enrolled members. |
 | [pages/treaty-atlas.html](../../pages/treaty-atlas.html) | 2026-11-02 | Clarified historical treaty-count uncertainty and the current DFAT treaty-action database scope. |
-| [index.html](../../index.html) | 2026-12-07 | Victorian election results and dated archive labels. |
+| [index.html](../../index.html) | 2026-12-12 | Updated dated 2026 Victorian seat projections and verified VEC declaration status; preserved pre-election records. |
 
 ## Rules and versions
 
@@ -97,3 +97,4 @@ These were updated, rather than newly created.
 [Machine-readable register](../../content/history/civic-page-review-register-2026-10-17.json) · [Place history](../../content/history/redland.md)
 
 [Separate national place implementation register](../../content/history/national-place-review-register-2026-10-17.json)
+[Separate national place implementation register](../../content/history/funding-integration-2026-12-08.json)
