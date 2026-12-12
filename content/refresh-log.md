@@ -832,3 +832,9 @@ Scoped 12 December 2026 Brisbane ward-boundary stage review: ECQ says suggestion
 The official current-designated Derwent Valley directory copy retrieved on 12 December lists seven named members, including Councillor Melinda Pearce, Mayor Casey Farrell and Deputy Mayor Luke Browning. The reader reports that it was crawled four days ago; native origin access returned HTTP403. This supplies a positive website listing beyond the earlier result-only placeholder, while exact oath, commencement and complete statutory membership remain unverified. All earlier recount and election records remain unchanged.
 
 [Official source](https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts) · [Scoped review](../docs/releases/2026-12-12-derwent-valley-current-roster.md) · [Prior records](places/history/derwent-valley-current-roster-before-2026-12-12.json).
+
+## 12 December 2026 - Esperance exact historical resignation date
+
+The official 8 September 2026 Special Council minutes, page 8, establish that the Esperance Town Ward vacancy occurred on 25 August 2026. The council website independently dates Gemma Johnston's resignation to that day. A separate vacancy review records the exact historical date while preserving the earlier month-only notice observation. The completed extraordinary election, declared result, current nine-member roster, candidates, voting deadlines and clock fields remain unchanged.
+
+[Official source](https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF) · [Scoped review](../docs/releases/2026-12-12-esperance-resignation-date.md) · [Prior records](places/history/esperance-resignation-date-before-2026-12-12.json).

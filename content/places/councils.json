@@ -9549,6 +9549,17 @@
       "rawFile": "content/places/sources/derwent-valley-current-roster-2026-12-12.json",
       "sha256": "190273cbd9249f260faf842363c69a1950cddc57b8f59d1a19b7cb46369827ba",
       "bytes": 2184
+    },
+    {
+      "id": "election-review-esperance-resignation-date-20261212",
+      "title": "Esperance official 8 September 2026 minutes page 8 and resignation-date corroboration",
+      "url": "https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF",
+      "checked": "2026-12-12",
+      "verificationMethod": "Fresh native HTTP200 official minutes, with page 8 text independently extracted; official council page corroborates the exact historical date.",
+      "licence": "Source rights retained. Minimal normalized public names, roles and source facts; no contacts, raw pages or local paths.",
+      "rawFile": "content/places/sources/esperance-resignation-date-2026-12-12.json",
+      "sha256": "3765b6243b5ca66288ec67051647ae2b3a2e17650fe688f9ebb740711204515c",
+      "bytes": 2032
     }
   ],
   "layers": [
@@ -199840,7 +199851,8 @@
         "election-review-esperance-20261029",
         "election-review-esperance-town-ward-nominations-20261115",
         "election-review-esperance-results-20261205",
-        "election-review-esperance-current-roster-20261206"
+        "election-review-esperance-current-roster-20261206",
+        "election-review-esperance-resignation-date-20261212"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -200075,7 +200087,8 @@
         "HISTORICAL roster-source limitation, superseded for current membership and roles by the 6 December 2026 official-directory review; exact prior snapshot is archived: Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "23 October review: extraordinary-election process verified. Existing current roster requires follow-up for vacancies and replacements; do not treat the old roster as freshly certified. Individual accepted ballots not yet entered.",
         "Verified 29 October 2026: Cr Johnston resigned in August 2026; the official notice does not establish an exact effective day. Town Ward postal extraordinary election remains 3 December 2026.",
-        "6 December 2026: current-designated Elected Members directory and all nine profiles reconciled separately from earlier dated roster and election observations retained above. Current listing verified; oath and individual commencement dates remain unverified."
+        "6 December 2026: current-designated Elected Members directory and all nine profiles reconciled separately from earlier dated roster and election observations retained above. Current listing verified; oath and individual commencement dates remain unverified.",
+        "12 December 2026 vacancy-date clarification: official Special Council minutes dated 8 September 2026, page 8, establish that the Town Ward vacancy occurred on 25 August 2026. The earlier month-only notice observation remains historical evidence. No election result, roster, oath or deadline field is changed."
       ],
       "representationReview": "6 December 2026 scoped official-directory reconciliation: nine published council members, including Michael Hart in Town Ward; Wes Graham is labelled Deputy Shire President and Jennifer Obourne is listed as a councillor. Explicit profiles give Town six members and Rural two. The earlier WALGA snapshot is archived. Source publication/as-at, oath, individual commencement and leadership-change effective dates were not verified.",
       "rosterHistory": [
@@ -200205,6 +200218,17 @@
         "individualCommencementDatesVerified": false,
         "leadershipChangeEffectiveDateVerified": false,
         "reviewNote": "The fresh official Elected Members directory positively lists Michael Hart in Town and Wes Graham as Deputy Shire President. Explicit profile wards identify six Town members and two Rural members; Ron Chambers is President without a ward label. These are current-designated website listings, not proof of when an oath or office transition occurred."
+      },
+      "vacancyReview": {
+        "checked": "2026-12-12",
+        "sourceId": "election-review-esperance-resignation-date-20261212",
+        "sourceUrl": "https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF",
+        "sourceMeetingDate": "2026-09-08",
+        "sourcePage": 8,
+        "effectiveDate": "2026-08-25",
+        "relatedEventId": "wa-council-53290-extraordinary-2026-12-03",
+        "originalNoticeReviewPreserved": true,
+        "reviewNote": "Fresh native official minutes dated 8 September 2026 state on page 8 that the vacancy occurred on 25 August. The council website corroborates the exact resignation date. Earlier notice-attributed month-only evidence and all election/current-roster fields remain unchanged."
       }
     },
     {

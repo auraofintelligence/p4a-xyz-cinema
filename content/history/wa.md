@@ -309,3 +309,9 @@ Fresh native official Carnarvon sources now list a Shire President and seven cou
 The fresh native Coolgardie election page positively welcomes Wade Leeson as its newest Council member. His named current-member listing is added separately from the already recorded declared election result. The six earlier representatives retain their original 17 October checks; the separate current directory still shows those six and does not yet include Leeson. Complete current statutory membership, individual profile, oath and commencement dates remain unverified.
 
 [Official source](https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx) · [Scoped review](../../docs/releases/2026-12-12-coolgardie-current-member.md) · [Prior records](../../content/places/history/coolgardie-current-member-before-2026-12-12.json).
+
+## 12 December 2026 - Esperance exact historical resignation date
+
+The official 8 September 2026 Special Council minutes, page 8, establish that the Esperance Town Ward vacancy occurred on 25 August 2026. The council website independently dates Gemma Johnston's resignation to that day. A separate vacancy review records the exact historical date while preserving the earlier month-only notice observation. The completed extraordinary election, declared result, current nine-member roster, candidates, voting deadlines and clock fields remain unchanged.
+
+[Official source](https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF) · [Scoped review](../../docs/releases/2026-12-12-esperance-resignation-date.md) · [Prior records](../../content/places/history/esperance-resignation-date-before-2026-12-12.json).

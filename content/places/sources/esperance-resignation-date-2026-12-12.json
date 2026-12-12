@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Exact historical resignation/vacancy date only; complaint allegations and contacts excluded.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass.",
+    "reads": [
+      {
+        "url": "https://www.esperance.wa.gov.au/profiles/elected-members",
+        "checkedAt": "2026-12-12T07:04:27.076079+00:00",
+        "status": 200,
+        "finalUrl": "https://www.esperance.wa.gov.au/profiles/elected-members",
+        "bytes": 133737,
+        "sha256": "6a75597608204fcc017c48c099120ef68ae1c210d1be3c78c4d4db94fddb0c94",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF",
+        "checkedAt": "2026-12-12T07:04:27.077080+00:00",
+        "status": 200,
+        "finalUrl": "https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF",
+        "bytes": 1029290,
+        "sha256": "45be3f58d678768de46a7f828c4b6b8dc2bd172879ac21a52094a19822a1199c",
+        "contentType": "application/pdf"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [],
+  "facts": {
+    "sourceMeetingDate": "2026-09-08",
+    "sourcePage": 8,
+    "vacancyEffectiveDate": "2026-08-25",
+    "resignedMember": "Gemma Johnston",
+    "currentRosterRemainsNineNamedMembers": true
+  },
+  "limits": [
+    "Only the resignation date is extracted from the corroborating council page.",
+    "The earlier month-only notice observation remains exact historical evidence.",
+    "No oath, office transition, result, candidate or countdown is inferred or changed."
+  ],
+  "rights": "Original publisher rights retained. Minimal normalized public civic facts only; full source bodies and contacts are excluded.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
