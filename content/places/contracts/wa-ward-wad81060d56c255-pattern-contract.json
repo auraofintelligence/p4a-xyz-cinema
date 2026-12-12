@@ -18,7 +18,8 @@
     "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
     "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
     "3 November 2026 review: current governing authority checked against the official commissioner roster and Gazette order. The earlier March WALGA council and ward snapshots are retained in the dated history; individual resignation dates are not inferred.",
-    "Commissioner administration is a council-wide arrangement, not an elected ward appointment. The extraordinary-election record gives the details available from the official Shire source.",
+    "Historical Commissioner-era context: Commissioner administration is a council-wide arrangement, not an elected ward appointment. The extraordinary-election record gives the details available from the official Shire source.",
+    "12 December 2026: the fresh native council directory and elections table explicitly assign the listed councillor(s) to Gascoyne/Minilya Ward. The earlier Commissioner context is retained in dated history. Exact oath, first-meeting and individual commencement dates remain unverified.",
     "Declared scope is this place route, visible implementation date, breadcrumbs, choices and canonical place identity/boundary pins only.",
     "This manifest does not claim a complete civic journey, current source/legal correctness, full biographies or full historical contestant coverage.",
     "Geometry, people, candidate measures and timing received only the actual checks recorded in the linked national report; their missing coverage remains explicit there.",
@@ -31,7 +32,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-05"
+      "2026-12-12"
     ]
   },
   "routes": [
@@ -81,10 +82,24 @@
           "carnarvon-commissioner-order-20260526",
           "carnarvon-current-commissioner-20261103",
           "election-review-carnarvon-nominations-20261114",
-          "election-review-carnarvon-results-20261205"
+          "election-review-carnarvon-results-20261205",
+          "election-review-carnarvon-current-roster-20261212"
         ],
         "boundaryEdition": "Digital Atlas live item August 2026; service description November 2025; checked 17 October 2026",
-        "representatives": [],
+        "representatives": [
+          {
+            "name": "David Gooch",
+            "role": "Councillor",
+            "profileUrl": "https://www.carnarvon.wa.gov.au/profiles/councillors",
+            "profileType": "official council current-member roster; not an individual profile",
+            "status": "Listed by the fresh official current council directory; exact oath and individual commencement dates unverified",
+            "sourceId": "election-review-carnarvon-current-roster-20261212",
+            "checked": "2026-12-12",
+            "website": "https://www.carnarvon.wa.gov.au",
+            "termEndYear": "2027",
+            "ward": "Gascoyne/Minilya Ward"
+          }
+        ],
         "elections": [
           {
             "id": "wa-ward-wad81060d56c255-extraordinary-2026-12-03",
@@ -159,10 +174,30 @@
           "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
           "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
           "3 November 2026 review: current governing authority checked against the official commissioner roster and Gazette order. The earlier March WALGA council and ward snapshots are retained in the dated history; individual resignation dates are not inferred.",
-          "Commissioner administration is a council-wide arrangement, not an elected ward appointment. The extraordinary-election record gives the details available from the official Shire source."
+          "Historical Commissioner-era context: Commissioner administration is a council-wide arrangement, not an elected ward appointment. The extraordinary-election record gives the details available from the official Shire source.",
+          "12 December 2026: the fresh native council directory and elections table explicitly assign the listed councillor(s) to Gascoyne/Minilya Ward. The earlier Commissioner context is retained in dated history. Exact oath, first-meeting and individual commencement dates remain unverified."
         ],
-        "representationReview": "This ward is within the Shire administered by Commissioner Martin Aldridge. Former March roster names are historical, not current ward-office confirmation. Any recorded unopposed result is retained separately; the new council has not been verified as having held its first meeting.",
-        "representationStatus": "commissioner-administered-council-context"
+        "representationReview": "12 December 2026: the fresh native council directory and elections table explicitly assign the listed councillor(s) to Gascoyne/Minilya Ward. The earlier Commissioner context is retained in dated history. Exact oath, first-meeting and individual commencement dates remain unverified.",
+        "representationStatus": "official-current-roster-listed",
+        "currentOfficeReview": {
+          "checked": "2026-12-12",
+          "sourceId": "election-review-carnarvon-current-roster-20261212",
+          "sourceUrl": "https://www.carnarvon.wa.gov.au/profiles/councillors",
+          "corroboratingSourceUrl": "https://www.carnarvon.wa.gov.au/council/council-business/elections",
+          "evidenceFile": "content/places/sources/carnarvon-current-roster-2026-12-12.json",
+          "completeWebsiteDirectoryListingVerified": true,
+          "directoryMemberCount": 1,
+          "individualProfilesRead": 0,
+          "sourcePublishedAsAt": null,
+          "oathVerified": false,
+          "firstCouncilMeetingVerified": false,
+          "individualCommencementDatesVerified": false,
+          "commissionerCessationDate": null,
+          "completeStatutoryMembershipVerified": false,
+          "reviewNote": "Fresh native official Carnarvon sources now list a Shire President and seven councillors and describe elected governance as restored. Burke Maslen is listed as President, with seven councillors explicitly assigned to the four wards. The prior Commissioner snapshot remains archived with its original evidence. Exact oath, first-meeting, individual commencement and Commissioner cessation dates are not established by these directory listings. Declared election results, historical ballots, geometry and all existing election clocks remain unchanged.",
+          "supersededReaderNote": "An older five-day-old reader copy still displayed the Commissioner. Fresh native current directory and elections page now positively list the new council.",
+          "scope": "Named Gascoyne/Minilya Ward members only; council President is not treated as a ward member."
+        }
       }
     }
   ],

@@ -297,3 +297,9 @@ WAEC final declaration dated 3 December 2026 elects Michael Ian Hart for the sin
 The fresh Shire of Esperance Elected Members directory and all nine linked profiles list Ron Chambers as Shire President, Wes Graham as Deputy Shire President, and Michael Hart in Town Ward. Six listed members have explicit Town labels and two Rural labels; the President has no printed ward label. Three prior council/ward snapshots are archived. This verifies the current-designated website listing, without establishing a source as-at date, oath, individual commencement or leadership-change effective date. All election, candidate, declared-result and timing records retain their earlier evidence.
 
 [Official Elected Members directory](https://www.esperance.wa.gov.au/profiles/elected-members) · [Scoped review](../../docs/releases/2026-12-06-esperance-current-roster.md) · [Prior snapshots](../../content/places/history/esperance-current-roster-before-2026-12-06.json).
+
+## 12 December 2026 - Carnarvon current council and ward roster
+
+Fresh native official Carnarvon sources now list a Shire President and seven councillors and describe elected governance as restored. Burke Maslen is listed as President, with seven councillors explicitly assigned to the four wards. The prior Commissioner snapshot remains archived with its original evidence. Exact oath, first-meeting, individual commencement and Commissioner cessation dates are not established by these directory listings. Declared election results, historical ballots, geometry and all existing election clocks remain unchanged.
+
+[Official source](https://www.carnarvon.wa.gov.au/profiles/councillors) · [Scoped review](../../docs/releases/2026-12-12-carnarvon-current-roster.md) · [Prior records](../../content/places/history/carnarvon-current-roster-before-2026-12-12.json).

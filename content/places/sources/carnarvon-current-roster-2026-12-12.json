@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-12",
+  "reviewBaselineCommit": "c177163cbf7147664684d2aa464d4b9f83ec82fd",
+  "scope": "Current official council and four actual ward roster listings; no election-result or date transition inferred.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass.",
+    "reads": [
+      {
+        "url": "https://www.carnarvon.wa.gov.au/profiles/councillors",
+        "checkedAt": "2026-12-12T07:04:26.279197+00:00",
+        "status": 200,
+        "finalUrl": "https://www.carnarvon.wa.gov.au/profiles/councillors",
+        "bytes": 109667,
+        "sha256": "214073d1686d6b7532c7c6e50d49ec47afcadd802bba8466c2af3d5243b8c6d1",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.carnarvon.wa.gov.au/council/council-business/elections",
+        "checkedAt": "2026-12-12T07:04:26.379280+00:00",
+        "status": 200,
+        "finalUrl": "https://www.carnarvon.wa.gov.au/council/council-business/elections",
+        "bytes": 90168,
+        "sha256": "273ae2a6d462b67ac01ad5ea52e045a963bd094e1e033a1a1dc5a6947ae6aa53",
+        "contentType": "text/html; charset=utf-8"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [],
+  "facts": {
+    "members": [
+      {
+        "name": "Burke Maslen",
+        "role": "Shire President",
+        "ward": null,
+        "termEndYear": "2029"
+      },
+      {
+        "name": "Kay Mongoo",
+        "role": "Councillor",
+        "ward": "Town Ward",
+        "termEndYear": "2029"
+      },
+      {
+        "name": "Dudley Maslen",
+        "role": "Councillor",
+        "ward": "Town Ward",
+        "termEndYear": "2029"
+      },
+      {
+        "name": "Mark Young",
+        "role": "Councillor",
+        "ward": "Coral Bay Ward",
+        "termEndYear": "2029"
+      },
+      {
+        "name": "Scott Medhurst",
+        "role": "Councillor",
+        "ward": "Town Ward",
+        "termEndYear": "2027"
+      },
+      {
+        "name": "Kylie Coniglio",
+        "role": "Councillor",
+        "ward": "Town Ward",
+        "termEndYear": "2027"
+      },
+      {
+        "name": "Paul Shain",
+        "role": "Councillor",
+        "ward": "Plantation Ward",
+        "termEndYear": "2027"
+      },
+      {
+        "name": "David Gooch",
+        "role": "Councillor",
+        "ward": "Gascoyne/Minilya Ward",
+        "termEndYear": "2027"
+      }
+    ],
+    "directoryMemberCount": 8,
+    "electionsPageSaysElectedGovernanceRestored": true,
+    "preciseOfficeCommencementDates": null,
+    "commissionerCessationDate": null
+  },
+  "limits": [
+    "Individual profiles, exact oath and first-meeting evidence were not verified.",
+    "The earlier Commissioner reader copy is stale relative to fresh native directory content; it remains historical evidence.",
+    "Term years are website listings; no new countdown or legal end-of-office instant is created."
+  ],
+  "rights": "Original publisher rights retained. Minimal normalized public civic facts only; full source bodies and contacts are excluded.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
