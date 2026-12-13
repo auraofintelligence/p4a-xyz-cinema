@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-13",
+  "reviewBaselineCommit": "6edb3c40faaf43d214a55b25ec9465c343c29deb",
+  "scope": "Coffs Harbour progressive first-preference numbers and report provenance only; concurrent count-stage publication retained.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://elections.nsw.gov.au/",
+      "openedOn": "2026-12-13",
+      "crawlAge": "today",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader extracted copy; distinct from native-origin success."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+      "openedOn": "2026-12-13",
+      "crawlAge": "today",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader extracted copy; distinct from native-origin success."
+    },
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+      "openedOn": "2026-12-13",
+      "crawlAge": "today",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader extracted copy; distinct from native-origin success."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+      "openedOn": "2026-12-13",
+      "crawlAge": "today",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader extracted copy; distinct from native-origin success."
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/",
+        "checkedUTC": "2026-12-13T06:59:42.634738+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "checkedUTC": "2026-12-13T06:59:42.636736+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "checkedUTC": "2026-12-13T06:59:42.974793+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "checkedUTC": "2026-12-13T06:59:42.987796+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-13",
+    "sourceId": "election-review-coffs-harbour-first-preferences-20261213",
+    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+    "stage": "progressive-first-preferences",
+    "provisional": true,
+    "reportUpdated": {
+      "printed": "12/12/2026 9:44:26 PM",
+      "date": "2026-12-12",
+      "time": "21:44:26",
+      "timezone": null
+    },
+    "totals": {
+      "formal": 37246,
+      "informal": 2519,
+      "totalBallotPapers": 39765
+    },
+    "displayedVenueStatus": "Final for Saturday",
+    "displayedVenueStatusMeaning": "No further results on election night; not a final result or winner declaration.",
+    "countingProgram": {
+      "sourceId": "election-review-coffs-harbour-count-20261213",
+      "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+      "scheduleStatus": "published guide subject to change",
+      "noCountingSundayFollowingElection": true,
+      "resumesFrom": "2026-12-14",
+      "preferenceDistributionScheduled": "2026-12-30",
+      "declarationScheduled": "2026-12-31",
+      "timezone": null,
+      "occurred": false
+    },
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "limits": [
+      "Native origin returned HTTP403; official reader copies were reported crawled today.",
+      "This is a progressive first-preference snapshot, not final preferences or a declaration.",
+      "The report prints no timezone; no new exact clock is created."
+    ],
+    "scope": "First-preference snapshot only; the incoming voting-closed and preliminary-count transition is retained."
+  },
+  "firstPreferenceCandidates": [
+    {
+      "canonicalName": "ROSE Sarah",
+      "printedReportName": "ROSE Sarah",
+      "votes": 10458,
+      "ballotOrder": 1
+    },
+    {
+      "canonicalName": "JOHNSTON Sam",
+      "printedReportName": "JOHNSTON Sam",
+      "votes": 11763,
+      "ballotOrder": 2
+    },
+    {
+      "canonicalName": "FOX Rodney",
+      "printedReportName": "FOX Rodney",
+      "votes": 5162,
+      "ballotOrder": 3
+    },
+    {
+      "canonicalName": "TOWELLS Kyal",
+      "printedReportName": "TOWELLS Kyal",
+      "votes": 5471,
+      "ballotOrder": 4
+    },
+    {
+      "canonicalName": "O’BRIEN John",
+      "printedReportName": "OBRIEN John",
+      "votes": 4392,
+      "ballotOrder": 5
+    }
+  ],
+  "readerExtractionEvidence": [
+    {
+      "bytes": 7763,
+      "sha256": "ba2c52eda1386012668fc7dbe132b9f43ad45175c913be8cbe7874df0d1ce531",
+      "role": "first-preference tables",
+      "method": "Private retained selected reader extraction; not native HTML."
+    },
+    {
+      "bytes": 13092,
+      "sha256": "73f4f0e92b5e47052c558f9c96ce2c57ff764e5e9014539a9262c9c5eda9d67f",
+      "role": "counting programs",
+      "method": "Private retained selected reader extraction; not native HTML."
+    },
+    {
+      "bytes": 20199,
+      "sha256": "4d8aaefa2a235290c8dfdaed6e721c153e622cf9302e2c3e43e1efbc9860a181",
+      "role": "homepage and notices",
+      "method": "Private retained selected reader extraction; not native HTML."
+    }
+  ],
+  "conservation": [
+    "Incoming voting-closed/preliminary-count status, countStage, event source/check date and complete dateBasis prefix retained.",
+    "Every original candidate identity, party, ballot order, nomination status, check date and source field retained.",
+    "Existing election clocks, postal-receipt deadline, current roster, geometry and historical events retained."
+  ],
+  "limits": [
+    "Official reader copies were crawled today; no successful native origin response is claimed.",
+    "Count and declaration dates are a future guide, subject to change.",
+    "No winner, final preferences or current-office transition is established.",
+    "The Coffs count-guide introductory prose misnames Hunters Hill; its outbound report link and report title identify Coffs Harbour. The linked Coffs figures are not taken from the other event."
+  ],
+  "rights": "Original source rights retained; minimal normalized public facts, no page bodies, private contacts or local paths.",
+  "sourceObservationBaselineCommit": "80da577abaea7d314c23b93633a6c370a6540325",
+  "reconciliation": {
+    "previousSourceReviewBaseline": "80da577abaea7d314c23b93633a6c370a6540325",
+    "concurrentMainPreserved": "6edb3c40faaf43d214a55b25ec9465c343c29deb",
+    "newSourceResearchPerformed": false,
+    "earlierSourceAuditMutated": false,
+    "oldPreparedUnitNotApplied": true,
+    "onlyRemainingNumericSnapshotAdded": true
+  },
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

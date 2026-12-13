@@ -63,8 +63,8 @@ window.P4A_STATE_DATA = [
         "kind": "Council by-election",
         "scope": "local-government",
         "status": "Voting closed. Preliminary count in progress.",
-        "note": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 5 candidates. Checked 13 December 2026.",
-        "source": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "note": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 5 candidates. Checked 13 December 2026. Scoped 13 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 37246 formal votes, 2519 informal and 39765 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.",
+        "source": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
         "dayMetrics": {
           "displayDaysUntil": true,
           "displayDaysSince": false,
@@ -449,6 +449,10 @@ window.P4A_STATE_DATA = [
       {
         "label": "NSWEC Tenterfield Shire Council election notice 2 and nomination lodgement (7 December 2026)",
         "url": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2"
+      },
+      {
+        "label": "NSWEC Coffs Harbour first-preference snapshot, observed 13 December 2026",
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html"
       }
     ],
     "previousResearchRun": "2026-11-02",

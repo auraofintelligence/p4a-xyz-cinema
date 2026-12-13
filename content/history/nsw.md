@@ -356,3 +356,9 @@ Tenterfield Shire Council nominations are now open and close at noon on 16 Decem
 ## 13 December 2026 · Council by-election counts
 
 Coffs Harbour and Hunters Hill South Ward. Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. [Review and sources](../../docs/releases/2026-12-13-redland-counting.md).
+
+## 13 December 2026 - Coffs Harbour progressive first-preference snapshot
+
+Scoped 13 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 37246 formal votes, 2519 informal and 39765 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.
+
+[Official source](https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html) · [Scoped review](../../docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md) · [Prior records](../../content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json).
