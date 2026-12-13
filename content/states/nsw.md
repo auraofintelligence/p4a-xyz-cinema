@@ -81,8 +81,8 @@
       "kind": "Council by-election",
       "scope": "local-government",
       "status": "Voting closed. Preliminary count in progress.",
-      "note": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 4 candidates. Checked 13 December 2026.",
-      "source": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "note": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 4 candidates. Checked 13 December 2026. Scoped 13 December 2026 Hunters Hill South Ward first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 3422 formal votes, 56 informal and 3478 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.",
+      "source": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
       "dayMetrics": {
         "displayDaysUntil": true,
         "displayDaysSince": false,
@@ -455,6 +455,10 @@
     {
       "label": "NSWEC Coffs Harbour first-preference snapshot, observed 13 December 2026",
       "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html"
+    },
+    {
+      "label": "NSWEC Hunters Hill South Ward first-preference snapshot, observed 13 December 2026",
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html"
     }
   ],
   "previousResearchRun": "2026-11-02",
