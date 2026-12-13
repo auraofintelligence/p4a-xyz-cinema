@@ -106,6 +106,7 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
     assert.ok(html.includes('Counting is underway'));
     assert.ok(html.includes('About 69,000 votes'));
     assert.ok(html.includes('5 pm AEST on Tuesday 22 December 2026'));
+    assert.ok(html.includes('<time datetime="' + data.byElection.postalVoting.receiptDeadline + '" style="white-space: normal; overflow-wrap: anywhere">'));
     assert.ok(html.includes(data.byElection.counting.resultsUrl));
     assert.ok(html.includes('12 noon AEST on Thursday 19 November 2026'));
     assert.ok(html.includes('No opening clock time is stated.'));

@@ -191,7 +191,7 @@ def render(page, election, link):
 <p class="local-related">{link(page, count['resultsUrl'], 'Follow the ECQ count')}{link(page, '#redland-current-candidates', 'See the candidates')}</p>
 <div class="local-grid two">
 <article class="local-card"><h3>About {count['availableOnElectionNightApprox']:,} votes on hand</h3><p>That was ECQ’s estimate of ballots available on election night. For the number counted so far and each candidate’s total, open the ECQ results and select Redland City.</p><p>{link(page, count['source'], 'Read ECQ’s 12 December update')}</p></article>
-<article class="local-card"><h3>Postal votes</h3><p>ECQ must receive completed votes by <strong><time datetime="{receipt.isoformat()}">{receipt_label}</time></strong>. If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.</p><p>{link(page, proposal['source'], 'Check postal voting details')}</p></article>
+<article class="local-card"><h3>Postal votes</h3><p>ECQ must receive completed votes by <strong><time datetime="{receipt.isoformat()}" style="white-space: normal; overflow-wrap: anywhere">{receipt_label}</time></strong>. If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.</p><p>{link(page, proposal['source'], 'Check postal voting details')}</p></article>
 </div>
 <details><summary>How the by-election began</summary>
 <p>Redland City Council confirms it received Jos Mitchell’s resignation on <time datetime="{escape(vacancy['date'])}">28 October 2026</time>. Julie Talty is Acting Mayor during the vacancy. {l('rcc-mayoral-vacancy-20261028', 'Read Council’s announcement')}.</p>
