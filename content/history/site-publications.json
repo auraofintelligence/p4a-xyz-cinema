@@ -15685,6 +15685,624 @@
       "affectedLivePages": [
         "https://p4a.xyz/states/wa/councils/esperance/index.html"
       ]
+    },
+    {
+      "commit": "ddc02b28164f02377caaed6fa1b85d1f2639f1f5",
+      "tree": "cafb0dd48827d7878014f8f77fbe789bf93a336a",
+      "deployedOn": "2026-12-13",
+      "deployedAt": "2026-12-13T07:47:47Z",
+      "verifiedAt": "2026-12-13T07:51:49.142Z",
+      "scope": "Scoped 13 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 37246 formal votes, 2519 informal and 39765 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083535359",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083536899",
+      "liveVerification": "Every changed file matched its own committed raw blob after recorded exact-head Pages, Civic and Storage success. This is delivery evidence, not visual acceptance.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/nsw.md",
+        "content/places/contracts/nsw-council-11800-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json",
+        "content/refresh-log.md",
+        "content/states/nsw.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md",
+        "pages/states.html",
+        "states/nsw/councils/coffs-harbour/index.html",
+        "states/nsw/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083536920"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "recorded-post-live-outcome",
+        "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+      },
+      "releaseName": "coffs-harbour-first-preference-snapshot",
+      "evidence": "content/places/sources/election-review-2026-12-13.json",
+      "note": "Prior source-revision receipt only. The later metadata revision is self-excluded. Deployment timestamp is the recorded successful Pages workflow completion.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083535359",
+          "id": 49083535359,
+          "headSha": "ddc02b28164f02377caaed6fa1b85d1f2639f1f5",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T07:47:47Z"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083536899",
+          "id": 49083536899,
+          "headSha": "ddc02b28164f02377caaed6fa1b85d1f2639f1f5",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T07:50:14Z"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49083536920",
+          "id": 49083536920,
+          "headSha": "ddc02b28164f02377caaed6fa1b85d1f2639f1f5",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T07:46:51Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 126315,
+          "sha256": "5d8ba72953b38e5ac93ee5c959604d786b1b9fec8f4ca75490f9a810963efff7"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 22903,
+          "sha256": "af22d30349cc08531e82bd857aac1353a2db531b957bf669671a0c35ff862b13"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 1563849,
+          "sha256": "09f597667a59804613a847b49db64f0fb36fe3f3eda17ba38357bec9a8169254"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://p4a.xyz/content/history/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 25577,
+          "sha256": "6657d68511cce7a00e3aa7240892b50fbff37ae15caaf6bd7161567c27c273e2"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 56086,
+          "sha256": "c74f0ae2f2100edf287edbe9413e9d16a177acbf89369f9d1a21667552e744ac"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://p4a.xyz/content/places/councils.json",
+          "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 15736277,
+          "sha256": "b35c5215ef4dfae4b18b20dc610361dce5d636525888f90a9722e5e08e94604c"
+        },
+        {
+          "path": "content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json",
+          "url": "https://p4a.xyz/content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preference-snapshot-before-2026-12-13.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 42149,
+          "sha256": "6e722755d24ca38485d1008b4cb75926fe5e21612a729214c4f8d1ff9043ccfe"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "2b0d615b771bb705f3bdb951e89f83910bdb325482f423d2e3b641a5d6331d34"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 833295,
+          "sha256": "72e61ffce5b904b29fa4d69dc35d7d30dcc12a1ec55f1dcb4022dcf2fbd80807"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "3f0b680aa459f2dbc909bdcd4416fc73f64aae80cb344ca0c57c64c7bb117b44"
+        },
+        {
+          "path": "content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json",
+          "url": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 7939,
+          "sha256": "51a882dd3eadbb4e69cd47498393e405aaea0a2838b8f77c84ad548edd248224"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 143480,
+          "sha256": "220219448c006b95082f576dd3af96aefdf130eb9fb0db5b7e6559b5ebdd55d2"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://p4a.xyz/content/states/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 33821,
+          "sha256": "b6cf8d15a2a6514444b9fe8be427cc61c7901bf5921712765ebe0c889cf34814"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 15774,
+          "sha256": "da42ce727ffd6cf187b53dc89921d41c493ae0e9aa8791091d879883139cb2aa"
+        },
+        {
+          "path": "docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-13-coffs-harbour-first-preference-snapshot.md?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 1377,
+          "sha256": "516a87d2b196900099d4e0f5883cc25495195bb790689f0740f20c4d03fefc0e"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 100337,
+          "sha256": "b8249b2f56956b604dff304cebd7bfc947526c6e5dc75056afcc2d5d8607a6f1"
+        },
+        {
+          "path": "states/nsw/councils/coffs-harbour/index.html",
+          "url": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 192007,
+          "sha256": "a248f6ebca21e8770365b89355da7fd873383df197ac7688e9b63db6e28330e2"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://p4a.xyz/states/nsw/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=ddc02b28164f",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=ddc02b28164f",
+          "status": 200,
+          "bytes": 50656,
+          "sha256": "fd57fe57cf320809882965ee727ebbb1c157c0935b49e79b5e93e9366599f350"
+        }
+      ],
+      "recordedLocalChecks": {
+        "count": 31,
+        "status": "all recorded checks passed",
+        "checkLabels": [
+          "verify-national-places.py",
+          "build-national-contracts.py",
+          "verify-place-contracts.py",
+          "check-contract-cache.py",
+          "check-site-maintenance.py",
+          "verify-discovery.py",
+          "check-civic-navigation.py",
+          "verify-redland.py",
+          "verify-redland-election.py",
+          "verify-vic-map.py",
+          "verify-vic-numbers.py",
+          "verify-vic-councils.py",
+          "test_page_review_dates.py",
+          "test_state_clock_parity.py",
+          "test_national_contract_dates.py",
+          "check-redland-clock.mjs",
+          "redland-election.test.mjs",
+          "check-civic-geometry.mjs",
+          "check-civic-delivery.mjs",
+          "check-civic-clocks.mjs",
+          "election-timing-confirmation.test.mjs",
+          "state-data.js",
+          "civic-places.js",
+          "verify-vic-results.py",
+          "build.mjs",
+          "normalize-funding-build.py",
+          "funding-app.js",
+          "site-nav.js",
+          "check-model.mjs",
+          "check-pages.py",
+          "check-site-size.py"
+        ],
+        "privateReceiptSha256": "d16ef9c1a3290fb875c27228e7bb674d4c3b517a01083ab15f7d5f91f4c59407",
+        "privateReceiptBytes": 95765,
+        "privateCommandLinesPublished": false
+      },
+      "canonicalSourceTargets": [
+        "content/places/councils.json",
+        "content/states/nsw.md"
+      ],
+      "reviewedStableIds": [
+        "nsw-council-11800"
+      ],
+      "immutableSourceBinding": {
+        "unitSpecSha256": "405f17afed2c0a5bf42ca5ceaa606e2b1116e1484d16f8ef5f2644c7ea472df9",
+        "unitSpecBytes": 173907,
+        "applyReceiptSha256": "e1fcc4b1dfda79b05fe45dcd340c4f9f40c9715c9e43d00c411de6302fefa8fe",
+        "applyReceiptBytes": 2353,
+        "sourceEvidencePath": "content/places/sources/coffs-harbour-first-preference-snapshot-2026-12-13.json",
+        "sourceEvidenceSha256": "51a882dd3eadbb4e69cd47498393e405aaea0a2838b8f77c84ad548edd248224",
+        "sourceEvidenceBytes": 7939,
+        "reviewedStableIds": [
+          "nsw-council-11800"
+        ],
+        "scopedStateDelivery": {
+          "stateCanonicalPath": "content/states/nsw.md",
+          "actualParentMerged": true,
+          "clockDateAndOtherStateFieldsPreserved": true,
+          "otherStateAssetObjectsAndPortalBytesPreserved": true,
+          "narrowHelperSha256": "d2955808a08ccbb180107fd20b252caf7d4e55c883d83600dcd4150c71dd64ba"
+        },
+        "originalPrivateArtifactsPublished": false,
+        "frozenScopeSha256": "a7d78c21e150bcb70291dbe3c027aa468dfa40a597ba236577b131a9c49ccbfb",
+        "liveProofSha256": "cbfd3ba5cb50205a9126efc5123f56ac7e3e731f5695a7327f676bea6f6fdefe"
+      },
+      "affectedLivePages": [
+        "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html",
+        "https://p4a.xyz/states/nsw/index.html"
+      ]
+    },
+    {
+      "commit": "797205998fd3ed1904290a52c762e752465b467e",
+      "tree": "69d8c4be378af695c10da57fa4f3163c81505f09",
+      "deployedOn": "2026-12-13",
+      "deployedAt": "2026-12-13T07:59:50Z",
+      "verifiedAt": "2026-12-13T08:02:20.973Z",
+      "scope": "Scoped 13 December 2026 Hunters Hill South Ward first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 3422 formal votes, 56 informal and 3478 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084573736",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084574669",
+      "liveVerification": "Every changed file matched its own committed raw blob after recorded exact-head Pages, Civic and Storage success. This is delivery evidence, not visual acceptance.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/nsw.md",
+        "content/places/contracts/nsw-council-14100-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json",
+        "content/refresh-log.md",
+        "content/states/nsw.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md",
+        "pages/states.html",
+        "states/nsw/councils/hunters-hill/index.html",
+        "states/nsw/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084574656"
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "recorded-post-live-outcome",
+        "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+      },
+      "releaseName": "hunters-hill-first-preference-snapshot",
+      "evidence": "content/places/sources/election-review-2026-12-13.json",
+      "note": "Prior source-revision receipt only. The later metadata revision is self-excluded. Deployment timestamp is the recorded successful Pages workflow completion.",
+      "workflowChecks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084573736",
+          "id": 49084573736,
+          "headSha": "797205998fd3ed1904290a52c762e752465b467e",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T07:59:50Z"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084574669",
+          "id": 49084574669,
+          "headSha": "797205998fd3ed1904290a52c762e752465b467e",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T08:01:52Z"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49084574656",
+          "id": 49084574656,
+          "headSha": "797205998fd3ed1904290a52c762e752465b467e",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-13T07:59:01Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=797205998fd3",
+          "status": 200,
+          "bytes": 127286,
+          "sha256": "ad26c90280e129f2bf3417522fd6136657d06c99572db280c71e7b18229a8465"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 23645,
+          "sha256": "f4eddfdfd5b9d95115199332a3386219418a0edd3e99522c0d509381f0ce38e1"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 1565333,
+          "sha256": "bc99964f727a26ebf4fba64d95630149f1045e4be8268dc190fb46069ee16a06"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://p4a.xyz/content/history/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=797205998fd3",
+          "status": 200,
+          "bytes": 26745,
+          "sha256": "e2b9eb38d477a91627872897c205d5d313ac1ad77d18fc2b66eae78de1119020"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 34897,
+          "sha256": "d1950697abc47467197572f9be297c2863a122f8a63e2651f77807642b7da719"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://p4a.xyz/content/places/councils.json",
+          "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 15744327,
+          "sha256": "70d0e81ffe9a7d996488314d23cf516236e5c1f3ed77829d5ea1518dbcf9de94"
+        },
+        {
+          "path": "content/places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json",
+          "url": "https://p4a.xyz/content/places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 22597,
+          "sha256": "8242b4ef9bff24f0869341e5ca43519eb0c7219366046256268af9a06ed2579b"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "86b0b61b3dc3fdbf7401e9b62d906f7aec7de93db64fba27e42f1bfcf9c11b3d"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 833512,
+          "sha256": "9585194fec35e138b03a649b54ac638e7b2fc3c5c6d3f55a3dd732290a6ba00c"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "278028ad7e9e9259ffae71cdddf1fa0f2eb88a0e35e05a605869301ca52e33a9"
+        },
+        {
+          "path": "content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json",
+          "url": "https://p4a.xyz/content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json?release=797205998fd3",
+          "status": 200,
+          "bytes": 7653,
+          "sha256": "0a68b2e187e5d7b97426eae44141072842ff625ad7d759efbaefc02c7c62b77a"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=797205998fd3",
+          "status": 200,
+          "bytes": 144631,
+          "sha256": "e61cda84712d7e58cb7b457c2196b15b8cf9ee282001446a95a3d23f450277ad"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://p4a.xyz/content/states/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=797205998fd3",
+          "status": 200,
+          "bytes": 34784,
+          "sha256": "70a44353c9f704f7fb150e98ea5e97dfe893543d2578e2a7537483290bd227ae"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=797205998fd3",
+          "status": 200,
+          "bytes": 16516,
+          "sha256": "3d8499d28878058b3b98353c0c8b1fcbc61486f46c4ba4aca1851a768a2c5374"
+        },
+        {
+          "path": "docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md?release=797205998fd3",
+          "status": 200,
+          "bytes": 1409,
+          "sha256": "70f99a51dc8250be3e4637c91c5e8f46aee03bed209d78bd00549fcc1e900d25"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=797205998fd3",
+          "status": 200,
+          "bytes": 101056,
+          "sha256": "2924f4c826577e7e3c558f2ebfbb8386e9aa5057a22d8966e87076f57cf281ad"
+        },
+        {
+          "path": "states/nsw/councils/hunters-hill/index.html",
+          "url": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=797205998fd3",
+          "status": 200,
+          "bytes": 177439,
+          "sha256": "b809d3706248e968c62ec0e039551e5f0b701580c05ca4ec4847481546eb6f07"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://p4a.xyz/states/nsw/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=797205998fd3",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=797205998fd3",
+          "status": 200,
+          "bytes": 51638,
+          "sha256": "a3f3bbec9a3da0aefc893a69f16d7ceea2b1490b8469e6d5bc934d2be3daf0e1"
+        }
+      ],
+      "recordedLocalChecks": {
+        "count": 31,
+        "status": "all recorded checks passed",
+        "checkLabels": [
+          "verify-national-places.py",
+          "build-national-contracts.py",
+          "verify-place-contracts.py",
+          "check-contract-cache.py",
+          "check-site-maintenance.py",
+          "verify-discovery.py",
+          "check-civic-navigation.py",
+          "verify-redland.py",
+          "verify-redland-election.py",
+          "verify-vic-map.py",
+          "verify-vic-numbers.py",
+          "verify-vic-councils.py",
+          "test_page_review_dates.py",
+          "test_state_clock_parity.py",
+          "test_national_contract_dates.py",
+          "check-redland-clock.mjs",
+          "redland-election.test.mjs",
+          "check-civic-geometry.mjs",
+          "check-civic-delivery.mjs",
+          "check-civic-clocks.mjs",
+          "election-timing-confirmation.test.mjs",
+          "state-data.js",
+          "civic-places.js",
+          "verify-vic-results.py",
+          "build.mjs",
+          "normalize-funding-build.py",
+          "funding-app.js",
+          "site-nav.js",
+          "check-model.mjs",
+          "check-pages.py",
+          "check-site-size.py"
+        ],
+        "privateReceiptSha256": "fadbb8303c6db06b3379667e07a1eff6e25ea6bbaa3359428dc4e0e319e94d72",
+        "privateReceiptBytes": 95763,
+        "privateCommandLinesPublished": false
+      },
+      "canonicalSourceTargets": [
+        "content/places/councils.json",
+        "content/states/nsw.md"
+      ],
+      "reviewedStableIds": [
+        "nsw-council-14100"
+      ],
+      "immutableSourceBinding": {
+        "unitSpecSha256": "d7efa0308c92642c39a38204f88ffdbb6c29a58ed9201a7dd72f8968a0706a97",
+        "unitSpecBytes": 132391,
+        "applyReceiptSha256": "5e3d9f84c549d2f4f40fcbe2817e4f01a268ff416345ec32e0fce31d0f30cd26",
+        "applyReceiptBytes": 2355,
+        "sourceEvidencePath": "content/places/sources/hunters-hill-first-preference-snapshot-2026-12-13.json",
+        "sourceEvidenceSha256": "0a68b2e187e5d7b97426eae44141072842ff625ad7d759efbaefc02c7c62b77a",
+        "sourceEvidenceBytes": 7653,
+        "reviewedStableIds": [
+          "nsw-council-14100"
+        ],
+        "scopedStateDelivery": {
+          "stateCanonicalPath": "content/states/nsw.md",
+          "actualParentMerged": true,
+          "clockDateAndOtherStateFieldsPreserved": true,
+          "otherStateAssetObjectsAndPortalBytesPreserved": true,
+          "narrowHelperSha256": "d2955808a08ccbb180107fd20b252caf7d4e55c883d83600dcd4150c71dd64ba"
+        },
+        "originalPrivateArtifactsPublished": false,
+        "frozenScopeSha256": "2898bfe62c69e92bc3d2b48c0471cb0a7ab914f7b7d41fb8c7e45adaf170ac8c",
+        "liveProofSha256": "be9a83ce9159abe5569c5a38282ca3433678b6d66e61c8d0fcd8656213f582dc"
+      },
+      "affectedLivePages": [
+        "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html",
+        "https://p4a.xyz/states/nsw/index.html"
+      ]
     }
   ]
 }

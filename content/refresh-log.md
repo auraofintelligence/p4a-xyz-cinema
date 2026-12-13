@@ -871,3 +871,9 @@ Scoped 13 December 2026 Coffs Harbour first-preference snapshot: the official re
 Scoped 13 December 2026 Hunters Hill South Ward first-preference snapshot: the official report prints an update of 12 December 2026 at 9:44:26 PM, with no timezone label. It records 3422 formal votes, 56 informal and 3478 total ballot papers. The displayed venue status Final for Saturday means an election-night reporting pause, not a final result or elected candidate. The official counting guide says no counting on Sunday; further counting from 14 December, preference distribution on 30 December and declaration on 31 December are published plans subject to change. The existing voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.
 
 [Official source](https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html) · [Scoped review](../docs/releases/2026-12-13-hunters-hill-first-preference-snapshot.md) · [Prior records](places/history/hunters-hill-first-preference-snapshot-before-2026-12-13.json).
+
+## 13 December 2026 - final daily election publication receipts
+
+Two prior content revisions completed exact-head Pages, Civic and Storage checks plus raw-byte verification of every changed file. The nine bounded commission scopes retain source-access and current-office gaps. The actual post-live cloud-browser outcome is recorded separately. This metadata adds no new broad source review and excludes its own future deployment receipt.
+
+[Final report](../docs/releases/2026-12-13-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-13.json) · [Publication ledger](history/site-publications.json).
