@@ -12,7 +12,8 @@
     button.textContent=reduced.matches?'-':paused?'▶':'Ⅱ';
     button.setAttribute('aria-label',reduced.matches?'Ticker motion off to respect reduced-motion preference':paused?'Play ticker':'Pause ticker');
   }
-  const cycleMs=56000;
+  // Maintain the same reading pace when topics are added.
+  const cycleMs=group.children.length*910;
   // Carry fractional pixels between frames when the browser rounds scrollLeft.
   let remainder=0;
   // Pausing changes only state: no transform reset, clone removal or relayout.
