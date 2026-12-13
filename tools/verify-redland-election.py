@@ -108,14 +108,11 @@ for suffix in ['index.html', 'candidates/index.html', 'sources/index.html']:
             assert escape(candidate['statusLabel']) in text
             assert escape(candidate['source'], quote=True) in text
             assert candidate['sourceId'] in {s['id'] for s in data['byElection']['sources']}
-        assert len(parsed.panels) == 2
+        assert not parsed.panels and 'Counting is underway' in text
+        assert data['byElection']['counting']['resultsUrl'] in text
+        assert data['byElection']['postalVoting']['receiptDeadline'] in text
         assert 'Jos Mitchell' in text and 'Julie Talty' in text
-        assert text.count('assets/redland-election-clock.mjs') == 1
-        for panel in parsed.panels:
-            if panel['data-timing-status'] == 'awaiting-confirmation':
-                assert not panel['data-target']
-        if all(p['data-timing-status'] == 'awaiting-confirmation' for p in parsed.panels):
-            assert text.count(WAITING) == 3
+        assert 'assets/redland-election-clock.mjs' not in text
         assert '28 December 2026' not in text, 'Do not turn a statutory interval into an announced polling date'
         assert 'Possible mayoral by-election:' not in text
 
@@ -160,4 +157,4 @@ if data['byElection'].get('candidates'):
         pass
     else:
         raise AssertionError('Accepted nomination without ECQ evidence was accepted')
-print(json.dumps({'result':'PASS','pages':3,'milestonePanels':4,'checks':'Canonical status, source links, unique IDs, scoped-render parity/idempotence and inactive unconfirmed targets. Browser layout and live source verification remain separate.'},indent=2))
+print(json.dumps({'result':'PASS','pages':3,'milestonePanels':0,'checks':'Canonical status, source links, unique IDs, scoped-render parity/idempotence and count and postal receipt. Browser layout and live source verification remain separate.'},indent=2))

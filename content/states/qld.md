@@ -10,7 +10,7 @@
   "stateType": "State",
   "researchRun": "2026-11-01",
   "researchTimezone": "Australia/Brisbane",
-  "researchStatus": "Focused Tablelands review 13 November: ECQ declared Greg English elected in Division 1. Council confirms he took office on 11 November. Postal completion closed 31 October at 6 pm AEST and receipt closed 10 November at 5 pm AEST. Focused Redland recheck 9 November: ECQ confirms a 12 December full postal mayoral by-election, with notice and nominations opening announced for 10 November. No opening hour or closing deadline is inferred. Current-office and reported-intention evidence retain their previous dates. Parliament composition and Townsville records retain their 23 October checks; historical Stafford percentages retain their July check. Other council/federal coverage remains partial.",
+  "researchStatus": "Focused Tablelands review 13 November: ECQ declared Greg English elected in Division 1. Council confirms he took office on 11 November. Postal completion closed 31 October at 6 pm AEST and receipt closed 10 November at 5 pm AEST. Redland update on 13 December 2026. Voting closed on 12 December. ECQ is counting first preferences. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. Parliament composition and Townsville records retain their 23 October checks; historical Stafford percentages retain their July check. Other council/federal coverage remains partial.",
   "government": {
     "leaderTitle": "Premier",
     "leader": "David Crisafulli",
@@ -84,9 +84,9 @@
       "date": "2026-12-12T00:00:00+10:00",
       "kind": "Council by-election",
       "scope": "local-government",
-      "status": "Full postal by-election confirmed for 12 December 2026. Notice of election and nominations opening announced for 10 November; nomination closing and postal deadlines not yet verified.",
-      "note": "ECQ announced on 5 November 2026 that the by-election will be held on 12 December by full postal ballot. The countdown is to the start of that Brisbane calendar date, not the opening of polling or a postal deadline. Notice and nominations opening announced for 10 November; no opening hour, nomination closing date or postal deadline is inferred. Five reported intentions on the local candidate page remain distinct from accepted nominations. Official ECQ announcement rechecked 9 November 2026, Australia/Brisbane.",
-      "source": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+      "status": "Voting closed on 12 December. ECQ is counting first preferences.",
+      "note": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain. Checked 13 December 2026.",
+      "source": "https://results.elections.qld.gov.au/",
       "nominationDeadline": null,
       "timingStatus": "confirmed",
       "dayMetrics": {

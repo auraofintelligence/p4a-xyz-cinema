@@ -102,7 +102,11 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
   assert.equal(data.byElection.officialCandidateSearch.url, 'https://event.elections.qld.gov.au/Events/VoteCardsView?EventID=653&EventType=8');
   for (const route of ['index.html', 'candidates/index.html']) {
     const html = await readFile(new URL('../states/qld/councils/redland/' + route, import.meta.url), 'utf8');
-    assert.match(html, /data-kind="nominations"[^>]*data-timing-status="confirmed"[^>]*data-target="2026-11-19T12:00:00\+10:00"/);
+    assert.doesNotMatch(html, /data-redland-milestone|redland-election-clock|possible elections/);
+    assert.ok(html.includes('Counting is underway'));
+    assert.ok(html.includes('About 69,000 votes'));
+    assert.ok(html.includes('5 pm AEST on Tuesday 22 December 2026'));
+    assert.ok(html.includes(data.byElection.counting.resultsUrl));
     assert.ok(html.includes('12 noon AEST on Thursday 19 November 2026'));
     assert.ok(html.includes('No opening clock time is stated.'));
     assert.ok(html.includes('Check ECQ’s certified candidates'));

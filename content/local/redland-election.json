@@ -1,7 +1,7 @@
 {
   "place": "Redland City",
   "checked": "2026-11-18",
-  "changed": "2026-11-19",
+  "changed": "2026-12-13",
   "timezone": "Australia/Brisbane",
   "general": {
     "title": "Next scheduled council election",
@@ -28,8 +28,8 @@
     "countdownTarget": "2026-12-12T00:00:00+10:00",
     "pollEndsAt": null,
     "timingStatus": "confirmed",
-    "dateBasis": "ECQ announced on 5 November 2026 that the by-election will be held on 12 December by full postal ballot. The countdown is to the start of that Brisbane calendar date, not the opening of polling or a postal deadline.",
-    "status": "Full postal by-election on 12 December 2026. Nominations run from 10 November until noon AEST on 19 November. Postal votes must be completed by 6pm AEST on 12 December and received by ECQ by 5pm AEST on 22 December.",
+    "dateBasis": "ECQ set 12 December 2026 for the full postal ballot. The calendar target marks the start of the date. Voting closed at 6 pm AEST.",
+    "status": "Voting closed on 12 December. ECQ is counting first preferences. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026.",
     "source": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
     "earlyVotingOpens": null,
     "vacancy": {
@@ -259,6 +259,23 @@
         "publisher": "Electoral Commission of Queensland",
         "checked": "2026-12-12",
         "supports": "Mailed ballot packs and advertised Cleveland/six-island postal-assistance dates, hours and locations. No printed office timezone or live-open status verified."
+      },
+      {
+        "id": "ecq-count-20261212",
+        "title": "Count begins in Redland City Council by-election",
+        "url": "https://www.ecq.qld.gov.au/media-and-communication/2026-media-statements",
+        "publisher": "ECQ",
+        "published": "2026-12-12",
+        "checked": "2026-12-13",
+        "supports": "First preferences, approximate votes on hand on election night, postal receipt and declaration process."
+      },
+      {
+        "id": "ecq-results-20261213",
+        "title": "ECQ election results",
+        "url": "https://results.elections.qld.gov.au/",
+        "publisher": "ECQ",
+        "checked": "2026-12-13",
+        "supports": "Progressive results portal. No candidate tally copied."
       }
     ],
     "postalVotingProposal": {
@@ -573,7 +590,7 @@
         ]
       }
     ],
-    "candidateCoverage": "The 19 November check at 4:06 pm AEST found twelve ECQ-certified listings, including Kristie Lockhart (The Greens). Nominations closed at noon. Liela D’Rose’s current listing remains unconfirmed. Check ECQ for the final ballot and any updates.",
+    "candidateCoverage": "ECQ listed twelve certified candidates at 4:06 pm AEST on 19 November, after nominations closed. Liela D’Rose appears separately in earlier records.",
     "timePrecision": "calendar-day",
     "noticeOfElection": {
       "date": "2026-11-10",
@@ -595,7 +612,7 @@
       "source": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
       "published": "2026-11-05",
       "checked": "2026-11-10",
-      "summary": "This is a full postal ballot. ECQ reports ballot packs have been mailed. For replacement-pack help or completed postal-ballot drop-off, it advertises the Returning Officer's office at 233 Middle Street, Cleveland: weekdays 9am to 5pm and Saturday 12 December 8am to 6pm. Island pop-up sessions were advertised for 11 and 12 December, 10am to 4pm, at Coochiemudlo Island Community Hall, Karragarra Island Rural Fire Brigade Training Room, Lamb Island Pioneer Hall, Macleay Island Community Hall, Dunwich Community Hall and Russell Island Recreation Hall. These are advertised assistance hours, not verified live-open status. The source prints no timezone for office sessions. Complete the vote by 6pm AEST on 12 December 2026; ECQ must receive it by 5pm AEST on 22 December 2026. Completion and receipt are separate deadlines.",
+      "summary": "Voting closed at 6 pm AEST on 12 December. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026.",
       "completionDeadline": "2026-12-12T18:00:00+10:00",
       "receiptDeadline": "2026-12-22T17:00:00+10:00",
       "assistance": {
@@ -662,7 +679,7 @@
         "liveOpenStatusVerified": false
       }
     },
-    "presentationUpdated": "2026-11-10",
+    "presentationUpdated": "2026-12-13",
     "publicLinksReview": {
       "checked": "2026-11-09",
       "scope": "Julie Council profile opened; Rowanne Council profile verified via Council indexed page, direct fetch 403. Campaign URLs supplied by site owner; direct access unavailable and identity/content not independently verified. No nomination status or announcement dates changed."
@@ -673,6 +690,14 @@
       "label": "Check ECQ’s certified candidates",
       "status": "The 19 November check at 4:06 pm AEST found twelve ECQ-certified listings, including Kristie Lockhart (The Greens). Nominations closed at noon. Liela D’Rose’s current listing remains unconfirmed. Check ECQ for the final ballot and any updates.",
       "sourceId": "ecq-redland-candidates-20261119-final-noon"
+    },
+    "counting": {
+      "checked": "2026-12-13",
+      "started": "2026-12-12",
+      "stage": "preliminary",
+      "availableOnElectionNightApprox": 69000,
+      "resultsUrl": "https://results.elections.qld.gov.au/",
+      "source": "https://www.ecq.qld.gov.au/media-and-communication/2026-media-statements"
     }
   },
   "refreshTriggers": [
@@ -683,5 +708,5 @@
     "New candidate acceptance, withdrawal or declaration",
     "Election day reached; verify status and results"
   ],
-  "reviewScope": "ECQ-certified nomination of Kristie Lockhart for The Greens, checked at 4:06 pm AEST on 19 November after the late delivery of the final noon task."
+  "reviewScope": "13 December count and postal receipt update. Candidate checks and the ordinary election retain their original dates."
 }

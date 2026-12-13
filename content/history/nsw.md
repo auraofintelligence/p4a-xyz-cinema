@@ -352,3 +352,7 @@ Walcha Council nominations are now open and close at noon on 16 December 2026. N
 Tenterfield Shire Council nominations are now open and close at noon on 16 December 2026. New official instructions identify the council venue, physical office window and $125 deposit paid in person before close. The listed Returning Officer office is not open and accepts no nominations. General nomination-opening time and all existing election instants remain unchanged; source timezone is not printed. Notice 2 lists 9 am to 4:30 pm, while the event page gives 9:30 am for first-day council acceptance; both values remain source-labelled and the single reconciled opening time stays null.
 
 [Official source](https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2) · [Scoped review](../../docs/releases/2026-12-07-tenterfield-nomination-lodgement.md) · [Prior records](../../content/places/history/tenterfield-nomination-lodgement-before-2026-12-07.json).
+
+## 13 December 2026 · Council by-election counts
+
+Coffs Harbour and Hunters Hill South Ward. Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. [Review and sources](../../docs/releases/2026-12-13-redland-counting.md).

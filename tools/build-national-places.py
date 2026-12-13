@@ -339,6 +339,11 @@ def place_page(place, places, layers, sources, basemap):
         body += '<p>' + link(page,'states/qld/councils/redland/index.html','Open the existing Redlands local journey') + '</p>'
     if state == 'vic':
         body += '<p>' + link(page,'states/vic/map/index.html','Explore the existing Victoria atlas, comparisons and profile details') + '</p>'
+    for event in place.get('elections', []):
+        if event.get('countStage') == 'preliminary':
+            body += ('<p class="civic-note"><strong>' + esc(event['label']) + '</strong> · '
+                     + esc(event['status']) + ' ' + link(page, event['sourceUrl'], 'Follow the official count')
+                     + ' · <a href="#event-' + slug(event['id']) + '">Candidates and postal deadline</a></p>')
     body += map_widget(page, map_places, layers, basemap, selected=selected, filter_geometry=True)
     if children:
         body += '<section class="civic-section" id="directory"><h2>Local electoral areas</h2>' + listing(page,children) + '</section>'

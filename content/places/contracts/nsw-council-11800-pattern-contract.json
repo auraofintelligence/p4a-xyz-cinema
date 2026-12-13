@@ -30,7 +30,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-02"
+      "2026-12-13"
     ]
   },
   "routes": [
@@ -81,7 +81,8 @@
           "election-review-coffs-nomination-period-20261102",
           "election-review-coffs-harbour-ballot-20261113",
           "election-review-coffs-harbour-contested-20261113",
-          "election-review-coffs-early-venues-20261202"
+          "election-review-coffs-early-venues-20261202",
+          "election-review-coffs-harbour-count-20261213"
         ],
         "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
         "representatives": [
@@ -670,11 +671,11 @@
             "id": "nsw-council-11800-by-election-2026-12-12",
             "label": "2026 Coffs Harbour Council by-election",
             "kind": "by-election",
-            "status": "Contested election · 5 candidates in official ballot order",
+            "status": "Voting closed. Preliminary count in progress.",
             "date": "2026-12-12",
-            "dateBasis": "Official commission timetable; the clock targets the stated completion/voting close, not a later postal receipt or declaration. Historical result/current office are independently sourced where available; no result has been declared. Nominations close 2026-11-11T12:00:00+11:00. Postal ballots received by 2026-12-29T18:00:00+11:00. Paul Amos resigned effective 14 October 2026; one councillor vacancy proceeds to the confirmed 12 December by-election. Verified 29 October 2026. Nomination lodgement opened 2 November 2026 at 9 am AEDT and closes 11 November at noon AEDT. Opening hour verified on the NSWEC candidate page on 3 November 2026. Nominations closed at noon AEDT on 11 November. NSWEC published 5 candidates in the 12 November ballot draw order. Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Coffs Harbour Indoor Sports Stadium: 74A Bray Street, Coffs Harbour NSW 2450; Coffs Harbour Showground - Exhibition Halls: 123 Pacific Highway, Coffs Harbour NSW 2450; Toormina Community Centre: 171 Toormina Road, Toormina NSW 2452; Woolgoolga Uniting Church: 5 Trafalgar Street, Woolgoolga NSW 2456. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.",
+            "dateBasis": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 5 candidates.",
             "timezone": "Australia/Sydney",
-            "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+            "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
             "candidates": [
               {
                 "name": "ROSE Sarah",
@@ -723,7 +724,7 @@
               }
             ],
             "dateTime": "2026-12-12T18:00:00+11:00",
-            "milestoneLabel": "election-day voting closes",
+            "milestoneLabel": "close of voting",
             "postalReceiptDeadline": "2026-12-29T18:00:00+11:00",
             "nominationsClose": "2026-11-11T12:00:00+11:00",
             "nominationsOpen": "2026-11-02T09:00:00+11:00",
@@ -731,10 +732,10 @@
             "earlyVotingOpens": "2026-12-05",
             "earlyVotingCloses": "2026-12-11T18:00:00+11:00",
             "postalApplicationsClose": "2026-12-07T17:00:00+11:00",
-            "checked": "2026-11-13",
+            "checked": "2026-12-13",
             "nominationSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/becoming-a-candidate",
             "nominationPeriodNote": "Nomination lodgement opened 2 November 2026 at 9 am AEDT and closes 11 November at noon AEDT. Opening hour verified on the NSWEC candidate page on 3 November 2026.",
-            "sourceId": "election-review-coffs-harbour-ballot-20261113",
+            "sourceId": "election-review-coffs-harbour-count-20261213",
             "candidateCoverage": "Nominations closed at noon AEDT on 11 November. NSWEC published 5 candidates in the 12 November ballot draw order.",
             "earlyVotingVenues": [
               {
@@ -822,7 +823,8 @@
               "hours": null,
               "timezone": null,
               "note": "Literal source dates and addresses only. No operational opening or venue-specific hours verified; earlier timetable and candidate checks retain their dates."
-            }
+            },
+            "countStage": "preliminary"
           }
         ],
         "coverageNotes": [
@@ -837,7 +839,7 @@
             "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)"
           }
         ],
-        "representationReview": "29 October scoped correction: Paul Amos resigned effective 14 October 2026; one councillor vacancy proceeds to the confirmed 12 December by-election. Other retained roster entries are not freshly certified."
+        "representationReview": "Paul Amos resigned effective 14 October 2026. The 12 December by-election for one councillor is being counted. Other members retain their earlier checks."
       }
     }
   ],

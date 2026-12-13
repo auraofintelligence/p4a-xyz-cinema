@@ -176,7 +176,29 @@ def render(page, election, link):
     else:
         nomination_copy = f'The nomination closing date and time have not been verified. {link(page, deadline["source"], "Check ECQ’s nomination timetable")}.'
         nomination_clock_copy = 'The nomination-deadline panel remains inactive until its closing time is confirmed.'
-    return START + f'''
+    count = bye.get('counting')
+    if count:
+        assert count['stage'] == 'preliminary'
+        assert date.fromisoformat(count['started']) <= date.fromisoformat(count['checked'])
+        receipt = datetime.fromisoformat(proposal['receiptDeadline'])
+        assert receipt.utcoffset() == timedelta(hours=10)
+        receipt_label = receipt.strftime('%I:%M %p').lstrip('0').lower().replace(':00', '') + ' AEST on ' + receipt.strftime('%A %d %B %Y').replace(' 0', ' ')
+        intro = f'''
+<section class="local-panel accent" id="redland-mayoral-update" aria-labelledby="election-title">
+<p class="local-kicker">Redland City · Mayoral by-election · Checked {date.fromisoformat(count['checked']):%d %B %Y}</p>
+<h2 id="election-title">Counting is underway</h2>
+<p>Voting closed at 6 pm AEST on <time datetime="{escape(bye['date'])}">12 December 2026</time>. The Electoral Commission of Queensland (ECQ) began counting first preferences that evening. It will declare the result once the outcome is certain.</p>
+<p class="local-related">{link(page, count['resultsUrl'], 'Follow the ECQ count')}{link(page, '#redland-current-candidates', 'See the candidates')}</p>
+<div class="local-grid two">
+<article class="local-card"><h3>About {count['availableOnElectionNightApprox']:,} votes on hand</h3><p>That was ECQ’s estimate of ballots available on election night. For the number counted so far and each candidate’s total, open the ECQ results and select Redland City.</p><p>{link(page, count['source'], 'Read ECQ’s 12 December update')}</p></article>
+<article class="local-card"><h3>Postal votes</h3><p>ECQ must receive completed votes by <strong><time datetime="{receipt.isoformat()}">{receipt_label}</time></strong>. If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.</p><p>{link(page, proposal['source'], 'Check postal voting details')}</p></article>
+</div>
+<details><summary>How the by-election began</summary>
+<p>Redland City Council confirms it received Jos Mitchell’s resignation on <time datetime="{escape(vacancy['date'])}">28 October 2026</time>. Julie Talty is Acting Mayor during the vacancy. {l('rcc-mayoral-vacancy-20261028', 'Read Council’s announcement')}.</p>
+<p>{notice_copy}</p><p>{nomination_copy.replace('window runs', 'window ran')}</p></details>
+'''
+    else:
+        intro = f'''
 <section class="local-panel accent" id="redland-mayoral-update" aria-labelledby="election-title">
 <p class="local-kicker">Redlands mayoral update · Checked {escape(bye['checked'])} · Australia/Brisbane</p>
 <h2 id="election-title">Mayoral by-election: 12 December 2026, full postal ballot.</h2>
@@ -186,6 +208,8 @@ def render(page, election, link):
 <p>{escape(timing_copy)} Each panel uses its own verified milestone. The election-day countdown is to the start of the calendar date. {escape(nomination_clock_copy)}</p>
 <div class="local-grid two">{milestone(bye, 'Election day: full postal ballot', 'poll')}{milestone(bye['nominationDeadline'], 'Candidate nomination deadline', 'nominations')}</div>
 <p class="local-source">Countdown and postal-deadline times are Brisbane time (AEST, UTC+10). Advertised office hours are retained as published; the opened ECQ page prints no timezone for them. Check ECQ for enrolment, ballot packs, postal deadlines and any changed notice. A full postal ballot does not imply ordinary in-person polling hours.</p>
+'''
+    return START + intro + f'''
 {candidate_announcements(page, bye, link)}
 <details><summary>How the replacement process works</summary>
 <ol class="local-list"><li><strong>A vacancy, then an election.</strong> A mayoral vacancy in the beginning or middle of a council term is filled by a by-election. In the final part it is filled by appointing a sitting councillor. The final part of this term begins on 16 March 2027, the third anniversary of the 2024 election; the 28 October 2026 vacancy is earlier. The deputy mayor acts during the vacancy. {l('qld-local-government-act', 'Local Government Act 2009, ss 161, 164–165')}.</li>
@@ -217,14 +241,16 @@ def apply_block(text, page, election, link, overview=False):
 def sources_section(page, election, link):
     bye = election['byElection']
     rows = ''.join('<li>' + link(page, s['url'], s['title']) + ' — checked ' + escape(s['checked']) + '</li>' for s in bye['sources'])
-    return f'<section class="local-panel" id="redland-election-sources"><h2>Mayoral by-election: dates, announcements and sources</h2><p>Council confirms the vacancy and acting arrangement. {escape(bye["status"])} Candidate records identify whether the source is a public announcement or an ECQ certification.</p><ul class="local-list">{rows}</ul><p>{link(page, "states/qld/councils/redland/index.html#redland-mayoral-update", "Current news and countdown status")} · {link(page, "content/local/redland-election.json", "Canonical timing data")} · {link(page, "content/local/history/redland-election-2026-10-16.json", "Earlier conditional snapshot")}</p></section>'
+    return f'<section class="local-panel" id="redland-election-sources"><h2>Mayoral by-election: dates, announcements and sources</h2><p>Council confirms the vacancy and acting arrangement. {escape(bye["status"])} Candidate records identify whether the source is a public announcement or an ECQ certification.</p><ul class="local-list">{rows}</ul><p>{link(page, "states/qld/councils/redland/index.html#redland-mayoral-update", "By-election updates and results")} · {link(page, "content/local/redland-election.json", "Canonical timing data")} · {link(page, "content/local/history/redland-election-2026-10-16.json", "Earlier conditional snapshot")}</p></section>'
 
 
 def apply_page(page, text, election, link):
     base = 'states/qld/councils/redland/'
     if page in (base + 'index.html', base + 'candidates/index.html'):
         text = apply_block(text, page, election, link, overview=page == base + 'index.html')
-        if 'assets/redland-election-clock.mjs' not in text:
+        if election['byElection'].get('counting'):
+            text = re.sub(r'<script type="module" src="(?:\.\./)*assets/redland-election-clock\.mjs[^"]*"></script>', '', text)
+        elif 'assets/redland-election-clock.mjs' not in text:
             # Existing link helper gives the correct relative path at either depth.
             from pathlib import PurePosixPath
             prefix = '../' * (len(PurePosixPath(page).parts) - 1)
@@ -243,6 +269,11 @@ def apply_page(page, text, election, link):
     if page == base + 'candidates/index.html':
         text = text.replace('If a mayoral by-election is called.', 'Following the confirmed mayoral vacancy.')
         text = text.replace('Begin with an official vacancy and election notice, then use the current ECQ candidate guidance. A possible by-election is a branch in this journey; it does not need to happen for local work to continue.', 'Council has confirmed the vacancy and a by-election is required. Follow the official ECQ notice and current candidate guidance. Community work can also continue outside office.')
+        if election['byElection'].get('counting'):
+            text = text.replace('People, records and possible elections.', 'Redland mayoral candidates and results')
+            text = text.replace('Understand public responsibilities, inspect the evidence and follow the official process if an election is called.', 'Follow the count and explore the public records of candidates for mayor.')
+            text = text.replace('Following the confirmed mayoral vacancy.', 'From nomination to handover')
+            text = text.replace('Council has confirmed the vacancy and a by-election is required. Follow the official ECQ notice and current candidate guidance. Community work can also continue outside office.', 'Nominations and voting have closed. Here is how the role passes to the elected mayor.')
     from page_review_register import reviewed_page_entries
     stamp = max(election['changed'], next((row['lastUpdated'] for row in reviewed_page_entries() if row['path'] == page), election['changed']))
     readable = date.fromisoformat(stamp).strftime('%d %B %Y').lstrip('0')

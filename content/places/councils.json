@@ -9560,6 +9560,39 @@
       "rawFile": "content/places/sources/esperance-resignation-date-2026-12-12.json",
       "sha256": "3765b6243b5ca66288ec67051647ae2b3a2e17650fe688f9ebb740711204515c",
       "bytes": 2032
+    },
+    {
+      "id": "election-review-redland-count-20261213",
+      "title": "ECQ | Redland City mayoral by-election count",
+      "url": "https://www.ecq.qld.gov.au/media-and-communication/2026-media-statements",
+      "checked": "2026-12-13",
+      "verificationMethod": "Official commission count information and election updates checked 13 December 2026.",
+      "licence": "Source rights retained. Public election facts only.",
+      "rawFile": "content/places/sources/december-by-election-counts-2026-12-13.json",
+      "sha256": "177c3dc55e56956cc9b9f2ad01b33d37d8a9f703df76a089608ebea25581dc7a",
+      "bytes": 2647
+    },
+    {
+      "id": "election-review-coffs-harbour-count-20261213",
+      "title": "NSW Electoral Commission | 2026 Coffs Harbour Council by-election count",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+      "checked": "2026-12-13",
+      "verificationMethod": "Official commission count information and election updates checked 13 December 2026.",
+      "licence": "Source rights retained. Public election facts only.",
+      "rawFile": "content/places/sources/december-by-election-counts-2026-12-13.json",
+      "sha256": "177c3dc55e56956cc9b9f2ad01b33d37d8a9f703df76a089608ebea25581dc7a",
+      "bytes": 2647
+    },
+    {
+      "id": "election-review-hunters-hill-count-20261213",
+      "title": "NSW Electoral Commission | 2026 Hunters Hill South Ward by-election count",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "checked": "2026-12-13",
+      "verificationMethod": "Official commission count information and election updates checked 13 December 2026.",
+      "licence": "Source rights retained. Public election facts only.",
+      "rawFile": "content/places/sources/december-by-election-counts-2026-12-13.json",
+      "sha256": "177c3dc55e56956cc9b9f2ad01b33d37d8a9f703df76a089608ebea25581dc7a",
+      "bytes": 2647
     }
   ],
   "layers": [
@@ -28732,7 +28765,8 @@
         "ecq-redland-candidates-20261118-noon",
         "ecq-redland-candidates-20261118-evening",
         "ecq-redland-candidates-20261119-final-noon",
-        "election-review-redland-postal-assistance-20261212"
+        "election-review-redland-postal-assistance-20261212",
+        "election-review-redland-count-20261213"
       ],
       "boundaryEdition": "Current Queensland administrative local-government boundary service snapshot, retrieved 17 October 2026",
       "representatives": [
@@ -29193,11 +29227,11 @@
           "id": "redland-mayoral-vacancy-2026-10-28",
           "label": "Redland City mayoral by-election",
           "kind": "by-election",
-          "status": "Full postal by-election on 12 December 2026. Nominations run from 10 November until noon AEST on 19 November. Postal votes must be completed by 6pm AEST on 12 December and received by ECQ by 5pm AEST on 22 December.",
+          "status": "Voting closed on 12 December. ECQ is counting first preferences.",
           "date": "2026-12-12",
-          "dateBasis": "Scoped 12 December 2026 postal-assistance review: ECQ reports ballot packs have been mailed. For replacement-pack help or completed postal-ballot drop-off, it advertises the Returning Officer's office at 233 Middle Street, Cleveland: weekdays 9am to 5pm and Saturday 12 December 8am to 6pm. Island pop-up sessions were advertised for 11 and 12 December, 10am to 4pm, at Coochiemudlo Island Community Hall, Karragarra Island Rural Fire Brigade Training Room, Lamb Island Pioneer Hall, Macleay Island Community Hall, Dunwich Community Hall and Russell Island Recreation Hall. These are advertised assistance hours, not verified live-open status. The source prints no timezone for office sessions. ECQ announced on 5 November 2026 that the by-election will be held on 12 December by full postal ballot. The countdown is to the start of that Brisbane calendar date, not the opening of polling or a postal deadline.",
+          "dateBasis": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain.",
           "timezone": "Australia/Brisbane",
-          "sourceUrl": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "sourceUrl": "https://results.elections.qld.gov.au/",
           "candidates": [
             {
               "name": "Melissa Millar",
@@ -29284,14 +29318,14 @@
               "sourceId": "ecq-redland-candidates-20261119-final-noon"
             }
           ],
-          "checked": "2026-11-10",
+          "checked": "2026-12-13",
           "nominationsClose": "2026-11-19T12:00:00+10:00",
-          "milestoneLabel": "start of mayoral by-election date (not a postal deadline)",
+          "milestoneLabel": "by-election date",
           "timingStatus": "confirmed",
           "nominationsOpen": "2026-11-10",
-          "sourceId": "election-review-redland-timetable-20261110",
+          "sourceId": "election-review-redland-count-20261213",
           "timePrecision": "calendar-day",
-          "candidateCoverage": "The 19 November check at 4:06 pm AEST found twelve ECQ-certified listings, including Kristie Lockhart (The Greens). Nominations closed at noon. Liela D’Rose’s current listing remains unconfirmed. Check ECQ for the final ballot and any updates.",
+          "candidateCoverage": "ECQ listed twelve certified candidates at 4:06 pm AEST on 19 November, after nominations closed. Liela D’Rose appears separately in earlier records.",
           "nominationDateBasis": "ECQ’s issued notice and event timetable confirm nominations close at 12pm (noon) on 19 November 2026, Queensland local time (AEST, UTC+10). No opening clock time is stated.",
           "postalVoteCompletionDeadline": "2026-12-12T18:00:00+10:00",
           "postalVoteReceiptDeadline": "2026-12-22T17:00:00+10:00",
@@ -29370,7 +29404,8 @@
             "nativeAccessOutcome": "DNS lookup failed before HTTP; no origin response observed",
             "advertisedHoursOnly": true,
             "liveOpenStatusVerified": false
-          }
+          },
+          "countStage": "preliminary"
         }
       ],
       "coverageNotes": [
@@ -29382,7 +29417,7 @@
         "Official council website independently published in the Queensland Government directory, checked 17 October 2026.",
         "This source supplies the published mayor independently of2024 election results. Complete current councillor rosters and individual biographies remain unpopulated except where separately sourced. The page-wide16 October 2026 update is not an individual office-commencement date."
       ],
-      "representationReview": "Jos Mitchell resignation was received on 28 October 2026. Julie Talty continues as Acting Mayor; this is not a new elected mayor or candidate declaration. The full-postal mayoral by-election is confirmed for 12 December 2026, with nominations from 10 November until noon AEST on 19 November. Postal votes must be completed by 6pm AEST on 12 December and received by ECQ by 5pm AEST on 22 December."
+      "representationReview": "Redland City Council received Jos Mitchell’s resignation on 28 October 2026. Julie Talty is Acting Mayor during the vacancy. Voting closed on 12 December. ECQ is counting first preferences."
     },
     {
       "id": "qld-council-6300",
@@ -121841,7 +121876,8 @@
         "election-review-coffs-nomination-period-20261102",
         "election-review-coffs-harbour-ballot-20261113",
         "election-review-coffs-harbour-contested-20261113",
-        "election-review-coffs-early-venues-20261202"
+        "election-review-coffs-early-venues-20261202",
+        "election-review-coffs-harbour-count-20261213"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -122430,11 +122466,11 @@
           "id": "nsw-council-11800-by-election-2026-12-12",
           "label": "2026 Coffs Harbour Council by-election",
           "kind": "by-election",
-          "status": "Contested election · 5 candidates in official ballot order",
+          "status": "Voting closed. Preliminary count in progress.",
           "date": "2026-12-12",
-          "dateBasis": "Official commission timetable; the clock targets the stated completion/voting close, not a later postal receipt or declaration. Historical result/current office are independently sourced where available; no result has been declared. Nominations close 2026-11-11T12:00:00+11:00. Postal ballots received by 2026-12-29T18:00:00+11:00. Paul Amos resigned effective 14 October 2026; one councillor vacancy proceeds to the confirmed 12 December by-election. Verified 29 October 2026. Nomination lodgement opened 2 November 2026 at 9 am AEDT and closes 11 November at noon AEDT. Opening hour verified on the NSWEC candidate page on 3 November 2026. Nominations closed at noon AEDT on 11 November. NSWEC published 5 candidates in the 12 November ballot draw order. Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Coffs Harbour Indoor Sports Stadium: 74A Bray Street, Coffs Harbour NSW 2450; Coffs Harbour Showground - Exhibition Halls: 123 Pacific Highway, Coffs Harbour NSW 2450; Toormina Community Centre: 171 Toormina Road, Toormina NSW 2452; Woolgoolga Uniting Church: 5 Trafalgar Street, Woolgoolga NSW 2456. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.",
+          "dateBasis": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 5 candidates.",
           "timezone": "Australia/Sydney",
-          "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+          "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
           "candidates": [
             {
               "name": "ROSE Sarah",
@@ -122483,7 +122519,7 @@
             }
           ],
           "dateTime": "2026-12-12T18:00:00+11:00",
-          "milestoneLabel": "election-day voting closes",
+          "milestoneLabel": "close of voting",
           "postalReceiptDeadline": "2026-12-29T18:00:00+11:00",
           "nominationsClose": "2026-11-11T12:00:00+11:00",
           "nominationsOpen": "2026-11-02T09:00:00+11:00",
@@ -122491,10 +122527,10 @@
           "earlyVotingOpens": "2026-12-05",
           "earlyVotingCloses": "2026-12-11T18:00:00+11:00",
           "postalApplicationsClose": "2026-12-07T17:00:00+11:00",
-          "checked": "2026-11-13",
+          "checked": "2026-12-13",
           "nominationSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/becoming-a-candidate",
           "nominationPeriodNote": "Nomination lodgement opened 2 November 2026 at 9 am AEDT and closes 11 November at noon AEDT. Opening hour verified on the NSWEC candidate page on 3 November 2026.",
-          "sourceId": "election-review-coffs-harbour-ballot-20261113",
+          "sourceId": "election-review-coffs-harbour-count-20261213",
           "candidateCoverage": "Nominations closed at noon AEDT on 11 November. NSWEC published 5 candidates in the 12 November ballot draw order.",
           "earlyVotingVenues": [
             {
@@ -122582,7 +122618,8 @@
             "hours": null,
             "timezone": null,
             "note": "Literal source dates and addresses only. No operational opening or venue-specific hours verified; earlier timetable and candidate checks retain their dates."
-          }
+          },
+          "countStage": "preliminary"
         }
       ],
       "coverageNotes": [
@@ -122597,7 +122634,7 @@
           "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)"
         }
       ],
-      "representationReview": "29 October scoped correction: Paul Amos resigned effective 14 October 2026; one councillor vacancy proceeds to the confirmed 12 December by-election. Other retained roster entries are not freshly certified."
+      "representationReview": "Paul Amos resigned effective 14 October 2026. The 12 December by-election for one councillor is being counted. Other members retain their earlier checks."
     },
     {
       "id": "nsw-council-12000",
@@ -130547,7 +130584,8 @@
         "election-review-hunters-hill-20261107",
         "election-review-hunters-hill-ballot-20261113",
         "election-review-hunters-hill-contested-20261113",
-        "election-review-hunters-hill-early-venue-20261202"
+        "election-review-hunters-hill-early-venue-20261202",
+        "election-review-hunters-hill-count-20261213"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -130826,11 +130864,11 @@
           "id": "nsw-council-14100-by-election-2026-12-12",
           "label": "2026 Hunters Hill South Ward by-election",
           "kind": "by-election",
-          "status": "Contested election · 4 candidates in official ballot order",
+          "status": "Voting closed. Preliminary count in progress.",
           "date": "2026-12-12",
-          "dateBasis": "Official commission timetable; the clock targets the stated completion/voting close, not a later postal receipt or declaration. Historical result/current office are independently sourced where available; no result has been declared. Nominations close 2026-11-11T12:00:00+11:00. Postal ballots received by 2026-12-29T18:00:00+11:00. Council election notice published 20 October confirms resignation on 14 October 2026; 15 October was the earlier notice publication date. Verified 1 November 2026. Nomination period 2–11 November, closing at noon AEDT; opening hour not published. Nomination-period source rechecked 2 November 2026. Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order. Early-voting venues checked 2 December 2026: NSWEC's 2 December reminder lists Hunter's Hill Town Hall: 22 Alexandra Street, Hunters Hill NSW 2110. Early voting is listed for Saturday 5 December and Monday 7 to Friday 11 December 2026. The reminder prints no session hours or timezone; venue hours and timezone are not printed by this reminder. The existing 12 December polling clock and separately sourced timetable remain unchanged.",
+          "dateBasis": "Voting closed at 6 pm AEDT on 12 December. NSW Electoral Commission results are preliminary while checks continue. Postal votes must arrive by 6 pm AEDT on Tuesday 29 December 2026. The ballot listed 4 candidates.",
           "timezone": "Australia/Sydney",
-          "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+          "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
           "candidates": [
             {
               "name": "JAMES Craig",
@@ -130870,7 +130908,7 @@
             }
           ],
           "dateTime": "2026-12-12T18:00:00+11:00",
-          "milestoneLabel": "election-day voting closes",
+          "milestoneLabel": "close of voting",
           "postalReceiptDeadline": "2026-12-29T18:00:00+11:00",
           "nominationsClose": "2026-11-11T12:00:00+11:00",
           "nominationsOpen": "2026-11-02",
@@ -130878,8 +130916,8 @@
           "earlyVotingOpens": "2026-12-05",
           "earlyVotingCloses": "2026-12-11T18:00:00+11:00",
           "postalApplicationsClose": "2026-12-07T17:00:00+11:00",
-          "checked": "2026-11-13",
-          "sourceId": "election-review-hunters-hill-ballot-20261113",
+          "checked": "2026-12-13",
+          "sourceId": "election-review-hunters-hill-count-20261213",
           "nominationSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/becoming-a-candidate",
           "nominationPeriodNote": "Published nominations commence 2 November and close 11 November 2026 at noon AEDT; no opening hour is confirmed. Checked 2 November 2026.",
           "candidateCoverage": "Nominations closed at noon AEDT on 11 November. NSWEC published 4 candidates in the 12 November ballot draw order.",
@@ -130918,7 +130956,8 @@
             "hours": null,
             "timezone": null,
             "note": "Literal source dates and addresses only. No operational opening or venue-specific hours verified; earlier timetable and candidate checks retain their dates."
-          }
+          },
+          "countStage": "preliminary"
         }
       ],
       "coverageNotes": [
@@ -130932,7 +130971,7 @@
           "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)"
         }
       ],
-      "representationReview": "Council election notice published 20 October dates Marc Lane resignation to 14 October 2026. The earlier notice publication date, 15 October, is not the effective resignation date. Other retained members keep their original verification dates. One South Ward vacancy proceeds to the confirmed 12 December by-election. Verified 1 November 2026."
+      "representationReview": "Council’s 20 October notice dates Marc Lane’s resignation to 14 October 2026. The 12 December by-election for one South Ward councillor is being counted. Other members retain their earlier checks."
     },
     {
       "id": "nsw-council-14170",

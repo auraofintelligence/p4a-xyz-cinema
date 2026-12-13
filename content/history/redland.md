@@ -164,3 +164,7 @@ The ECQ register for event 653 listed Julie Talty and Darryl Williams as Indepen
 The ECQ register for event 653 listed Kristie Lockhart for The Greens at 4:06 pm AEST on 19 November. Twelve certified listings were visible after the noon nomination cutoff. The final noon task arrived at 4:05 pm. The separate evening task remains responsible for its final dedicated check. Liela D’Rose’s current listing remains unconfirmed because no directly readable primary withdrawal statement was verified.
 
 [Source record](../places/sources/redland-candidate-review-2026-11-19-final-noon.json)
+
+## 13 December 2026 · Council by-election counts
+
+Voting closed on 12 December. ECQ is counting first preferences. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. [Review and sources](../../docs/releases/2026-12-13-redland-counting.md).
