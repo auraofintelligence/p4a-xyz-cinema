@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-14",
+  "reviewBaselineCommit": "993fd49138c7383cb3686675995609c310540a56",
+  "scope": "Official VEC district declaration round only; nine new declarations and four prior null elected names.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "checkedUTC": "2026-12-14T07:04:01.882444+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "bytes": 448906,
+        "sha256": "ef57fccd0a94b5a114cd7432f7c3b76f13dd6104bc20fc8cd375e925ce0904b3",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "checkedUTC": "2026-12-14T07:04:02.159241+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "bytes": 191228,
+        "sha256": "7dea8a343931fbdb69ed01f84cdebe49dbd15c83af3535381357b93c8b29dc2e",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+        "checkedUTC": "2026-12-14T07:04:02.187796+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+        "bytes": 156704,
+        "sha256": "be1f2c86df8b6a64ca8d1cc1b1f5ffac1aa9c157f92a94b8b5a52a18efd456b2",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "districtSlug": "Ashwood",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.522539+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results",
+        "bytes": 148105,
+        "sha256": "a291c4685d6fc1cdd48c950467c6c8fabfbd6a4c12e27f4b9d353c5adec785fb"
+      },
+      {
+        "districtSlug": "Berwick",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.523539+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results",
+        "bytes": 148659,
+        "sha256": "628d61003727cd37ca27457e388933a9815375c49efc0ed42e64d74278ab73f9"
+      },
+      {
+        "districtSlug": "Bundoora",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.523539+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results",
+        "bytes": 148251,
+        "sha256": "22cd1b21301e0bae8ee3498aebc181483299026c640046cf6df85f801028000c"
+      },
+      {
+        "districtSlug": "Gippsland-South",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.524539+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results",
+        "bytes": 149861,
+        "sha256": "a6ff0f3dba55717562b8ff66a650950e6c9dce1989d8a58e92c5e98f9759a44a"
+      },
+      {
+        "districtSlug": "Hawthorn",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.524539+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results",
+        "bytes": 149626,
+        "sha256": "826007f808e23229317bc57120c230ec4d6aad7cd0d6fdde509faaa8830ad3bd"
+      },
+      {
+        "districtSlug": "Lowan",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.858656+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results",
+        "bytes": 149918,
+        "sha256": "1f5f85ef45290f331a047fcd96a3f688f87dc07e05b3ec9b4db3ae28171bc4b2"
+      },
+      {
+        "districtSlug": "Mildura",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results",
+        "checkedUTC": "2026-12-14T07:12:15.986674+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results",
+        "bytes": 149640,
+        "sha256": "87a9b80d5de0815959169bd47866ee1766f01103ebbd9225c6079acf015ed8c1"
+      },
+      {
+        "districtSlug": "Mill-Park",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.036700+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results",
+        "bytes": 148350,
+        "sha256": "1638fa14684556e498f909a3ff172f21a7aee9097248f46ffac0396e92755e40"
+      },
+      {
+        "districtSlug": "Rowville",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.038699+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results",
+        "bytes": 147960,
+        "sha256": "7bad0732aa3b5be6839e3a9b09f54d6663b66e923273ee035337269e665cd9ee"
+      },
+      {
+        "districtSlug": "Oakleigh",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.048706+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results",
+        "bytes": 147649,
+        "sha256": "88c426e523721368fd5b956e6d8064a0822e810deb633ca67103d2d3a79ed6b7"
+      },
+      {
+        "districtSlug": "Ringwood",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.123636+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results",
+        "bytes": 148843,
+        "sha256": "e4dca4947ddf4815c85dfa143e721c3cc3f3ab8dd7f17da06e5625aeb830e73c"
+      },
+      {
+        "districtSlug": "South-West-Coast",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.228643+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results",
+        "bytes": 149470,
+        "sha256": "e16b5bb90bed8c286c1218faf25a6210e3c9e0d89b6f67ef2496040366f2d4e2"
+      },
+      {
+        "districtSlug": "St-Albans",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results",
+        "checkedUTC": "2026-12-14T07:12:16.318353+00:00",
+        "method": "Ordinary native HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results",
+        "bytes": 148654,
+        "sha256": "17ce050b355acf9c2a2ddc1a5742c5086da7d09b31d7326debbc8238c1a0c781"
+      }
+    ]
+  },
+  "facts": {
+    "assemblyDeclared": 21,
+    "assemblyTotal": 88,
+    "regionsDeclared": 0,
+    "regionsCounting": 8,
+    "regionsTotal": 8,
+    "summaryUpdated": {
+      "printed": "Monday, 14 December 2026 16:40:02",
+      "timezone": null
+    },
+    "declarationsVerified": [
+      {
+        "district": "Ashwood",
+        "elected": "Theo Zographos",
+        "printedName": "ZOGRAPHOS, Theo",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results",
+        "nativeBodySha256": "a291c4685d6fc1cdd48c950467c6c8fabfbd6a4c12e27f4b9d353c5adec785fb",
+        "nativeBodyBytes": 148105,
+        "page": "states/vic/electorates/districts/ashwood/index.html"
+      },
+      {
+        "district": "Berwick",
+        "elected": "Brad Battin",
+        "printedName": "BATTIN, Brad",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results",
+        "nativeBodySha256": "628d61003727cd37ca27457e388933a9815375c49efc0ed42e64d74278ab73f9",
+        "nativeBodyBytes": 148659,
+        "page": "states/vic/electorates/districts/berwick/index.html"
+      },
+      {
+        "district": "Bundoora",
+        "elected": "Chris Parr",
+        "printedName": "PARR, Chris",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results",
+        "nativeBodySha256": "22cd1b21301e0bae8ee3498aebc181483299026c640046cf6df85f801028000c",
+        "nativeBodyBytes": 148251,
+        "page": "states/vic/electorates/districts/bundoora/index.html"
+      },
+      {
+        "district": "Gippsland South",
+        "elected": "Danny O'Brien",
+        "printedName": "O'BRIEN, Danny",
+        "party": "The Nationals",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results",
+        "nativeBodySha256": "a6ff0f3dba55717562b8ff66a650950e6c9dce1989d8a58e92c5e98f9759a44a",
+        "nativeBodyBytes": 149861,
+        "page": "states/vic/electorates/districts/gippsland-south/index.html"
+      },
+      {
+        "district": "Hawthorn",
+        "elected": "John Pesutto",
+        "printedName": "PESUTTO, John",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results",
+        "nativeBodySha256": "826007f808e23229317bc57120c230ec4d6aad7cd0d6fdde509faaa8830ad3bd",
+        "nativeBodyBytes": 149626,
+        "page": "states/vic/electorates/districts/hawthorn/index.html"
+      },
+      {
+        "district": "Lowan",
+        "elected": "Emma Kealy",
+        "printedName": "KEALY, Emma",
+        "party": "The Nationals",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results",
+        "nativeBodySha256": "1f5f85ef45290f331a047fcd96a3f688f87dc07e05b3ec9b4db3ae28171bc4b2",
+        "nativeBodyBytes": 149918,
+        "page": "states/vic/electorates/districts/lowan/index.html"
+      },
+      {
+        "district": "Mildura",
+        "elected": "Jade Benham",
+        "printedName": "BENHAM, Jade",
+        "party": "The Nationals",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results",
+        "nativeBodySha256": "87a9b80d5de0815959169bd47866ee1766f01103ebbd9225c6079acf015ed8c1",
+        "nativeBodyBytes": 149640,
+        "page": "states/vic/electorates/districts/mildura/index.html"
+      },
+      {
+        "district": "Mill Park",
+        "elected": "Joel Drysdale",
+        "printedName": "DRYSDALE, Joel",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results",
+        "nativeBodySha256": "1638fa14684556e498f909a3ff172f21a7aee9097248f46ffac0396e92755e40",
+        "nativeBodyBytes": 148350,
+        "page": "states/vic/electorates/districts/mill-park/index.html"
+      },
+      {
+        "district": "Rowville",
+        "elected": "Max Williams",
+        "printedName": "WILLIAMS, Max",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results",
+        "nativeBodySha256": "7bad0732aa3b5be6839e3a9b09f54d6663b66e923273ee035337269e665cd9ee",
+        "nativeBodyBytes": 147960,
+        "page": "states/vic/electorates/districts/rowville/index.html"
+      },
+      {
+        "district": "Oakleigh",
+        "elected": "Martin Jung",
+        "printedName": "JUNG, Martin",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results",
+        "nativeBodySha256": "88c426e523721368fd5b956e6d8064a0822e810deb633ca67103d2d3a79ed6b7",
+        "nativeBodyBytes": 147649,
+        "page": "states/vic/electorates/districts/oakleigh/index.html"
+      },
+      {
+        "district": "Ringwood",
+        "elected": "Nick McGowan",
+        "printedName": "McGOWAN, Nick",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results",
+        "nativeBodySha256": "e4dca4947ddf4815c85dfa143e721c3cc3f3ab8dd7f17da06e5625aeb830e73c",
+        "nativeBodyBytes": 148843,
+        "page": "states/vic/electorates/districts/ringwood/index.html"
+      },
+      {
+        "district": "South-West Coast",
+        "elected": "Roma Britnell",
+        "printedName": "BRITNELL, Roma",
+        "party": "Liberal",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results",
+        "nativeBodySha256": "e16b5bb90bed8c286c1218faf25a6210e3c9e0d89b6f67ef2496040366f2d4e2",
+        "nativeBodyBytes": 149470,
+        "page": "states/vic/electorates/districts/south-west-coast/index.html"
+      },
+      {
+        "district": "St Albans",
+        "elected": "Natalie Suleyman",
+        "printedName": "SULEYMAN, Natalie",
+        "party": "Australian Labor Party",
+        "declaredOn": "2026-12-14",
+        "declarationBasis": "Official schedule Completed declarations for Monday 14 December 2026; individual district page explicitly lists Elected member.",
+        "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results",
+        "nativeBodySha256": "17ce050b355acf9c2a2ddc1a5742c5086da7d09b31d7326debbc8238c1a0c781",
+        "nativeBodyBytes": 148654,
+        "page": "states/vic/electorates/districts/st-albans/index.html"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+      "openedOn": "2026-12-14",
+      "crawlAge": "today",
+      "method": "Official web-reader copy; separate from native HTTP200."
+    },
+    {
+      "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+      "openedOn": "2026-12-14",
+      "crawlAge": "today",
+      "method": "Official web-reader copy; separate from native HTTP200."
+    }
+  ],
+  "conservation": [
+    "ABC projections and their 14 December 1:33 pm AEDT source time unchanged.",
+    "Existing earlier eight declaration records unchanged; four already-14 December declaration dates retained. No 13 to 14 date correction needed against 993.",
+    "No current-member roster, oath, candidate, geometry, clock or route change.",
+    "The 12-declaration input snapshot must be archived before replacement."
+  ],
+  "rights": "Original source rights retained; minimal normalized public facts, no page bodies, private contacts or local paths.",
+  "delivery": "Source review only; build, exact-commit publication and live/cloud-browser acceptance are recorded separately.",
+  "canonicalBinding": {
+    "baselineCommit": "993fd49138c7383cb3686675995609c310540a56",
+    "canonicalPath": "content/elections/vic-2026-results.json",
+    "beforeGitBlobSha256": "582e3df5a9691052a73f20453d774d0e8babe460de43cf59c8c8b861421f9486",
+    "beforeWorkingSha256": "9bd70cd6f795692c17b3ba8993ea0fcd65af9ad9adeabcad463a9c6b98a3e0ce",
+    "afterWorkingSha256": "b607e6598c0f8a29d9bb43599843b0c90ae6f93a7e1cb17409805613e3482f4b",
+    "sourceUnitSha256": "60bb2e7016c654c9db5619c4ed87cf0d8d273c71f752c9417cdb265fee8c3bdd",
+    "sourceRecords": [
+      {
+        "id": "election-review-vic-declarations-20261214",
+        "title": "VEC 21 district declarations and individual elected members, checked 14 December 2026",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "checked": "2026-12-14",
+        "verificationMethod": "Fresh native HTTP200 official source using ordinary HTTPS/default urllib/normal TLS; distinct official reader copy crawled today.",
+        "licence": "Original source rights retained; minimal normalized civic facts only."
+      }
+    ]
+  }
+}

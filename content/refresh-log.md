@@ -885,3 +885,9 @@ Two prior content revisions completed exact-head Pages, Civic and Storage checks
 The [VEC completed schedule](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) adds Oakleigh, Ringwood, South-West Coast and St Albans to the previous eight. The [district results](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [region results](https://www.vec.vic.gov.au/results/2026-results/region-election-page) still show the 13 December 21:00:19 snapshot with eight and zero declared respectively. The four district pages do not yet identify elected members. All eight regions are counting. No official final result or recount outcome inferred.
 
 The previous snapshot is archived in content/history/vic-2026-results-before-2026-12-14.json. The home, Victoria, election and four district pages reflect the change. Other historical records, maps and original source dates are preserved. Browser review outstanding.
+
+## 14 December 2026 - Nine further Victorian district declarations and four elected names
+
+VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 December snapshot. Individual result pages verify the nine new elected names and supply four names that were previously null. All thirteen completed declarations are dated 14 December in the official schedule. Council regions remain 0 of 8 declared. ABC projections and pre-election officeholder archives stay separate.
+
+[Official VEC summary](https://www.vec.vic.gov.au/results/2026-results/district-election-page) · [Scoped report](../docs/releases/2026-12-14-vic-declarations.md) · [Prior complete snapshot](history/vic-results-before-21-declarations-2026-12-14.json).

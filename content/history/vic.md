@@ -299,3 +299,9 @@ Scoped 2 December 2026 information-session review: the VEC publishes an online c
 The VEC Baird Ward page gives two imminent postal-assistance deadlines: ballot-pack redirection applications close at 5 pm on Monday 14 December 2026, and large-print or braille ballot-pack registrations close at 5 pm on Tuesday 15 December 2026. Redirection is offered for electors who will be away when packs are mailed or whose mailing address has changed since the roll closed. Large-print or braille packs are for electors who are blind or have low vision; an existing registration does not need to be repeated. The page prints no timezone for these two cutoffs, so their hours remain literal and receive no new countdown. Existing election and nomination instants, candidates and earlier session observations retain their sources.
 
 [Official source](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election) · [Scoped review](../../docs/releases/2026-12-12-baird-voter-assistance-deadlines.md) · [Prior records](../../content/places/history/baird-voter-assistance-deadlines-before-2026-12-12.json).
+
+## 14 December 2026 - Nine further Victorian district declarations and four elected names
+
+VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 December snapshot. Individual result pages verify the nine new elected names and supply four names that were previously null. All thirteen completed declarations are dated 14 December in the official schedule. Council regions remain 0 of 8 declared. ABC projections and pre-election officeholder archives stay separate.
+
+[Official VEC summary](https://www.vec.vic.gov.au/results/2026-results/district-election-page) · [Scoped report](../../docs/releases/2026-12-14-vic-declarations.md) · [Prior complete snapshot](../../content/history/vic-results-before-21-declarations-2026-12-14.json).

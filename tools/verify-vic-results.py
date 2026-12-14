@@ -1,6 +1,7 @@
 """Check results reconciliation, static delivery, source links and stale clocks."""
 import json
 import re
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from vic_results import ROOT, load, checked_label
@@ -39,7 +40,7 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
     if name != 'index.html':
         assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
         for district in data['assembly']['declaredDistricts']:
-            assert district['source'] in page and (district['elected'] or 'member name awaiting verification') in page, (name, district)
+            assert district['source'] in page and (district['elected'] or 'member name awaiting verification') in unescape(page), (name, district)
     if name == 'index.html':
         for stale in ('data-vic-home-card', 'data-vic-early-clock', 'state election is scheduled', 'your place in the next election'):
             assert stale not in page, (name, stale)
@@ -55,7 +56,7 @@ for name in paths:
     if declared:
         if not declared['elected']:
             assert declared['party'] is None and declared['declarationSource'] in page
-        assert (declared['elected'] or 'Declaration completed') in page and declared['source'] in page, name
+        assert (declared['elected'] or 'Declaration completed') in unescape(page) and declared['source'] in page, name
         assert page.count('class="vr-declaration"') == 1, name
         assert f'Result checked {checked_label(declared["checked"])}.' in page, name
     else:
