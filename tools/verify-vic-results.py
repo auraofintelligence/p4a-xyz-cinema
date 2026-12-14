@@ -39,7 +39,7 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
     if name != 'index.html':
         assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
         for district in data['assembly']['declaredDistricts']:
-            assert district['source'] in page and district['elected'] in page, (name, district)
+            assert district['source'] in page and (district['elected'] or 'member name awaiting verification') in page, (name, district)
     if name == 'index.html':
         for stale in ('data-vic-home-card', 'data-vic-early-clock', 'state election is scheduled', 'your place in the next election'):
             assert stale not in page, (name, stale)
@@ -53,7 +53,9 @@ for name in paths:
     page = (ROOT / name).read_text(encoding='utf-8')
     declared = next((item for item in data['assembly']['declaredDistricts'] if item['page'] == name), None)
     if declared:
-        assert declared['elected'] in page and declared['source'] in page, name
+        if not declared['elected']:
+            assert declared['party'] is None and declared['declarationSource'] in page
+        assert (declared['elected'] or 'Declaration completed') in page and declared['source'] in page, name
         assert page.count('class="vr-declaration"') == 1, name
         assert f'Result checked {checked_label(declared["checked"])}.' in page, name
     else:
