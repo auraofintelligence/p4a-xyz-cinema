@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-14",
+  "reviewBaselineCommit": "993fd49138c7383cb3686675995609c310540a56",
+  "scope": "Baird Ward positive redirection closure and nomination opening only, parent Knox and actual Baird Ward.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "checkedUTC": "2026-12-14T07:04:01.876445+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "bytes": 158900,
+        "sha256": "4a6901fd5d182910466b3fe810c41c8caacb6a6aefc5d6fd832a8ce52c51cd68",
+        "contentType": "text/html; charset=utf-8"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "openedOn": "2026-12-14",
+      "crawlAge": "today",
+      "method": "Official web-reader extracted copy; separate from native HTTP200."
+    }
+  ],
+  "facts": {
+    "redirectionStatusReview": {
+      "checked": "2026-12-14",
+      "sourceId": "election-review-baird-status-20261214",
+      "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "status": "closed",
+      "basis": "Current official event section explicitly says redirection applications have closed.",
+      "closureTimeVerified": false,
+      "mailOutFrom": "2027-01-18",
+      "replacementOptionsInformationFrom": "2027-01-18",
+      "replacementApplicationAttempted": false
+    },
+    "nominationReview": {
+      "checked": "2026-12-14",
+      "sourceId": "election-review-baird-status-20261214",
+      "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "status": "open",
+      "basis": "Current official event section explicitly states candidate nominations are open until 12 pm Tuesday 22 December.",
+      "deadlineChanged": false,
+      "candidateRosterVerified": false,
+      "nominationSubmitted": false
+    },
+    "accessibleRegistrationDeadline": {
+      "date": "2026-12-15",
+      "time": "17:00",
+      "timezone": null,
+      "dateTime": null,
+      "changed": false
+    }
+  },
+  "limits": [
+    "The current event section gives positive redirection closure; the retained printed-notice section still describes the former application route.",
+    "The printed notice still offers 24 December in-person voting alongside 18 January mail-out. No new operational instruction is based on that inconsistency.",
+    "No candidate roster, form target, acceptance decision, session attendance or current-office transition verified."
+  ],
+  "conservation": [
+    "Original event checked 7 November and voter-assistance checked 12 December retained.",
+    "Existing election, roll, nomination and postal times/timezones unchanged.",
+    "No VIC state event mentioning Knox/Baird exists in 993; no new state event or broad research date invented."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts only.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
