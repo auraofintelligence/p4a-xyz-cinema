@@ -897,3 +897,9 @@ VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 Dece
 Scoped 14 December 2026 Baird Ward review: the VEC explicitly states nominations are open until noon 22 December and ballot-pack redirection applications have closed. This is a positive source confirmation, not a clock-only closure. Large-print or braille registrations retain the previously recorded 15 December 5 pm cutoff with no printed timezone. Original nomination instants, source checks, candidates, election timing and earlier information-session observations remain.
 
 [Official source](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election) · [Scoped review](../docs/releases/2026-12-14-baird-status-20261214.md) · [Prior records](places/history/baird-status-20261214-before-2026-12-14.json).
+
+## 14 December 2026 - Coffs Harbour updated progressive first preferences
+
+Scoped 14 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 14/12/2026 5:12:42 PM, with no timezone label. It records 43074 formal votes, 2884 informal and 45958 total ballot papers. Its displayed venue status is Continuing, meaning initial or check-count figures can change. These remain progressive first preferences, with no elected result declared. The existing provisional counting guide, voting-closed/preliminary-count status, original candidate identities and nomination checks, postal-receipt deadline and current representation are retained.
+
+[Official source](https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html) · [Scoped review](../docs/releases/2026-12-14-coffs-harbour-first-preferences-20261214.md) · [Prior records](places/history/coffs-harbour-first-preferences-20261214-before-2026-12-14.json).

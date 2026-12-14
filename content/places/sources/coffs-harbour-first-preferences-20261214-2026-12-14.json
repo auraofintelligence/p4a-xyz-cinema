@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-14",
+  "reviewBaselineCommit": "993fd49138c7383cb3686675995609c310540a56",
+  "scope": "Coffs Harbour updated first preferences only.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+      "openedOn": "2026-12-14",
+      "crawlAge": "today",
+      "method": "Official web-reader First Preference Votes report reached through the official event count-guide link; native HTTP403.",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "facts": {
+        "checked": "2026-12-14",
+        "sourceId": "election-review-coffs-harbour-first-preferences-20261214",
+        "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "stage": "progressive-first-preferences",
+        "provisional": true,
+        "reportUpdated": {
+          "printed": "14/12/2026 5:12:42 PM",
+          "date": "2026-12-14",
+          "time": "17:12:42",
+          "timezone": null
+        },
+        "totals": {
+          "formal": 43074,
+          "informal": 2884,
+          "totalBallotPapers": 45958
+        },
+        "displayedVenueStatus": "Continuing",
+        "declaredWinner": null,
+        "currentOfficeTransitionVerified": false,
+        "candidates": [
+          {
+            "canonicalName": "ROSE Sarah",
+            "printedReportName": "ROSE Sarah",
+            "ballotOrder": 1,
+            "votes": 12348
+          },
+          {
+            "canonicalName": "JOHNSTON Sam",
+            "printedReportName": "JOHNSTON Sam",
+            "ballotOrder": 2,
+            "votes": 13332
+          },
+          {
+            "canonicalName": "FOX Rodney",
+            "printedReportName": "FOX Rodney",
+            "ballotOrder": 3,
+            "votes": 6094
+          },
+          {
+            "canonicalName": "TOWELLS Kyal",
+            "printedReportName": "TOWELLS Kyal",
+            "ballotOrder": 4,
+            "votes": 6273
+          },
+          {
+            "canonicalName": "O’BRIEN John",
+            "printedReportName": "OBRIEN John",
+            "ballotOrder": 5,
+            "votes": 5027
+          }
+        ]
+      }
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "checkedUTC": "2026-12-14T07:04:01.698175+00:00",
+        "method": "Ordinary HTTPS GET with default urllib and normal TLS; no access bypass",
+        "status": 403,
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-14",
+    "sourceId": "election-review-coffs-harbour-first-preferences-20261214",
+    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+    "stage": "progressive-first-preferences",
+    "provisional": true,
+    "reportUpdated": {
+      "printed": "14/12/2026 5:12:42 PM",
+      "date": "2026-12-14",
+      "time": "17:12:42",
+      "timezone": null
+    },
+    "totals": {
+      "formal": 43074,
+      "informal": 2884,
+      "totalBallotPapers": 45958
+    },
+    "displayedVenueStatus": "Continuing",
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidates": [
+      {
+        "canonicalName": "ROSE Sarah",
+        "printedReportName": "ROSE Sarah",
+        "ballotOrder": 1,
+        "votes": 12348
+      },
+      {
+        "canonicalName": "JOHNSTON Sam",
+        "printedReportName": "JOHNSTON Sam",
+        "ballotOrder": 2,
+        "votes": 13332
+      },
+      {
+        "canonicalName": "FOX Rodney",
+        "printedReportName": "FOX Rodney",
+        "ballotOrder": 3,
+        "votes": 6094
+      },
+      {
+        "canonicalName": "TOWELLS Kyal",
+        "printedReportName": "TOWELLS Kyal",
+        "ballotOrder": 4,
+        "votes": 6273
+      },
+      {
+        "canonicalName": "O’BRIEN John",
+        "printedReportName": "OBRIEN John",
+        "ballotOrder": 5,
+        "votes": 5027
+      }
+    ]
+  },
+  "firstPreferenceCandidates": [
+    {
+      "canonicalName": "ROSE Sarah",
+      "printedReportName": "ROSE Sarah",
+      "ballotOrder": 1,
+      "votes": 12348
+    },
+    {
+      "canonicalName": "JOHNSTON Sam",
+      "printedReportName": "JOHNSTON Sam",
+      "ballotOrder": 2,
+      "votes": 13332
+    },
+    {
+      "canonicalName": "FOX Rodney",
+      "printedReportName": "FOX Rodney",
+      "ballotOrder": 3,
+      "votes": 6094
+    },
+    {
+      "canonicalName": "TOWELLS Kyal",
+      "printedReportName": "TOWELLS Kyal",
+      "ballotOrder": 4,
+      "votes": 6273
+    },
+    {
+      "canonicalName": "O’BRIEN John",
+      "printedReportName": "OBRIEN John",
+      "ballotOrder": 5,
+      "votes": 5027
+    }
+  ],
+  "conservation": [
+    "Original candidate name, order, party, status, nomination evidence, sourceId/sourceUrl and checked dates retained.",
+    "Incoming event status, countStage, sourceId/sourceUrl, original checked date, exact clock fields and postal deadlines retained.",
+    "The 13 December place/event, candidate results and NSW state snapshot notes are archived before replacement.",
+    "NSW broad researchStatus and all unrelated state fields retained."
+  ],
+  "limits": [
+    "This is an official reader copy crawled today, not a successful native origin response.",
+    "The report prints no timezone; no new exact clock is created.",
+    "Figures can decrease during checking; no monotonic-candidate-total rule applies.",
+    "No final preferences, declared winner or current-office transition is established.",
+    "The retained future distribution/declaration schedule remains a guide subject to change."
+  ],
+  "rights": "Original source rights retained; minimal normalized public facts, no page bodies, private contacts or local paths.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}
