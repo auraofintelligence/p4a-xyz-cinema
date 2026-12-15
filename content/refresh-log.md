@@ -957,3 +957,9 @@ Scoped 15 December 2026 Hunters Hill South Ward first-preference snapshot: the o
 ## 15 December 2026 — ECSA council candidate briefings
 
 Checked the official ECSA briefing notice over ordinary HTTPS. Added advertised in-person sessions for 18 January 2027 at Cooinda Community Centre, Sturt, and 20 January 2027 at Elizabeth TAFE, Elizabeth, both 17:30–19:00. The notice prints no session timezone; no session instant or clock is introduced. This is a statewide prospective-candidate information update. Existing Tea Tree Gully and Alexandrina invitations, nomination/voting timetable, accepted-candidate state, broad source dates, history and geometry are retained. Source: https://ecsa.sa.gov.au/lg-news/lg-15122026; evidence: content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json. No registration, contact, nomination or attendance action was performed. Source/data preparation alone is not publication or browser acceptance.
+
+## 15 December 2026 - final daily election publication receipts
+
+Six prior source revisions completed 18 successful workflows at their exact commits and live byte verification for every changed file. Nine bounded commission scopes retain access, source-copy and current-office limits. The incoming baseline has its own separate three-workflow receipt. This metadata appends only six source receipts and excludes its own later deployment.
+
+[Final report](../docs/releases/2026-12-15-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-15.json).

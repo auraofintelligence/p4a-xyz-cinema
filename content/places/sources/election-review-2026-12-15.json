@@ -1,0 +1,3319 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-15",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Bounded nine-commission review and six separately verified source revisions; not an exhaustive national factual refresh.",
+  "sourceObservationBasis": "Original source observations retain their dates, methods, access limits and copy ages. Publication does not refresh unrelated facts.",
+  "authorAuditBindings": [
+    {
+      "file": "aec-nsw-vic-audit-2026-12-15.json",
+      "bytes": 21876,
+      "sha256": "645086402e08c3aee6a76b0987e3fb93b98c3a0b3718bce388864dab4b7d827e",
+      "jurisdictionCodes": [
+        "federal",
+        "nsw",
+        "vic"
+      ]
+    },
+    {
+      "file": "act-nt-qld-audit-2026-12-15.json",
+      "bytes": 18234,
+      "sha256": "72b2e343ee644e73d0009f918f07c610299c8374653b36ad3f6cd0450b153ee6",
+      "jurisdictionCodes": [
+        "act",
+        "nt",
+        "qld"
+      ]
+    },
+    {
+      "file": "source-audit-wa-sa-tas-2026-12-15.json",
+      "bytes": 25273,
+      "sha256": "f774bbbfe6106f5b85490e0a49d9cd43fe9986d3d6541bfa17e635d1ef1f298f",
+      "jurisdictionCodes": [
+        "wa",
+        "sa",
+        "tas"
+      ]
+    }
+  ],
+  "reviewedQueueBinding": {
+    "sha256": "88bb364721fbf46a74785900f1cefaaa64df2b12c31f1bb267cb2311ed56948c",
+    "baseline": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+    "sourceObservationBaseline": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+    "unitPins": [
+      {
+        "file": "unit-vic-declarations-20261215-v2.json",
+        "bytes": 130668,
+        "sha256": "c91c8a84d7715bfd2d6c0c4947e3470431bf12fc320074540d62e109d73ade7f",
+        "name": "vic-declarations-20261215"
+      },
+      {
+        "file": "unit-tenterfield-nominee-20261215.json",
+        "bytes": 133985,
+        "sha256": "22a818ec351328e919c8e8b625f424435bf58e5db35b82b46460ba00ebac7762",
+        "name": "tenterfield-nominee-20261215"
+      },
+      {
+        "file": "unit-redland-aggregate-count-20261215.json",
+        "bytes": 272889,
+        "sha256": "6fb25f8848238b8244bfa91de1330df9e59751188395cc891118d20aba897b4e",
+        "name": "redland-aggregate-count-20261215"
+      },
+      {
+        "file": "unit-coffs-harbour-first-preferences-20261215.json",
+        "bytes": 185477,
+        "sha256": "0b63741f6cae0922146c32259a721f02563848a3c6c197823bd04733b7c3fc73",
+        "name": "coffs-harbour-first-preferences-20261215"
+      },
+      {
+        "file": "unit-hunters-hill-first-preferences-20261215.json",
+        "bytes": 142276,
+        "sha256": "783c98f582efb549028e9cda33d70dd91297840ec1cd7c4c527243b8fb8ea8e4",
+        "name": "hunters-hill-first-preferences-20261215"
+      },
+      {
+        "file": "unit-sa-ecsa-candidate-briefings-20261215.json",
+        "bytes": 23767,
+        "sha256": "a49a142432ab91aefa79bf158a42ffcd61c878f0dd913375128d0a48286eec5f",
+        "name": "sa-ecsa-candidate-briefings-20261215"
+      }
+    ]
+  },
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "commission": "Australian Electoral Commission",
+      "checked": "2026-12-15",
+      "checkTimezone": "Australia/Brisbane",
+      "canonicalBaseline": {
+        "main": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+        "files": [
+          {
+            "path": "content/places/councils.json",
+            "bytes": 15750263,
+            "sha256": "7808fec4b8e0d91423e486bb24be58d4eda4510cea205103c233b5db487708e4"
+          },
+          {
+            "path": "content/places/federal.json",
+            "bytes": 1262072,
+            "sha256": "3d52cfcddf24c335981e9beed2d5b49e312e8d3196e5ab9f4ac6446fda59ead3"
+          },
+          {
+            "path": "content/places/state.json",
+            "bytes": 3465516,
+            "sha256": "693348fd7adf4b7b729ae9562bad77fe71cd8daae86cf25a511d05b4d0e5f7d3"
+          },
+          {
+            "path": "content/elections/vic-2026-results.json",
+            "bytes": 29030,
+            "sha256": "b8113b4d755b08e30d4b227ea1c64304bff8c4da9cd052051edcfdf245c4ccbc"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "bytes": 34506,
+            "sha256": "77c8e4b5b585bad52e26d98c24bf94d63bf9bda994bef00d0c8c4f4921334fe8"
+          },
+          {
+            "path": "content/states/vic.md",
+            "bytes": 13401,
+            "sha256": "04b2ee00cec99a5158d5bc20624417233d77d12b34cdf51c5f3c596c6efc8bd9"
+          }
+        ],
+        "basis": "Clean current checkout at verified GitHub main; hashes here are working bytes and may include checkout CRLF."
+      },
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no access bypass.",
+        "evidence": [
+          {
+            "url": "https://www.aec.gov.au/",
+            "checkedUTC": "2026-12-15T07:00:26.576361+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.aec.gov.au/",
+            "bytes": 79553,
+            "sha256": "c2e20cc00a83b3ce2bc3e4ffd441d6c331cbac9e82aba4ec778749c9c60afd0e",
+            "contentType": "text/html",
+            "title": "Australian Electoral Commission"
+          },
+          {
+            "url": "https://www.aec.gov.au/media/2026/",
+            "checkedUTC": "2026-12-15T07:00:26.578357+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.aec.gov.au/media/2026/",
+            "bytes": 63584,
+            "sha256": "81a5e3386303c9efcff86339ce91ee294e9eee730d8ef1cfbcc077a319563940",
+            "contentType": "text/html",
+            "title": "Media releases 2026 - Australian Electoral Commission"
+          },
+          {
+            "url": "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm",
+            "checkedUTC": "2026-12-15T07:00:26.578357+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm",
+            "bytes": 82496,
+            "sha256": "45bcfdabc91b36f321e1dc0750b77c29c686347f54648274e7cf83ff11bfba5c",
+            "contentType": "text/html",
+            "title": "By-elections and supplementary elections - Australian Electoral Commission"
+          }
+        ]
+      },
+      "sourceObservationBasis": "Native origin successes and official reader copies are reported separately; no contact, submission, security or access changes.",
+      "hubUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/media/2026/",
+        "https://www.aec.gov.au/elections/supplementary_by_elections/index.htm"
+      ],
+      "outcome": "No material election-event delta verified in bounded hub check.",
+      "unchanged": [
+        "AEC home, 2026 media index and by-election index are byte-identical to14December native observations.",
+        "14December financial-disclosure release remains latest indexed media item."
+      ],
+      "sourceGaps": [
+        "This is not a fresh review of every Commonwealth member or formal replacement-selection/oath record."
+      ],
+      "materialProposals": [],
+      "jurisdictionCode": "federal"
+    },
+    {
+      "jurisdiction": "nsw",
+      "commission": "NSW Electoral Commission and targeted Moree council source",
+      "checked": "2026-12-15",
+      "checkTimezone": "Australia/Brisbane",
+      "canonicalBaseline": {
+        "main": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+        "files": [
+          {
+            "path": "content/places/councils.json",
+            "bytes": 15750263,
+            "sha256": "7808fec4b8e0d91423e486bb24be58d4eda4510cea205103c233b5db487708e4"
+          },
+          {
+            "path": "content/places/federal.json",
+            "bytes": 1262072,
+            "sha256": "3d52cfcddf24c335981e9beed2d5b49e312e8d3196e5ab9f4ac6446fda59ead3"
+          },
+          {
+            "path": "content/places/state.json",
+            "bytes": 3465516,
+            "sha256": "693348fd7adf4b7b729ae9562bad77fe71cd8daae86cf25a511d05b4d0e5f7d3"
+          },
+          {
+            "path": "content/elections/vic-2026-results.json",
+            "bytes": 29030,
+            "sha256": "b8113b4d755b08e30d4b227ea1c64304bff8c4da9cd052051edcfdf245c4ccbc"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "bytes": 34506,
+            "sha256": "77c8e4b5b585bad52e26d98c24bf94d63bf9bda994bef00d0c8c4f4921334fe8"
+          },
+          {
+            "path": "content/states/vic.md",
+            "bytes": 13401,
+            "sha256": "04b2ee00cec99a5158d5bc20624417233d77d12b34cdf51c5f3c596c6efc8bd9"
+          }
+        ],
+        "basis": "Clean current checkout at verified GitHub main; hashes here are working bytes and may include checkout CRLF."
+      },
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no access bypass.",
+        "evidence": [
+          {
+            "url": "https://elections.nsw.gov.au/",
+            "checkedUTC": "2026-12-15T07:00:26.578357+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/elections",
+            "checkedUTC": "2026-12-15T07:00:26.579358+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+            "checkedUTC": "2026-12-15T07:00:26.617382+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+            "checkedUTC": "2026-12-15T07:00:26.642398+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+            "checkedUTC": "2026-12-15T07:00:26.734563+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+            "checkedUTC": "2026-12-15T07:00:26.972224+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+            "checkedUTC": "2026-12-15T07:00:26.995733+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+            "checkedUTC": "2026-12-15T07:00:27.059291+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://elections.nsw.gov.au/elections/other-elections/lord-howe-island-board-2027-election",
+            "checkedUTC": "2026-12-15T07:00:27.092837+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 403,
+            "errorType": "HTTPError",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://www.mpsc.nsw.gov.au/media-releases",
+            "checkedUTC": "2026-12-15T07:00:27.115882+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": null,
+            "errorType": "URLError",
+            "error": "<urlopen error [Errno 2] No such file or directory>"
+          },
+          {
+            "url": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+            "checkedUTC": "2026-12-15T07:00:27.141888+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": null,
+            "errorType": "URLError",
+            "error": "<urlopen error [Errno 2] No such file or directory>"
+          }
+        ]
+      },
+      "sourceObservationBasis": "Native origin successes and official reader copies are reported separately; no contact, submission, security or access changes.",
+      "hubUrls": [
+        "https://elections.nsw.gov.au/",
+        "https://elections.nsw.gov.au/elections",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases"
+      ],
+      "officialRetrievedCopies": [
+        {
+          "url": "https://elections.nsw.gov.au/",
+          "title": "Home - NSW Electoral Commission",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections",
+          "title": "Elections - NSW Electoral Commission",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases",
+          "title": "News and media releases - NSW Electoral Commission",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+          "title": "NSWEC targeted council by-election event",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+          "title": "NSWEC targeted council by-election event",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+          "title": "NSWEC targeted council by-election event",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://www.mpsc.nsw.gov.au/media-releases",
+          "title": "Moree Plains Shire Council - Media Releases",
+          "openedOn": "2026-12-15",
+          "crawlAge": "today",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success."
+        },
+        {
+          "url": "https://elections.nsw.gov.au/elections/other-elections/lord-howe-island-board-2027-election",
+          "title": "Lord Howe Island Board 2027 election - NSW Electoral Commission",
+          "openedOn": "2026-12-15",
+          "crawlAge": "last week",
+          "preciseCrawlTime": null,
+          "originBodyHash": null,
+          "method": "Official web-reader extracted copy, not native-origin success.",
+          "publishedPageUpdated": "4 December 2026 at8:55AM"
+        }
+      ],
+      "outcome": "Three scoped material proposals: Coffs and Hunters first-preference updates; Tenterfield nominated candidate.",
+      "unchanged": [
+        "Kempsey and Walcha still explicitly publish no nominated candidates;16December noon cutoff remains.",
+        "Moree media index reader today supplies no new replacement timetable; original vacancy dates and unknown timetable retained.",
+        "Lord Howe Island Board lead remains exceptional Board election, not council;11February2027 and15January nominations opening retained as lead; event reader is last-week copy."
+      ],
+      "sourceGaps": [
+        "All sampled NSWEC native requests returned403. Official reader copies provide stated scoped facts, with age disclosed.",
+        "Moree native request failed with URLError; use official reader copy only.",
+        "No full NSW member or council roster review."
+      ],
+      "materialProposals": [
+        "coffs-harbour-first-preferences-20261215",
+        "hunters-hill-first-preferences-20261215",
+        "tenterfield-nominee-20261215"
+      ],
+      "jurisdictionCode": "nsw"
+    },
+    {
+      "jurisdiction": "vic",
+      "commission": "Victorian Electoral Commission",
+      "checked": "2026-12-15",
+      "checkTimezone": "Australia/Brisbane",
+      "canonicalBaseline": {
+        "main": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+        "files": [
+          {
+            "path": "content/places/councils.json",
+            "bytes": 15750263,
+            "sha256": "7808fec4b8e0d91423e486bb24be58d4eda4510cea205103c233b5db487708e4"
+          },
+          {
+            "path": "content/places/federal.json",
+            "bytes": 1262072,
+            "sha256": "3d52cfcddf24c335981e9beed2d5b49e312e8d3196e5ab9f4ac6446fda59ead3"
+          },
+          {
+            "path": "content/places/state.json",
+            "bytes": 3465516,
+            "sha256": "693348fd7adf4b7b729ae9562bad77fe71cd8daae86cf25a511d05b4d0e5f7d3"
+          },
+          {
+            "path": "content/elections/vic-2026-results.json",
+            "bytes": 29030,
+            "sha256": "b8113b4d755b08e30d4b227ea1c64304bff8c4da9cd052051edcfdf245c4ccbc"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "bytes": 34506,
+            "sha256": "77c8e4b5b585bad52e26d98c24bf94d63bf9bda994bef00d0c8c4f4921334fe8"
+          },
+          {
+            "path": "content/states/vic.md",
+            "bytes": 13401,
+            "sha256": "04b2ee00cec99a5158d5bc20624417233d77d12b34cdf51c5f3c596c6efc8bd9"
+          }
+        ],
+        "basis": "Clean current checkout at verified GitHub main; hashes here are working bytes and may include checkout CRLF."
+      },
+      "nativeAccess": {
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no access bypass.",
+        "evidence": [
+          {
+            "url": "https://www.vec.vic.gov.au/voting/current-elections",
+            "checkedUTC": "2026-12-15T07:00:27.143884+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections",
+            "bytes": 145838,
+            "sha256": "a5031da79de2f1c921640fbd3c8f0dd175fd877d2d2a3307907e3d624b971bc3",
+            "contentType": "text/html; charset=utf-8",
+            "title": "Current elections | Victorian Electoral Commission"
+          },
+          {
+            "url": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+            "checkedUTC": "2026-12-15T07:00:27.209947+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases",
+            "bytes": 169521,
+            "sha256": "ad7d3e3ded3f3f1e094d8ef3aed7a1b7336cc0003e8004c7982ff318499c2db2",
+            "contentType": "text/html; charset=utf-8",
+            "title": "Media releases | Victorian Electoral Commission"
+          },
+          {
+            "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+            "checkedUTC": "2026-12-15T07:00:27.232472+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+            "bytes": 158900,
+            "sha256": "13f24333ba557d3c07cf6f3ee824ad5af9cff70f2023b258d59a6b526925db78",
+            "contentType": "text/html; charset=utf-8",
+            "title": "Knox City Council Baird Ward by-election | Victorian Electoral Commission"
+          },
+          {
+            "url": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+            "checkedUTC": "2026-12-15T07:00:27.731001+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+            "bytes": 159047,
+            "sha256": "99d4a44e413c8ebff5ba25b3af4ebe6ae21c6a30998144c8fc1e411cb82e83b0",
+            "contentType": "text/html; charset=utf-8",
+            "title": "Declaration schedule | Victorian Electoral Commission"
+          },
+          {
+            "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+            "checkedUTC": "2026-12-15T07:00:27.788442+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+            "bytes": 448906,
+            "sha256": "7253ffd7b0d64e0d0816f1e2b960a03755bab85f40d7126d39dfc091b5d6ab9d",
+            "contentType": "text/html; charset=utf-8",
+            "title": "District election page | Victorian Electoral Commission"
+          },
+          {
+            "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+            "checkedUTC": "2026-12-15T07:00:27.794442+00:00",
+            "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+            "status": 200,
+            "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+            "bytes": 191381,
+            "sha256": "88c3e0a47f23f1dac4f2fe9573b393fef2e9d92ab6d6134a0303b8d30f51cfdd",
+            "contentType": "text/html; charset=utf-8",
+            "title": "Region results 2026 | Victorian Electoral Commission"
+          }
+        ]
+      },
+      "sourceObservationBasis": "Native origin successes and official reader copies are reported separately; no contact, submission, security or access changes.",
+      "hubUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/about-us/media/media-releases",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page"
+      ],
+      "outcome": "One scoped material proposal: completed declarations54to79; names21known/58unknown.",
+      "unchanged": [
+        "Native result summary remains21/88 and14December22:11:09; upper regions0/8.",
+        "Baird native page still gives nominations until22December noon and large-print/braille cutoff15December5pm. It does not confirm accessible-pack closure; elapsed clock alone is not evidence.",
+        "Current-election hub is byte-identical14December; latest media remains14DecemberKnox call for candidates.",
+        "All21 earlier elected-name records and58unknown names remain; no current-office transition inferred."
+      ],
+      "sourceGaps": [
+        "Schedule completed declarations exceed the delayed result-summary count. All58 pending-name native pages returnedHTTP200; no elected-member names could be verified from those pages. Absence in retrieved native HTML does not rule out dynamic content.",
+        "Baird cutoff has no printed timezone; no closure or new exact clock assigned.",
+        "No full parliament roster, oath or new serving-member join review."
+      ],
+      "materialProposals": [
+        "vic-declarations-20261215"
+      ],
+      "jurisdictionCode": "vic"
+    },
+    {
+      "jurisdiction": "ACT",
+      "jurisdictionCode": "act",
+      "officialHubUrl": "https://www.elections.act.gov.au/",
+      "materialDeltaVerified": false,
+      "status": "needs-follow-up",
+      "officialReaderCopies": [
+        {
+          "url": "https://www.elections.act.gov.au/",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "3 days ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.elections.act.gov.au/elections/casual-vacancies",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "3 days ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        }
+      ],
+      "findings": [
+        "The home-page redistribution stage remains closed suggestions/comments, with a proposed redistribution expected in early 2027; the detail copy leaves proposal and final-determination dates TBC.",
+        "No new vacancy or current-office transition verified. The dedicated 11th Assembly vacancy page failed in the reader on initial open and one navigation attempt."
+      ],
+      "gaps": [
+        "All three native ACT requests returned HTTP403. The vacancy-register fact check remains unresolved; no full current-member or all-notices census is claimed."
+      ],
+      "canonicalIds": [
+        "state-act-act19",
+        "act-kurrajong-countback-2026"
+      ]
+    },
+    {
+      "jurisdiction": "NT",
+      "jurisdictionCode": "nt",
+      "officialHubUrl": "https://ntec.nt.gov.au/",
+      "materialDeltaVerified": false,
+      "status": "needs-follow-up",
+      "officialReaderCopies": [
+        {
+          "url": "https://ntec.nt.gov.au/",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "2 days ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "3 weeks ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://ntec.nt.gov.au/about-us/media-and-publications/media-releases",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "2 months ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "3 weeks ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://palmerston.nt.gov.au/your-council/local-elections",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "2 days ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        }
+      ],
+      "findings": [
+        "Milngin first preferences remain 48 for Andrew Victor MCTAGGART and 47 for John BONSON, with 95 formal, one informal and 96 counted from enrolment 358. The printed update is still 4 December at 9:16 am, with no timezone; no declaration is established.",
+        "The timetable still plans a 17 December 10 am declaration; the 23 November page update and absent printed timezone remain separate from an actual declaration.",
+        "Fresh native Palmerston pages retain the 3 November vacancy and promised by-election dates to follow; the election page still describes the 2025 election. No replacement timetable was verified."
+      ],
+      "gaps": [
+        "Six native NTEC requests returned HTTP403. The public-notices and media reader copies remain old, leaving possible newer notices unresolved.",
+        "Palmerston native HTTP200 bodies were not retained; hashes differ from earlier reads, so no byte-identical-body claim is made."
+      ],
+      "canonicalIds": [
+        "nt-council-72800",
+        "nt-council-72800-vacancy-2026-11-03",
+        "nt-council-74550",
+        "nt-ward-wad03749a797707"
+      ]
+    },
+    {
+      "jurisdiction": "QLD",
+      "jurisdictionCode": "qld",
+      "officialHubUrl": "https://www.ecq.qld.gov.au/",
+      "materialDeltaVerified": true,
+      "status": "confirmed-material-update-with-access-gaps",
+      "officialReaderCopies": [
+        {
+          "url": "https://www.ecq.qld.gov.au/",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://results.elections.qld.gov.au/RCCMayor2026/059",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "today; JavaScript loading shell only",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        },
+        {
+          "url": "https://www.ecq.qld.gov.au/electoral-boundaries/local-government-boundary-reviews/divisional-boundary-reviews/brisbane-city-council-ward-boundary-review",
+          "openedOn": "2026-12-15",
+          "reportedCrawlAge": "4 days ago",
+          "preciseCrawlTime": null,
+          "method": "Official web-reader copy, distinct from native-origin access."
+        }
+      ],
+      "findings": [
+        "A newly readable statement dated 14 December reports a Redland aggregate of 68,483 counted, about 53.82%, as of the preceding Sunday; statement, snapshot and review dates remain distinct.",
+        "The result widget remains a loading shell. No candidate tally, declaration or office transition was verified. The event page retains the 12 December completion and 22 December 5 pm postal-receipt deadlines.",
+        "The Brisbane boundary-review copy retains the ended suggestions stage and early-2027 proposal stage; no final boundaries or exact new stage date established."
+      ],
+      "gaps": [
+        "All six ECQ page requests plus the result request returned HTTP403. Reader copies are distinct from origin confirmation.",
+        "Dedicated November nomination routines remain expired; candidate certification evidence is retained, not rechecked.",
+        "The same statement advertises weekday 10am-2pm post-election hand-delivery; the coherent event proposal records these as attributed advertised hours with null timezone and untested operating/acceptance status, preserving prior assistance history."
+      ],
+      "canonicalIds": [
+        "qld-council-6250",
+        "redland-mayoral-vacancy-2026-10-28"
+      ],
+      "proposedUnits": [
+        "redland-aggregate-count-20261215"
+      ]
+    },
+    {
+      "jurisdictionCode": "wa",
+      "officialHubUrl": "https://www.elections.wa.gov.au/",
+      "outcome": "No new maintained-record delta verified.",
+      "findings": [
+        "WAEC local and December hubs retain completed 3 December extraordinary events and all results declared.",
+        "Fresh native Gingin minutes pages 14–16 independently retain the unanimous 7/0 decision to leave the vacancy unfilled until the 2027 ordinary election, with Commissioner approval noted. No exact Gingin deadline or candidate is established.",
+        "Fresh native Bridgetown 5 November minutes page 5 retain adopted SCM 182-26/27, postal method and 18 March 2027, carried 6/0. No closing hour or nomination timetable is established. The official reader resolution register agrees.",
+        "Fresh Carnarvon, Coolgardie and Esperance directory/election visible text matches 14 December. The existing Carnarvon eight-name listing and separate Coolgardie directory gap remain.",
+        "Carnarvon 15 December meeting page advertises 17:30 and links an updated agenda. The old agenda URL returns 404; the currently linked updated PDF returns 200. Its pages 7–10 propose electing a Deputy Shire President and leave the elected name blank. This prospective procedure establishes no completed outcome or declaration.",
+        "Esperance 8 September minutes page 8 still state the vacancy occurred on 25 August; the historical date is retained."
+      ],
+      "printedTimes": {
+        "Carnarvon15DecemberMeeting": {
+          "date": "2026-12-15",
+          "time": "17:30",
+          "printedTimezone": null,
+          "meaning": "Advertised only; checked before advertised time in Perth."
+        },
+        "BridgetownExtraordinaryElection": {
+          "date": "2027-03-18",
+          "closingTime": null,
+          "printedTimezone": null
+        }
+      },
+      "gaps": [
+        "No Carnarvon 15 December meeting completion, Deputy President outcome, oath or commencement is inferred.",
+        "Coolgardie separate current directory remains unreconciled with the official Wade Leeson welcome; no complete statutory-membership claim.",
+        "Individual final-result PDFs were not all downloaded again."
+      ]
+    },
+    {
+      "jurisdictionCode": "sa",
+      "officialHubUrl": "https://ecsa.sa.gov.au/",
+      "outcome": "One confirmed statewide candidate-briefing source addition proposed.",
+      "findings": [
+        "The newly linked native ECSA article advertises the two January sessions in the material unit.",
+        "Nominations still run from 26 January to noon 9 February 2027. The current council hub retains scrutiny and count on 10 April. Maintained roll, mailing and voting deadlines are unchanged.",
+        "Tea Tree Gully reader crawled today retains 16 December 2026 and 20 January 2027, 18:00–19:00, at Banksia Room. These are distinct from the new ECSA Elizabeth session on 20 January.",
+        "Alexandrina reader is three weeks old and still advertises 9 December. No attendance, completion or closure is inferred."
+      ],
+      "printedTimes": {
+        "newECSABriefings": [
+          {
+            "id": "sa-2027-ecsa-candidate-briefing-2027-01-18-sturt",
+            "date": "2027-01-18",
+            "time": "17:30",
+            "endTime": "19:00",
+            "timezone": null,
+            "dateTime": null,
+            "status": "advertised",
+            "mode": "In person",
+            "venue": "Cooinda Community Centre",
+            "locality": "Sturt",
+            "sourceUrl": "https://ecsa.sa.gov.au/lg-news/lg-15122026",
+            "checked": "2026-12-15"
+          },
+          {
+            "id": "sa-2027-ecsa-candidate-briefing-2027-01-20-elizabeth",
+            "date": "2027-01-20",
+            "time": "17:30",
+            "endTime": "19:00",
+            "timezone": null,
+            "dateTime": null,
+            "status": "advertised",
+            "mode": "In person",
+            "venue": "Elizabeth TAFE",
+            "locality": "Elizabeth",
+            "sourceUrl": "https://ecsa.sa.gov.au/lg-news/lg-15122026",
+            "checked": "2026-12-15"
+          }
+        ],
+        "rollClose": {
+          "date": "2027-01-04",
+          "time": "17:00",
+          "printedTimezone": null
+        },
+        "nominationsOpen": {
+          "date": "2027-01-26",
+          "time": null,
+          "printedTimezone": null
+        },
+        "nominationsClose": {
+          "date": "2027-02-09",
+          "time": "12:00",
+          "printedTimezone": null
+        },
+        "votingClose": {
+          "date": "2027-04-07",
+          "time": "17:00",
+          "printedTimezone": null
+        }
+      },
+      "gaps": [
+        "Native key-dates, Tea Tree Gully and Alexandrina pages return 403; reader ages are stated.",
+        "Reader local-news index is two months old and omits the new article; native 200 observation controls this delta. Article official-reader recovery failed.",
+        "No registration, booking, eligibility, accepted-candidate or operational-form claim."
+      ]
+    },
+    {
+      "jurisdictionCode": "tas",
+      "officialHubUrl": "https://www.tec.tas.gov.au/",
+      "outcome": "No new vacancy, recount, declaration, exact Legislative Council polling day or roster delta verified.",
+      "findings": [
+        "TEC reader home crawled today retains completed 29-council elections and the 30 November Derwent Valley recount. Vacancies reader crawled yesterday states no current local-government vacancies.",
+        "Legislative Council reader crawled today retains May 2027 for Derwent, Mersey and Windermere, without an exact day.",
+        "Derwent directory reader crawled last week retains the same seven names including Melinda Pearce; original individual check dates remain unchanged."
+      ],
+      "printedTimes": {
+        "nextLegislativeCouncil": {
+          "month": "2027-05",
+          "date": null,
+          "time": null,
+          "printedTimezone": null
+        }
+      },
+      "gaps": [
+        "Native TEC and Derwent roster pages return 403. No fresh origin roster currentness or complete statutory-membership verification.",
+        "No new oath, commencement or recount-hour evidence."
+      ]
+    }
+  ],
+  "publication": {
+    "status": "six-prior-source-revisions-verified",
+    "sourceHead": "c23b4840f9b0b6f3eb28290a1b14b69c55ad6dd3",
+    "receipts": [
+      {
+        "commit": "6f13b2a1549d994a98b021dc49aea15681692a2d",
+        "tree": "a14d26d7603e6e4c76a1b343dde10b8f2a90d975",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T07:22:32Z",
+        "verifiedAt": "2026-12-15T07:25:00.994Z",
+        "scope": "VEC completed declarations now total 79 of 88 districts, up from 54 in the incoming snapshot. The 25 additional completed declarations are dated 15 December in the official schedule. The delayed results summary remains 21 of 88 at 14 December 22:11:09; no elected-member names could be verified from the 58 pending-name district pages. Known names and unknowns, ABC projections, the Melton recount observation, current-office archives and upper-house results remain separate and unchanged.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487203486",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487205845",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "content/elections/vic-2026-results.json",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/vic-results-before-79-declarations-2026-12-15.json",
+          "content/history/vic.md",
+          "content/places/contracts/vic-assembly-1-pattern-contract.json",
+          "content/places/contracts/vic-assembly-11-pattern-contract.json",
+          "content/places/contracts/vic-assembly-17-pattern-contract.json",
+          "content/places/contracts/vic-assembly-22-pattern-contract.json",
+          "content/places/contracts/vic-assembly-23-pattern-contract.json",
+          "content/places/contracts/vic-assembly-25-pattern-contract.json",
+          "content/places/contracts/vic-assembly-27-pattern-contract.json",
+          "content/places/contracts/vic-assembly-28-pattern-contract.json",
+          "content/places/contracts/vic-assembly-3-pattern-contract.json",
+          "content/places/contracts/vic-assembly-30-pattern-contract.json",
+          "content/places/contracts/vic-assembly-31-pattern-contract.json",
+          "content/places/contracts/vic-assembly-32-pattern-contract.json",
+          "content/places/contracts/vic-assembly-36-pattern-contract.json",
+          "content/places/contracts/vic-assembly-38-pattern-contract.json",
+          "content/places/contracts/vic-assembly-39-pattern-contract.json",
+          "content/places/contracts/vic-assembly-45-pattern-contract.json",
+          "content/places/contracts/vic-assembly-59-pattern-contract.json",
+          "content/places/contracts/vic-assembly-60-pattern-contract.json",
+          "content/places/contracts/vic-assembly-62-pattern-contract.json",
+          "content/places/contracts/vic-assembly-64-pattern-contract.json",
+          "content/places/contracts/vic-assembly-65-pattern-contract.json",
+          "content/places/contracts/vic-assembly-66-pattern-contract.json",
+          "content/places/contracts/vic-assembly-69-pattern-contract.json",
+          "content/places/contracts/vic-assembly-82-pattern-contract.json",
+          "content/places/contracts/vic-assembly-83-pattern-contract.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/vic-declarations-2026-12-15.json",
+          "content/refresh-log.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-15-vic-declarations.md",
+          "index.html",
+          "sitemap.xml",
+          "states/vic/election/index.html",
+          "states/vic/electorates/districts/albert-park/index.html",
+          "states/vic/electorates/districts/bass/index.html",
+          "states/vic/electorates/districts/box-hill/index.html",
+          "states/vic/electorates/districts/carrum/index.html",
+          "states/vic/electorates/districts/dandenong/index.html",
+          "states/vic/electorates/districts/eildon/index.html",
+          "states/vic/electorates/districts/essendon/index.html",
+          "states/vic/electorates/districts/euroa/index.html",
+          "states/vic/electorates/districts/evelyn/index.html",
+          "states/vic/electorates/districts/frankston/index.html",
+          "states/vic/electorates/districts/geelong/index.html",
+          "states/vic/electorates/districts/gippsland-east/index.html",
+          "states/vic/electorates/districts/hastings/index.html",
+          "states/vic/electorates/districts/ivanhoe/index.html",
+          "states/vic/electorates/districts/kalkallo/index.html",
+          "states/vic/electorates/districts/macedon/index.html",
+          "states/vic/electorates/districts/narre-warren-south/index.html",
+          "states/vic/electorates/districts/nepean/index.html",
+          "states/vic/electorates/districts/northcote/index.html",
+          "states/vic/electorates/districts/ovens-valley/index.html",
+          "states/vic/electorates/districts/pakenham/index.html",
+          "states/vic/electorates/districts/pascoe-vale/index.html",
+          "states/vic/electorates/districts/prahran/index.html",
+          "states/vic/electorates/districts/tarneit/index.html",
+          "states/vic/electorates/districts/thomastown/index.html",
+          "states/vic/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487205907"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "vic-declarations-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487203486",
+            "id": 49487203486,
+            "headSha": "6f13b2a1549d994a98b021dc49aea15681692a2d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:22:32Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487205845",
+            "id": 49487205845,
+            "headSha": "6f13b2a1549d994a98b021dc49aea15681692a2d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:24:19Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49487205907",
+            "id": 49487205907,
+            "headSha": "6f13b2a1549d994a98b021dc49aea15681692a2d",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:21:33Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "content/elections/vic-2026-results.json",
+            "url": "https://p4a.xyz/content/elections/vic-2026-results.json",
+            "requestedUrl": "https://p4a.xyz/content/elections/vic-2026-results.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/elections/vic-2026-results.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 40746,
+            "sha256": "3f87c323ba23fb8f3e099774ab8a9a03d9536030719aa584402d359d8bcbb908"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 25811,
+            "sha256": "b8416f5c6a53302385045ecbcf5fa4988a82cf2c6abca7f4c67d99a1398a609f"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 1587229,
+            "sha256": "c97f1b89e6a01398e40775048dc0c912c74853c30a978c88e98f216b15f423f0"
+          },
+          {
+            "path": "content/history/vic-results-before-79-declarations-2026-12-15.json",
+            "url": "https://p4a.xyz/content/history/vic-results-before-79-declarations-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/history/vic-results-before-79-declarations-2026-12-15.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/history/vic-results-before-79-declarations-2026-12-15.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 28423,
+            "sha256": "8f568988a50b46fac13f08983e387e94a51cb9f2664ee04f9c001b9e7f8fff0f"
+          },
+          {
+            "path": "content/history/vic.md",
+            "url": "https://p4a.xyz/content/history/vic.md",
+            "requestedUrl": "https://p4a.xyz/content/history/vic.md?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/history/vic.md?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 20657,
+            "sha256": "41814c62ac8943ddca96f7db96dd78e55f03d8ce54790db470dd0f8650167146"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-1-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-1-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-1-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-1-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10140,
+            "sha256": "5e6adc71cbff4fc52e0ecd090f99507bc11e56abd621708255fcd4345e2d7ee1"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-11-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-11-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-11-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-11-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10522,
+            "sha256": "66319b2b24aaa1a26cf1b1c090afada8fea49f6c549354c1d0183e9601871cfb"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-17-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-17-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-17-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-17-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9711,
+            "sha256": "0268a3a817787dc581c31dc08e2dc956ffd7a103ef3637f56f934b0aa98160df"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-22-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-22-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-22-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-22-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9742,
+            "sha256": "67c319f17630fb6c6e8870a0437867e7df87022b033af61eb6ba24b539b7a8d0"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-23-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-23-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-23-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-23-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10055,
+            "sha256": "886f3e34cd40449ebf336672ccb417a7b63b3861d702ebeaa752ca8d4ee0916e"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-25-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-25-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-25-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-25-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10135,
+            "sha256": "f508cc0bdec7d7dcd087ce1bc2e4bd28753d5f8470df1ee8e36b98d2c3ece139"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-27-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-27-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-27-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-27-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9675,
+            "sha256": "609e64eec4d8441875ab435c76598e8888cd8a997ebe1fbf45a0ce5c4350975a"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-28-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-28-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-28-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-28-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9699,
+            "sha256": "3522c7bf7854becffff389fc6c6cc692d782228504c0b285938cc9080cd9ac37"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-3-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-3-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-3-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-3-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10859,
+            "sha256": "1e976af4393bef4984c0b3827b185c8d0cb74ddb991aed6d01b0ef2ffe27b70c"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-30-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-30-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-30-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-30-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10578,
+            "sha256": "3a4ca7fa5b9b68656afd360479ce163280206c653c263031f135e320b10b75f1"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-31-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-31-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-31-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-31-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9712,
+            "sha256": "067c86bf22cb50e098a1a41f259bcf1607716b73cf65942032a3081b8287cc65"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-32-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-32-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-32-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-32-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9769,
+            "sha256": "19f07f59a18f5bf8897acd5a5697904d597a95fae4869af354271ca5a4518572"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-36-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-36-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-36-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-36-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10132,
+            "sha256": "7b4a21a430797987b085bbe8da8a979706da08b6594610ef173f7971553be9f9"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-38-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-38-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-38-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-38-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9271,
+            "sha256": "85b3eabcfcde5bcf21c70fb122ca5ef065382f2fb56d244ecc9510e48613e474"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-39-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-39-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-39-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-39-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10540,
+            "sha256": "0cff30f13ad9b29451491345cd7eab5488673a258184ae1c79b91c09c904650f"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-45-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-45-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-45-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-45-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10142,
+            "sha256": "910af52e5c82601c132b7412920411fa37f70939dcd58ad21f8d72dc99d71539"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-59-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-59-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-59-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-59-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10299,
+            "sha256": "7d8f15aeaa2f780105009d0a982646c657fcfdf6f3afa8a4838398d67c58a574"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-60-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-60-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-60-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-60-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10328,
+            "sha256": "bbfd22da9920268f8d99956bcfd6d2ecbe9cd91172373f958f8db764b669a623"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-62-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-62-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-62-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-62-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 11387,
+            "sha256": "6b934fc07524f2b304dc78a4f34cf8cfb763e1637ab1f0abd250e01162907c3a"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-64-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-64-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-64-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-64-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9750,
+            "sha256": "fb8fdec92981030c052c759456525591aa0d67b7481da09420f20f78cd7ef275"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-65-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-65-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-65-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-65-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 11379,
+            "sha256": "04740cc549fc1c849e5de89e5ccec7b1ad71182b88c5e166712227aa15571e1c"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-66-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-66-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-66-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-66-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10188,
+            "sha256": "cdebc938095e2b2afb5ef2f03f2ec080aa6ed2187cc932d231dfcaec0f3e8efd"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-69-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-69-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-69-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-69-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 11619,
+            "sha256": "8ffbc21bbcef3bbefb3ab70dac6de580b9539502ed4527582ed3c52d7e6f7c84"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-82-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-82-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-82-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-82-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 10513,
+            "sha256": "d37f40d352e773e1b25c4af4b880c34d4a611bb043b25a88f5b4d5757bd49d20"
+          },
+          {
+            "path": "content/places/contracts/vic-assembly-83-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/vic-assembly-83-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-83-pattern-contract.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/vic-assembly-83-pattern-contract.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 9308,
+            "sha256": "4e83c5d3a57f049c23201ed6e6d7537f5698f2ac3cca2beee9ea86e8d249c784"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "608381098ed0e53d0f68199832951246aae5e3792c3fa4cf8f625a741e071f36"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 834149,
+            "sha256": "56c30d3cd8d4a6e90392c440d8ed77d513d7b17c90d7c95d2f1e99b71316faff"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "fd9fcf4efd5a05353569153f399bb7aacfec60c00001ea2c5763fe33c674c13d"
+          },
+          {
+            "path": "content/places/sources/vic-declarations-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/vic-declarations-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/vic-declarations-2026-12-15.json?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/places/sources/vic-declarations-2026-12-15.json?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 49072,
+            "sha256": "ab424263acd262430d5259f6badfb142dd91ea97898f1082d065f26ad3f1b39f"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 152724,
+            "sha256": "3134dc40fdd0efad7623227d8de04918102798e2b593b6b691599bf726caefa9"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 18682,
+            "sha256": "40961f1d9aabc0c5506739e4f6dcbce8d31130f2f6dc020cc77540b461a478f6"
+          },
+          {
+            "path": "docs/releases/2026-12-15-vic-declarations.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-15-vic-declarations.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-15-vic-declarations.md?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-15-vic-declarations.md?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 1411,
+            "sha256": "0173e97abf1ad6b4e7b108adf3c1f827f176045840f8047ce4795f05b8f37b57"
+          },
+          {
+            "path": "index.html",
+            "url": "https://p4a.xyz/index.html",
+            "requestedUrl": "https://p4a.xyz/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 35484,
+            "sha256": "08adb97831aa4757eed09e24b753bfffc87015af7095388a0fa4608041a07fe0"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "d54cd1fa7635c4d6df304fd80c4f6a3a7080a1a4a6c20ad44581e96062a360eb"
+          },
+          {
+            "path": "states/vic/election/index.html",
+            "url": "https://p4a.xyz/states/vic/election/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/election/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/election/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 655202,
+            "sha256": "f9b20c20ae4f10070b344a219706398eed53d2d960329f2919573db880cc2849"
+          },
+          {
+            "path": "states/vic/electorates/districts/albert-park/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/albert-park/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/albert-park/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/albert-park/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59383,
+            "sha256": "ef254a0cce5f097a117a89b4f32a73065c0188e1e2cda95ec748639d50fb99c1"
+          },
+          {
+            "path": "states/vic/electorates/districts/bass/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/bass/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/bass/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/bass/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 60025,
+            "sha256": "400a5de2cce7540a19c0741dcae58053dd2805ffe8f328e341aff814f9429092"
+          },
+          {
+            "path": "states/vic/electorates/districts/box-hill/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/box-hill/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/box-hill/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/box-hill/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59750,
+            "sha256": "487c52d292602b0055a06d692f67f4743d0258c137c7b6ba5ad0cf95d9c4fac1"
+          },
+          {
+            "path": "states/vic/electorates/districts/carrum/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/carrum/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/carrum/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/carrum/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59131,
+            "sha256": "0719b24f9914e3699db8ec42fd0b0e7218f136b6b402c001deb4f8f5021997a5"
+          },
+          {
+            "path": "states/vic/electorates/districts/dandenong/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/dandenong/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/dandenong/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/dandenong/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59150,
+            "sha256": "3363bf15f9ef1ed076462e30a0987fb8ab1b5c403dbc3f7390bfda541940dd23"
+          },
+          {
+            "path": "states/vic/electorates/districts/eildon/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/eildon/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/eildon/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/eildon/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59310,
+            "sha256": "3833c2ca11ec35b52822e57a574d87c5396db3b6b0428766a0f8d762c17d3c9c"
+          },
+          {
+            "path": "states/vic/electorates/districts/essendon/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/essendon/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/essendon/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/essendon/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59460,
+            "sha256": "4b56135287976c34ef2a2494b8d90742023c16c5bbbd162b181144640e0d720e"
+          },
+          {
+            "path": "states/vic/electorates/districts/euroa/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/euroa/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/euroa/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/euroa/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59099,
+            "sha256": "9f75abd6dbaebf1d0e2e278d5468a8e583b0e70cc44b47bf9e375dd6a0cb633a"
+          },
+          {
+            "path": "states/vic/electorates/districts/evelyn/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/evelyn/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/evelyn/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/evelyn/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59119,
+            "sha256": "78a459cfee7c0598d0f9d12b4e3227fa8597218f9e5d68729f1af5b75db17f82"
+          },
+          {
+            "path": "states/vic/electorates/districts/frankston/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/frankston/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/frankston/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/frankston/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59807,
+            "sha256": "38f3e32c2880f0e9fb7f30ed486e89c302d65e9df045d66ce631a7a6223a80f1"
+          },
+          {
+            "path": "states/vic/electorates/districts/geelong/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/geelong/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/geelong/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/geelong/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59128,
+            "sha256": "b715b271856f244c20a52a630d5f16cf4eedbcef8f47af90b147ab112e6d5232"
+          },
+          {
+            "path": "states/vic/electorates/districts/gippsland-east/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/gippsland-east/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/gippsland-east/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/gippsland-east/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59088,
+            "sha256": "431b252a9979a8cf6c4561499cb5d10b4b565483be2978183b13d121b622762d"
+          },
+          {
+            "path": "states/vic/electorates/districts/hastings/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/hastings/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/hastings/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/hastings/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59452,
+            "sha256": "81fa25d0b20bcefc27ef5df8f4d278250b13eaaf76e016642890aa1f5f5ab10b"
+          },
+          {
+            "path": "states/vic/electorates/districts/ivanhoe/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/ivanhoe/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/ivanhoe/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/ivanhoe/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 58706,
+            "sha256": "5220034cd1523a510397f607f0613274e85aabbf6d644f9f0701162cd4952c0d"
+          },
+          {
+            "path": "states/vic/electorates/districts/kalkallo/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/kalkallo/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/kalkallo/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/kalkallo/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59768,
+            "sha256": "7e5797833f371d40510820edf636f8668f6781be883070f275ff515c963048c0"
+          },
+          {
+            "path": "states/vic/electorates/districts/macedon/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/macedon/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/macedon/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/macedon/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59471,
+            "sha256": "80ddad7cea06f586a2418092390663dab871acdeeb5a3fc2a2957d08638839a8"
+          },
+          {
+            "path": "states/vic/electorates/districts/narre-warren-south/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/narre-warren-south/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/narre-warren-south/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/narre-warren-south/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59579,
+            "sha256": "7f40afe8a63096ffa77389075ff0a689d310189b19269ada68457da9a7243a52"
+          },
+          {
+            "path": "states/vic/electorates/districts/nepean/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/nepean/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/nepean/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/nepean/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59635,
+            "sha256": "7caff98f05a54cbca359a250ed88bce1326418d299b1edc40ead95b44cb3b54a"
+          },
+          {
+            "path": "states/vic/electorates/districts/northcote/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/northcote/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/northcote/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/northcote/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 60433,
+            "sha256": "6388b218888e1a1d6bc4971a0a14b258439e9528bda624420a07815fd81f1abf"
+          },
+          {
+            "path": "states/vic/electorates/districts/ovens-valley/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/ovens-valley/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/ovens-valley/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/ovens-valley/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59146,
+            "sha256": "a0da820a92e6f6d1c411010078a4859aef198412ba7bf94e44d7bf03e75e5f03"
+          },
+          {
+            "path": "states/vic/electorates/districts/pakenham/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/pakenham/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/pakenham/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/pakenham/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 60429,
+            "sha256": "56d2f6395da1b37c547e888d74360c39cb2840c712c047a8d1730447ab0a441a"
+          },
+          {
+            "path": "states/vic/electorates/districts/pascoe-vale/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/pascoe-vale/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/pascoe-vale/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/pascoe-vale/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59501,
+            "sha256": "a01ab137275ba8bd693bd90d6e0af4e17f57b5b5b9f4c636f2f50998aab06dfb"
+          },
+          {
+            "path": "states/vic/electorates/districts/prahran/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/prahran/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/prahran/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/prahran/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 60559,
+            "sha256": "47a720dfb8533886a945bb2c37f43fc104146bc19d6ed06ab90c1b366bcc09e0"
+          },
+          {
+            "path": "states/vic/electorates/districts/tarneit/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/tarneit/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/tarneit/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/tarneit/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 59745,
+            "sha256": "284767d1ee69df8dfbf6cf87fa1d8d66e9e17eab4f2bca61a3600535a492ef9d"
+          },
+          {
+            "path": "states/vic/electorates/districts/thomastown/index.html",
+            "url": "https://p4a.xyz/states/vic/electorates/districts/thomastown/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/electorates/districts/thomastown/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/electorates/districts/thomastown/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 58731,
+            "sha256": "1384eb8fb2761cd6bce86ec11b58ba09ea0ffca81b18dd33abe12063bfbebb71"
+          },
+          {
+            "path": "states/vic/index.html",
+            "url": "https://p4a.xyz/states/vic/index.html",
+            "requestedUrl": "https://p4a.xyz/states/vic/index.html?release=6f13b2a1549d",
+            "finalUrl": "https://p4a.xyz/states/vic/index.html?release=6f13b2a1549d",
+            "status": 200,
+            "bytes": 46805,
+            "sha256": "41e1b6133bb4d9b7299d75595e798106be0955a0c96913317e5bf9863d53a8b3"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/elections/vic-2026-results.json"
+        ],
+        "reviewedStableIds": [],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/elections/vic-2026-results.json"
+          ],
+          "reviewedStableIds": [],
+          "applyOutputs": [
+            {
+              "path": "content/elections/vic-2026-results.json",
+              "bytes": 41603,
+              "sha256": "1fbfb0f61e57f970cc5df55602495df0bc44d970b816a20a635a365f53725118"
+            },
+            {
+              "path": "content/history/vic-results-before-79-declarations-2026-12-15.json",
+              "bytes": 28423,
+              "sha256": "8f568988a50b46fac13f08983e387e94a51cb9f2664ee04f9c001b9e7f8fff0f"
+            },
+            {
+              "path": "content/places/sources/vic-declarations-2026-12-15.json",
+              "bytes": 49072,
+              "sha256": "ab424263acd262430d5259f6badfb142dd91ea97898f1082d065f26ad3f1b39f"
+            },
+            {
+              "path": "docs/releases/2026-12-15-vic-declarations.md",
+              "bytes": 1411,
+              "sha256": "0173e97abf1ad6b4e7b108adf3c1f827f176045840f8047ce4795f05b8f37b57"
+            },
+            {
+              "path": "content/history/vic.md",
+              "bytes": 20984,
+              "sha256": "d55cdca80a7d41d7ee85aad88ad8e4246b54bf8a788f2c2e1cd962ef91bbdbb4"
+            },
+            {
+              "path": "content/refresh-log.md",
+              "bytes": 153655,
+              "sha256": "25e42b9279c2689cc127a9b2dbb87b0700be34307a3f334a437fbe07408dbf4f"
+            }
+          ],
+          "unitSpecSha256": "c91c8a84d7715bfd2d6c0c4947e3470431bf12fc320074540d62e109d73ade7f",
+          "unitSpecBytes": 130668,
+          "applyReceiptSha256": "32a884a03e931a242ece6d23b5074d61fb37ab34b86c710ee0330a613426d9a4",
+          "frozenScopeSha256": "6487094bacb5bf9c0c0374345542d38598d9ac810bd73bf5c5173f14bb7639f0",
+          "liveProofSha256": "912ea9072db489dbff2abee490b5e0206378aca978f72797514436d11e20f20e",
+          "determinismReceiptSha256": "6cbd1686e366948d5d994816c8741c5162265db097707b115b0c27bc32dbfe13"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/index.html",
+          "https://p4a.xyz/states/vic/election/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/albert-park/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/bass/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/box-hill/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/carrum/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/dandenong/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/eildon/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/essendon/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/euroa/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/evelyn/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/frankston/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/geelong/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/gippsland-east/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/hastings/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/ivanhoe/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/kalkallo/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/macedon/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/narre-warren-south/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/nepean/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/northcote/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/ovens-valley/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/pakenham/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/pascoe-vale/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/prahran/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/tarneit/index.html",
+          "https://p4a.xyz/states/vic/electorates/districts/thomastown/index.html",
+          "https://p4a.xyz/states/vic/index.html"
+        ]
+      },
+      {
+        "commit": "6bba7ae52f10f0d296c4077577d4230573387b99",
+        "tree": "10a4b18f26c4719971de86c56d9696a9f2e00034",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T07:36:55Z",
+        "verifiedAt": "2026-12-15T07:38:37.439Z",
+        "scope": "Scoped 15 December 2026 Tenterfield A Ward nomination review: the official event page lists PETERSON Andrew as an Independent nominated candidate, displayed in receipt order. The page prints an update of 14 December 2026 at 9:00 AM, with no timezone; this does not establish the nomination receipt date or time. Nominations remain open until noon on 16 December. No final ballot order, uncontested outcome or current-office transition is inferred. Existing timetable, lodgement observations, historical contests and original checks are retained.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489267806",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489269158",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nsw.md",
+          "content/places/contracts/nsw-council-17400-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/tenterfield-nominee-20261215-2026-12-15.json",
+          "content/refresh-log.md",
+          "content/states/nsw.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-15-tenterfield-nominee-20261215.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/nsw/councils/tenterfield/index.html",
+          "states/nsw/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489269092"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "tenterfield-nominee-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489267806",
+            "id": 49489267806,
+            "headSha": "6bba7ae52f10f0d296c4077577d4230573387b99",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:36:55Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489269158",
+            "id": 49489269158,
+            "headSha": "6bba7ae52f10f0d296c4077577d4230573387b99",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:38:14Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49489269092",
+            "id": 49489269092,
+            "headSha": "6bba7ae52f10f0d296c4077577d4230573387b99",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:35:18Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 127554,
+            "sha256": "2c1c896cafc3b47f78315efe4b14c2c759bae5b58545950cf0889f0f90becf6e"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 26357,
+            "sha256": "801a48973a10616074ee97ecfa636341fadfb8588e3fa445a2afe6ebddf6e7b9"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 1588321,
+            "sha256": "16b69b6c2d9dd7f9b9ccdc432996aab1b6bea727c007091dd6532ab8e66cb156"
+          },
+          {
+            "path": "content/history/nsw.md",
+            "url": "https://p4a.xyz/content/history/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 29710,
+            "sha256": "80c262236395ee7696f1ad1e4f4fb2f198c51fdac168f452904ab4620c8ddb48"
+          },
+          {
+            "path": "content/places/contracts/nsw-council-17400-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/nsw-council-17400-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-17400-pattern-contract.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-17400-pattern-contract.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 33029,
+            "sha256": "b551de31d9bf88438adf615bba19ddc16c39d6f8d32013e5489805ef6bf1d373"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 15752986,
+            "sha256": "220a681372fe11f67c01e838e0dc031b1e0f2065b13bd4deff9a737e1b62db01"
+          },
+          {
+            "path": "content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 29433,
+            "sha256": "6d9b2804980448807848cbf8df98ed3c65c97b73353b18db236138f40ee1fda3"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "cfe1926fb538326abff1545094e069b2e3d74a0aa074134d95e9482cc8a9f0e8"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 834356,
+            "sha256": "a386ae42a6b472e5d85773b28cbb7e7d0f337740f11430a2619b44f6383d86f9"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "5dc0d825050c6d5754f7b591bc28593987083dcde1680feaac8215bfa31bf38d"
+          },
+          {
+            "path": "content/places/sources/tenterfield-nominee-20261215-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/tenterfield-nominee-20261215-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/tenterfield-nominee-20261215-2026-12-15.json?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/places/sources/tenterfield-nominee-20261215-2026-12-15.json?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 2006,
+            "sha256": "2c4a241859b7705fc20ff9bd8e4d46a259151fd7dfe94ac87daf558c6657ff8a"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 153642,
+            "sha256": "97b602135f37cadf7487fc20e7aa2a4c4eec6a98cec89cfb3b83366057a8e203"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "url": "https://p4a.xyz/content/states/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 35052,
+            "sha256": "d398222789ef69e18c3bd59b26d1687424f6633100460a6265f97cbd1487e572"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 19228,
+            "sha256": "15b32f488c08f01331ce6d3ed54b8b6e35c399ab98e6402305623d1439c15c5f"
+          },
+          {
+            "path": "docs/releases/2026-12-15-tenterfield-nominee-20261215.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-15-tenterfield-nominee-20261215.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-15-tenterfield-nominee-20261215.md?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-15-tenterfield-nominee-20261215.md?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 1176,
+            "sha256": "17aa75743eff504771219219dc717d740b923751b2439a2e580a2ff9ae33a373"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 101324,
+            "sha256": "e312d1b711b24641157b72a317ce555fcfaa60d4b239e768af571cd9597486ca"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "c0711e57d8df52fc59450abf701df6bc35cca94c4e6b00cf36d3fa7682aafa7c"
+          },
+          {
+            "path": "states/nsw/councils/tenterfield/index.html",
+            "url": "https://p4a.xyz/states/nsw/councils/tenterfield/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/councils/tenterfield/index.html?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/states/nsw/councils/tenterfield/index.html?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 165661,
+            "sha256": "fbab0d45b9a9bf8d06d420fc391971ad0d051a44c2ce56d2e2f809a2a68f8150"
+          },
+          {
+            "path": "states/nsw/index.html",
+            "url": "https://p4a.xyz/states/nsw/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=6bba7ae52f10",
+            "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=6bba7ae52f10",
+            "status": 200,
+            "bytes": 51906,
+            "sha256": "222274d03e979c8a466a4203e23680f23edd28e032e5727188a9a5489fdd3031"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/nsw.md"
+        ],
+        "reviewedStableIds": [
+          "nsw-council-17400"
+        ],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/places/councils.json",
+            "content/states/nsw.md"
+          ],
+          "reviewedStableIds": [
+            "nsw-council-17400"
+          ],
+          "applyOutputs": [
+            {
+              "path": "content/places/councils.json",
+              "bytes": 15752986,
+              "sha256": "220a681372fe11f67c01e838e0dc031b1e0f2065b13bd4deff9a737e1b62db01"
+            },
+            {
+              "path": "content/places/sources/tenterfield-nominee-20261215-2026-12-15.json",
+              "bytes": 2006,
+              "sha256": "2c4a241859b7705fc20ff9bd8e4d46a259151fd7dfe94ac87daf558c6657ff8a"
+            },
+            {
+              "path": "content/states/nsw.md",
+              "bytes": 35052,
+              "sha256": "d398222789ef69e18c3bd59b26d1687424f6633100460a6265f97cbd1487e572"
+            },
+            {
+              "path": "content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json",
+              "bytes": 29433,
+              "sha256": "6d9b2804980448807848cbf8df98ed3c65c97b73353b18db236138f40ee1fda3"
+            },
+            {
+              "path": "docs/releases/2026-12-15-tenterfield-nominee-20261215.md",
+              "bytes": 1176,
+              "sha256": "17aa75743eff504771219219dc717d740b923751b2439a2e580a2ff9ae33a373"
+            },
+            {
+              "path": "content/history/nsw.md",
+              "bytes": 29710,
+              "sha256": "80c262236395ee7696f1ad1e4f4fb2f198c51fdac168f452904ab4620c8ddb48"
+            },
+            {
+              "path": "content/refresh-log.md",
+              "bytes": 153642,
+              "sha256": "97b602135f37cadf7487fc20e7aa2a4c4eec6a98cec89cfb3b83366057a8e203"
+            }
+          ],
+          "unitSpecSha256": "22a818ec351328e919c8e8b625f424435bf58e5db35b82b46460ba00ebac7762",
+          "unitSpecBytes": 133985,
+          "applyReceiptSha256": "c58602d1c7ad98151ea1dc67fc05c1f8bb8921b84ffbcf86dd7c186b1b9c6e7f",
+          "frozenScopeSha256": "5172bd7b43a33d113819f54f328f5ec00a84e7bc6e6bff13e6c77a636658241c",
+          "liveProofSha256": "b4869f094e5ae079649e25e5b72852789e6c3ef18cf7a6763c71604aafdecb69",
+          "determinismReceiptSha256": "68d2dbee9ef9ea78733ccf129eab33ed4c26db23f2518825533fb00e3efa16d0"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/pages/states.html",
+          "https://p4a.xyz/states/nsw/councils/tenterfield/index.html",
+          "https://p4a.xyz/states/nsw/index.html"
+        ]
+      },
+      {
+        "commit": "5a9599a572e5fa9556d0237dcef5c1a3b3e5866f",
+        "tree": "540b69a2bc9cd0bee3c50be8d041671c0c734e22",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T07:55:10Z",
+        "verifiedAt": "2026-12-15T07:58:14.535Z",
+        "scope": "Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,483 votes counted, about 53.82% of voters, as of “Sunday” (the preceding Sunday, 13 December, by calendar context). No clock time or timezone is printed for that snapshot. Counting continues and a declaration is expected most likely after the 22 December postal-return cutoff. No candidate tally, declaration or current-office transition was verified. The earlier approximate 69,000 ballots available on election night is retained separately; it is not the number counted. Candidate certification checks and existing timetable instants retain their original evidence. The same 14 December statement advertises hand-delivery of completed postal votes at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these hours and no live opening or ballot acceptance was tested.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492135559",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492137317",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/qld.md",
+          "content/history/redland.md",
+          "content/local/council-pattern-contract.json",
+          "content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json",
+          "content/local/history/redland-election-before-aggregate-count-2026-12-15.json",
+          "content/local/redland-election.json",
+          "content/places/contracts/qld-council-6250-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/redland-aggregate-count-20261215-2026-12-15.json",
+          "content/refresh-log.md",
+          "content/states/qld.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-15-redland-aggregate-count-20261215.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/qld/councils/redland/candidates/index.html",
+          "states/qld/councils/redland/elections/index.html",
+          "states/qld/councils/redland/index.html",
+          "states/qld/councils/redland/sources/index.html",
+          "states/qld/index.html",
+          "tests/redland-election.test.mjs",
+          "tools/redland_election.py"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492137455"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "redland-aggregate-count-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492135559",
+            "id": 49492135559,
+            "headSha": "5a9599a572e5fa9556d0237dcef5c1a3b3e5866f",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:55:10Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492137317",
+            "id": 49492137317,
+            "headSha": "5a9599a572e5fa9556d0237dcef5c1a3b3e5866f",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:57:33Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49492137455",
+            "id": 49492137455,
+            "headSha": "5a9599a572e5fa9556d0237dcef5c1a3b3e5866f",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T07:54:23Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 128440,
+            "sha256": "be2dbc1de44e0b28667efe2d1ec0fb9d6826ceb47c505c1fa9139066dce7bd87"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 30787,
+            "sha256": "9d116c2d4ad65e3ce727a59eaac43222d1b0c16fed2eafa022c8f77c68997333"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 1589207,
+            "sha256": "09b4c84fdd5bb57d7f1736e6f880016283465d3439e5975061a4ae39b83d6066"
+          },
+          {
+            "path": "content/history/qld.md",
+            "url": "https://p4a.xyz/content/history/qld.md",
+            "requestedUrl": "https://p4a.xyz/content/history/qld.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/history/qld.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 17821,
+            "sha256": "7473cce7acd33ea904e6c6de0a7940d6ddda090e7d009f844f9ba803f90adb6b"
+          },
+          {
+            "path": "content/history/redland.md",
+            "url": "https://p4a.xyz/content/history/redland.md",
+            "requestedUrl": "https://p4a.xyz/content/history/redland.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/history/redland.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 30974,
+            "sha256": "868d3d3ad4aa142c945b531b3b37f68ee5322d37e1b1c8bf95eabe5fa80fe71a"
+          },
+          {
+            "path": "content/local/council-pattern-contract.json",
+            "url": "https://p4a.xyz/content/local/council-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/local/council-pattern-contract.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/local/council-pattern-contract.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 33252,
+            "sha256": "ba744c813003437a75c3f5d601d7095ddb624bb7e101cc3b71303f9d4e920931"
+          },
+          {
+            "path": "content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json",
+            "url": "https://p4a.xyz/content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 33252,
+            "sha256": "3a7fdaca58dce81d0424d1acaa63f43b7ed52614ab388d48b6a3a64dcb50df2d"
+          },
+          {
+            "path": "content/local/history/redland-election-before-aggregate-count-2026-12-15.json",
+            "url": "https://p4a.xyz/content/local/history/redland-election-before-aggregate-count-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/local/history/redland-election-before-aggregate-count-2026-12-15.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/local/history/redland-election-before-aggregate-count-2026-12-15.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 37535,
+            "sha256": "e99d5f88cebc1ef3414b51bfc18709539bb495b801bc098ba7d3311fa832d998"
+          },
+          {
+            "path": "content/local/redland-election.json",
+            "url": "https://p4a.xyz/content/local/redland-election.json",
+            "requestedUrl": "https://p4a.xyz/content/local/redland-election.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/local/redland-election.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 40198,
+            "sha256": "7f6c728dc7b477765e01b043e44a1ad439daeadf1526ead926b66b200a86572d"
+          },
+          {
+            "path": "content/places/contracts/qld-council-6250-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/qld-council-6250-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/qld-council-6250-pattern-contract.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/qld-council-6250-pattern-contract.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 47170,
+            "sha256": "0aba9b01bdfa497fbf147884c1941e9864ee29e40bf32b7bc4e3d3c6253c75b4"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 15756806,
+            "sha256": "f6ef6d6e67d4aa1b026a6fea96eb98409b48a8416cf87239c5ed83e4dd18266b"
+          },
+          {
+            "path": "content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 46750,
+            "sha256": "fd8c4afe8158559ad51549f3bf011a89dc9c28d3f77ba652fbd9b2c5b0301291"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "65c1b4204e55d06c6ffc3ca75e58adac0ae3b48fa5e58664c7c882b94eab3484"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 834567,
+            "sha256": "c2e01620dbdd84d183748090f2d3623e19a9faf167e5d8396d8492f373edb4b0"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "b6955b366a0b69a1df218284ef39c2944f7b88206b39d994e067363bb5427bd3"
+          },
+          {
+            "path": "content/places/sources/redland-aggregate-count-20261215-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/redland-aggregate-count-20261215-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/redland-aggregate-count-20261215-2026-12-15.json?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/places/sources/redland-aggregate-count-20261215-2026-12-15.json?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 6747,
+            "sha256": "48f3ee23db2417dba3ffaeecb905e9cfbab0d5c0cfda16f584c0ea76dfd73107"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 154679,
+            "sha256": "c7e73c7195074ce90360532ac3b72ab104499db3901c8bb8797090b98c5991d2"
+          },
+          {
+            "path": "content/states/qld.md",
+            "url": "https://p4a.xyz/content/states/qld.md",
+            "requestedUrl": "https://p4a.xyz/content/states/qld.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/content/states/qld.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 10474,
+            "sha256": "482cbd519b1ed306e406ff4cb2901e754295f1fb35ea48a6724bacaf859fea81"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 23658,
+            "sha256": "46ca8a8a064ca8d5e182944531959b14d63ba6073dcadd53819bb81892ccc0a0"
+          },
+          {
+            "path": "docs/releases/2026-12-15-redland-aggregate-count-20261215.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-15-redland-aggregate-count-20261215.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-15-redland-aggregate-count-20261215.md?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-15-redland-aggregate-count-20261215.md?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 1323,
+            "sha256": "679fe16d9e13b9c5b06b9648a4c7bd70ff657caa47c3978d8679581b63173532"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 102210,
+            "sha256": "adad44d0f8e8f5957e91e4836cde675822bfe0ada75a471ca0b02b97473d3a82"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "23af45d77bbd1310eb40751653dc7c89e45a23b9d7f702eba9b3d9b87629024c"
+          },
+          {
+            "path": "states/qld/councils/redland/candidates/index.html",
+            "url": "https://p4a.xyz/states/qld/councils/redland/candidates/index.html",
+            "requestedUrl": "https://p4a.xyz/states/qld/councils/redland/candidates/index.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/states/qld/councils/redland/candidates/index.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 30312,
+            "sha256": "8fe1c0502e9c02fd021cfc540f40b96066c9e5ece1623c45956e8994665255ff"
+          },
+          {
+            "path": "states/qld/councils/redland/elections/index.html",
+            "url": "https://p4a.xyz/states/qld/councils/redland/elections/index.html",
+            "requestedUrl": "https://p4a.xyz/states/qld/councils/redland/elections/index.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/states/qld/councils/redland/elections/index.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 63260,
+            "sha256": "25d109280731e18c714e991bcfbac4614fe3b8dd0559448fd8ee7359badc36a1"
+          },
+          {
+            "path": "states/qld/councils/redland/index.html",
+            "url": "https://p4a.xyz/states/qld/councils/redland/index.html",
+            "requestedUrl": "https://p4a.xyz/states/qld/councils/redland/index.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/states/qld/councils/redland/index.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 32834,
+            "sha256": "f4847e2a6b70ed731e28c4298ce138992a2901766da909f8e1d1091cb6a861de"
+          },
+          {
+            "path": "states/qld/councils/redland/sources/index.html",
+            "url": "https://p4a.xyz/states/qld/councils/redland/sources/index.html",
+            "requestedUrl": "https://p4a.xyz/states/qld/councils/redland/sources/index.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/states/qld/councils/redland/sources/index.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 47648,
+            "sha256": "598b6a20ee83e2914569b1879634b645ca82cda2920cfc87b9607ac33919dc52"
+          },
+          {
+            "path": "states/qld/index.html",
+            "url": "https://p4a.xyz/states/qld/index.html",
+            "requestedUrl": "https://p4a.xyz/states/qld/index.html?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/states/qld/index.html?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 33539,
+            "sha256": "03a1559b609bdf54cf5f8bec392a8f913151f5616100590627fa40ba7adbcac9"
+          },
+          {
+            "path": "tests/redland-election.test.mjs",
+            "url": "https://p4a.xyz/tests/redland-election.test.mjs",
+            "requestedUrl": "https://p4a.xyz/tests/redland-election.test.mjs?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/tests/redland-election.test.mjs?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 8868,
+            "sha256": "f7c58891543924796fca342f4d76a9894095c888ac2b4dac39f87384da54b359"
+          },
+          {
+            "path": "tools/redland_election.py",
+            "url": "https://p4a.xyz/tools/redland_election.py",
+            "requestedUrl": "https://p4a.xyz/tools/redland_election.py?release=5a9599a572e5",
+            "finalUrl": "https://p4a.xyz/tools/redland_election.py?release=5a9599a572e5",
+            "status": 200,
+            "bytes": 24552,
+            "sha256": "8e180bcaf32df742fb9d5a8b8b008e7e730b2e82d5e45a7625a5e12bc02f248e"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/qld.md",
+          "content/local/redland-election.json"
+        ],
+        "reviewedStableIds": [
+          "qld-council-6250"
+        ],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/places/councils.json",
+            "content/states/qld.md",
+            "content/local/redland-election.json"
+          ],
+          "reviewedStableIds": [
+            "qld-council-6250"
+          ],
+          "applyOutputs": [
+            {
+              "path": "content/places/sources/redland-aggregate-count-20261215-2026-12-15.json",
+              "bytes": 6747,
+              "sha256": "48f3ee23db2417dba3ffaeecb905e9cfbab0d5c0cfda16f584c0ea76dfd73107"
+            },
+            {
+              "path": "content/places/councils.json",
+              "bytes": 15756806,
+              "sha256": "f6ef6d6e67d4aa1b026a6fea96eb98409b48a8416cf87239c5ed83e4dd18266b"
+            },
+            {
+              "path": "content/local/redland-election.json",
+              "bytes": 40198,
+              "sha256": "7f6c728dc7b477765e01b043e44a1ad439daeadf1526ead926b66b200a86572d"
+            },
+            {
+              "path": "content/local/history/redland-election-before-aggregate-count-2026-12-15.json",
+              "bytes": 37535,
+              "sha256": "e99d5f88cebc1ef3414b51bfc18709539bb495b801bc098ba7d3311fa832d998"
+            },
+            {
+              "path": "content/local/council-pattern-contract.json",
+              "bytes": 34092,
+              "sha256": "0ab709075b7e4c1bee194e7489309b0022924100f8800cdabb6d9ac9a8abec24"
+            },
+            {
+              "path": "content/local/history/council-pattern-contract-before-aggregate-count-2026-12-15.json",
+              "bytes": 34092,
+              "sha256": "b6c90a27a8a3ce78c07f7ead178933ec941057a75e38e30f125e5944941901d3"
+            },
+            {
+              "path": "content/states/qld.md",
+              "bytes": 10686,
+              "sha256": "f32f480ed3d9d44e8da65b3ec53b05ce4fdfafeeab0707e83f6dbfc734264582"
+            },
+            {
+              "path": "tools/redland_election.py",
+              "bytes": 24552,
+              "sha256": "8e180bcaf32df742fb9d5a8b8b008e7e730b2e82d5e45a7625a5e12bc02f248e"
+            },
+            {
+              "path": "content/places/history/redland-aggregate-count-20261215-before-2026-12-15.json",
+              "bytes": 46750,
+              "sha256": "fd8c4afe8158559ad51549f3bf011a89dc9c28d3f77ba652fbd9b2c5b0301291"
+            },
+            {
+              "path": "docs/releases/2026-12-15-redland-aggregate-count-20261215.md",
+              "bytes": 1323,
+              "sha256": "679fe16d9e13b9c5b06b9648a4c7bd70ff657caa47c3978d8679581b63173532"
+            },
+            {
+              "path": "content/history/qld.md",
+              "bytes": 18123,
+              "sha256": "0e44a09827d48db3a679453cb02554667d6bcd726dae5351bec019e3e560cba8"
+            },
+            {
+              "path": "content/history/redland.md",
+              "bytes": 31150,
+              "sha256": "e632e9a9c83cfbf87b61f605eb6ba5c77d579485a2bce49e1571d007e6a54382"
+            },
+            {
+              "path": "content/refresh-log.md",
+              "bytes": 154679,
+              "sha256": "c7e73c7195074ce90360532ac3b72ab104499db3901c8bb8797090b98c5991d2"
+            }
+          ],
+          "unitSpecSha256": "6fb25f8848238b8244bfa91de1330df9e59751188395cc891118d20aba897b4e",
+          "unitSpecBytes": 272889,
+          "applyReceiptSha256": "c7e817656f5764b63afa9815294ab5fb82e0f66c4e543f81f64963024a33eebc",
+          "frozenScopeSha256": "f80166729a4ec0cd431e4efc3cd9e94825740588e4212056a856343f9ef5c1da",
+          "liveProofSha256": "339425798eb24f5714bf7b06afd6b84d9edb6ec4585270c0e19f531750db4ed3",
+          "determinismReceiptSha256": "47e733d36859bda7f8385244e62ad9b3b3bfcf9d3d88e859644ff71c80c6be03"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/pages/states.html",
+          "https://p4a.xyz/states/qld/councils/redland/candidates/index.html",
+          "https://p4a.xyz/states/qld/councils/redland/elections/index.html",
+          "https://p4a.xyz/states/qld/councils/redland/index.html",
+          "https://p4a.xyz/states/qld/councils/redland/sources/index.html",
+          "https://p4a.xyz/states/qld/index.html"
+        ]
+      },
+      {
+        "commit": "fda0fca4142075a746a2ab7321f9be01557af6c1",
+        "tree": "c530d4c3f419ba36fa5272ed09c3100d5c46895e",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T08:06:50Z",
+        "verifiedAt": "2026-12-15T08:10:35.141Z",
+        "scope": "Scoped 15 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 15/12/2026 4:34:02 PM, with no timezone label. It records 43051 formal votes, 2869 informal and 45920 total ballot papers. Its displayed venue status is Continuing, so check-count figures can change, including decreasing. These remain progressive first preferences, with no elected result declared. The existing provisional counting guide, original candidate identities and nomination checks, voting-closed status, postal-receipt deadline and current representation are retained.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493951667",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493954051",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nsw.md",
+          "content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json",
+          "content/refresh-log.md",
+          "content/states/nsw.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/nsw/councils/coffs-harbour/index.html",
+          "states/nsw/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493954095"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "coffs-harbour-first-preferences-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493951667",
+            "id": 49493951667,
+            "headSha": "fda0fca4142075a746a2ab7321f9be01557af6c1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:06:50Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493954051",
+            "id": 49493954051,
+            "headSha": "fda0fca4142075a746a2ab7321f9be01557af6c1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:09:53Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49493954095",
+            "id": 49493954095,
+            "headSha": "fda0fca4142075a746a2ab7321f9be01557af6c1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:05:50Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=fda0fca41420",
+            "status": 200,
+            "bytes": 128428,
+            "sha256": "6a8ce721ff5236836bc556bc22ab1164e52c8eb9da21d753f0d64bd42aacae1f"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 31372,
+            "sha256": "37c619fd714b60287b6083994526ab48f876666d95612e08f20815bbd84405d2"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 1590377,
+            "sha256": "73fc82a0556c7e4dfaf05b9f3f4303d2856214e65f8bd150ccb6ee741df0b143"
+          },
+          {
+            "path": "content/history/nsw.md",
+            "url": "https://p4a.xyz/content/history/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=fda0fca41420",
+            "status": 200,
+            "bytes": 30697,
+            "sha256": "c1bd76275a95a42b1553b8749b67dc81864ff763d0ef66f3278dd7efd577fe5a"
+          },
+          {
+            "path": "content/places/contracts/nsw-council-11800-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 56127,
+            "sha256": "5b48534cd3b1c5051ff44733a72f72310a41093716339821512c63f70c834870"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 15757588,
+            "sha256": "628e9cc370829c2d386630eebe61b6492502647e080556df768930abb4fa3514"
+          },
+          {
+            "path": "content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 51458,
+            "sha256": "1b8adcaa2fddb2d0f920ca053585023f8f65f51f3dbb0bd067bf256567d230b9"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "0d02d3ad8784f32e453ded17f480e25d2a37642b437929d0ef287faaf9c2d080"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 834786,
+            "sha256": "30a0d5ad2ebae83eb3c5dc5c1b8d6e52631647b84b92139a204dde035d7710a0"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "f4be81a22f00e902e3ad4ff5a776f760d8a2ee700f436dc5814ecd22a3d7bbac"
+          },
+          {
+            "path": "content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json?release=fda0fca41420",
+            "status": 200,
+            "bytes": 5873,
+            "sha256": "f29d07012336747b9683e193c6465ccb0c209d999cd18762cafcda699315e3bd"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=fda0fca41420",
+            "status": 200,
+            "bytes": 155649,
+            "sha256": "b3dfc1ca81acdba9c20ba0f4b02f8d8d05a7425de116f1f4930e3ed6f982bc29"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "url": "https://p4a.xyz/content/states/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=fda0fca41420",
+            "status": 200,
+            "bytes": 35040,
+            "sha256": "43aca8867c5512d1890c34c393469a76d535baa02bcaff8c11a67e8d2944ac5f"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=fda0fca41420",
+            "status": 200,
+            "bytes": 24243,
+            "sha256": "a117df8f787e2653d166626900d306fe861a557fa6ab733f5098a447dcc72dbf"
+          },
+          {
+            "path": "docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md?release=fda0fca41420",
+            "status": 200,
+            "bytes": 1228,
+            "sha256": "e6959564fe3ecb2a55d346d7b474d9027f576d9ec23aed7030a8d951f75610ba"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=fda0fca41420",
+            "status": 200,
+            "bytes": 102198,
+            "sha256": "eef5c6b122a7e38bd0e6ff2c44a947960984cee72356db88d7db9954c2382c32"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=fda0fca41420",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "3c72d76985f99e4e38aaeb130707902b6f7c527056119c61cb00d47947e60bfb"
+          },
+          {
+            "path": "states/nsw/councils/coffs-harbour/index.html",
+            "url": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=fda0fca41420",
+            "status": 200,
+            "bytes": 192516,
+            "sha256": "d5364ce3ef76a13045f1da83c89d073339b92de87eaa430e064375c790578931"
+          },
+          {
+            "path": "states/nsw/index.html",
+            "url": "https://p4a.xyz/states/nsw/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=fda0fca41420",
+            "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=fda0fca41420",
+            "status": 200,
+            "bytes": 51894,
+            "sha256": "e4f33fdfff01b206d357b0989e5215d24391cac9688da861b8420dd9810d4ca7"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/nsw.md"
+        ],
+        "reviewedStableIds": [
+          "nsw-council-11800"
+        ],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/places/councils.json",
+            "content/states/nsw.md"
+          ],
+          "reviewedStableIds": [
+            "nsw-council-11800"
+          ],
+          "applyOutputs": [
+            {
+              "path": "content/places/councils.json",
+              "bytes": 15757588,
+              "sha256": "628e9cc370829c2d386630eebe61b6492502647e080556df768930abb4fa3514"
+            },
+            {
+              "path": "content/places/sources/coffs-harbour-first-preferences-20261215-2026-12-15.json",
+              "bytes": 5873,
+              "sha256": "f29d07012336747b9683e193c6465ccb0c209d999cd18762cafcda699315e3bd"
+            },
+            {
+              "path": "content/states/nsw.md",
+              "bytes": 35040,
+              "sha256": "43aca8867c5512d1890c34c393469a76d535baa02bcaff8c11a67e8d2944ac5f"
+            },
+            {
+              "path": "content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json",
+              "bytes": 51458,
+              "sha256": "1b8adcaa2fddb2d0f920ca053585023f8f65f51f3dbb0bd067bf256567d230b9"
+            },
+            {
+              "path": "docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md",
+              "bytes": 1228,
+              "sha256": "e6959564fe3ecb2a55d346d7b474d9027f576d9ec23aed7030a8d951f75610ba"
+            },
+            {
+              "path": "content/history/nsw.md",
+              "bytes": 30697,
+              "sha256": "c1bd76275a95a42b1553b8749b67dc81864ff763d0ef66f3278dd7efd577fe5a"
+            },
+            {
+              "path": "content/refresh-log.md",
+              "bytes": 155649,
+              "sha256": "b3dfc1ca81acdba9c20ba0f4b02f8d8d05a7425de116f1f4930e3ed6f982bc29"
+            }
+          ],
+          "unitSpecSha256": "0b63741f6cae0922146c32259a721f02563848a3c6c197823bd04733b7c3fc73",
+          "unitSpecBytes": 185477,
+          "applyReceiptSha256": "8d14fa7a615aae65ea745a521d43618e141d3056422bb0c38979bd907eb5e2e6",
+          "frozenScopeSha256": "920ae6994b536163b2cfd76a83aee5ceffd7aac0f796f46a8bb3fb1a2c53926f",
+          "liveProofSha256": "6e252d8bf254c2c34cc28edecd30c0d89f9d02067f5a945545061db1b8c0597f",
+          "determinismReceiptSha256": "2b2061eb67df0d6c1ff0d315d0122963c76ea0e7ec8ddf67c3cc6d14c1157be7"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/pages/states.html",
+          "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html",
+          "https://p4a.xyz/states/nsw/index.html"
+        ]
+      },
+      {
+        "commit": "4094fe4c032b46328946a438d588bc0c4682f8e1",
+        "tree": "058c2854bb482ca2f0a5704323d2a01a9ddf182d",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T08:19:14Z",
+        "verifiedAt": "2026-12-15T08:23:26.807Z",
+        "scope": "Scoped 15 December 2026 Hunters Hill South Ward first-preference snapshot: the official report prints an update of 15/12/2026 11:45:32 AM, with no timezone label. It records 3443 formal votes, 53 informal and 3496 total ballot papers. Its displayed venue status is Continuing, so check-count figures can change, including decreasing. These remain progressive first preferences, with no elected result declared. The existing provisional counting guide, original candidate identities and nomination checks, voting-closed status, postal-receipt deadline and current representation are retained.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495987976",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495989798",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/history/nsw.md",
+          "content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "content/places/councils.json",
+          "content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json",
+          "content/places/qa/contract-set.json",
+          "content/places/qa/national-validation.json",
+          "content/places/qa/shared-contract-evidence.json",
+          "content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json",
+          "content/refresh-log.md",
+          "content/states/nsw.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/nsw/councils/hunters-hill/index.html",
+          "states/nsw/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495989843"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "hunters-hill-first-preferences-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495987976",
+            "id": 49495987976,
+            "headSha": "4094fe4c032b46328946a438d588bc0c4682f8e1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:19:14Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495989798",
+            "id": 49495989798,
+            "headSha": "4094fe4c032b46328946a438d588bc0c4682f8e1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:22:44Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49495989843",
+            "id": 49495989843,
+            "headSha": "4094fe4c032b46328946a438d588bc0c4682f8e1",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:18:27Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 128417,
+            "sha256": "ba26ece3ff895d8754c07af93ed4e0bf895152c9ff1532065e51aa14086b89f5"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 31964,
+            "sha256": "e567c40eaf847d988f5ec0ebffdd6a1733a25de46288659e092a02749166e832"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 1591561,
+            "sha256": "adbe117bf41bf213f00c55df816b7c4501676a5a03d597d3d6b252805000752a"
+          },
+          {
+            "path": "content/history/nsw.md",
+            "url": "https://p4a.xyz/content/history/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 31717,
+            "sha256": "0e1a0e5d1189a2c7f52ac33031991c12dd7e16353a6a0af68c47d63ae37a9363"
+          },
+          {
+            "path": "content/places/contracts/nsw-council-14100-pattern-contract.json",
+            "url": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json",
+            "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 34942,
+            "sha256": "e5a569c1cd84b5cc2fad2faeb085336eb6d8d6f1e8b4fe77ccbfa3cb890f081c"
+          },
+          {
+            "path": "content/places/councils.json",
+            "url": "https://p4a.xyz/content/places/councils.json",
+            "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/councils.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 15758401,
+            "sha256": "1bbe2adda644beb327c2124da9cf8161ac3c197366c44aff54a4c5c695faeaa2"
+          },
+          {
+            "path": "content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 31207,
+            "sha256": "325062464a084beecacf1ff3cb13bb150bf91adc58c681ffa22f1e3c6c658e5f"
+          },
+          {
+            "path": "content/places/qa/contract-set.json",
+            "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 375574,
+            "sha256": "21c67a1428b056406846bc59ba9091fa5f791428b163db3b7949d3320819caa8"
+          },
+          {
+            "path": "content/places/qa/national-validation.json",
+            "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 835004,
+            "sha256": "1e6b12ef5866c38dca7dfd0450d5249ae41b69e30bec80b5a33e8883f11061df"
+          },
+          {
+            "path": "content/places/qa/shared-contract-evidence.json",
+            "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+            "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 1375,
+            "sha256": "5db31b64f80bbd6ca84a55606daf710ba60fe0f7ad266ac5266d10b9ee975da3"
+          },
+          {
+            "path": "content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 5506,
+            "sha256": "677377062a2f3d9cac8c0e452ef6998acea06fd635ea2113e926d64449368ee2"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 156652,
+            "sha256": "a3f57f5f4d44319f909b37b78c417297ab457af6c05a48cbc75c0c4ecd895df8"
+          },
+          {
+            "path": "content/states/nsw.md",
+            "url": "https://p4a.xyz/content/states/nsw.md",
+            "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 35029,
+            "sha256": "7214ddbb823de49b68851b2f21c1cfc27adcdadf25b66e4a81a8f2de3f59468e"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 24835,
+            "sha256": "ba91269db924407560a9e8cd8861f5a43f18ceff12293cc7939e08fbf2702712"
+          },
+          {
+            "path": "docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md",
+            "url": "https://p4a.xyz/docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 1261,
+            "sha256": "8424667988a0977e898806485253cb1bf21c086f5174847d1bd8ee0019415ab0"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 102187,
+            "sha256": "ed17dda87b3e0ff419b3fd6c43279eb591b4fe2d937c9ddd884ed411b5194ded"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "b8eaa21da2d357500e7f7bda074a406997e47efc27cb7a6efee3a4a8166ce4ec"
+          },
+          {
+            "path": "states/nsw/councils/hunters-hill/index.html",
+            "url": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 178005,
+            "sha256": "92d14812efda21322b5ffc7af335fe5e0e227cbcaad26097d1f70e4ce22ae39e"
+          },
+          {
+            "path": "states/nsw/index.html",
+            "url": "https://p4a.xyz/states/nsw/index.html",
+            "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=4094fe4c032b",
+            "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=4094fe4c032b",
+            "status": 200,
+            "bytes": 51883,
+            "sha256": "a6c7516299611559349ed09ced3b75a35e3cdd4e3dc2f75c35b1daa2a3f52b55"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/places/councils.json",
+          "content/states/nsw.md"
+        ],
+        "reviewedStableIds": [
+          "nsw-council-14100"
+        ],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/places/councils.json",
+            "content/states/nsw.md"
+          ],
+          "reviewedStableIds": [
+            "nsw-council-14100"
+          ],
+          "applyOutputs": [
+            {
+              "path": "content/places/councils.json",
+              "bytes": 15758401,
+              "sha256": "1bbe2adda644beb327c2124da9cf8161ac3c197366c44aff54a4c5c695faeaa2"
+            },
+            {
+              "path": "content/places/sources/hunters-hill-first-preferences-20261215-2026-12-15.json",
+              "bytes": 5506,
+              "sha256": "677377062a2f3d9cac8c0e452ef6998acea06fd635ea2113e926d64449368ee2"
+            },
+            {
+              "path": "content/states/nsw.md",
+              "bytes": 35029,
+              "sha256": "7214ddbb823de49b68851b2f21c1cfc27adcdadf25b66e4a81a8f2de3f59468e"
+            },
+            {
+              "path": "content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json",
+              "bytes": 31207,
+              "sha256": "325062464a084beecacf1ff3cb13bb150bf91adc58c681ffa22f1e3c6c658e5f"
+            },
+            {
+              "path": "docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md",
+              "bytes": 1261,
+              "sha256": "8424667988a0977e898806485253cb1bf21c086f5174847d1bd8ee0019415ab0"
+            },
+            {
+              "path": "content/history/nsw.md",
+              "bytes": 31717,
+              "sha256": "0e1a0e5d1189a2c7f52ac33031991c12dd7e16353a6a0af68c47d63ae37a9363"
+            },
+            {
+              "path": "content/refresh-log.md",
+              "bytes": 156652,
+              "sha256": "a3f57f5f4d44319f909b37b78c417297ab457af6c05a48cbc75c0c4ecd895df8"
+            }
+          ],
+          "unitSpecSha256": "783c98f582efb549028e9cda33d70dd91297840ec1cd7c4c527243b8fb8ea8e4",
+          "unitSpecBytes": 142276,
+          "applyReceiptSha256": "aeeb711e75ed01a2f74140fc22f0720c9de0d7f653e1ba65f06b602e8a95db6a",
+          "frozenScopeSha256": "9f377c5e8c7d2c70e4c36b10c3ec626ca89e1c3467269cb63a5d081737009d61",
+          "liveProofSha256": "78cc222062cb669628ea73341d78eea20d56e708aea9ede973ca12eb7d84f735",
+          "determinismReceiptSha256": "94c68b87e4a8115e9d721fe06c2663b02243a1bba9afb44115c8533935d2c157"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/pages/states.html",
+          "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html",
+          "https://p4a.xyz/states/nsw/index.html"
+        ]
+      },
+      {
+        "commit": "c23b4840f9b0b6f3eb28290a1b14b69c55ad6dd3",
+        "tree": "2955375de6e9534b06a526c11b7e890125e99f21",
+        "deployedOn": "2026-12-15",
+        "deployedAt": "2026-12-15T08:29:19Z",
+        "verifiedAt": "2026-12-15T08:31:54.956Z",
+        "scope": "Scoped 15 December 2026 review adds two ECSA prospective-candidate briefings to the existing SA periodic-council-election note and appends the official source. Timetable, clocks, broad research status and other jurisdictions are retained.",
+        "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497623172",
+        "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497626064",
+        "liveVerification": "Every changed file matched its own committed raw blob after successful Pages, Civic and Storage workflows at that exact commit. This is delivery evidence, not visual acceptance.",
+        "verifiedPaths": [
+          "assets/state-data.js",
+          "content/history/civic-page-review-register-2026-10-17.json",
+          "content/history/national-place-review-register-2026-10-17.json",
+          "content/places/history/sa-ecsa-briefings-before-2026-12-15.json",
+          "content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json",
+          "content/refresh-log.md",
+          "content/states/sa.md",
+          "docs/releases/2026-10-17-page-and-rule-register.md",
+          "pages/states.html",
+          "sitemap.xml",
+          "states/sa/index.html"
+        ],
+        "nonBrowserChecks": {
+          "civicCI": "passed",
+          "storageCI": "passed",
+          "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497626111"
+        },
+        "postDeploymentBrowserChecks": {
+          "status": "recorded-post-live-outcome",
+          "outcome": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance."
+        },
+        "releaseName": "sa-ecsa-candidate-briefings-20261215",
+        "evidence": "content/places/sources/election-review-2026-12-15.json",
+        "note": "Prior source revision only; the later metadata revision is self-excluded.",
+        "workflowChecks": [
+          {
+            "name": "pages build and deployment",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497623172",
+            "id": 49497623172,
+            "headSha": "c23b4840f9b0b6f3eb28290a1b14b69c55ad6dd3",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:29:19Z"
+          },
+          {
+            "name": "Civic place checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497626064",
+            "id": 49497626064,
+            "headSha": "c23b4840f9b0b6f3eb28290a1b14b69c55ad6dd3",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:31:39Z"
+          },
+          {
+            "name": "Site storage checks",
+            "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49497626111",
+            "id": 49497626111,
+            "headSha": "c23b4840f9b0b6f3eb28290a1b14b69c55ad6dd3",
+            "status": "completed",
+            "conclusion": "success",
+            "updatedAt": "2026-12-15T08:28:53Z"
+          }
+        ],
+        "livePathEvidence": [
+          {
+            "path": "assets/state-data.js",
+            "url": "https://p4a.xyz/assets/state-data.js",
+            "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/assets/state-data.js?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 128891,
+            "sha256": "ed987bbf533280a54ffc62f0ec68e1b24f4611c15c276b0d221b1f6f58ff9323"
+          },
+          {
+            "path": "content/history/civic-page-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 32203,
+            "sha256": "7962eab806f653229774ea9b788b7bb89247f54df03b028abe066a274a81194d"
+          },
+          {
+            "path": "content/history/national-place-review-register-2026-10-17.json",
+            "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+            "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 1591800,
+            "sha256": "9cd521e37b0d434c53442584010075426dbdb003c038868bef1e34aef55d8182"
+          },
+          {
+            "path": "content/places/history/sa-ecsa-briefings-before-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/history/sa-ecsa-briefings-before-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/history/sa-ecsa-briefings-before-2026-12-15.json?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/places/history/sa-ecsa-briefings-before-2026-12-15.json?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 9356,
+            "sha256": "2b1bf7384aa10337779a61cd29ac7c90a41a8162cb58da5b530c896cba558eba"
+          },
+          {
+            "path": "content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json",
+            "url": "https://p4a.xyz/content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json",
+            "requestedUrl": "https://p4a.xyz/content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 2662,
+            "sha256": "edaa6b2e062ec2b4a7bc2ffea380c952abec71c5fbea363f4f0605f22da17790"
+          },
+          {
+            "path": "content/refresh-log.md",
+            "url": "https://p4a.xyz/content/refresh-log.md",
+            "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 157518,
+            "sha256": "f375551be8beffe4bee2b61e101b0bc1c91e4f09eb2e4210541f093d21b91659"
+          },
+          {
+            "path": "content/states/sa.md",
+            "url": "https://p4a.xyz/content/states/sa.md",
+            "requestedUrl": "https://p4a.xyz/content/states/sa.md?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/content/states/sa.md?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 9176,
+            "sha256": "7f6029118b53c742b330458466a842e032d51ec378618fa7f508cab11af5c253"
+          },
+          {
+            "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+            "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+            "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 25074,
+            "sha256": "4714be452d69c1ae3baab4e46b255df17fad2483dff2d3be54aaf00d90e7c589"
+          },
+          {
+            "path": "pages/states.html",
+            "url": "https://p4a.xyz/pages/states.html",
+            "requestedUrl": "https://p4a.xyz/pages/states.html?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/pages/states.html?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 102489,
+            "sha256": "962d08839331da2552c82976ae60c4a97f9a100f7f417f3dcdce1349e316d473"
+          },
+          {
+            "path": "sitemap.xml",
+            "url": "https://p4a.xyz/sitemap.xml",
+            "requestedUrl": "https://p4a.xyz/sitemap.xml?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/sitemap.xml?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 309752,
+            "sha256": "46fcad1016a5dc0aefdd83c185aa8a74eb76236e37358ed12e90908fda412288"
+          },
+          {
+            "path": "states/sa/index.html",
+            "url": "https://p4a.xyz/states/sa/index.html",
+            "requestedUrl": "https://p4a.xyz/states/sa/index.html?release=c23b4840f9b0",
+            "finalUrl": "https://p4a.xyz/states/sa/index.html?release=c23b4840f9b0",
+            "status": 200,
+            "bytes": 20324,
+            "sha256": "0d3347bd04e66b914ba1cb4ce05fde9dbe889303bbe0f1908ab4c7763c0544ef"
+          }
+        ],
+        "recordedLocalChecks": {
+          "count": 31,
+          "allPassed": true
+        },
+        "canonicalSourceTargets": [
+          "content/states/sa.md"
+        ],
+        "reviewedStableIds": [],
+        "immutableSourceBinding": {
+          "canonicalSourceTargets": [
+            "content/states/sa.md"
+          ],
+          "reviewedStableIds": [],
+          "applyOutputs": [
+            {
+              "path": "content/states/sa.md",
+              "sha256": "f945c8e3f43cadb323ee1907ac6cbb2217d25979a3c7bb41f6398c031b3c8f89",
+              "bytes": 9397
+            },
+            {
+              "path": "content/places/history/sa-ecsa-briefings-before-2026-12-15.json",
+              "sha256": "2b1bf7384aa10337779a61cd29ac7c90a41a8162cb58da5b530c896cba558eba",
+              "bytes": 9356
+            },
+            {
+              "path": "content/places/sources/sa-ecsa-candidate-briefings-2026-12-15.json",
+              "sha256": "edaa6b2e062ec2b4a7bc2ffea380c952abec71c5fbea363f4f0605f22da17790",
+              "bytes": 2662
+            },
+            {
+              "path": "content/refresh-log.md",
+              "sha256": "f375551be8beffe4bee2b61e101b0bc1c91e4f09eb2e4210541f093d21b91659",
+              "bytes": 157518
+            }
+          ],
+          "unitSpecSha256": "a49a142432ab91aefa79bf158a42ffcd61c878f0dd913375128d0a48286eec5f",
+          "unitSpecBytes": 23767,
+          "applyReceiptSha256": "ab4501be889b457742bc70b3d7a3659facfe2de82bee99b677efaa26d9174d8e",
+          "frozenScopeSha256": "02dc4254bce2ead526cc8ec1cc4422aced4cebaec334ca183db66f5c4403fbf0",
+          "liveProofSha256": "6ee5e3ecc8d01bc79dcb13186c62e377468bea8ba03b18f6414e210efb42cf12",
+          "determinismReceiptSha256": "4602449880b098cfd920201ca2b02333630981b1c2ec7a722247aee7d207f0de"
+        },
+        "affectedLivePages": [
+          "https://p4a.xyz/pages/states.html",
+          "https://p4a.xyz/states/sa/index.html"
+        ]
+      }
+    ],
+    "browserReview": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance.",
+    "metadataSelfExcluded": true,
+    "baselineContext": {
+      "date": "2026-12-15",
+      "commit": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+      "parent": "86e66ed802ed1a6cce44557dc07ffc179cce9a40",
+      "authoredByThisRun": false,
+      "checks": [
+        {
+          "name": "pages build and deployment",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49436606659",
+          "id": 49436606659,
+          "headSha": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-15T01:17:00Z"
+        },
+        {
+          "name": "Civic place checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49436609253",
+          "id": 49436609253,
+          "headSha": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-15T01:18:59Z"
+        },
+        {
+          "name": "Site storage checks",
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/49436609031",
+          "id": 49436609031,
+          "headSha": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-15T01:15:56Z"
+        }
+      ],
+      "cloudBrowser": "Outstanding: cloud browser capability unavailable; structural and HTTP checks do not certify visual acceptance.",
+      "scopeSha256": "c7c23f6be8354ee20e0e110157b3f5372727134ea03ad98f6ba29c2a54a91898",
+      "liveProofSha256": "24b062ede0b31959ed4baad94995b5cc32e1207675513bf3457352698e611c24",
+      "changedPublicFiles": 84,
+      "status": "independently-verified-incoming-baseline"
+    }
+  },
+  "preservation": {
+    "preservedRawFiles": 42,
+    "baselineTrackedEntries": 5648,
+    "outsideReleaseUnionPreserved": 5558,
+    "allUnrelatedGitObjectsPreserved": true
+  },
+  "limits": [
+    "No raw source pages, private contacts or local paths are published.",
+    "Source notices, scheduled processes, progressive results, declared outcomes and current office remain distinct.",
+    "This metadata excludes its own later deployment and makes no new browser-acceptance claim."
+  ]
+}
