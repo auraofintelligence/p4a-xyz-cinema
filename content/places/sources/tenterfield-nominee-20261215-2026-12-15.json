@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-15",
+  "reviewBaselineCommit": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+  "scope": "Tenterfield A Ward nominated candidate only.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+      "title": "Tenterfield Shire Council (A Ward) by-election - NSW Electoral Commission",
+      "openedOn": "2026-12-15",
+      "crawlAge": "today",
+      "preciseCrawlTime": null,
+      "originBodyHash": null,
+      "method": "Official web-reader extracted copy, not native-origin success.",
+      "publishedPageUpdated": "14 December 2026 at 9:00 AM",
+      "facts": {
+        "ballotName": "PETERSON Andrew",
+        "party": "Independent",
+        "status": "nominated",
+        "displayOrder": "receipt order",
+        "nominationReceiptDate": null,
+        "ballotOrder": null,
+        "finalRoster": false
+      }
+    }
+  ],
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+        "checkedUTC": "2026-12-15T07:00:27.059291+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 403,
+        "errorType": "HTTPError",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  "limits": [
+    "Native HTTP403; official reader copy crawled today.",
+    "Printed page update is not the nomination receipt date.",
+    "Receipt order is not ballot order; nominations remain open.",
+    "No personal contacts retained and no nomination submitted."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts, no page bodies, contacts or private paths.",
+  "delivery": "Source review only; build, publication, exact-commit CI and live/browser verification are recorded separately."
+}

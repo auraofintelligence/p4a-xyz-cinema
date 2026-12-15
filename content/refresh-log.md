@@ -929,3 +929,9 @@ The snapshot before this change is in content/history/vic-2026-results-before-20
 VEC completed declarations now total 79 of 88 districts, up from 54 in the incoming snapshot. The 25 additional completed declarations are dated 15 December in the official schedule. The delayed results summary remains 21 of 88 at 14 December 22:11:09; no elected-member names could be verified from the 58 pending-name district pages. Known names and unknowns, ABC projections, the Melton recount observation, current-office archives and upper-house results remain separate and unchanged.
 
 [Official VEC summary](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) · [Scoped report](../docs/releases/2026-12-15-vic-declarations.md) · [Prior complete snapshot](history/vic-results-before-79-declarations-2026-12-15.json).
+
+## 15 December 2026 - Tenterfield A Ward nominated candidate published
+
+Scoped 15 December 2026 Tenterfield A Ward nomination review: the official event page lists PETERSON Andrew as an Independent nominated candidate, displayed in receipt order. The page prints an update of 14 December 2026 at 9:00 AM, with no timezone; this does not establish the nomination receipt date or time. Nominations remain open until noon on 16 December. No final ballot order, uncontested outcome or current-office transition is inferred. Existing timetable, lodgement observations, historical contests and original checks are retained.
+
+[Official source](https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election) · [Scoped review](../docs/releases/2026-12-15-tenterfield-nominee-20261215.md) · [Prior records](places/history/tenterfield-nominee-20261215-before-2026-12-15.json).
