@@ -386,3 +386,9 @@ Scoped 14 December 2026 Hunters Hill South Ward first-preference snapshot: the o
 Scoped 15 December 2026 Tenterfield A Ward nomination review: the official event page lists PETERSON Andrew as an Independent nominated candidate, displayed in receipt order. The page prints an update of 14 December 2026 at 9:00 AM, with no timezone; this does not establish the nomination receipt date or time. Nominations remain open until noon on 16 December. No final ballot order, uncontested outcome or current-office transition is inferred. Existing timetable, lodgement observations, historical contests and original checks are retained.
 
 [Official source](https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election) · [Scoped review](../../docs/releases/2026-12-15-tenterfield-nominee-20261215.md) · [Prior records](../../content/places/history/tenterfield-nominee-20261215-before-2026-12-15.json).
+
+## 15 December 2026 - Coffs Harbour updated progressive first preferences
+
+Scoped 15 December 2026 Coffs Harbour first-preference snapshot: the official report prints an update of 15/12/2026 4:34:02 PM, with no timezone label. It records 43051 formal votes, 2869 informal and 45920 total ballot papers. Its displayed venue status is Continuing, so check-count figures can change, including decreasing. These remain progressive first preferences, with no elected result declared. The existing provisional counting guide, original candidate identities and nomination checks, voting-closed status, postal-receipt deadline and current representation are retained.
+
+[Official source](https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html) · [Scoped review](../../docs/releases/2026-12-15-coffs-harbour-first-preferences-20261215.md) · [Prior records](../../content/places/history/coffs-harbour-first-preferences-20261215-before-2026-12-15.json).
