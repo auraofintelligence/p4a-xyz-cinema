@@ -183,6 +183,12 @@ def render(page, election, link):
         receipt = datetime.fromisoformat(proposal['receiptDeadline'])
         assert receipt.utcoffset() == timedelta(hours=10)
         receipt_label = receipt.strftime('%I:%M %p').lstrip('0').lower().replace(':00', '') + ' AEST on ' + receipt.strftime('%A %d %B %Y').replace(' 0', ' ')
+        aggregate = count.get('aggregateReview')
+        count_card = f'''<article class="local-card"><h3>About {count['availableOnElectionNightApprox']:,} votes on hand</h3><p>That was ECQ’s estimate of ballots available on election night. For the number counted so far and each candidate’s total, open the ECQ results and select Redland City.</p><p>{link(page, count['source'], 'Read ECQ’s 12 December update')}</p></article>'''
+        if aggregate:
+            count_card = f'''<article class="local-card"><h3>Count reported on 14 December</h3><p>ECQ reported {count['aggregateReview']['totalVotesCounted']:,} votes counted, about {count['aggregateReview']['approximatePercentOfVoters']}% of voters, as of “Sunday” in its 14 December statement. That means the preceding Sunday, 13 December; no snapshot time or timezone is printed. This is an aggregate snapshot, with no candidate tally or declaration verified here.</p><p>ECQ’s earlier estimate of about {count['availableOnElectionNightApprox']:,} ballots available on election night remains a separate measure.</p><p>{link(page, count['aggregateReview']['sourceUrl'], 'Read ECQ’s 14 December statement')}</p></article>'''
+        support = proposal.get('postElectionSupport')
+        postal_support = (f'''<p>{escape(proposal['postElectionSupport']['summary'])}</p><p>{link(page, proposal['postElectionSupport']['sourceUrl'], 'Read the 14 December postal-vote update')} · {link(page, proposal['source'], 'Check postal voting details')}</p>''' if support else f'''<p>{link(page, proposal['source'], 'Check postal voting details')}</p>''')
         intro = f'''
 <section class="local-panel accent" id="redland-mayoral-update" aria-labelledby="election-title">
 <p class="local-kicker">Redland City · Mayoral by-election · Checked {date.fromisoformat(count['checked']):%d %B %Y}</p>
@@ -190,8 +196,8 @@ def render(page, election, link):
 <p>Voting closed at 6 pm AEST on <time datetime="{escape(bye['date'])}">12 December 2026</time>. The Electoral Commission of Queensland (ECQ) began counting first preferences that evening. It will declare the result once the outcome is certain.</p>
 <p class="local-related">{link(page, count['resultsUrl'], 'Follow the ECQ count')}{link(page, '#redland-current-candidates', 'See the candidates')}</p>
 <div class="local-grid two">
-<article class="local-card"><h3>About {count['availableOnElectionNightApprox']:,} votes on hand</h3><p>That was ECQ’s estimate of ballots available on election night. For the number counted so far and each candidate’s total, open the ECQ results and select Redland City.</p><p>{link(page, count['source'], 'Read ECQ’s 12 December update')}</p></article>
-<article class="local-card"><h3>Postal votes</h3><p>ECQ must receive completed votes by <strong><time datetime="{receipt.isoformat()}" style="white-space: normal; overflow-wrap: anywhere">{receipt_label}</time></strong>. If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.</p><p>{link(page, proposal['source'], 'Check postal voting details')}</p></article>
+{count_card}
+<article class="local-card"><h3>Postal votes</h3><p>ECQ must receive completed votes by <strong><time datetime="{receipt.isoformat()}" style="white-space: normal; overflow-wrap: anywhere">{receipt_label}</time></strong>. If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.</p>{postal_support}</article>
 </div>
 <details><summary>How the by-election began</summary>
 <p>Redland City Council confirms it received Jos Mitchell’s resignation on <time datetime="{escape(vacancy['date'])}">28 October 2026</time>. Julie Talty is Acting Mayor during the vacancy. {l('rcc-mayoral-vacancy-20261028', 'Read Council’s announcement')}.</p>

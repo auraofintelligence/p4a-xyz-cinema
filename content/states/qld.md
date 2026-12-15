@@ -85,7 +85,7 @@
       "kind": "Council by-election",
       "scope": "local-government",
       "status": "Voting closed on 12 December. ECQ is counting first preferences.",
-      "note": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain. Checked 13 December 2026.",
+      "note": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain. Checked 13 December 2026. Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,483 votes counted, about 53.82% of voters, as of “Sunday” (the preceding Sunday, 13 December, by calendar context). No clock time or timezone is printed for that snapshot. Counting continues and a declaration is expected most likely after the 22 December postal-return cutoff. No candidate tally, declaration or current-office transition was verified. The earlier approximate 69,000 ballots available on election night is retained separately; it is not the number counted. Candidate certification checks and existing timetable instants retain their original evidence. The same 14 December statement advertises hand-delivery of completed postal votes at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these hours and no live opening or ballot acceptance was tested.",
       "source": "https://results.elections.qld.gov.au/",
       "nominationDeadline": null,
       "timingStatus": "confirmed",

@@ -935,3 +935,9 @@ VEC completed declarations now total 79 of 88 districts, up from 54 in the incom
 Scoped 15 December 2026 Tenterfield A Ward nomination review: the official event page lists PETERSON Andrew as an Independent nominated candidate, displayed in receipt order. The page prints an update of 14 December 2026 at 9:00 AM, with no timezone; this does not establish the nomination receipt date or time. Nominations remain open until noon on 16 December. No final ballot order, uncontested outcome or current-office transition is inferred. Existing timetable, lodgement observations, historical contests and original checks are retained.
 
 [Official source](https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election) · [Scoped review](../docs/releases/2026-12-15-tenterfield-nominee-20261215.md) · [Prior records](places/history/tenterfield-nominee-20261215-before-2026-12-15.json).
+
+## 15 December 2026 - Redland dated aggregate-count snapshot
+
+Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,483 votes counted, about 53.82% of voters, as of “Sunday” (the preceding Sunday, 13 December, by calendar context). No clock time or timezone is printed for that snapshot. Counting continues and a declaration is expected most likely after the 22 December postal-return cutoff. No candidate tally, declaration or current-office transition was verified. The earlier approximate 69,000 ballots available on election night is retained separately; it is not the number counted. Candidate certification checks and existing timetable instants retain their original evidence. The same 14 December statement advertises hand-delivery of completed postal votes at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these hours and no live opening or ballot acceptance was tested.
+
+[Review and sources](../docs/releases/2026-12-15-redland-aggregate-count-20261215.md).

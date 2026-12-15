@@ -1,7 +1,7 @@
 {
   "place": "Redland City",
   "checked": "2026-11-18",
-  "changed": "2026-12-13",
+  "changed": "2026-12-15",
   "timezone": "Australia/Brisbane",
   "general": {
     "title": "Next scheduled council election",
@@ -276,6 +276,15 @@
         "publisher": "ECQ",
         "checked": "2026-12-13",
         "supports": "Progressive results portal. No candidate tally copied."
+      },
+      {
+        "id": "election-review-redland-aggregate-count-20261215",
+        "title": "ECQ Redland count continues, statement dated 14 December 2026",
+        "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "publisher": "Electoral Commission of Queensland",
+        "published": "2026-12-14",
+        "checked": "2026-12-15",
+        "supports": "Dated aggregate-count snapshot, expectation for a later declaration and advertised post-election weekday postal-vote hand-delivery; candidate tallies and office remain unverified."
       }
     ],
     "postalVotingProposal": {
@@ -677,9 +686,25 @@
         "nativeAccessOutcome": "DNS lookup failed before HTTP; no origin response observed",
         "advertisedHoursOnly": true,
         "liveOpenStatusVerified": false
+      },
+      "postElectionSupport": {
+        "checked": "2026-12-15",
+        "sourceId": "election-review-redland-aggregate-count-20261215",
+        "sourceUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "published": "2026-12-14",
+        "purpose": "Hand-delivery of completed postal votes after election day",
+        "address": "233 Middle St, Cleveland",
+        "days": "weekdays",
+        "opens": "10:00",
+        "closes": "14:00",
+        "timezone": null,
+        "advertisedHoursOnly": true,
+        "officeOrBallotAcceptanceTested": false,
+        "liveOpenStatusVerified": false,
+        "summary": "ECQ’s 14 December statement says completed postal votes can be handed to the Returning Officer at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these advertised hours; live opening and ballot acceptance were not tested."
       }
     },
-    "presentationUpdated": "2026-12-13",
+    "presentationUpdated": "2026-12-15",
     "publicLinksReview": {
       "checked": "2026-11-09",
       "scope": "Julie Council profile opened; Rowanne Council profile verified via Council indexed page, direct fetch 403. Campaign URLs supplied by site owner; direct access unavailable and identity/content not independently verified. No nomination status or announcement dates changed."
@@ -692,12 +717,33 @@
       "sourceId": "ecq-redland-candidates-20261119-final-noon"
     },
     "counting": {
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "started": "2026-12-12",
       "stage": "preliminary",
       "availableOnElectionNightApprox": 69000,
       "resultsUrl": "https://results.elections.qld.gov.au/",
-      "source": "https://www.ecq.qld.gov.au/media-and-communication/2026-media-statements"
+      "source": "https://www.ecq.qld.gov.au/media-and-communication/2026-media-statements",
+      "aggregateReview": {
+        "checked": "2026-12-15",
+        "sourceId": "election-review-redland-aggregate-count-20261215",
+        "sourceUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "published": "2026-12-14",
+        "statementTitle": "Count continues for the Redland City Council",
+        "asOf": {
+          "printed": "As of Sunday",
+          "calendarDate": "2026-12-13",
+          "dateBasis": "Sunday immediately before the statement dated Monday 14 December 2026; no printed clock time.",
+          "time": null,
+          "timezone": null
+        },
+        "stage": "preliminary",
+        "totalVotesCounted": 68483,
+        "approximatePercentOfVoters": 53.82,
+        "candidateTalliesVerified": false,
+        "declaredWinner": null,
+        "currentOfficeTransitionVerified": false,
+        "declarationExpectation": "ECQ says a declaration will most likely follow the 22 December postal-return cutoff; this is an expectation, not a confirmed declaration date."
+      }
     }
   },
   "refreshTriggers": [
@@ -708,5 +754,5 @@
     "New candidate acceptance, withdrawal or declaration",
     "Election day reached; verify status and results"
   ],
-  "reviewScope": "13 December count and postal receipt update. Candidate checks and the ordinary election retain their original dates."
+  "reviewScope": "15 December review of the 14 December statement: aggregate count as of the preceding Sunday and advertised post-election postal-vote hand-delivery. Candidate checks, prior assistance history, office records, ordinary election and existing timetable instants retain their original dates."
 }

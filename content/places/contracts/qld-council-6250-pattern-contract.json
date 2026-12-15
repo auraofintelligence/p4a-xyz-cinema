@@ -34,7 +34,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-13"
+      "2026-12-15"
     ]
   },
   "routes": [
@@ -95,7 +95,8 @@
           "ecq-redland-candidates-20261118-evening",
           "ecq-redland-candidates-20261119-final-noon",
           "election-review-redland-postal-assistance-20261212",
-          "election-review-redland-count-20261213"
+          "election-review-redland-count-20261213",
+          "election-review-redland-aggregate-count-20261215"
         ],
         "boundaryEdition": "Current Queensland administrative local-government boundary service snapshot, retrieved 17 October 2026",
         "representatives": [
@@ -558,7 +559,7 @@
             "kind": "by-election",
             "status": "Voting closed on 12 December. ECQ is counting first preferences.",
             "date": "2026-12-12",
-            "dateBasis": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain.",
+            "dateBasis": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain. Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,483 votes counted, about 53.82% of voters, as of “Sunday” (the preceding Sunday, 13 December, by calendar context). No clock time or timezone is printed for that snapshot. Counting continues and a declaration is expected most likely after the 22 December postal-return cutoff. No candidate tally, declaration or current-office transition was verified. The earlier approximate 69,000 ballots available on election night is retained separately; it is not the number counted. Candidate certification checks and existing timetable instants retain their original evidence. The same 14 December statement advertises hand-delivery of completed postal votes at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these hours and no live opening or ballot acceptance was tested.",
             "timezone": "Australia/Brisbane",
             "sourceUrl": "https://results.elections.qld.gov.au/",
             "candidates": [
@@ -734,7 +735,44 @@
               "advertisedHoursOnly": true,
               "liveOpenStatusVerified": false
             },
-            "countStage": "preliminary"
+            "countStage": "preliminary",
+            "countReview": {
+              "checked": "2026-12-15",
+              "sourceId": "election-review-redland-aggregate-count-20261215",
+              "sourceUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+              "published": "2026-12-14",
+              "statementTitle": "Count continues for the Redland City Council",
+              "asOf": {
+                "printed": "As of Sunday",
+                "calendarDate": "2026-12-13",
+                "dateBasis": "Sunday immediately before the statement dated Monday 14 December 2026; no printed clock time.",
+                "time": null,
+                "timezone": null
+              },
+              "stage": "preliminary",
+              "totalVotesCounted": 68483,
+              "approximatePercentOfVoters": 53.82,
+              "candidateTalliesVerified": false,
+              "declaredWinner": null,
+              "currentOfficeTransitionVerified": false,
+              "declarationExpectation": "ECQ says a declaration will most likely follow the 22 December postal-return cutoff; this is an expectation, not a confirmed declaration date."
+            },
+            "postElectionPostalSupport": {
+              "checked": "2026-12-15",
+              "sourceId": "election-review-redland-aggregate-count-20261215",
+              "sourceUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+              "published": "2026-12-14",
+              "purpose": "Hand-delivery of completed postal votes after election day",
+              "address": "233 Middle St, Cleveland",
+              "days": "weekdays",
+              "opens": "10:00",
+              "closes": "14:00",
+              "timezone": null,
+              "advertisedHoursOnly": true,
+              "officeOrBallotAcceptanceTested": false,
+              "liveOpenStatusVerified": false,
+              "summary": "ECQ’s 14 December statement says completed postal votes can be handed to the Returning Officer at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these advertised hours; live opening and ballot acceptance were not tested."
+            }
           }
         ],
         "coverageNotes": [

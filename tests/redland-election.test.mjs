@@ -104,7 +104,24 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
     const html = await readFile(new URL('../states/qld/councils/redland/' + route, import.meta.url), 'utf8');
     assert.doesNotMatch(html, /data-redland-milestone|redland-election-clock|possible elections/);
     assert.ok(html.includes('Counting is underway'));
-    assert.ok(html.includes('About 69,000 votes'));
+    const count = data.byElection.counting;
+    const available = Number(count.availableOnElectionNightApprox).toLocaleString('en-AU');
+    const aggregate = count.aggregateReview;
+    if (aggregate) {
+      const dateLabel = value => new Intl.DateTimeFormat('en-AU', {day:'numeric',month:'long',timeZone:'UTC'}).format(new Date(value + 'T00:00:00Z'));
+      const published = dateLabel(aggregate.published);
+      assert.ok(html.includes('Count reported on ' + published));
+      assert.ok(html.includes(Number(aggregate.totalVotesCounted).toLocaleString('en-AU') + ' votes counted'));
+      assert.ok(html.includes('about ' + aggregate.approximatePercentOfVoters + '% of voters'));
+      assert.ok(html.includes('its ' + published + ' statement'));
+      if (aggregate.asOf.calendarDate) assert.ok(html.includes(dateLabel(aggregate.asOf.calendarDate)));
+      assert.ok(html.includes('about ' + available + ' ballots available on election night'));
+      assert.ok(html.includes('separate measure'));
+      if (aggregate.asOf.time === null && aggregate.asOf.timezone === null) assert.ok(html.includes('no snapshot time or timezone is printed'));
+      if (aggregate.candidateTalliesVerified === false) assert.ok(html.includes('no candidate tally or declaration verified here'));
+    } else {
+      assert.ok(html.includes('About ' + available + ' votes'));
+    }
     assert.ok(html.includes('5 pm AEST on Tuesday 22 December 2026'));
     assert.ok(html.includes('<time datetime="' + data.byElection.postalVoting.receiptDeadline + '" style="white-space: normal; overflow-wrap: anywhere">'));
     assert.ok(html.includes(data.byElection.counting.resultsUrl));
