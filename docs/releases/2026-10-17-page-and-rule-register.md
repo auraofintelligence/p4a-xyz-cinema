@@ -1,6 +1,6 @@
 # Pages and rules review register
 
-Updated 2026-12-14, Australia/Brisbane. This records the pages built in this local pass and the existing entry pages updated to reach them. Source research dates remain separate.
+Updated 2026-12-15, Australia/Brisbane. This records the pages built in this local pass and the existing entry pages updated to reach them. Source research dates remain separate.
 
 ## The local journey
 
@@ -56,7 +56,7 @@ These were updated, rather than newly created.
 | [Maps and places](../../pages/maps.html) | 2026-10-23 | Shared visitor navigation: prominent maps, electorate/council/federal choices and reciprocal routes; no factual source-date refresh. |
 | [Find your way around](../../pages/site-map.html) | 2026-10-23 | Reviewed the national place directory, all public routes and readable sitemap for focused publication. Origins, music and imagination retains its existing group identity and membership. Source observation dates remain unchanged. |
 | [Victoria electorate and council atlas](../../states/vic/map/index.html) | 2026-12-07 | 2026 Victorian results: dated projected seats, official counting status, verified Premier and explicit pre-election archives. Related entry links updated. |
-| [Victoria 2026 candidate directory](../../states/vic/election/index.html) | 2026-12-14 | ABC projects all 88 Assembly seats. VEC records 12 completed district declarations and no final regions. Four member names await verification. VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 December snapshot. Individual result pages verify the nine new elected names and supply four names that were previously null. All thirteen completed declarations are dated 14 December in the official schedule. Council regions remain 0 of 8 declared. ABC projections and pre-election officeholder archives stay separate. |
+| [Victoria 2026 candidate directory](../../states/vic/election/index.html) | 2026-12-15 | The VEC completed schedule lists 54 districts. The district results identify 21 elected members. All eight regions remain in progress. |
 | [Public Noticeboard Builder](../../pages/noticeboard-contract-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
 | [Local Markdown builders](../../pages/p4a-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
 | [Private Civic Profile Builder](../../pages/private-civic-profile-builder.html) | 2026-11-02 | Removed private/excluded-material entry prompts and generated sections. Markdown includes only chosen content; legacy omitted fields are not exported and other saved draft fields are preserved. |
@@ -69,7 +69,7 @@ These were updated, rather than newly created.
 | [pages/test-store1.html](../../pages/test-store1.html) | 2026-11-02 | Corrected an operational payment claim: checkout is disabled in this design demo; proposed Stripe design is distinct. |
 | [Gear store proposal](../../pages/gear-store.html) | 2026-11-02 | Qualified the AEC membership threshold for non-parliamentary parties and enrolled members. |
 | [pages/treaty-atlas.html](../../pages/treaty-atlas.html) | 2026-11-02 | Clarified historical treaty-count uncertainty and the current DFAT treaty-action database scope. |
-| [index.html](../../index.html) | 2026-12-14 | ABC projects all 88 Assembly seats. VEC records 12 completed district declarations and no final regions. Four member names await verification. VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 December snapshot. Individual result pages verify the nine new elected names and supply four names that were previously null. All thirteen completed declarations are dated 14 December in the official schedule. Council regions remain 0 of 8 declared. ABC projections and pre-election officeholder archives stay separate. |
+| [index.html](../../index.html) | 2026-12-15 | The VEC completed schedule lists 54 districts. The district results identify 21 elected members. All eight regions remain in progress. |
 
 ## Rules and versions
 

@@ -311,3 +311,11 @@ VEC now confirms 21 of 88 districts declared, up from 12 in the incoming 14 Dece
 Scoped 14 December 2026 Baird Ward review: the VEC explicitly states nominations are open until noon 22 December and ballot-pack redirection applications have closed. This is a positive source confirmation, not a clock-only closure. Large-print or braille registrations retain the previously recorded 15 December 5 pm cutoff with no printed timezone. Original nomination instants, source checks, candidates, election timing and earlier information-session observations remain.
 
 [Official source](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election) · [Scoped review](../../docs/releases/2026-12-14-baird-status-20261214.md) · [Prior records](../../content/places/history/baird-status-20261214-before-2026-12-14.json).
+
+## Victoria count update, 15 December 2026
+
+The [completed VEC schedule](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) adds 33 districts to the 21 previously recorded. There are 54 completed declarations and 34 outstanding. The [district summary](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [region summary](https://www.vec.vic.gov.au/results/2026-results/region-election-page) still show 14 December at 22:11:09 with 21 named Assembly members and zero declared regions. The 33 district results were checked individually. No names were inferred. [ABC reported the Melton recount request was declined](https://www.abc.net.au/news/2026-12-14/one-nation-matthew-katselis-refused-recount-vic-election-melton/107498982).
+
+[ABC projections](https://www.abc.net.au/news/elections/vic/2026/results) at 10:35 am AEDT remain Coalition 74, Greens 9, Labor 3, One Nation 2 and Others 0. All 88 seats are projected with 91.2% counted. Official counting continues.
+
+The snapshot before this change is in content/history/vic-2026-results-before-2026-12-15.json. Only the home, Victoria, election and 33 affected district result panels changed. Earlier officeholders, candidate history, map boundaries and source dates are preserved. Cloud browser verification is outstanding.

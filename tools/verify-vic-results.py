@@ -54,6 +54,8 @@ for name in paths:
     page = (ROOT / name).read_text(encoding='utf-8')
     declared = next((item for item in data['assembly']['declaredDistricts'] if item['page'] == name), None)
     if declared:
+        if declared.get('recountNote'):
+            assert declared['recountSource'] in page and declared['recountNote'] in unescape(page)
         if not declared['elected']:
             assert declared['party'] is None and declared['declarationSource'] in page
         assert (declared['elected'] or 'Declaration completed') in unescape(page) and declared['source'] in page, name

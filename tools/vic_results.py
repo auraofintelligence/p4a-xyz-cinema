@@ -34,16 +34,18 @@ def checked_label(value=None):
 def district_declaration(page):
     for item in load()['assembly'].get('declaredDistricts', []):
         if item['page'] == page:
+            recount = (f'<a href="{escape(item["recountSource"], quote=True)}">{escape(item["recountNote"])}</a> '
+                       if item.get('recountNote') else '')
             if not item['elected']:
                 return (f'<p class="vr-declaration"><strong>Declaration completed {checked_label(item["declaredOn"])}.</strong> '
                         f'<a href="{item["declarationSource"]}">VEC declaration schedule</a>. '
                         f'The <a href="{item["source"]}">district results</a> available at this check did not yet name the elected member. '
-                        f'Result checked {checked_label(item["checked"])}. Earlier representation below remains an archive.</p>')
+                        f'{recount}Result checked {checked_label(item["checked"])}. Earlier representation below remains an archive.</p>')
             declared = date.fromisoformat(item['declaredOn'])
             return (f'<p class="vr-declaration"><strong>2026 declared result: {escape(item["elected"])} '
                     f'({escape(item["party"])}).</strong> Declared {declared.day} {declared:%B %Y}. '
                     f'<a href="{escape(item["source"], quote=True)}">Official VEC district result</a>. '
-                    f'Result checked {checked_label(item["checked"])}. Earlier representation below remains an archive.</p>')
+                    f'{recount}Result checked {checked_label(item["checked"])}. Earlier representation below remains an archive.</p>')
     return ''
 
 
@@ -64,11 +66,11 @@ def results_html(compact=False):
     in_doubt = ('<p>Still in doubt in ABC projections: ' + escape(', '.join(a['inDoubtDistricts'])) + '.</p>') if a.get('inDoubtDistricts') else ''
     schedule = (f'<a href="{sources["declarations"]}">VEC completed declarations</a>')
     lag = (f'<p>The VEC district summary dated {escape(a["officialUpdated"])} lists {a["summaryDeclared"]} declarations. '
-           'The newer schedule includes additional districts. We will add elected members as the VEC publishes their names.</p>'
+           f'The newer schedule includes {a["declared"] - a["summaryDeclared"]} more districts. We will add elected members as the VEC publishes their names.</p>'
            if a.get('summaryDeclared', a['declared']) < a['declared'] else '')
     detail = '' if compact else (
         '<div class="vr-official"><article><h3>Official lower-house count</h3>'
-        f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> on the {schedule} list as checked {checked_label()}.</p>{lag}'
+        f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> on the {schedule} list as checked {checked_label()}. That leaves {a["totalSeats"] - a["declared"]} districts outstanding.</p>{lag}'
         f'<p><a href="{sources["assembly"]}">VEC district results</a></p>' + declaration_list + '</article>'
         '<article><h3>Upper house: counting continues</h3>'
         f'<p><strong>{c["regionsCounting"]} regions counting · {c["regionsDeclared"]} declared/final.</strong> The 40 Council seats are separate from the Assembly tally. Final party seat totals are not yet verified here.</p>'
