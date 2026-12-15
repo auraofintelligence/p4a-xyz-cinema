@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-15",
+  "reviewBaselineCommit": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+  "scope": "VEC completed declaration schedule only; retain delayed result-summary and member uncertainty.",
+  "nativeAccess": {
+    "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+        "checkedUTC": "2026-12-15T07:00:27.731001+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+        "bytes": 159047,
+        "sha256": "99d4a44e413c8ebff5ba25b3af4ebe6ae21c6a30998144c8fc1e411cb82e83b0",
+        "contentType": "text/html; charset=utf-8",
+        "title": "Declaration schedule | Victorian Electoral Commission"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "checkedUTC": "2026-12-15T07:00:27.788442+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "bytes": 448906,
+        "sha256": "7253ffd7b0d64e0d0816f1e2b960a03755bab85f40d7126d39dfc091b5d6ab9d",
+        "contentType": "text/html; charset=utf-8",
+        "title": "District election page | Victorian Electoral Commission"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "checkedUTC": "2026-12-15T07:00:27.794442+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "bytes": 191381,
+        "sha256": "88c3e0a47f23f1dac4f2fe9573b393fef2e9d92ab6d6134a0303b8d30f51cfdd",
+        "contentType": "text/html; charset=utf-8",
+        "title": "Region results 2026 | Victorian Electoral Commission"
+      }
+    ],
+    "districtPages": [
+      {
+        "district": "Kalkallo",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.305957+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148948,
+        "sha256": "8df1973730ce9bba7172ea98875980d8aadc981fa1251abb7eb284a887e4fb87",
+        "title": "Kalkallo election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:46 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bass",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.322076+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150129,
+        "sha256": "dd7b6bf8de128e02999b054370ebd9cd1b687e0987f1fa4d60e23557dd0610c5",
+        "title": "Bass District results | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:36 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Pascoe Vale",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.344085+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151522,
+        "sha256": "1fbe691d6f114175099230998a17be85b38cb02e5d4d5868031ab74b4f77b57e",
+        "title": "Pascoe Vale election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:57 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Carrum",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.370858+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148952,
+        "sha256": "4e5e99b13081a97d0684a6840543671a44eb531d25c36cfb43f80f2495d9f88e",
+        "title": "Carrum election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:39 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Northcote",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.392864+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151441,
+        "sha256": "df3f56c7fcc11148e0e3413a0640f819c106010fbf6052f90f2cf0ab40bd3f0f",
+        "title": "Northcote election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:55 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Albert Park",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.410045+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150374,
+        "sha256": "c34b4f130ef9ddae72718a84e829e80c9e12db68eabcf0b1ce6493f75f17e302",
+        "title": "Albert Park election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:35 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Tarneit",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.436052+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150330,
+        "sha256": "d80d396e83f1e745b99d41a99e31e78f6a8eb1a7ab2de2dc60f005be6686a0e3",
+        "title": "Tarneit election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:11:04 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Evelyn",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.459783+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150310,
+        "sha256": "5a64c9b605024ac8250331d9b838e53f60eaf1320859644a0324800aecc15aca",
+        "title": "Evelyn election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:42 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Ivanhoe",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.705000+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 152116,
+        "sha256": "655e5b76c240462cf1d10df97fd9ef81d68df48a9ef63c0a263c548f93e92d1d",
+        "title": "Ivanhoe election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:46 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Euroa",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results",
+        "checkedUTC": "2026-12-15T07:02:23.796275+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150282,
+        "sha256": "ff09cfe469ad6893ec322f7ef4a8f7c50b6f6e7923546d1907f38dcd889a4293",
+        "title": "Euroa election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:42 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Gippsland East",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.005857+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150522,
+        "sha256": "618fa65ed94ff54f0047ca7a331a0dafc7a1708a35ac93f7c3b926b392c30b6e",
+        "title": "Gippsland East election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:43 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Macedon",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.027652+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149263,
+        "sha256": "8bbf0c5f9f49ed4a58dba33e3a3ebf4ae94e32b1743d0bbec5da4cf46ea02887",
+        "title": "Macedon election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:48 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Prahran",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.034657+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 152387,
+        "sha256": "c51839b1abb244ef63a379bde4afd7b1f52ea8589e43b7d930100d48589c8ff0",
+        "title": "Prahran election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:58 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Thomastown",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.138587+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148342,
+        "sha256": "8be3210cb2f2f41eb732a057f4abc970405c69ae27a20baf6260a9061a4b3394",
+        "title": "Thomastown election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:11:05 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Dandenong",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.219857+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149017,
+        "sha256": "77fb7b3dba8510fb70acd7b9a623808e0e7e454fd19727bc9625a254ef905849",
+        "title": "Dandenong election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:39 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Essendon",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.287033+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148872,
+        "sha256": "85f1135958dd5a698e0e09c847715c5421959954933257fb9cbef67de8e6a875",
+        "title": "Essendon election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:41 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Hastings",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.464909+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150585,
+        "sha256": "05149834442cf9fe5c872477e10197bd9e86135ab4f3f19513377caca31b8776",
+        "title": "Hastings District results | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:45 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Geelong",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.541554+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148927,
+        "sha256": "f7e54a5874e76a240da32a049cb6a8eedee0d290927910912de51d20a00da05a",
+        "title": "Geelong election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:43 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Eildon",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.614866+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150601,
+        "sha256": "055b62c1f2795285f53d414c6770fefbd1092e521bb095dd73f5567570886fff",
+        "title": "Eildon election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:40 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Pakenham",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.754143+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151389,
+        "sha256": "e575035e34bb61b616584bd62f2e55fefb193dac4f16e24e43bdbd211b82da7d",
+        "title": "Pakenham election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:57 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Box Hill",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.773700+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148911,
+        "sha256": "58fdbbc6f5aae78ed92d623c6b4606e4675b4f8edf8daac60c8a3e21091c11f1",
+        "title": "Box Hill election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:38 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Frankston",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.923357+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149968,
+        "sha256": "a4b129650dc1e3224feca1304437da7fe8ac6738249e70594d19839529581c6b",
+        "title": "Frankston election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:43 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Narre Warren South",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results",
+        "checkedUTC": "2026-12-15T07:02:24.932364+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149250,
+        "sha256": "b14d48b0fedaf93390d056fa5af46d0d3d79ba601a606cf225194b5fa1668985",
+        "title": "Narre Warren South election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:53 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Nepean",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.054138+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151095,
+        "sha256": "7f94d81a65c3d74aedd0039f56eac6ba09226a1af2dc0e2689a1d6d200fa6f07",
+        "title": "Nepean election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:54 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Ovens Valley",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.116217+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151179,
+        "sha256": "68fc7036c70255d335e4393ad808da8fc99bdc4972ea64c024d1d628353b5a47",
+        "title": "Ovens Valley election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:56 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Morwell",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.189136+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150320,
+        "sha256": "cebc7a07e8e82329a0e0266e1982c32bba65024ab35375c87a2d6996c9fff607",
+        "title": "Morwell election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:52 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Wendouree",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.266832+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148652,
+        "sha256": "c40baf8bf09c215d130e4fd18d4613798c1e1ba894d99a743b974fb0f3ef5a81",
+        "title": "Wendouree election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:11:06 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bentleigh",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.339378+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148283,
+        "sha256": "573319e0f969e8366452f9830036320a017a88cd6c2705f522154c010f0db0f8",
+        "title": "Bentleigh election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:38 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Polwarth",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.444497+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150347,
+        "sha256": "dc031b1dd9bba0ab1d670efccc6c090eee56589e1bd0af84c115c756f3c2867c",
+        "title": "Polwarth election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:58 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Murray Plains",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.583711+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150588,
+        "sha256": "e63f052c5a1462bb23d0e4d0a3fb9b7e0a3dde6892cd8ac5fafcfe70b3dd187c",
+        "title": "Murray Plains election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:52 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bendigo West",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.621245+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148724,
+        "sha256": "dee1a6a9aeaa05e7787551d92a0899d37247bc282ff7d33149c95d35f6d4f933",
+        "title": "Bendigo West election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:38 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Laverton",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.699793+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149314,
+        "sha256": "de70c7c7085d5ef9b661b3cf06a99ed4c63507fc3894e039140cd870a3d1d781",
+        "title": "Laverton election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:47 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Clarinda",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.871979+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148848,
+        "sha256": "8bcc387f25679ab80b3df1a6e8a3dcbf4eceff821670e455039e755cff150d80",
+        "title": "Clarinda election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:40 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Monbulk",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.874979+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148587,
+        "sha256": "96d428dc56393a091428f248f311fd28e74b216715bd4c6403af5e2996865901",
+        "title": "Monbulk election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:50 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Narre Warren North",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results",
+        "checkedUTC": "2026-12-15T07:02:25.893985+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149305,
+        "sha256": "6063415b7e01bb84177936ed7db6104369ad8b94ad887b5999e2d472b11077c1",
+        "title": "Narre Warren North election results 2026  | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:53 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Niddrie",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.075968+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149981,
+        "sha256": "a742817f98e7e51a420d9b82381f14723eb84aaa9c69e29353011de498e2d98c",
+        "title": "Niddrie election results 2026  | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:54 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Cranbourne",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.150525+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149046,
+        "sha256": "243375a034edc8d300b4b12360423ad46e4fc3820559aa152aaa5a87ce2030a8",
+        "title": "Cranbourne election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:39 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Glen Waverley",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.224130+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148709,
+        "sha256": "26d451dfc60855d6ab35bbe4bc5768533c21ac688056a489809457ce045fd455",
+        "title": "Glen Waverley election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:44 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Greenvale",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.334288+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149254,
+        "sha256": "27210b4e3a649acceb60fec29da4673766032ffb125a69ef79561f39128c24ec",
+        "title": "Greenvale election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:45 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Eltham",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.436304+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150303,
+        "sha256": "7844533b7e6964d432b73a9854adeef33edd43b7947fa45490c280bc80e6fba6",
+        "title": "Eltham election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:40 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Richmond",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.568951+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151309,
+        "sha256": "8ae65b808ad3e42bfb3d17ec99ddd1f67cc7fdfc70a1a2e8596dd5ae61065e5f",
+        "title": "Richmond election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:59 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Melton",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.653822+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149530,
+        "sha256": "c63deaf85b2dfb26b7a6f7493f0d2cc223cef004b005e66b652c65a5d266fc8f",
+        "title": "Melton election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:49 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Eureka",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.697853+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148847,
+        "sha256": "7ffe47596f48dbe07bf365b5c53e2fe5db21676b96aad94da8fdbda263f4e4e8",
+        "title": "Eureka election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:41 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Mulgrave",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.770918+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148973,
+        "sha256": "45c57056a718b70f7f8f659b765e0f38a8fc742ed7bec0f73fbecc52b719e0bc",
+        "title": "Mulgrave election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:52 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Lara",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.845648+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 148875,
+        "sha256": "feb28e1e9f53ed381dbcfe7e079533acf8ac064ad8e804f1940a480a557a9c06",
+        "title": "Lara election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:47 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "South Barwon",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.964854+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149041,
+        "sha256": "1ec80789f557ffcaf5258b3e50901cacb04df355c355dd94db37ed7fcac44bd4",
+        "title": "South Barwon election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:11:02 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Broadmeadows",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results",
+        "checkedUTC": "2026-12-15T07:02:26.969367+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149736,
+        "sha256": "b0a04fb5fd57c3d5de0531b03cf876fdff13e782f7ec7e8cfd1af354e71112c3",
+        "title": "Broadmeadows election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:38 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Narracan",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.095479+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149983,
+        "sha256": "208216dd52546b213e36d0b4773b2797f69904547b5b6eac1ee818be6bb4886e",
+        "title": "Narracan election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:53 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Shepparton",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.165903+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151064,
+        "sha256": "ee1aaadd6ee6c9ecb3b94efc109c9b5a02e28d8d971675891126a7ad1dc30f39",
+        "title": "Shepparton election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:11:01 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Footscray",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.291213+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151331,
+        "sha256": "7ede2829eb15fa30a44aa0a028e3f6aec3b478bfa69e2bbd70859835be6aca9c",
+        "title": "Footscray election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:42 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Preston",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.386787+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151699,
+        "sha256": "ceafadd2a2a5e9cb5c807e9595210f28239fbd7190d912dc0b7dfef63f03da7b",
+        "title": "Preston election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:59 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Mordialloc",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.451375+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149079,
+        "sha256": "9fb1113ab48ea192e5f857216869d04d57e9e31535be28126d9c85eeb453e250",
+        "title": "Mordialloc election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:51 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Benambra",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.529442+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151016,
+        "sha256": "f95cfd17a75567cce759fd06231fa56490a574177c042d7b60854f5a987a9382",
+        "title": "Benambra election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:37 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bendigo East",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.595332+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149391,
+        "sha256": "632eb4278c031cbf6f0938276b4aea97ca60340fc493227f047e931204c0fc52",
+        "title": "Bendigo East election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:37 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bellarine",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.671393+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149196,
+        "sha256": "e05499cdc2c32ec7b6c80434c44d0534e1c45bfd6ba81644f6a0ac8372b73ed8",
+        "title": "Bellarine election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:36 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Brunswick",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.748158+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 150673,
+        "sha256": "0685896c3243d4a98c6d809aa0279f3c27663f7e95ec6af12fb3092ab4c8db93",
+        "title": "Brunswick election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:38 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Melbourne",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.826204+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 151060,
+        "sha256": "f18b5053626b236c82702f68f4f6ab9f666f82c5ec139707be2cab834c2e2df1",
+        "title": "Melbourne election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:49 These results are provisional . We"
+        ]
+      },
+      {
+        "district": "Bayswater",
+        "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results",
+        "checkedUTC": "2026-12-15T07:02:27.973472+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 200,
+        "bytes": 149186,
+        "sha256": "fae61797db302b585befb8780934fdbf7ff04d1b68b20d4da39ca76e3ce01faa",
+        "title": "Bayswater election results 2026 | Victorian Electoral Commission",
+        "electedStatements": [],
+        "update": [
+          "Last updated: Monday, 14 December 2026 22:10:36 These results are provisional . We"
+        ]
+      }
+    ]
+  },
+  "facts": {
+    "completedDeclarations": 79,
+    "newCompletedDeclarations": [
+      {
+        "district": "Kalkallo",
+        "printedTimeAndDate": "4 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Bass",
+        "printedTimeAndDate": "3:30 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Pascoe Vale",
+        "printedTimeAndDate": "3:30 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Carrum",
+        "printedTimeAndDate": "3 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Northcote",
+        "printedTimeAndDate": "3 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Albert Park",
+        "printedTimeAndDate": "3 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Tarneit",
+        "printedTimeAndDate": "3 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Evelyn",
+        "printedTimeAndDate": "3 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Ivanhoe",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Euroa",
+        "printedTimeAndDate": "2:45 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Gippsland East",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Macedon",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Prahran",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Thomastown",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Dandenong",
+        "printedTimeAndDate": "2:30 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Essendon",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Hastings",
+        "printedTimeAndDate": "2 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Geelong",
+        "printedTimeAndDate": "1 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Eildon",
+        "printedTimeAndDate": "1:30 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Pakenham",
+        "printedTimeAndDate": "1 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Box Hill",
+        "printedTimeAndDate": "1 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Frankston",
+        "printedTimeAndDate": "1 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Narre Warren South",
+        "printedTimeAndDate": "11:30 am, Tuesday 15 December"
+      },
+      {
+        "district": "Nepean",
+        "printedTimeAndDate": "12 pm, Tuesday 15 December"
+      },
+      {
+        "district": "Ovens Valley",
+        "printedTimeAndDate": "12 pm, Tuesday 15 December"
+      }
+    ],
+    "completedScheduleDistricts": [
+      "Kalkallo",
+      "Bass",
+      "Pascoe Vale",
+      "Carrum",
+      "Northcote",
+      "Albert Park",
+      "Tarneit",
+      "Evelyn",
+      "Ivanhoe",
+      "Euroa",
+      "Gippsland East",
+      "Macedon",
+      "Prahran",
+      "Thomastown",
+      "Dandenong",
+      "Essendon",
+      "Hastings",
+      "Geelong",
+      "Eildon",
+      "Pakenham",
+      "Box Hill",
+      "Frankston",
+      "Narre Warren South",
+      "Nepean",
+      "Ovens Valley",
+      "Morwell",
+      "Wendouree",
+      "Bentleigh",
+      "Polwarth",
+      "Murray Plains",
+      "Bendigo West",
+      "Laverton",
+      "Clarinda",
+      "Monbulk",
+      "Narre Warren North",
+      "Niddrie",
+      "Cranbourne",
+      "Glen Waverley",
+      "Greenvale",
+      "Eltham",
+      "Richmond",
+      "Melton",
+      "Eureka",
+      "Mulgrave",
+      "Lara",
+      "South Barwon",
+      "Broadmeadows",
+      "Narracan",
+      "Shepparton",
+      "Footscray",
+      "Preston",
+      "Mordialloc",
+      "Benambra",
+      "Bendigo East",
+      "Bellarine",
+      "Brunswick",
+      "Melbourne",
+      "Bayswater",
+      "Lowan",
+      "Mill Park",
+      "Hawthorn",
+      "Bundoora",
+      "Gippsland South",
+      "Berwick",
+      "Ashwood",
+      "Mildura",
+      "Rowville",
+      "Ringwood",
+      "South-West Coast",
+      "Oakleigh",
+      "St Albans",
+      "Warrandyte",
+      "Sandringham",
+      "Brighton",
+      "Bulleen",
+      "Malvern",
+      "Kew",
+      "Caulfield",
+      "Mornington"
+    ],
+    "knownElectedNames": 21,
+    "pendingElectedNames": 58,
+    "delayedSummaryDeclared": 21,
+    "summaryPrintedUpdated": "14 December 2026, 22:11:09 (timezone not printed)",
+    "upperHouseRegionsDeclared": 0
+  },
+  "limits": [
+    "Completed declaration does not supply an elected name or a current-office transition.",
+    "The schedule and delayed results summary report different stages; neither is silently substituted for the other.",
+    "No name, party, vote or office is inferred from ABC projections or vote leaders."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts, no page bodies, contacts or private paths.",
+  "nameExtractionLimit": "Returned native HTTP200 result templates did not expose elected-member names for58pending-name districts. This does not establish absence from dynamically rendered results; names remain unverified.",
+  "delivery": "Source review only; build, exact-commit publication and live/cloud-browser acceptance are recorded separately.",
+  "canonicalBinding": {
+    "baselineCommit": "504ebfe615bafa5fe4acf650797341d21296f7c4",
+    "canonicalPath": "content/elections/vic-2026-results.json",
+    "beforeGitBlobSha256": "8f568988a50b46fac13f08983e387e94a51cb9f2664ee04f9c001b9e7f8fff0f",
+    "beforeWorkingSha256": "b8113b4d755b08e30d4b227ea1c64304bff8c4da9cd052051edcfdf245c4ccbc",
+    "afterWorkingSha256": "1fbfb0f61e57f970cc5df55602495df0bc44d970b816a20a635a365f53725118",
+    "sourceUnitSha256": "c91c8a84d7715bfd2d6c0c4947e3470431bf12fc320074540d62e109d73ade7f",
+    "sourceRecords": [
+      {
+        "id": "election-review-vic-declarations-20261215",
+        "title": "VEC completed declarations schedule checked 15 December 2026",
+        "url": "https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule",
+        "checked": "2026-12-15",
+        "verificationMethod": "Fresh native HTTP200 schedule and bounded 58 pending-name district pages; delayed result summary retained.",
+        "licence": "Original source rights retained; minimal normalized civic facts only."
+      }
+    ]
+  }
+}

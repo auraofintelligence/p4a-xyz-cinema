@@ -1,0 +1,7 @@
+# 15 December 2026 - Victoria completed declarations rise to 79
+
+VEC completed declarations now total 79 of 88 districts, up from 54 in the incoming snapshot. The 25 additional completed declarations are dated 15 December in the official schedule. The delayed results summary remains 21 of 88 at 14 December 22:11:09; no elected-member names could be verified from the 58 pending-name district pages. Known names and unknowns, ABC projections, the Melton recount observation, current-office archives and upper-house results remain separate and unchanged.
+
+[Official VEC district summary](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) · [Completed declarations](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) · [Source evidence](../../content/places/sources/vic-declarations-2026-12-15.json) · [Whole previous snapshot](../../content/history/vic-results-before-79-declarations-2026-12-15.json).
+
+The source evidence binds the immutable incoming snapshot and reviewed replacement hashes. The previous 54-declaration JSON is archived byte-for-byte. ABC projections, candidate checks, government data, current-office archives, clocks, boundaries and routes are unchanged. Only the three result panels and twenty-five affected district declaration notices need a dated implementation review. Publication and post-live acceptance are recorded separately.

@@ -319,3 +319,9 @@ The [completed VEC schedule](https://www.vec.vic.gov.au/voting/2026-state-electi
 [ABC projections](https://www.abc.net.au/news/elections/vic/2026/results) at 10:35 am AEDT remain Coalition 74, Greens 9, Labor 3, One Nation 2 and Others 0. All 88 seats are projected with 91.2% counted. Official counting continues.
 
 The snapshot before this change is in content/history/vic-2026-results-before-2026-12-15.json. Only the home, Victoria, election and 33 affected district result panels changed. Earlier officeholders, candidate history, map boundaries and source dates are preserved. Cloud browser verification is outstanding.
+
+## 15 December 2026 - Victoria completed declarations rise to 79
+
+VEC completed declarations now total 79 of 88 districts, up from 54 in the incoming snapshot. The 25 additional completed declarations are dated 15 December in the official schedule. The delayed results summary remains 21 of 88 at 14 December 22:11:09; no elected-member names could be verified from the 58 pending-name district pages. Known names and unknowns, ABC projections, the Melton recount observation, current-office archives and upper-house results remain separate and unchanged.
+
+[Official VEC summary](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) · [Scoped report](../../docs/releases/2026-12-15-vic-declarations.md) · [Prior complete snapshot](../../content/history/vic-results-before-79-declarations-2026-12-15.json).
