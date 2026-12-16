@@ -333,3 +333,9 @@ The [VEC completed schedule](https://www.vec.vic.gov.au/voting/2026-state-electi
 [ABC projections](https://www.abc.net.au/news/elections/vic/2026/results) at 9:28 am AEDT remain Coalition 74, Greens 9, Labor 3, One Nation 2 and Others 0 with 91.2% counted. The earlier Melton recount note is preserved.
 
 The previous snapshot is in content/history/vic-2026-results-before-2026-12-16.json. The three main results panels and 65 district pages changed. Earlier confirmed names, officeholders, candidate history and boundaries retain their source dates. Cloud browser verification is outstanding.
+
+## 16 December 2026 - Victoria declares all 88 Assembly districts
+
+VEC now records all 88 Assembly districts as completed declarations and declared/final, up from 86 completed and 82 named in the incoming 16 December snapshot. Croydon and Sydenham declarations are dated 16 December. Native summary and six specific district pages identify the remaining members: Jack Chakoma (Kororoit), Megan Read (Ripon), Simmone Cottom (Sunbury), Amanda Dow (Yan Yean), Toby Wooldridge (Croydon) and Nathalie Moussi (Sydenham), each printed Liberal. The summary prints 16 December 2026 17:00:19 without a timezone. Upper-house regions remain 0 of 8 declared at the same printed update. Counting continues; no current-office or oath transition is inferred.
+
+[Official VEC summary](https://www.vec.vic.gov.au/results/2026-results/district-election-page) · [Scoped report](../../docs/releases/2026-12-16-vic-final-district-declarations.md) · [Prior complete snapshot](../../content/history/vic-results-before-final-districts-2026-12-16.json).

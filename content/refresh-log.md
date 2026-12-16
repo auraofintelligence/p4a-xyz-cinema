@@ -977,3 +977,9 @@ The previous snapshot is in content/history/vic-2026-results-before-2026-12-16.j
 Scoped 16 December 2026 Coffs Harbour first-preference snapshot: the native NSWEC report prints 16/12/2026 4:30:24 PM without a timezone. It records 43099 formal votes, 2872 informal and 45971 total ballot papers. The displayed venue count status remains Continuing. Figures remain progressive first preferences; no elected result or current-office transition is established. Earlier ballot identities, nomination checks, voting status, postal deadline and provisional counting program retain their dates.
 
 [Scoped review](../docs/releases/2026-12-16-coffs-harbour-first-preferences-20261216.md).
+
+## 16 December 2026 - Victoria declares all 88 Assembly districts
+
+VEC now records all 88 Assembly districts as completed declarations and declared/final, up from 86 completed and 82 named in the incoming 16 December snapshot. Croydon and Sydenham declarations are dated 16 December. Native summary and six specific district pages identify the remaining members: Jack Chakoma (Kororoit), Megan Read (Ripon), Simmone Cottom (Sunbury), Amanda Dow (Yan Yean), Toby Wooldridge (Croydon) and Nathalie Moussi (Sydenham), each printed Liberal. The summary prints 16 December 2026 17:00:19 without a timezone. Upper-house regions remain 0 of 8 declared at the same printed update. Counting continues; no current-office or oath transition is inferred.
+
+[Official VEC summary](https://www.vec.vic.gov.au/results/2026-results/district-election-page) · [Scoped report](../docs/releases/2026-12-16-vic-final-district-declarations.md) · [Prior complete snapshot](history/vic-results-before-final-districts-2026-12-16.json).
