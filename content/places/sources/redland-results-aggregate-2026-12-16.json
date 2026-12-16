@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Redland aggregate and declaration-state fields from the official result app only; no candidate tally, current office or fresh nomination certification.",
+  "officialAppProvenance": {
+    "shell": "https://results.elections.qld.gov.au/",
+    "mainScript": "https://results.elections.qld.gov.au/main.ec4383bce78b1857.js",
+    "ordinaryNativeStatuses": [
+      200,
+      200
+    ],
+    "configDataBase": "https://resultsdata.elections.qld.gov.au/",
+    "electionIndexUrl": "https://resultsdata.elections.qld.gov.au/elections.json",
+    "indexStatus": 200,
+    "electionStub": "RCCMayor2026",
+    "eventIdentity": "2026 Redland City Council Mayoral By-election; election day12December2026; Redland City mayor contest area059. Event653 is the separately retained nomination-system identity."
+  },
+  "nativeAccess": [
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+      "observedAt": "2026-12-16T11:54:49.5444436Z",
+      "method": "Ordinary PowerShell GET normal TLS, JSON URL derived from official app configuration and election stub",
+      "status": 200
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+      "observedAt": "2026-12-16T11:54:49.5444500Z",
+      "method": "Ordinary PowerShell GET normal TLS, JSON URL derived from official app configuration and election stub",
+      "status": 200
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "observedAt": "2026-12-16T11:54:49.5444735Z",
+      "method": "Ordinary PowerShell GET normal TLS, JSON URL derived from official app configuration and election stub",
+      "status": 200
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-electorates.json",
+      "observedAt": "2026-12-16T11:54:49.5443467Z",
+      "method": "Ordinary PowerShell GET normal TLS, JSON URL derived from official app configuration and election stub",
+      "status": 200
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-poll-summary.json",
+      "observedAt": "2026-12-16T11:54:50.2343858Z",
+      "method": "Ordinary PowerShell GET normal TLS, JSON URL derived from official app configuration and election stub",
+      "status": 200
+    }
+  ],
+  "facts": {
+    "checked": "2026-12-16",
+    "sourceId": "election-review-redland-results-data-20261216",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-16T19:49:19.886722+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": 74974,
+    "countStatusLiteral": "58.93% counted",
+    "countStatusPercent": 58.92561009156285,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 73845,
+        "informal_count": 1129,
+        "total_votes": 74974,
+        "formal_percentage": "98.49%",
+        "informal_percentage": "1.51%"
+      },
+      "primary": {
+        "formal_count": 73860,
+        "informal_count": 1114,
+        "total_votes": 74974,
+        "formal_percentage": "98.51%",
+        "informal_percentage": "1.49%"
+      }
+    },
+    "declarationCount": 0,
+    "declarations": [],
+    "declaredCandidates": [],
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app."
+  },
+  "limits": [
+    "ECQ main event/media native requests returned403; official reader copies are distinct.",
+    "The dataset update instant is not asserted to be the exact time every ballot was counted.",
+    "No result data from child-division placeholder rows is used to infer uncontested elections.",
+    "No declaration or officeholder change is inferred from a leading candidate, aggregate count or empty declaration array.",
+    "The old statement, certification and postal-support dates remain untouched."
+  ],
+  "conservation": [
+    "Canonical before objects read from clean main4bb1e1d.",
+    "Old aggregateReview, all candidate objects/check dates, current representatives, ordinary cycles, all older events and original top-level checked dates retained.",
+    "Only scoped result-data fields, appended source/narrative and local presentation date change."
+  ],
+  "rights": "Original source rights retained; original-summary factual extraction only.",
+  "delivery": "Source review only; build, commit, exact CI, live and browser receipts are separate."
+}

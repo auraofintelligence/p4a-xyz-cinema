@@ -1,7 +1,7 @@
 {
   "place": "Redland City",
   "checked": "2026-11-18",
-  "changed": "2026-12-15",
+  "changed": "2026-12-16",
   "timezone": "Australia/Brisbane",
   "general": {
     "title": "Next scheduled council election",
@@ -285,6 +285,16 @@
         "published": "2026-12-14",
         "checked": "2026-12-15",
         "supports": "Dated aggregate-count snapshot, expectation for a later declaration and advertised post-election weekday postal-vote hand-delivery; candidate tallies and office remain unverified."
+      },
+      {
+        "id": "election-review-redland-results-data-20261216",
+        "title": "ECQ Redland result-summary dataset, checked16December2026",
+        "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "publisher": "Electoral Commission of Queensland",
+        "published": null,
+        "checked": "2026-12-16",
+        "supports": "Current aggregate count and separate preliminary/primary buckets; published dataset timestamp; no declaration recorded.",
+        "datasetUpdated": "2026-12-16T19:49:19.886722+10:00"
       }
     ],
     "postalVotingProposal": {
@@ -704,7 +714,7 @@
         "summary": "ECQ’s 14 December statement says completed postal votes can be handed to the Returning Officer at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these advertised hours; live opening and ballot acceptance were not tested."
       }
     },
-    "presentationUpdated": "2026-12-15",
+    "presentationUpdated": "2026-12-16",
     "publicLinksReview": {
       "checked": "2026-11-09",
       "scope": "Julie Council profile opened; Rowanne Council profile verified via Council indexed page, direct fetch 403. Campaign URLs supplied by site owner; direct access unavailable and identity/content not independently verified. No nomination status or announcement dates changed."
@@ -717,7 +727,7 @@
       "sourceId": "ecq-redland-candidates-20261119-final-noon"
     },
     "counting": {
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "started": "2026-12-12",
       "stage": "preliminary",
       "availableOnElectionNightApprox": 69000,
@@ -743,6 +753,44 @@
         "declaredWinner": null,
         "currentOfficeTransitionVerified": false,
         "declarationExpectation": "ECQ says a declaration will most likely follow the 22 December postal-return cutoff; this is an expectation, not a confirmed declaration date."
+      },
+      "resultDataReview": {
+        "checked": "2026-12-16",
+        "sourceId": "election-review-redland-results-data-20261216",
+        "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "datasetUpdated": "2026-12-16T19:49:19.886722+10:00",
+        "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+        "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "totalEnrolled": 127235,
+        "totalVotesCounted": 74974,
+        "countStatusLiteral": "58.93% counted",
+        "countStatusPercent": 58.92561009156285,
+        "countPhases": {
+          "preliminary": {
+            "formal_count": 73845,
+            "informal_count": 1129,
+            "total_votes": 74974,
+            "formal_percentage": "98.49%",
+            "informal_percentage": "1.51%"
+          },
+          "primary": {
+            "formal_count": 73860,
+            "informal_count": 1114,
+            "total_votes": 74974,
+            "formal_percentage": "98.51%",
+            "informal_percentage": "1.49%"
+          }
+        },
+        "declarationCount": 0,
+        "declarations": [],
+        "declaredCandidates": [],
+        "declaredWinner": null,
+        "currentOfficeTransitionVerified": false,
+        "candidateTalliesVerified": false,
+        "candidateCertificationRechecked": false,
+        "nativeStatusCode": 200,
+        "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app."
       }
     }
   },
@@ -754,5 +802,5 @@
     "New candidate acceptance, withdrawal or declaration",
     "Election day reached; verify status and results"
   ],
-  "reviewScope": "15 December review of the 14 December statement: aggregate count as of the preceding Sunday and advertised post-election postal-vote hand-delivery. Candidate checks, prior assistance history, office records, ordinary election and existing timetable instants retain their original dates."
+  "reviewScope": "15 December review of the 14 December statement: aggregate count as of the preceding Sunday and advertised post-election postal-vote hand-delivery. Candidate checks, prior assistance history, office records, ordinary election and existing timetable instants retain their original dates. Scoped 16 December 2026 result-data review: ECQ's official Redland summary JSON, dataset lastUpdated 2026-12-16T19:49:19.886722+10:00, reports 74,974 votes counted from enrolment 127,235. The status JSON labels the count 58.93% counted. Separate published buckets report preliminary 73,845 formal and 1,129 informal, and primary 73,860 formal and 1,114 informal; both total 74,974 and are not added together. The summary has declarationCount 0 and no declarations, and the declared-candidates JSON is empty. No elected winner or current-office transition is established. The earlier 14 December statement's 68,483 counted as of Sunday 13 December, and about 69,000 ballots available on election night, remain separately dated history. November candidate-certification dates, postal-vote deadlines and assistance evidence remain unchanged."
 }
