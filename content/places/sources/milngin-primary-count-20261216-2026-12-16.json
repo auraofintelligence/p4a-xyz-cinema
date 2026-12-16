@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Milngin16December provisional first preferences, duplicated only in the actual Victoria Daly parent and real Milngin ward event.",
+  "officialRetrievedCopies": [
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+      "openedOn": "2026-12-16",
+      "reportedCrawlAge": "today",
+      "pageLastUpdated": "2026-12-16",
+      "method": "Official web-reader HTML copy; distinct from native-origin access."
+    },
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results/votes-by-voting-centre-victoria-daly-milngin-20261216122059.pdf",
+      "openedOn": "2026-12-16",
+      "reportedCrawlAge": "today",
+      "method": "Linked official PDF text; screenshot tool reported inaccessible."
+    },
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+      "openedOn": "2026-12-16",
+      "reportedCrawlAge": "today",
+      "pageLastUpdated": "2026-11-23",
+      "method": "Official reader timetable; scheduled17December10am is not an observed declaration."
+    }
+  ],
+  "nativeAccess": [
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results",
+      "observedAt": "2026-12-16T11:51:26.5584798Z",
+      "method": "PowerShell Invoke-WebRequest ordinary GET, normal TLS, default headers",
+      "status": 403,
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "bodyRetained": false
+    },
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/timetable",
+      "observedAt": "2026-12-16T11:55:45.9083566Z",
+      "status": 403,
+      "method": "Ordinary PowerShell Invoke-WebRequest GET normal TLS",
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "bodyRetained": false
+    },
+    {
+      "url": "https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results/votes-by-voting-centre-victoria-daly-milngin-20261216122059.pdf",
+      "observedAt": "2026-12-16T11:55:45.9082987Z",
+      "status": 403,
+      "method": "Ordinary PowerShell Invoke-WebRequest GET normal TLS",
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "bodyRetained": false
+    }
+  ],
+  "facts": {
+    "primaryCountUpdated": {
+      "literal": "16 Dec 2026 12:18 pm",
+      "date": "2026-12-16",
+      "time": "12:18",
+      "timezone": null
+    },
+    "firstPreferences": [
+      {
+        "name": "Andrew Victor MCTAGGART",
+        "votes": 50,
+        "percent": 48.5
+      },
+      {
+        "name": "John BONSON",
+        "votes": 53,
+        "percent": 51.5
+      }
+    ],
+    "formal": 103,
+    "formalPercent": 98.1,
+    "informal": 2,
+    "informalPercent": 1.9,
+    "totalCounted": 105,
+    "totalCountedPercentOfEnrolment": 29.3,
+    "enrolment": 358
+  },
+  "limits": [
+    "All native NTEC event/PDF requests used ordinary GET normal TLS and returned403.",
+    "Reader crawl labels have no exact crawl time. The count clock has no printed timezone.",
+    "PDF text corroborated; visual PDF confirmation unavailable.",
+    "No winner, officeholder, certified candidate refresh or actual declaration is inferred."
+  ],
+  "conservation": [
+    "Prior4December provisionalResults/resultsReview retained exactly inside resultsHistory.",
+    "Candidate objects, nomination history, failed August round, earlier timetable conflicts and all milestone instants/checked dates remain unchanged.",
+    "Broad collection/state research dates remain unchanged."
+  ],
+  "rights": "Original source rights retained; minimal original-summary civic facts only.",
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

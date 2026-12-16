@@ -1,0 +1,7 @@
+# 16 December 2026 - Milngin publishes a later provisional primary count
+
+Scoped 16 December 2026 Milngin primary-count review: NTEC's Results page and linked voting-centre PDF text now report Andrew Victor MCTAGGART 50 first preferences (48.5%) and John BONSON 53 (51.5%), with 103 formal (98.1%), two informal (1.9%) and 105 counted (29.3%) from enrolment 358. The primary count is labelled updated 16 Dec 2026 12:18 pm; no timezone is printed. The earlier 4 December 9:16 am snapshot is retained in resultsHistory. These are provisional first preferences, not a declared result or current-office change. The timetable still advertises declaration on 17 December at 10 am; that remains a scheduled milestone. Native NTEC page/PDF requests returned403; the official reader copies were labelled crawled today, and PDF screenshot access failed. Candidate checks, all existing event/receipt instants and their earlier timezone provenance remain unchanged.
+
+[Official source](https://ntec.nt.gov.au/elections/current-elections/vdrc-milngin-ward-sup-by-election/results) | [Source evidence](../../content/places/sources/milngin-primary-count-20261216-2026-12-16.json) | [Prior records](../../content/places/history/milngin-primary-count-20261216-before-2026-12-16.json).
+
+Only reviewed records and actual generated dependants are changed. Publication, exact-commit CI/live verification and cloud browser review are recorded separately.
