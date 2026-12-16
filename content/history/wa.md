@@ -321,3 +321,9 @@ The official 8 September 2026 Special Council minutes, page 8, establish that th
 Scoped 16 December 2026 native official directory and individual-profile review: Mark Young is now listed as Deputy President for Coral Bay Ward, term October 2029. The linked 15 December meeting page still supplies agendas only, so the selection date, oath, meeting outcome and precise commencement remain unverified. Other seven representative records retain their 12 December checks.
 
 [Official source](https://www.carnarvon.wa.gov.au/profiles/councillors/mark-young) | [Scoped review](../../docs/releases/2026-12-16-carnarvon-deputy-president-20261216.md) | [Prior records](../../content/places/history/carnarvon-deputy-president-before-2026-12-16.json).
+
+## 2026-12-16 - Coolgardie directory now links Councillor Wade Leeson
+
+Scoped 16 December 2026 native official directory and individual-profile review: the seven-name current directory now includes Councillor Wade Leeson, and his linked profile states term 2027. This resolves the earlier welcome-versus-directory gap. The six earlier representative records keep their original 17 October checks; exact oath, commencement and complete statutory membership remain unverified.
+
+[Official source](https://www.coolgardie.wa.gov.au/profiles/elected-members/cr-wade-leeson) | [Scoped review](../../docs/releases/2026-12-16-coolgardie-current-profile-20261216.md) | [Prior records](../../content/places/history/coolgardie-current-profile-before-2026-12-16.json).

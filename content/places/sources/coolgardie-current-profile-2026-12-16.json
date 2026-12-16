@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Coolgardie Wade Leeson current directory/profile reconciliation only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.coolgardie.wa.gov.au/profiles/elected-members",
+        "checkedAt": "2026-12-16T11:52:00.492122+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.coolgardie.wa.gov.au/profiles/elected-members",
+        "bytes": 76050,
+        "sha256": "c7633138a6df41bdba5eb27234794f7ffdd2c15c1d4d2907ff47781698d6b857",
+        "contentType": "text/html; charset=utf-8",
+        "title": "\r\n\tElected Members » Coolgardie Shire Council\r\n",
+        "normalizedTextSha256": "2709ea418d6e4e68a79432d48261a50e1add05f5ae66b847189515c12f442aec"
+      },
+      {
+        "url": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+        "checkedAt": "2026-12-16T11:52:00.562748+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.coolgardie.wa.gov.au/council/our-council/2026-lg-extraordinary-elections.aspx",
+        "bytes": 86540,
+        "sha256": "75c1dfbf895d067372a9ac6838984e3971f6d6b3dfa448ad53eb81ceb50b1516",
+        "contentType": "text/html; charset=utf-8",
+        "title": "\r\n\t2026 LG Extraordinary Elections » Coolgardie Shire Council\r\n",
+        "normalizedTextSha256": "9fc3350a31972a70a80b3ef2dbca1487d4763db2a096c49ea88a76db632e89ed"
+      },
+      {
+        "url": "https://www.coolgardie.wa.gov.au/profiles/elected-members/cr-wade-leeson",
+        "checkedAt": "2026-12-16T11:53:50.985882+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": 200,
+        "finalUrl": "https://www.coolgardie.wa.gov.au/profiles/elected-members/cr-wade-leeson",
+        "bytes": 68388,
+        "sha256": "a84583ace0d18dbf817d28786dc4c2bd3c2d71ac5bc21e04ed8123d7d0d0ead1",
+        "contentType": "text/html; charset=utf-8"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [],
+  "facts": {
+    "directoryNames": [
+      "Paul Wilcox",
+      "Tony Ball",
+      "Daphne Simmons",
+      "Tammee Keast",
+      "Julie-Ann Williams",
+      "Wade Leeson",
+      "Ivor Marillier"
+    ],
+    "directoryMemberCount": 7,
+    "individualProfile": {
+      "name": "Wade Leeson",
+      "role": "Councillor",
+      "termEndYear": "2027"
+    },
+    "oathDate": null,
+    "commencementDate": null
+  },
+  "limits": [],
+  "conservation": [
+    "Only the named current-role or current-directory facts are changed.",
+    "Historical election results, ballots, ordinary cycles, all clock fields, geometry and unrelated source-check dates remain exact.",
+    "Whole prior place records must be archived by the publisher before replacement."
+  ],
+  "rights": "Source rights retained. Minimal normalized public professional facts only; no contacts, raw page bodies or private paths.",
+  "sourceId": "election-review-coolgardie-current-profile-20261216",
+  "delivery": "Source review only. Build, exact-commit CI/live publication and cloud browser acceptance are recorded separately."
+}
