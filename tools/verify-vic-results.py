@@ -38,6 +38,14 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
     for district in data['assembly'].get('inDoubtDistricts', []):
         assert district in page, (name, district)
     if name != 'index.html':
+        a = data['assembly']
+        assert sum(bool(v['elected']) for v in a['declaredDistricts']) == a['summaryDeclared']
+        if 'outstandingDistricts' in a:
+            outstanding = set(a['outstandingDistricts'])
+            assert len(outstanding) + a['declared'] == a['totalSeats']
+            assert not outstanding.intersection(v['district'] for v in a['declaredDistricts'])
+            assert all(n in page for n in outstanding)
+        assert f"VEC results for {a['summaryDeclared']} named members" in page
         assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
         for district in data['assembly']['declaredDistricts']:
             assert district['source'] in page and (district['elected'] or 'member name awaiting verification') in unescape(page), (name, district)

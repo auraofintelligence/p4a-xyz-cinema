@@ -1,5 +1,6 @@
 """Shared, static results presentation from the dated Victorian event record."""
 import json
+from collections import Counter
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -68,9 +69,14 @@ def results_html(compact=False):
     lag = (f'<p>The VEC district summary dated {escape(a["officialUpdated"])} lists {a["summaryDeclared"]} declarations. '
            f'The newer schedule includes {a["declared"] - a["summaryDeclared"]} more districts. We will add elected members as the VEC publishes their names.</p>'
            if a.get('summaryDeclared', a['declared']) < a['declared'] else '')
+    known = Counter(item['party'] for item in a['declaredDistricts'] if item['elected'])
+    verified = ', '.join(f'{escape(party)} {seats}' for party, seats in known.most_common())
+    outstanding = a.get('outstandingDistricts', [])
+    remaining = ('<p>Awaiting declaration: ' + escape(' and '.join(outstanding)) + '.</p>') if outstanding else ''
     detail = '' if compact else (
         '<div class="vr-official"><article><h3>Official lower-house count</h3>'
-        f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> on the {schedule} list as checked {checked_label()}. That leaves {a["totalSeats"] - a["declared"]} districts outstanding.</p>{lag}'
+        f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> on the {schedule} list as checked {checked_label()}.</p>{remaining}{lag}'
+        f'<p><strong>VEC results for {sum(known.values())} named members</strong> · {verified}.</p>'
         f'<p><a href="{sources["assembly"]}">VEC district results</a></p>' + declaration_list + '</article>'
         '<article><h3>Upper house: counting continues</h3>'
         f'<p><strong>{c["regionsCounting"]} regions counting · {c["regionsDeclared"]} declared/final.</strong> The 40 Council seats are separate from the Assembly tally. Final party seat totals are not yet verified here.</p>'
