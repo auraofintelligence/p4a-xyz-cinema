@@ -1025,3 +1025,9 @@ Scoped 16 December 2026 native official directory and individual-profile review:
 Scoped 16 December 2026 official current-directory reader review: John Kelly is listed as Deputy Lord Mayor, corroborated by the linked individual profile. The directory copy was reported crawled today and the profile two weeks ago; native ordinary requests return HTTP403. His exact selection, oath and commencement dates remain unverified. Other eight representatives retain their 13 November checks and all historical election outcomes remain separate.
 
 [Official source](https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members) | [Scoped review](../docs/releases/2026-12-16-hobart-deputy-lord-mayor-20261216.md) | [Prior records](places/history/hobart-deputy-lord-mayor-before-2026-12-16.json).
+
+## 2026-12-16 - Tasman directory supplies seven current-designated member listings
+
+Scoped 16 December 2026 official current-directory reader review: the Tasman councillor page lists seven names, including Mayor Rod Macdonald, Deputy Mayor Steve McQueeney and Councillor Alan Hull. The copy was reported crawled last week; native ordinary HTTPS fails under normal TLS. The page retains stale general boilerplate saying the next election is in 2026. These are positive website listings, with oath, exact commencement and complete statutory membership unverified; historical results and the earlier roster remain separate.
+
+[Official source](https://www.tasman.tas.gov.au/council/council/councillors/) | [Scoped review](../docs/releases/2026-12-16-tasman-current-directory-20261216.md) | [Prior records](places/history/tasman-current-directory-before-2026-12-16.json).

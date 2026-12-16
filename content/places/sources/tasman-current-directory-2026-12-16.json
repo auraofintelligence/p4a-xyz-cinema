@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Tasman positive seven-name councillor directory listing only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.tasman.tas.gov.au/council/council/councillors/",
+        "checkedAt": "2026-12-16T11:53:51.485519+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": null,
+        "errorType": "URLError"
+      },
+      {
+        "url": "https://www.tasman.tas.gov.au/council/council/councillors/",
+        "checkedAt": "2026-12-16T11:54:41.6469025+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest GET with normal TLS and default headers",
+        "status": null,
+        "errorType": "HttpRequestException"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.tasman.tas.gov.au/council/council/councillors/",
+      "openedOn": "2026-12-16",
+      "crawlAge": "last week",
+      "method": "Official web-reader copy; native normal TLS connection failed.",
+      "facts": {
+        "directoryNames": [
+          {
+            "name": "Rod Macdonald",
+            "role": "Mayor"
+          },
+          {
+            "name": "Steve McQueeney",
+            "role": "Deputy Mayor"
+          },
+          {
+            "name": "David Beard",
+            "role": "Councillor"
+          },
+          {
+            "name": "Alan Hull",
+            "role": "Councillor"
+          },
+          {
+            "name": "Joel McKean",
+            "role": "Councillor"
+          },
+          {
+            "name": "Angela Knott",
+            "role": "Councillor"
+          },
+          {
+            "name": "Kelly Spaulding",
+            "role": "Councillor"
+          }
+        ],
+        "staleBoilerplateRetained": true
+      }
+    }
+  ],
+  "facts": {
+    "directoryMemberCount": 7,
+    "directoryNames": [
+      {
+        "name": "Rod Macdonald",
+        "role": "Mayor"
+      },
+      {
+        "name": "Steve McQueeney",
+        "role": "Deputy Mayor"
+      },
+      {
+        "name": "David Beard",
+        "role": "Councillor"
+      },
+      {
+        "name": "Alan Hull",
+        "role": "Councillor"
+      },
+      {
+        "name": "Joel McKean",
+        "role": "Councillor"
+      },
+      {
+        "name": "Angela Knott",
+        "role": "Councillor"
+      },
+      {
+        "name": "Kelly Spaulding",
+        "role": "Councillor"
+      }
+    ],
+    "oathDate": null,
+    "commencementDates": null,
+    "staleNextElectionBoilerplate": "2026"
+  },
+  "limits": [
+    "Native origin TLS connection failed.",
+    "Reader copy was reported crawled last week; no precise crawl timestamp.",
+    "The positive listings do not establish oath dates or complete statutory membership."
+  ],
+  "conservation": [
+    "Only the named current-role or current-directory facts are changed.",
+    "Historical election results, ballots, ordinary cycles, all clock fields, geometry and unrelated source-check dates remain exact.",
+    "Whole prior place records must be archived by the publisher before replacement."
+  ],
+  "rights": "Source rights retained. Minimal normalized public professional facts only; no contacts, raw page bodies or private paths.",
+  "sourceId": "election-review-tasman-current-directory-20261216",
+  "delivery": "Source review only. Build, exact-commit CI/live publication and cloud browser acceptance are recorded separately."
+}

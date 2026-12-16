@@ -9780,6 +9780,17 @@
       "rawFile": "content/places/sources/hobart-deputy-lord-mayor-2026-12-16.json",
       "sha256": "b98a69c027b4cdbc485d8746d1bd535e3d17d8ba73ebffc77edc0f3cc7e6535b",
       "bytes": 2992
+    },
+    {
+      "id": "election-review-tasman-current-directory-20261216",
+      "title": "Tasman councillor directory reader listing, checked 16 December 2026",
+      "url": "https://www.tasman.tas.gov.au/council/council/councillors/",
+      "checked": "2026-12-16",
+      "verificationMethod": "Scoped 16 December 2026 official current-directory reader review: the Tasman councillor page lists seven names, including Mayor Rod Macdonald, Deputy Mayor Steve McQueeney and Councillor Alan Hull. The copy was reported crawled last week; native ordinary HTTPS fails under normal TLS. The page retains stale general boilerplate saying the next election is in 2026. These are positive website listings, with oath, exact commencement and complete statutory membership unverified; historical results and the earlier roster remain separate.",
+      "licence": "Source rights retained. Minimal normalized public facts only; no contacts or page bodies.",
+      "rawFile": "content/places/sources/tasman-current-directory-2026-12-16.json",
+      "sha256": "272fb99848908465ee104d0093e9a757f10a4899b81a7aea0b18c2ec28fa75dc",
+      "bytes": 3523
     }
   ],
   "layers": [
@@ -226991,10 +227002,82 @@
         "election-review-tas-counting-20261107",
         "council-tas-tasman-results-20261114",
         "council-tas-tasman-nomination-sequence-20261114",
-        "council-tas-tasman-office-review-20261114"
+        "council-tas-tasman-office-review-20261114",
+        "election-review-tasman-current-directory-20261216"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
-      "representatives": [],
+      "representatives": [
+        {
+          "name": "Rod Macdonald",
+          "role": "Mayor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "Steve McQueeney",
+          "role": "Deputy Mayor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "David Beard",
+          "role": "Councillor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "Alan Hull",
+          "role": "Councillor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "Joel McKean",
+          "role": "Councillor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "Angela Knott",
+          "role": "Councillor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        },
+        {
+          "name": "Kelly Spaulding",
+          "role": "Councillor",
+          "profileUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+          "profileType": "official current councillor directory reader copy; not an individual profile",
+          "status": "Listed in the official councillor-directory copy retrieved 16 December 2026, reported crawled last week; oath and exact commencement dates unverified",
+          "sourceId": "election-review-tasman-current-directory-20261216",
+          "checked": "2026-12-16",
+          "website": "https://www.tasman.tas.gov.au"
+        }
+      ],
       "elections": [
         {
           "id": "tas-council-65210-next-ordinary",
@@ -227413,7 +227496,7 @@
       "coverageNotes": [
         "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
         "All three 2022 office contests retain separate TEC final ballot/declaration facts. A 2022 winner is not inferred to be a current officeholder.",
-        "The Council’s published directory still shows its pre-election membership, including Maria Stacey as Deputy Mayor. The July 2026 TEC roster is archived. The 2026 election results below give the elected names; current declarations of office remain unverified."
+        "16 December 2026 bounded directory review: an official copy crawled last week now lists seven names, including Deputy Mayor Steve McQueeney and Alan Hull. Normal native TLS access failed and stale general election boilerplate remains. Current listing is distinct from a verified declaration of office."
       ],
       "rosterHistory": [
         {
@@ -227502,7 +227585,24 @@
           ]
         }
       ],
-      "representationReview": "The Council’s published directory still shows its pre-election membership, including Maria Stacey as Deputy Mayor. The July 2026 TEC roster is archived. The 2026 election results below give the elected names; current declarations of office remain unverified."
+      "representationReview": "Scoped 16 December 2026 official current-directory reader review: the Tasman councillor page lists seven names, including Mayor Rod Macdonald, Deputy Mayor Steve McQueeney and Councillor Alan Hull. The copy was reported crawled last week; native ordinary HTTPS fails under normal TLS. The page retains stale general boilerplate saying the next election is in 2026. These are positive website listings, with oath, exact commencement and complete statutory membership unverified; historical results and the earlier roster remain separate.",
+      "currentOfficeReview": {
+        "checked": "2026-12-16",
+        "sourceId": "election-review-tasman-current-directory-20261216",
+        "sourceUrl": "https://www.tasman.tas.gov.au/council/council/councillors/",
+        "evidenceFile": "content/places/sources/tasman-current-directory-2026-12-16.json",
+        "scope": "Positive seven-name current-designated website listing only.",
+        "completeWebsiteDirectoryListingVerified": true,
+        "directoryMemberCount": 7,
+        "individualProfilesRead": 0,
+        "retrievedCopyCrawlAge": "last week",
+        "nativeStatusCode": null,
+        "nativeAccessLimit": "Normal TLS connection failed; no verification bypass.",
+        "oathVerified": false,
+        "individualCommencementDatesVerified": false,
+        "completeStatutoryMembershipVerified": false,
+        "reviewNote": "Scoped 16 December 2026 official current-directory reader review: the Tasman councillor page lists seven names, including Mayor Rod Macdonald, Deputy Mayor Steve McQueeney and Councillor Alan Hull. The copy was reported crawled last week; native ordinary HTTPS fails under normal TLS. The page retains stale general boilerplate saying the next election is in 2026. These are positive website listings, with oath, exact commencement and complete statutory membership unverified; historical results and the earlier roster remain separate."
+      }
     },
     {
       "id": "tas-council-65410",
