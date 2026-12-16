@@ -989,3 +989,9 @@ VEC now records all 88 Assembly districts as completed declarations and declared
 Scoped 16 December 2026 result-data review: ECQ's official Redland summary JSON, dataset lastUpdated 2026-12-16T19:49:19.886722+10:00, reports 74,974 votes counted from enrolment 127,235. The status JSON labels the count 58.93% counted. Separate published buckets report preliminary 73,845 formal and 1,129 informal, and primary 73,860 formal and 1,114 informal; both total 74,974 and are not added together. The summary has declarationCount 0 and no declarations, and the declared-candidates JSON is empty. No elected winner or current-office transition is established. The earlier 14 December statement's 68,483 counted as of Sunday 13 December, and about 69,000 ballots available on election night, remain separately dated history. November candidate-certification dates, postal-vote deadlines and assistance evidence remain unchanged.
 
 [Review and sources](../docs/releases/2026-12-16-redland-results-aggregate.md).
+
+## 16 December 2026 - Kempsey nominated candidates published
+
+Scoped 16 December 2026 Kempsey nomination review: the native NSWEC event page lists 6 nominated candidates in receipt order. Its printed last update is 16 December 2026 at 3:18 PM, without a timezone; this does not establish individual nomination receipt dates or times. Final candidate lists will be published in ballot draw order after the 17 December 10 am draw, according to the fresh NSWEC notice. The advertised noon 16 December nomination deadline is retained; no separate closure, final ballot order, uncontested outcome or current-office transition is inferred. The notice misprints the electoral-material cutoff year as 2026, while the exact event timetable gives 8 January 2027; the existing 2027 deadline is retained. Other timetable facts and historical records keep their own checks.
+
+[Scoped review](../docs/releases/2026-12-16-kempsey-nominees-20261216.md).
