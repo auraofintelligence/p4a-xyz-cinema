@@ -69,7 +69,7 @@
       "kind": "Ordinary council elections",
       "scope": "local-government",
       "status": "Official timetable published",
-      "note": "Voting packages must be received by 5 pm Adelaide time. Rolls close 4 January; nominations run 26 January–9 February (noon). This replaces the earlier November 2026 schedule; council-specific exceptions remain separate. ECSA advertises in-person candidate briefings on 18 January 2027 at Cooinda Community Centre, Sturt, and 20 January 2027 at Elizabeth TAFE, Elizabeth, both 5.30–7 pm. The notice does not state a session timezone. These sessions are for prospective candidates and do not establish accepted nominations.",
+      "note": "Voting packages must be received by 5 pm Adelaide time. Rolls close 4 January; nominations run 26 January–9 February (noon). This replaces the earlier November 2026 schedule; council-specific exceptions remain separate. ECSA advertises in-person candidate briefings on 18 January 2027 at Cooinda Community Centre, Sturt, and 20 January 2027 at Elizabeth TAFE, Elizabeth, both 5.30–7 pm. The notice does not state a session timezone. These sessions are for prospective candidates and do not establish accepted nominations. Scoped 16 December 2026 requirement check: the ECSA notice now states that RSVPs are essential for both sessions. The advertised dates, venues and printed times are unchanged; no registration or booking was performed.",
       "source": "https://www.councilelections.sa.gov.au/about/key-dates",
       "dayMetrics": {
         "displayDaysUntil": true,
@@ -206,6 +206,10 @@
     },
     {
       "label": "ECSA 2027 council election candidate briefings; checked 15 December 2026",
+      "url": "https://ecsa.sa.gov.au/lg-news/lg-15122026"
+    },
+    {
+      "label": "ECSA candidate briefing RSVP requirement; checked 16 December 2026",
       "url": "https://ecsa.sa.gov.au/lg-news/lg-15122026"
     }
   ],
