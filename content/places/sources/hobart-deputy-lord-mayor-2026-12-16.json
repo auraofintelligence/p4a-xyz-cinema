@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Hobart John Kelly Deputy Lord Mayor current-role listing only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
+        "checkedAt": "2026-12-16T11:53:51.371531+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": 403,
+        "errorType": "HTTPError"
+      },
+      {
+        "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
+        "checkedAt": "2026-12-16T11:54:41.5905806+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest GET with normal TLS and default headers",
+        "status": 403,
+        "errorType": "HttpResponseException"
+      },
+      {
+        "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members/Deputy-Lord-Mayor-John-Kelly",
+        "checkedAt": "2026-12-16T11:56:46.5094168+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest GET with normal TLS and default headers",
+        "status": 403,
+        "errorType": "HttpResponseException"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [
+    {
+      "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
+      "openedOn": "2026-12-16",
+      "crawlAge": "today",
+      "method": "Official web-reader copy; native HTTP403.",
+      "facts": {
+        "name": "John Kelly",
+        "role": "Deputy Lord Mayor"
+      }
+    },
+    {
+      "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members/Deputy-Lord-Mayor-John-Kelly",
+      "openedOn": "2026-12-16",
+      "crawlAge": "2 weeks ago",
+      "method": "Official web-reader copy; native HTTP403.",
+      "facts": {
+        "name": "John Kelly",
+        "role": "Deputy Lord Mayor"
+      }
+    }
+  ],
+  "facts": {
+    "name": "John Kelly",
+    "role": "Deputy Lord Mayor",
+    "selectionDate": null,
+    "oathDate": null,
+    "commencementDate": null
+  },
+  "limits": [
+    "Fresh native origin currentness is unavailable; official reader copy ages are explicit."
+  ],
+  "conservation": [
+    "Only the named current-role or current-directory facts are changed.",
+    "Historical election results, ballots, ordinary cycles, all clock fields, geometry and unrelated source-check dates remain exact.",
+    "Whole prior place records must be archived by the publisher before replacement."
+  ],
+  "rights": "Source rights retained. Minimal normalized public professional facts only; no contacts, raw page bodies or private paths.",
+  "sourceId": "election-review-hobart-deputy-lord-mayor-20261216",
+  "delivery": "Source review only. Build, exact-commit CI/live publication and cloud browser acceptance are recorded separately."
+}

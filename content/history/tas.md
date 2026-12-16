@@ -303,3 +303,9 @@ The official Parliamentary Handbook API now positively records Sarah Courtney as
 The official current-designated Derwent Valley directory copy retrieved on 12 December lists seven named members, including Councillor Melinda Pearce, Mayor Casey Farrell and Deputy Mayor Luke Browning. The reader reports that it was crawled four days ago; native origin access returned HTTP403. This supplies a positive website listing beyond the earlier result-only placeholder, while exact oath, commencement and complete statutory membership remain unverified. All earlier recount and election records remain unchanged.
 
 [Official source](https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts) · [Scoped review](../../docs/releases/2026-12-12-derwent-valley-current-roster.md) · [Prior records](../../content/places/history/derwent-valley-current-roster-before-2026-12-12.json).
+
+## 2026-12-16 - Hobart directory names John Kelly Deputy Lord Mayor
+
+Scoped 16 December 2026 official current-directory reader review: John Kelly is listed as Deputy Lord Mayor, corroborated by the linked individual profile. The directory copy was reported crawled today and the profile two weeks ago; native ordinary requests return HTTP403. His exact selection, oath and commencement dates remain unverified. Other eight representatives retain their 13 November checks and all historical election outcomes remain separate.
+
+[Official source](https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members) | [Scoped review](../../docs/releases/2026-12-16-hobart-deputy-lord-mayor-20261216.md) | [Prior records](../../content/places/history/hobart-deputy-lord-mayor-before-2026-12-16.json).

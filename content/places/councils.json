@@ -9769,6 +9769,17 @@
       "rawFile": "content/places/sources/coolgardie-current-profile-2026-12-16.json",
       "sha256": "d3e064d882b877dacf42eb8050dc8ae2d68683fd3b68b7b43b134e69d5493e8a",
       "bytes": 3333
+    },
+    {
+      "id": "election-review-hobart-deputy-lord-mayor-20261216",
+      "title": "Hobart current Deputy Lord Mayor listing and linked profile, checked 16 December 2026",
+      "url": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
+      "checked": "2026-12-16",
+      "verificationMethod": "Scoped 16 December 2026 official current-directory reader review: John Kelly is listed as Deputy Lord Mayor, corroborated by the linked individual profile. The directory copy was reported crawled today and the profile two weeks ago; native ordinary requests return HTTP403. His exact selection, oath and commencement dates remain unverified. Other eight representatives retain their 13 November checks and all historical election outcomes remain separate.",
+      "licence": "Source rights retained. Minimal normalized public facts only; no contacts or page bodies.",
+      "rawFile": "content/places/sources/hobart-deputy-lord-mayor-2026-12-16.json",
+      "sha256": "b98a69c027b4cdbc485d8746d1bd535e3d17d8ba73ebffc77edc0f3cc7e6535b",
+      "bytes": 2992
     }
   ],
   "layers": [
@@ -220750,7 +220761,8 @@
         "council-tas-hobart-2026-results-20261113",
         "council-tas-2026-certificate-date-20261113",
         "council-tas-hobart-2026-candidates-20261113",
-        "council-tas-deputy-mayor-selection-20261113"
+        "council-tas-deputy-mayor-selection-20261113",
+        "election-review-hobart-deputy-lord-mayor-20261216"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -220792,12 +220804,12 @@
         },
         {
           "name": "John Kelly",
-          "role": "Councillor",
-          "profileUrl": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
-          "profileType": "official current-member roster",
-          "status": "Listed on the City of Hobart current roster",
-          "checked": "2026-11-13",
-          "sourceId": "council-tas-hobart-current-20261113"
+          "role": "Deputy Lord Mayor",
+          "profileUrl": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members/Deputy-Lord-Mayor-John-Kelly",
+          "profileType": "official individual council member profile, corroborated by current-directory reader copy",
+          "status": "Listed as Deputy Lord Mayor in the official current-directory copy retrieved 16 December 2026, reported crawled today; exact selection, oath and commencement dates unverified",
+          "checked": "2026-12-16",
+          "sourceId": "election-review-hobart-deputy-lord-mayor-20261216"
         },
         {
           "name": "Louise Elliot",
@@ -222055,7 +222067,8 @@
       ],
       "coverageNotes": [
         "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
-        "All three 2022 office contests retain separate TEC final ballot/declaration facts. A 2022 winner is not inferred to be a current officeholder."
+        "All three 2022 office contests retain separate TEC final ballot/declaration facts. A 2022 winner is not inferred to be a current officeholder.",
+        "16 December 2026 scoped role review: the official current-directory reader copy now names John Kelly Deputy Lord Mayor. Native access remains HTTP403; no selection, oath or commencement date is inferred."
       ],
       "rosterHistory": [
         {
@@ -222199,7 +222212,20 @@
           ]
         }
       ],
-      "representationReview": "The City of Hobart directory lists Charles Wooley as Lord Mayor and eight other councillors. It does not yet list a Deputy Lord Mayor. The council's elected members choose a councillor to fill that office under the Tasmanian Local Government Act 1993."
+      "representationReview": "Scoped 16 December 2026 official current-directory reader review: John Kelly is listed as Deputy Lord Mayor, corroborated by the linked individual profile. The directory copy was reported crawled today and the profile two weeks ago; native ordinary requests return HTTP403. His exact selection, oath and commencement dates remain unverified. Other eight representatives retain their 13 November checks and all historical election outcomes remain separate.",
+      "roleReview": {
+        "checked": "2026-12-16",
+        "sourceId": "election-review-hobart-deputy-lord-mayor-20261216",
+        "sourceUrl": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members",
+        "corroboratingSourceUrl": "https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members/Deputy-Lord-Mayor-John-Kelly",
+        "scope": "John Kelly Deputy Lord Mayor role only.",
+        "retrievedCopyCrawlAge": "today",
+        "profileCopyCrawlAge": "2 weeks ago",
+        "nativeStatusCode": 403,
+        "selectionDate": null,
+        "oathVerified": false,
+        "individualCommencementDate": null
+      }
     },
     {
       "id": "tas-council-63010",

@@ -1019,3 +1019,9 @@ Scoped 16 December 2026 native official directory and individual-profile review:
 Scoped 16 December 2026 native official directory and individual-profile review: the seven-name current directory now includes Councillor Wade Leeson, and his linked profile states term 2027. This resolves the earlier welcome-versus-directory gap. The six earlier representative records keep their original 17 October checks; exact oath, commencement and complete statutory membership remain unverified.
 
 [Official source](https://www.coolgardie.wa.gov.au/profiles/elected-members/cr-wade-leeson) | [Scoped review](../docs/releases/2026-12-16-coolgardie-current-profile-20261216.md) | [Prior records](places/history/coolgardie-current-profile-before-2026-12-16.json).
+
+## 2026-12-16 - Hobart directory names John Kelly Deputy Lord Mayor
+
+Scoped 16 December 2026 official current-directory reader review: John Kelly is listed as Deputy Lord Mayor, corroborated by the linked individual profile. The directory copy was reported crawled today and the profile two weeks ago; native ordinary requests return HTTP403. His exact selection, oath and commencement dates remain unverified. Other eight representatives retain their 13 November checks and all historical election outcomes remain separate.
+
+[Official source](https://www.hobartcity.com.au/Council/About-Council/Elected-Members/Current-Elected-Members) | [Scoped review](../docs/releases/2026-12-16-hobart-deputy-lord-mayor-20261216.md) | [Prior records](places/history/hobart-deputy-lord-mayor-before-2026-12-16.json).
