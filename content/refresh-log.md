@@ -1043,3 +1043,9 @@ Scoped 16 December 2026 native official current-directory review: David Bowden i
 Scoped 16 December 2026 requirement check: the ECSA notice now states that RSVPs are essential for both sessions. The advertised dates, venues and printed times are unchanged; no registration or booking was performed.
 
 [Official source](https://ecsa.sa.gov.au/lg-news/lg-15122026) | [Scoped review](../docs/releases/2026-12-16-sa-ecsa-briefing-rsvp-20261216.md) | [Prior records](places/history/sa-ecsa-briefing-rsvp-before-2026-12-16.json).
+
+## 16 December 2026 - final daily election publication receipts
+
+Twelve prior source revisions completed 36 successful exact-commit workflows, 372 local command results and live raw-byte verification of every changed file. Nine bounded commission scopes retain source-access, reader-age and current-office limits. The incoming baseline has a separate 148-file/three-workflow proof. This metadata appends only those twelve source receipts and excludes its own later deployment.
+
+[Final report](../docs/releases/2026-12-16-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-16.json).
