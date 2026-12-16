@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Walcha by-election nominated roster and final-ballot publication stage only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "checkedUTC": "2026-12-16T11:51:55.524794+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 403,
+        "errorType": "HTTPError",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "checkedUTC": "2026-12-16T11:52:29.9636346+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing, normal TLS/defaults; no bypass.",
+        "status": 200,
+        "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "bytes": 123465,
+        "sha256": "b7a5caff5905a6a90b590b632f1575aef5928625537d83b3fc5ed2abe39da331",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/ballot-paper-draw-by-elections-for-kempsey-shire-tenterfield-shire-a-ward-and-walcha-council",
+        "checkedUTC": "2026-12-16T11:54:46.4242930+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing with normal TLS/defaults; no bypass.",
+        "status": 200,
+        "bytes": 92388,
+        "sha256": "b00822100d679aba92eac4a65cfc7d82cc820f6d41bc8dae28821775f2f377a8",
+        "contentType": "text/html; charset=utf-8"
+      }
+    ]
+  },
+  "facts": {
+    "nominatedCandidates": [
+      {
+        "name": "YOUNG Jim"
+      },
+      {
+        "name": "BARDEN Fiona",
+        "party": "Independent"
+      },
+      {
+        "name": "HAYTON Cameron"
+      }
+    ],
+    "nominationReceiptDates": null,
+    "receiptOrder": true,
+    "ballotOrderVerified": false,
+    "finalRoster": false,
+    "publishedPageUpdated": {
+      "printed": "16 December 2026 at 3:25 PM",
+      "date": "2026-12-16",
+      "time": "15:25",
+      "timezone": null
+    },
+    "finalRosterPublishedAfterDraw": {
+      "date": "2026-12-17",
+      "time": "10:00",
+      "timezone": null,
+      "occurred": false,
+      "sourceUrl": "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/ballot-paper-draw-by-elections-for-kempsey-shire-tenterfield-shire-a-ward-and-walcha-council"
+    },
+    "nominationClosureVerified": false,
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "deadlineConflict": {
+      "field": "electoral-material registration close year",
+      "eventTimetable": "2027-01-08",
+      "mediaNotice": "2026-01-08",
+      "resolution": "Retain the specific event timetable and its historical check; no new deadline inferred from conflicting media year."
+    }
+  },
+  "conservation": [
+    "Prior place identity, representatives, geometry, historical contests and broad dates retained.",
+    "Existing event check and published timetable dates/times retained.",
+    "Only this event status/nominated roster/scoped review and matching state event note/status change."
+  ],
+  "limits": [
+    "A receipt-order list is not final ballot order or an uncontested result.",
+    "No individual receipt date, no published timezone and no fresh current-office review.",
+    "Current official notice and specific event timetable disagree on electoral-material cutoff year; prior verified 2027 deadline retained."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

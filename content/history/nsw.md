@@ -410,3 +410,9 @@ Scoped 16 December 2026 Coffs Harbour first-preference snapshot: the native NSWE
 Scoped 16 December 2026 Kempsey nomination review: the native NSWEC event page lists 6 nominated candidates in receipt order. Its printed last update is 16 December 2026 at 3:18 PM, without a timezone; this does not establish individual nomination receipt dates or times. Final candidate lists will be published in ballot draw order after the 17 December 10 am draw, according to the fresh NSWEC notice. The advertised noon 16 December nomination deadline is retained; no separate closure, final ballot order, uncontested outcome or current-office transition is inferred. The notice misprints the electoral-material cutoff year as 2026, while the exact event timetable gives 8 January 2027; the existing 2027 deadline is retained. Other timetable facts and historical records keep their own checks.
 
 [Scoped review](../../docs/releases/2026-12-16-kempsey-nominees-20261216.md).
+
+## 16 December 2026 - Walcha nominated candidates published
+
+Scoped 16 December 2026 Walcha nomination review: the native NSWEC event page lists 3 nominated candidates in receipt order. Its printed last update is 16 December 2026 at 3:25 PM, without a timezone; this does not establish individual nomination receipt dates or times. Final candidate lists will be published in ballot draw order after the 17 December 10 am draw, according to the fresh NSWEC notice. The advertised noon 16 December nomination deadline is retained; no separate closure, final ballot order, uncontested outcome or current-office transition is inferred. The notice misprints the electoral-material cutoff year as 2026, while the exact event timetable gives 8 January 2027; the existing 2027 deadline is retained. Other timetable facts and historical records keep their own checks.
+
+[Scoped review](../../docs/releases/2026-12-16-walcha-nominees-20261216.md).
