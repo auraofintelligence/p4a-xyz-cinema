@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "King Island David Bowden positive current-member directory listing only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://kingisland.tas.gov.au/welcome-to-the-new-elected-member-team/",
+        "checkedAt": "2026-12-16T11:53:51.487729+00:00",
+        "method": "Ordinary official HTTPS GET/default urllib/normal TLS",
+        "status": 403,
+        "errorType": "HTTPError"
+      },
+      {
+        "url": "https://kingisland.tas.gov.au/welcome-to-the-new-elected-member-team/",
+        "checkedAt": "2026-12-16T11:54:53.6792650+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest GET with normal TLS and default headers",
+        "status": 200,
+        "bytes": 74370,
+        "sha256": "a95a9e791744f8c67ef3be488b78aec34f26ef043fecf5317a355a679e9e2334",
+        "contentType": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "https://kingisland.tas.gov.au/council/know-your-council/elected-members/",
+        "checkedAt": "2026-12-16T11:56:46.2737694+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest GET with normal TLS and default headers",
+        "status": 200,
+        "bytes": 83273,
+        "sha256": "e5bfa814b034df1c18aa755d0ddc8bd239357a43098f0ea4b8e31174336247a6",
+        "contentType": "text/html; charset=UTF-8"
+      }
+    ]
+  },
+  "officialRetrievedCopies": [],
+  "facts": {
+    "directoryNames": [
+      "Sarina Laidler",
+      "Ian Allan",
+      "Dennis Beveridge",
+      "Andrea Bowden",
+      "David Bowden",
+      "Ira Cooke",
+      "Saverina Stella"
+    ],
+    "directoryMemberCount": 7,
+    "newPositiveListing": "David Bowden",
+    "printedMemberSince": "December 2021",
+    "declarationAfter2026ElectionDate": null,
+    "commencementAfter2026ElectionDate": null
+  },
+  "limits": [],
+  "conservation": [
+    "Only the named current-role or current-directory facts are changed.",
+    "Historical election results, ballots, ordinary cycles, all clock fields, geometry and unrelated source-check dates remain exact.",
+    "Whole prior place records must be archived by the publisher before replacement."
+  ],
+  "rights": "Source rights retained. Minimal normalized public professional facts only; no contacts, raw page bodies or private paths.",
+  "sourceId": "election-review-king-island-current-member-20261216",
+  "delivery": "Source review only. Build, exact-commit CI/live publication and cloud browser acceptance are recorded separately."
+}
