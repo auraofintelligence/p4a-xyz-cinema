@@ -315,3 +315,9 @@ The fresh native Coolgardie election page positively welcomes Wade Leeson as its
 The official 8 September 2026 Special Council minutes, page 8, establish that the Esperance Town Ward vacancy occurred on 25 August 2026. The council website independently dates Gemma Johnston's resignation to that day. A separate vacancy review records the exact historical date while preserving the earlier month-only notice observation. The completed extraordinary election, declared result, current nine-member roster, candidates, voting deadlines and clock fields remain unchanged.
 
 [Official source](https://infocouncil.esperance.wa.gov.au/Infocouncil/Open/2026/09/SPC_08092026_MIN_AT.PDF) · [Scoped review](../../docs/releases/2026-12-12-esperance-resignation-date.md) · [Prior records](../../content/places/history/esperance-resignation-date-before-2026-12-12.json).
+
+## 2026-12-16 - Carnarvon directory names Mark Young Deputy President
+
+Scoped 16 December 2026 native official directory and individual-profile review: Mark Young is now listed as Deputy President for Coral Bay Ward, term October 2029. The linked 15 December meeting page still supplies agendas only, so the selection date, oath, meeting outcome and precise commencement remain unverified. Other seven representative records retain their 12 December checks.
+
+[Official source](https://www.carnarvon.wa.gov.au/profiles/councillors/mark-young) | [Scoped review](../../docs/releases/2026-12-16-carnarvon-deputy-president-20261216.md) | [Prior records](../../content/places/history/carnarvon-deputy-president-before-2026-12-16.json).

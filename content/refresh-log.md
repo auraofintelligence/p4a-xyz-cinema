@@ -1007,3 +1007,9 @@ Scoped 16 December 2026 Walcha nomination review: the native NSWEC event page li
 Scoped 16 December 2026 Milngin primary-count review: NTEC's Results page and linked voting-centre PDF text now report Andrew Victor MCTAGGART 50 first preferences (48.5%) and John BONSON 53 (51.5%), with 103 formal (98.1%), two informal (1.9%) and 105 counted (29.3%) from enrolment 358. The primary count is labelled updated 16 Dec 2026 12:18 pm; no timezone is printed. The earlier 4 December 9:16 am snapshot is retained in resultsHistory. These are provisional first preferences, not a declared result or current-office change. The timetable still advertises declaration on 17 December at 10 am; that remains a scheduled milestone. Native NTEC page/PDF requests returned403; the official reader copies were labelled crawled today, and PDF screenshot access failed. Candidate checks, all existing event/receipt instants and their earlier timezone provenance remain unchanged.
 
 [Scoped review](../docs/releases/2026-12-16-milngin-primary-count-20261216.md).
+
+## 2026-12-16 - Carnarvon directory names Mark Young Deputy President
+
+Scoped 16 December 2026 native official directory and individual-profile review: Mark Young is now listed as Deputy President for Coral Bay Ward, term October 2029. The linked 15 December meeting page still supplies agendas only, so the selection date, oath, meeting outcome and precise commencement remain unverified. Other seven representative records retain their 12 December checks.
+
+[Official source](https://www.carnarvon.wa.gov.au/profiles/councillors/mark-young) | [Scoped review](../docs/releases/2026-12-16-carnarvon-deputy-president-20261216.md) | [Prior records](places/history/carnarvon-deputy-president-before-2026-12-16.json).
