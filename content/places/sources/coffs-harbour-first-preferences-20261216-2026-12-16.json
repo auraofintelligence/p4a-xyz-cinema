@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-16",
+  "reviewBaselineCommit": "4bb1e1d442ae4421245a7575ed184b31f2c27df3",
+  "scope": "Coffs Harbour progressive first preferences only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "checkedUTC": "2026-12-16T11:51:55.855785+00:00",
+        "method": "Ordinary HTTPS GET/default urllib/normal TLS; no bypass.",
+        "status": 403,
+        "errorType": "HTTPError",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "checkedUTC": "2026-12-16T11:52:33.6640499+00:00",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing, normal TLS/defaults; no bypass.",
+        "status": 200,
+        "finalUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "bytes": 53273,
+        "sha256": "39b422160bb4d921c91602b5be2e9a08f66d3f0c3ef86f914fb9fd4e6b78b9a5",
+        "contentType": "text/html"
+      }
+    ]
+  },
+  "facts": {
+    "reportUpdated": {
+      "printed": "16/12/2026 4:30:24 PM",
+      "date": "2026-12-16",
+      "time": "16:30:24",
+      "timezone": null
+    },
+    "stage": "progressive-first-preferences",
+    "provisional": true,
+    "totals": {
+      "formal": 43099,
+      "informal": 2872,
+      "totalBallotPapers": 45971
+    },
+    "displayedVenueStatus": "Continuing",
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidates": [
+      {
+        "canonicalName": "ROSE Sarah",
+        "printedReportName": "ROSE Sarah",
+        "ballotOrder": 1,
+        "votes": 12368
+      },
+      {
+        "canonicalName": "JOHNSTON Sam",
+        "printedReportName": "JOHNSTON Sam",
+        "ballotOrder": 2,
+        "votes": 13309
+      },
+      {
+        "canonicalName": "FOX Rodney",
+        "printedReportName": "FOX Rodney",
+        "ballotOrder": 3,
+        "votes": 6093
+      },
+      {
+        "canonicalName": "TOWELLS Kyal",
+        "printedReportName": "TOWELLS Kyal",
+        "ballotOrder": 4,
+        "votes": 6290
+      },
+      {
+        "canonicalName": "O’BRIEN John",
+        "printedReportName": "OBRIEN John",
+        "ballotOrder": 5,
+        "votes": 5039
+      }
+    ]
+  },
+  "firstPreferenceCandidates": [
+    {
+      "canonicalName": "ROSE Sarah",
+      "printedReportName": "ROSE Sarah",
+      "ballotOrder": 1,
+      "votes": 12368
+    },
+    {
+      "canonicalName": "JOHNSTON Sam",
+      "printedReportName": "JOHNSTON Sam",
+      "ballotOrder": 2,
+      "votes": 13309
+    },
+    {
+      "canonicalName": "FOX Rodney",
+      "printedReportName": "FOX Rodney",
+      "ballotOrder": 3,
+      "votes": 6093
+    },
+    {
+      "canonicalName": "TOWELLS Kyal",
+      "printedReportName": "TOWELLS Kyal",
+      "ballotOrder": 4,
+      "votes": 6290
+    },
+    {
+      "canonicalName": "O’BRIEN John",
+      "printedReportName": "OBRIEN John",
+      "ballotOrder": 5,
+      "votes": 5039
+    }
+  ],
+  "conservation": [
+    "Original candidate identities, party, ballot order, nomination status and original certification dates retained.",
+    "Prior event check, count program, clock fields, postal deadline, representation and historical contests retained.",
+    "NSW broad research dates and unrelated state data retained."
+  ],
+  "limits": [
+    "These are progressive first-preference figures; totals can change during check counting.",
+    "No timezone is printed; no new exact clock or office transition."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

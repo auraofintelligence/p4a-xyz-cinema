@@ -971,3 +971,9 @@ The [VEC completed schedule](https://www.vec.vic.gov.au/voting/2026-state-electi
 [ABC projections](https://www.abc.net.au/news/elections/vic/2026/results) at 9:28 am AEDT remain Coalition 74, Greens 9, Labor 3, One Nation 2 and Others 0 with 91.2% counted. The earlier Melton recount note is preserved.
 
 The previous snapshot is in content/history/vic-2026-results-before-2026-12-16.json. The three main results panels and 65 district pages changed. Earlier confirmed names, officeholders, candidate history and boundaries retain their source dates. Cloud browser verification is outstanding.
+
+## 16 December 2026 - Coffs Harbour updated progressive first preferences
+
+Scoped 16 December 2026 Coffs Harbour first-preference snapshot: the native NSWEC report prints 16/12/2026 4:30:24 PM without a timezone. It records 43099 formal votes, 2872 informal and 45971 total ballot papers. The displayed venue count status remains Continuing. Figures remain progressive first preferences; no elected result or current-office transition is established. Earlier ballot identities, nomination checks, voting status, postal deadline and provisional counting program retain their dates.
+
+[Scoped review](../docs/releases/2026-12-16-coffs-harbour-first-preferences-20261216.md).

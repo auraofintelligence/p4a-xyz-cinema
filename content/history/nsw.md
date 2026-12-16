@@ -398,3 +398,9 @@ Scoped 15 December 2026 Coffs Harbour first-preference snapshot: the official re
 Scoped 15 December 2026 Hunters Hill South Ward first-preference snapshot: the official report prints an update of 15/12/2026 11:45:32 AM, with no timezone label. It records 3443 formal votes, 53 informal and 3496 total ballot papers. Its displayed venue status is Continuing, so check-count figures can change, including decreasing. These remain progressive first preferences, with no elected result declared. The existing provisional counting guide, original candidate identities and nomination checks, voting-closed status, postal-receipt deadline and current representation are retained.
 
 [Official source](https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html) · [Scoped review](../../docs/releases/2026-12-15-hunters-hill-first-preferences-20261215.md) · [Prior records](../../content/places/history/hunters-hill-first-preferences-20261215-before-2026-12-15.json).
+
+## 16 December 2026 - Coffs Harbour updated progressive first preferences
+
+Scoped 16 December 2026 Coffs Harbour first-preference snapshot: the native NSWEC report prints 16/12/2026 4:30:24 PM without a timezone. It records 43099 formal votes, 2872 informal and 45971 total ballot papers. The displayed venue count status remains Continuing. Figures remain progressive first preferences; no elected result or current-office transition is established. Earlier ballot identities, nomination checks, voting status, postal deadline and provisional counting program retain their dates.
+
+[Scoped review](../../docs/releases/2026-12-16-coffs-harbour-first-preferences-20261216.md).
