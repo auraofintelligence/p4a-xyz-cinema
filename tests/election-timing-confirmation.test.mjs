@@ -60,7 +60,7 @@ assert.equal(redland.general.timingStatus,'awaiting-confirmation');
 console.log('PASS: 489 indicative national events, four state-calendar waiting dates, confirmed dates, date-only DST boundaries, exact deadline expiry and Redland ordinary waiting.');
 const vicTemplate = read('tools/templates/vic-election.html');
 assert.ok(vicTemplate.includes('@@ELECTION_STATUS@@'));
-assert.ok(vicTemplate.includes('Voting has ended.'));
+assert.ok(vicTemplate.includes('All 88 districts and eight regions are final.'));
 assert.ok(!vicTemplate.includes('data-election-days'));
 assert.ok(!vicTemplate.includes('data-vic-early-clock'));
 const vicSource = read('assets/vic-election.js');

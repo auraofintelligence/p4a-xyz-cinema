@@ -24,6 +24,18 @@ def load():
     if 'inDoubtDistricts' in assembly:
         assert len(set(assembly['inDoubtDistricts'])) == assembly['inDoubt']
         assert not ({item['district'] for item in districts} & set(assembly['inDoubtDistricts']))
+    council = data['council']
+    regions = council['declaredRegions']
+    assert data['phase'] == 'final' and assembly['declared'] == 88 and not assembly['inDoubt']
+    assert len({r['page'] for r in regions}) == len(regions) == council['regionsDeclared'] == 8
+    assert not council['regionsCounting'] and all(len(r['members']) == 5 for r in regions)
+    members = [m for r in regions for m in r['members']]
+    assert len({m['name'] for m in members}) == council['totalSeats'] == 40
+    assert all(i['elected'] for i in districts)
+    for records, rows in ((districts, assembly['parties']), (members, council['partySeats'])):
+        labels = {'The Nationals': 'Nationals', 'The Greens': 'Greens',
+                  'Australian Labor Party': 'Labor', 'One Nation Victoria': 'One Nation'}
+        assert Counter(labels.get(i['party'], i['party']) for i in records) == {p['name']: p['seats'] for p in rows}
     return data
 
 
@@ -50,59 +62,59 @@ def district_declaration(page):
     return ''
 
 
+def region_members(region):
+    return ', '.join(f'{escape(m["name"])} ({escape(m["party"])})' for m in region['members'])
+
+
+def region_declaration(page):
+    if '/regions/' in page:
+        for region in load()['council']['declaredRegions']:
+            if region['page'] == page:
+                return (f'<p><strong>2026 elected members</strong> · {region_members(region)}. '
+                        f'<a href="{region["source"]}">VEC region result</a> checked {checked_label(region["checked"])}.</p>')
+    return ''
+
+
+def seats(label, rows):
+    bars = ''.join(f'<span class="vr-{p["key"]}" style="flex-grow:{p["seats"]}"></span>' for p in rows)
+    cards = ''.join(f'<div class="vr-seat vr-{p["key"]}"><dt>{escape(p["name"])}</dt><dd>{p["seats"]}</dd></div>' for p in rows)
+    return (f'<p class="vr-kicker">{label}</p><div class="vr-bar" aria-hidden="true">{bars}</div>'
+            f'<dl class="vr-seats" style="grid-template-columns:repeat(auto-fit,minmax(min(90px,100%),1fr))" aria-label="{label}">{cards}</dl>')
+
+
 def results_html(compact=False):
     data = load()
     a, c, sources = data['assembly'], data['council'], data['sources']
-    rows = a['parties'] + [{'name': 'In doubt', 'seats': a['inDoubt'], 'key': 'doubt'}]
-    bars = ''.join(f'<span class="vr-{p["key"]}" style="flex-grow:{p["seats"]}"></span>' for p in rows if p['seats'])
-    cards = ''.join(f'<div class="vr-seat vr-{p["key"]}"><dt>{escape(p["name"])}</dt><dd>{p["seats"]}</dd></div>' for p in rows)
-    declarations = ''.join(
-        f'<li><a href="{escape(item["source"], quote=True)}">{escape(item["district"])}</a>: '
-        + (f'{escape(item["elected"])} ({escape(item["party"])})' if item['elected'] else 'member name awaiting verification')
-        + f', declared {escape(item["declaredOn"])}.</li>'
-        for item in a.get('declaredDistricts', [])
-    )
-    declaration_list = ('<details><summary>Declared district results</summary><ul>' + declarations + '</ul>'
-                        f'<p><a href="{sources["declarations"]}">VEC completed declarations and schedule</a></p></details>') if declarations else ''
-    in_doubt = ('<p>Still in doubt in ABC projections: ' + escape(', '.join(a['inDoubtDistricts'])) + '.</p>') if a.get('inDoubtDistricts') else ''
-    schedule = (f'<a href="{sources["declarations"]}">VEC completed declarations</a>')
-    lag = (f'<p>The VEC district summary dated {escape(a["officialUpdated"])} lists {a["summaryDeclared"]} declarations. '
-           f'The newer schedule includes {a["declared"] - a["summaryDeclared"]} more districts. We will add elected members as the VEC publishes their names.</p>'
-           if a.get('summaryDeclared', a['declared']) < a['declared'] else '')
-    known = Counter(item['party'] for item in a['declaredDistricts'] if item['elected'])
-    verified = ', '.join(f'{escape(party)} {seats}' for party, seats in known.most_common())
-    outstanding = a.get('outstandingDistricts', [])
-    remaining = ('<p>Awaiting declaration: ' + escape(' and '.join(outstanding)) + '.</p>') if outstanding else ''
-    detail = '' if compact else (
-        '<div class="vr-official"><article><h3>Official lower-house count</h3>'
-        f'<p><strong>{a["declared"]} of {a["totalSeats"]} districts declared/final</strong> on the {schedule} list as checked {checked_label()}.</p>{remaining}{lag}'
-        f'<p><strong>VEC results for {sum(known.values())} named members</strong> · {verified}.</p>'
-        f'<p><a href="{sources["assembly"]}">VEC district results</a></p>' + declaration_list + '</article>'
-        '<article><h3>Upper house: counting continues</h3>'
-        f'<p><strong>{c["regionsCounting"]} regions counting · {c["regionsDeclared"]} declared/final.</strong> The 40 Council seats are separate from the Assembly tally. Final party seat totals are not yet verified here.</p>'
-        f'<p><a href="{sources["council"]}">VEC region results</a></p></article></div>'
-        f'<p>Official count snapshots: Assembly {escape(a["officialUpdated"])}; Council {escape(c["officialUpdated"])}.</p>'
-        f'<p><a href="{sources["appointment"]}">Premier appointment: Government Gazette, 30 November</a> · <a href="{sources["premier"]}">Parliament: Jess Wilson</a></p>'
-    )
+    detail = ''
+    if not compact:
+        districts = ''.join(
+            f'<li><a href="{i["source"]}">{escape(i["district"])}</a>: {escape(i["elected"])} '
+            f'({escape(i["party"])}), declared {checked_label(i["declaredOn"])}.</li>'
+            for i in a['declaredDistricts'])
+        regions = ''.join(f'<li><a href="{i["source"]}">{escape(i["region"])}</a>: {region_members(i)}.</li>'
+                          for i in c['declaredRegions'])
+        detail = (
+            '<p>The VEC lists ten Liberal winners and six joint ticket winners in its Council summary. '
+            'The totals above use each elected member’s party on the regional results pages.</p>'
+            f'<details><summary>88 of 88 districts declared/final</summary><ul>{districts}</ul>'
+            f'<a href="{sources["declarations"]}">VEC declaration schedule</a></details>'
+            f'<details><summary>8 of 8 regions declared/final</summary><ul>{regions}</ul></details>'
+            f'<p><a href="{sources["appointment"]}">Government Gazette</a> · Jess Wilson was appointed Premier on 30 November 2026.</p>')
     return (
-        '<div class="vic-results" data-vic-results>'
-        '<p class="vr-kicker">Lower house · 88 seats · 45 for a majority</p>'
-        '<h3>Coalition majority</h3>'
-        '<p>Jess Wilson was appointed Premier on 30 November. Counting continues.</p>'
-        '<div class="vr-bar" aria-hidden="true">' + bars + '</div>'
-        '<dl class="vr-seats" aria-label="ABC projected lower-house seats">' + cards + '</dl>'
-        f'<p class="vr-date"><strong>ABC projections</strong> · {a["percentCounted"]}% counted · {escape(a["sourceUpdated"])}.</p>'
-        '<p class="vr-note">Dated snapshot, not a live feed. Projected seats are not official declarations.</p>'
-        f'<p><a href="{sources["abc"]}">Latest ABC tally</a> · <a href="{sources["assembly"]}">Official VEC results</a></p>'
-        + (f'<p>ABC has projected all 88 seats. The {schedule} list covers {a["declared"]} districts.</p>' if compact and not a['inDoubt'] else '')
-        + in_doubt + detail + '</div>'
-    )
+        '<div class="vic-results" data-vic-results><h3>Final results</h3>'
+        + seats('Legislative Assembly · 88 seats', a['parties'])
+        + '<p>The Coalition won 74 seats. A majority takes 45.</p>'
+        + seats('Legislative Council · 40 seats', c['partySeats'])
+        + '<p>No party or coalition won a Council majority.</p>'
+        + f'<p><a href="{sources["assembly"]}">VEC district results</a> · <a href="{sources["council"]}">VEC region results</a></p>'
+        + f'<p class="vr-date">VEC summaries updated {escape(a["officialUpdated"])}. Dated snapshot, not a live feed.</p>'
+        + detail + '</div>')
 
 
 def archive_notice():
     return ('<aside class="vic-results vr-archive" aria-label="Election results and archive status">'
-            '<h2>2026 results and the next Parliament</h2><p>Voting ended on 28 November. '
-            '<a href="../election/index.html#results">View the seat tally and counting status</a>. '
+            '<h2>Final 2026 results and archived representation</h2><p>Voting ended on 28 November. '
+            '<a href="../election/index.html#results">View final results for both houses</a>. '
             'The state-member lists, party colours and chamber seating below are the <strong>pre-election snapshot checked 2 October 2026</strong>, '
             'not the 2026 winners or a verified new parliamentary roster. Candidate announcements are retained as campaign history. '
             '<a href="https://www.parliament.vic.gov.au/election">Parliament is updating member records progressively</a>. '
@@ -118,11 +130,11 @@ def national_archive_body(page, body):
     target = posixpath.relpath('states/vic/election/index.html', posixpath.dirname(page)) + '#results'
     notice = ('<!-- vic-result-archive:start --><aside class="civic-section" aria-label="2026 election update">'
               '<h2>2026 election: results and archive status</h2><p>Voting ended on 28 November. '
-              f'<a href="{target}">See the dated seat tally and official counting status</a>. '
+              f'<a href="{target}">See final results for both houses</a>. '
               'The state-member records on this page are retained pre-election records with their original check dates; '
-              'they are not a verified roster of the new Parliament. Earlier contestants and results remain historical. '
-              'Follow the official sources for subsequent declarations and appointments.</p>'
-              + district_declaration(page) + '</aside><!-- vic-result-archive:end -->')
+              'they are not a verified roster of the new Parliament. Earlier contestants and results remain historical.'
+              '</p>'
+              + district_declaration(page) + region_declaration(page) + '</aside><!-- vic-result-archive:end -->')
     body = re.sub(r'<!-- vic-result-archive:start -->.*?<!-- vic-result-archive:end -->', '', body, flags=re.S)
     body = body.replace('<h2>Current representation</h2>', '<h2>Pre-election representation archive</h2>')
     body = body.replace('Find the boundaries, current representation, previous election contestants', 'Find the boundaries, dated pre-election representation, previous election contestants')

@@ -1049,3 +1049,9 @@ Scoped 16 December 2026 requirement check: the ECSA notice now states that RSVPs
 Twelve prior source revisions completed 36 successful exact-commit workflows, 372 local command results and live raw-byte verification of every changed file. Nine bounded commission scopes retain source-access, reader-age and current-office limits. The incoming baseline has a separate 148-file/three-workflow proof. This metadata appends only those twelve source receipts and excludes its own later deployment.
 
 [Final report](../docs/releases/2026-12-16-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-16.json).
+
+## Final Victorian results, 17 December 2026
+
+The VEC reports [88 final districts](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [eight final regions](https://www.vec.vic.gov.au/results/2026-results/region-election-page) as of 17 December 2026, 15:46:26 (timezone not printed). The Assembly elected 63 Liberals, 11 Nationals, nine Greens, three Labor and two One Nation members. Council totals by elected member are 14 Liberals, two Nationals, nine Greens, six Labor and nine One Nation. This separates members elected on joint tickets. The [declaration schedule](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) is complete. The Melton recount decision and individual district dates remain recorded.
+
+Earlier ABC projections are in content/history/vic-2026-results-before-2026-12-17.json. Candidate, officeholder and boundary records retain their own dates. Cloud browser review remains outstanding.

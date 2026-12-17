@@ -10,14 +10,14 @@
   "stateType": "State",
   "researchRun": "2026-10-31",
   "researchTimezone": "Australia/Melbourne",
-  "researchStatus": "7 December: leadership and results snapshot reviewed. Jess Wilson is Premier; ABC projects a Coalition majority. VEC district and region counts remain in progress. Pre-election chamber composition is retained as an October archive, not the new Parliament. Focused 28 November state-election review: the VEC confirms counting is underway and publishes separate provisional Assembly and Council results. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews.",
+  "researchStatus": "Final VEC results checked 17 December 2026. The October chamber composition remains archived. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews.",
   "government": {
     "leaderTitle": "Premier",
     "leader": "Jess Wilson",
     "party": "Liberal–Nationals Coalition",
     "arrangement": "Majority government; final seat count pending",
     "inPowerSince": "2026-11-30",
-    "note": "Jess Wilson was appointed Premier on 30 November 2026 (Government Gazette S 728); Parliament confirms her role. Leadership checked 7 December. ABC projects a Coalition majority; final parliamentary composition remains subject to counting and declarations.",
+    "note": "Jess Wilson was appointed Premier on 30 November 2026 (Government Gazette S 728); Parliament confirms her role. Leadership checked 7 December. The Coalition won 74 Assembly seats.",
     "source": "https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026S728.pdf",
     "checked": "2026-12-07"
   },
@@ -27,8 +27,8 @@
       "date": "2026-11-28T08:00:00+11:00",
       "kind": "State general election",
       "scope": "general",
-      "status": "Counting in progress",
-      "note": "Voting ended on 28 November. ABC projects a Coalition majority. VEC counting and declarations remain in progress. See the Victoria election results page for a dated tally and official district and region links.",
+      "status": "Final results",
+      "note": "The VEC has final results for all 88 Assembly districts and eight Council regions. The Coalition won 74 Assembly seats. No party or coalition won a Council majority.",
       "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
       "dayMetrics": {
         "displayDaysUntil": true,
@@ -262,14 +262,14 @@
       "url": "https://www.vec.vic.gov.au/voting/2026-state-election/voting-options"
     },
     {
-      "label": "VEC Assembly progressive results",
+      "label": "VEC Assembly final results",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
-      "note": "Scoped counting-status review, 28 November 2026; progressive results remain provisional."
+      "note": "Final results checked 17 December 2026."
     },
     {
-      "label": "VEC Council progressive results",
+      "label": "VEC Council final results",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
-      "note": "Scoped counting-status review, 28 November 2026; progressive results remain provisional."
+      "note": "Final results checked 17 December 2026."
     },
     {
       "label": "2026 results: official districts",

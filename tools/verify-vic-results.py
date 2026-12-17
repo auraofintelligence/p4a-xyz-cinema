@@ -25,16 +25,19 @@ class Links(HTMLParser):
 
 data = load()
 assert data['assembly']['majority'] == data['assembly']['totalSeats'] // 2 + 1
-assert data['council']['partySeats'] is None, 'Only publish upper-house party totals after a sourced review'
+regions = data['council']['declaredRegions']
+assert data['council']['officialUpdated'] == data['assembly']['officialUpdated']
+assert all(r['source'].startswith(data['sources']['council'] + '/') for r in regions)
+assert len({r['source'] for r in regions}) == 8
 assert all(urlsplit(url).scheme == 'https' for url in data['sources'].values())
 for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.html'):
     page = (ROOT / name).read_text(encoding='utf-8')
     assert page.count('data-vic-results>') == 1, name
-    for party in data['assembly']['parties']:
+    for party in data['assembly']['parties'] + data['council']['partySeats']:
         assert f'<dt>{party["name"]}</dt><dd>{party["seats"]}</dd>' in page, (name, party)
-    assert 'not a live feed' in page and 'ABC projections' in page, name
-    assert data['sources']['abc'] in page and data['sources']['assembly'] in page, name
-    assert data['assembly']['sourceUpdated'] in page, name
+    assert 'not a live feed' in page and 'Final results' in page and 'ABC projections' not in page and 'counting continues' not in page.lower(), name
+    assert data['sources']['council'] in page and data['sources']['assembly'] in page, name
+    assert data['assembly']['officialUpdated'] in page, name
     for district in data['assembly'].get('inDoubtDistricts', []):
         assert district in page, (name, district)
     if name != 'index.html':
@@ -45,7 +48,12 @@ for name in ('index.html', 'states/vic/index.html', 'states/vic/election/index.h
             assert len(outstanding) + a['declared'] == a['totalSeats']
             assert not outstanding.intersection(v['district'] for v in a['declaredDistricts'])
             assert all(n in page for n in outstanding)
-        assert f"VEC results for {a['summaryDeclared']} named members" in page
+        assert '8 of 8 regions declared/final' in page
+        for region in regions:
+            local = (ROOT / region['page']).read_text(encoding='utf-8')
+            for result in (local, page):
+                assert region['source'] in result
+                assert all(m['name'] in unescape(result) for m in region['members'])
         assert f"{data['assembly']['declared']} of 88 districts declared/final" in page, name
         for district in data['assembly']['declaredDistricts']:
             assert district['source'] in page and (district['elected'] or 'member name awaiting verification') in unescape(page), (name, district)
@@ -87,4 +95,4 @@ for name in paths:
         if url.fragment and path.suffix == '.html':
             target = path.read_text(encoding='utf-8')
             assert re.search(r'\bid=["\']' + re.escape(unquote(url.fragment)) + r'["\']', target), (name, link)
-print(f'PASS: 88-seat reconciliation, source attribution, static results, no expired result clocks, and links/fragments on {len(paths)} affected pages.')
+print(f'PASS: 88 Assembly and 40 Council seats, source attribution, static results, no expired result clocks, and links/fragments on {len(paths)} affected pages.')
