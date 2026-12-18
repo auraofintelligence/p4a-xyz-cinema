@@ -345,3 +345,9 @@ VEC now records all 88 Assembly districts as completed declarations and declared
 The VEC reports [88 final districts](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [eight final regions](https://www.vec.vic.gov.au/results/2026-results/region-election-page) as of 17 December 2026, 15:46:26 (timezone not printed). The Assembly elected 63 Liberals, 11 Nationals, nine Greens, three Labor and two One Nation members. Council totals by elected member are 14 Liberals, two Nationals, nine Greens, six Labor and nine One Nation. This separates members elected on joint tickets. The [declaration schedule](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) is complete. The Melton recount decision and individual district dates remain recorded.
 
 Earlier ABC projections are in content/history/vic-2026-results-before-2026-12-17.json. Candidate, officeholder and boundary records retain their own dates. Cloud browser review remains outstanding.
+
+## 18 December 2026 - Baird Ward nominated candidates in receipt order
+
+Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred.
+
+[Scoped review](../../docs/releases/2026-12-18-baird-nominees-20261218.md).

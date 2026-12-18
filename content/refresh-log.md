@@ -1091,3 +1091,9 @@ Scoped 18 December 2026 declaration review: NTEC now identifies John BONSON as d
 Scoped 18 December 2026 native official directory review: the Bridgetown-Greenbushes councillor page positively lists eight named members, including Shire President Stephen Carstairs, Deputy President Rebecca Redman and Councillor Michael Fletcher. These independently sourced website listings replace the older March 2026 WALGA snapshot for current-directory display. The exact nine prior rows, their spellings, links and dates are retained as history; no person-identity merger, statutory vacancy count, oath, appointment or commencement date is inferred. The separately verified 18 March 2027 postal election, historical events and all clock fields remain unchanged.
 
 [Official source](https://www.bridgetown.wa.gov.au/council/councillors.aspx) | [Scoped review](../docs/releases/2026-12-18-bridgetown-current-directory-20261218.md) | [Prior records](places/history/bridgetown-current-directory-before-2026-12-18.json).
+
+## 18 December 2026 - Baird Ward nominated candidates in receipt order
+
+Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred.
+
+[Scoped review](../docs/releases/2026-12-18-baird-nominees-20261218.md).

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Baird Ward currently published nominated candidates in receipt order, mirrored in the council and ward events.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "checkedUTC": "2026-12-18T09:10:10.4440874Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "bytes": 140075,
+        "sha256": "8f74e3271784761047e50009e3f7c78a05b16961618aa7b7f0fd3be61dfba01a"
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+      "method": "Official web reader and ordinary PowerShell native HTTP200.",
+      "publishedPageUpdated": null
+    }
+  ],
+  "facts": {
+    "nominatedCandidates": [
+      {
+        "name": "KELLY, Pat"
+      },
+      {
+        "name": "HOLLAND, Tony"
+      }
+    ],
+    "receiptOrder": true,
+    "ballotOrderVerified": false,
+    "finalRoster": false,
+    "nominationClosureVerified": false,
+    "nominationReceiptDates": null,
+    "nominationsStillOpen": true,
+    "advertisedNominationClose": {
+      "date": "2026-12-22",
+      "time": "12:00",
+      "timezone": null
+    },
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false
+  },
+  "conservation": [
+    "Both existing Baird events retain their date/status, nominationReview, deadlines, election checked date, resignation evidence and prior timetable checks.",
+    "Whole prior places and state canonical data archived before modification.",
+    "Victoria final 88 district/40 Council results and state election events retained exactly; broad research date unchanged.",
+    "Only a scoped state research note and official source link are appended.",
+    "No personal contact details retained."
+  ],
+  "limits": [
+    "Nomination receipt order is not ballot order or a final roster.",
+    "No printed individual nomination receipt time, candidate affiliation or page-update timestamp was found.",
+    "The nomination page prints no timezone for its noon cutoff; existing separately sourced instants remain unchanged.",
+    "No election result or office-holder replacement is asserted."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

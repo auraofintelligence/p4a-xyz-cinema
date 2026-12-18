@@ -10,7 +10,7 @@
   "stateType": "State",
   "researchRun": "2026-10-31",
   "researchTimezone": "Australia/Melbourne",
-  "researchStatus": "Final VEC results checked 17 December 2026. The October chamber composition remains archived. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews.",
+  "researchStatus": "Final VEC results checked 17 December 2026. The October chamber composition remains archived. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews. Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred.",
   "government": {
     "leaderTitle": "Premier",
     "leader": "Jess Wilson",
@@ -286,6 +286,10 @@
     {
       "label": "Premier Jess Wilson: Parliament profile",
       "url": "https://www.parliament.vic.gov.au/members/jess-wilson"
+    },
+    {
+      "label": "VEC - Baird Ward nominated candidates in receipt order, checked 18 December 2026",
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations"
     }
   ],
   "previousResearchRun": "2026-10-29",
