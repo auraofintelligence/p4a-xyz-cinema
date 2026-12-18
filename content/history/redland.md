@@ -180,3 +180,9 @@ Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,4
 Scoped 16 December 2026 result-data review: ECQ's official Redland summary JSON, dataset lastUpdated 2026-12-16T19:49:19.886722+10:00, reports 74,974 votes counted from enrolment 127,235. The status JSON labels the count 58.93% counted. Separate published buckets report preliminary 73,845 formal and 1,129 informal, and primary 73,860 formal and 1,114 informal; both total 74,974 and are not added together. The summary has declarationCount 0 and no declarations, and the declared-candidates JSON is empty. No elected winner or current-office transition is established. The earlier 14 December statement's 68,483 counted as of Sunday 13 December, and about 69,000 ballots available on election night, remain separately dated history. November candidate-certification dates, postal-vote deadlines and assistance evidence remain unchanged.
 
 [Review and sources](../../docs/releases/2026-12-16-redland-results-aggregate.md).
+
+## 18 December 2026 - Redland separate count phases and declaration monitor
+
+Scoped 18 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-18T13:09:25.992041+10:00 reports separate preliminary 91,444 formal plus 1,405 informal (92,849 total), and primary 91,461 formal plus 1,386 informal (92,847 total), from enrolment 127,235. Both published status labels are 72.97% counted; the exact percentages remain separate in the source record. These phase totals differ by two and are neither added nor presented as one total. Declaration count remains zero and both declaration arrays are empty. No winner or current-office transition is verified. The 16 December dataset and earlier statement snapshots remain dated history; candidate checks, postal deadlines and assistance evidence are unchanged.
+
+[Review and sources](../../docs/releases/2026-12-18-redland-results-aggregate.md).

@@ -1061,3 +1061,9 @@ Earlier ABC projections are in content/history/vic-2026-results-before-2026-12-1
 Scoped 18 December 2026 Kempsey ballot review: NSWEC now publishes all six nominated candidates in ballot paper draw order: Sydenham, Wilson, Martin, Henshaw, Jones and Irwin. Its event page was last updated 18 December 2026 at 12:02 PM; contested-election notice 3 was last updated that day at 8:39 AM. Neither update prints a timezone. The notice confirms a contested election for one Councillor on 16 January 2027. This verifies the ballot roster and order, with no declared winner or current-office transition. Henshaw has no printed ballot affiliation; none is inferred. Prior nomination observations and timetable checks retain their recorded dates, and the earlier receipt-order record is archived separately.
 
 [Scoped review](../docs/releases/2026-12-18-kempsey-ballot-order-20261218.md).
+
+## 18 December 2026 - Redland separate count phases and declaration monitor
+
+Scoped 18 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-18T13:09:25.992041+10:00 reports separate preliminary 91,444 formal plus 1,405 informal (92,849 total), and primary 91,461 formal plus 1,386 informal (92,847 total), from enrolment 127,235. Both published status labels are 72.97% counted; the exact percentages remain separate in the source record. These phase totals differ by two and are neither added nor presented as one total. Declaration count remains zero and both declaration arrays are empty. No winner or current-office transition is verified. The 16 December dataset and earlier statement snapshots remain dated history; candidate checks, postal deadlines and assistance evidence are unchanged.
+
+[Review and sources](../docs/releases/2026-12-18-redland-results-aggregate.md).

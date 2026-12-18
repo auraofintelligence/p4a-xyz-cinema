@@ -187,9 +187,18 @@ def render(page, election, link):
         count_card = f'''<article class="local-card"><h3>About {count['availableOnElectionNightApprox']:,} votes on hand</h3><p>That was ECQ’s estimate of ballots available on election night. For the number counted so far and each candidate’s total, open the ECQ results and select Redland City.</p><p>{link(page, count['source'], 'Read ECQ’s 12 December update')}</p></article>'''
         if aggregate:
             count_card = f'''<article class="local-card"><h3>Count reported on 14 December</h3><p>ECQ reported {count['aggregateReview']['totalVotesCounted']:,} votes counted, about {count['aggregateReview']['approximatePercentOfVoters']}% of voters, as of “Sunday” in its 14 December statement. That means the preceding Sunday, 13 December; no snapshot time or timezone is printed. This is an aggregate snapshot, with no candidate tally or declaration verified here.</p><p>ECQ’s earlier estimate of about {count['availableOnElectionNightApprox']:,} ballots available on election night remains a separate measure.</p><p>{link(page, count['aggregateReview']['sourceUrl'], 'Read ECQ’s 14 December statement')}</p></article>'''
-        latest = count.get('resultDataReview')
-        if latest:
-            count_card = f'''<article class="local-card"><h3>Count reported on 16 December</h3><p>ECQ's results data reports {latest['totalVotesCounted']:,} votes counted from {latest['totalEnrolled']:,} enrolled voters. The published status is {escape(latest['countStatusLiteral'])}. No declaration is listed in these result files.</p><p>The earlier 14 December statement below remains a separate historical snapshot. November candidate certification and current office are separate records.</p><p>{link(page, latest['sourceUrl'], 'Read the official result-summary data')}</p></article>''' + count_card
+        snapshots = list(count.get('resultDataHistory', []))
+        if count.get('resultDataReview'):
+            snapshots.append(count['resultDataReview'])
+        for latest in snapshots:
+            reported = date.fromisoformat(latest['checked']).strftime('%d %B').lstrip('0')
+            if latest.get('countPhaseStatuses'):
+                preliminary = latest['countPhases']['preliminary']
+                primary = latest['countPhases']['primary']
+                detail = f"ECQ's results data reports preliminary {preliminary['total_votes']:,} votes ({preliminary['formal_count']:,} formal and {preliminary['informal_count']:,} informal), and primary {primary['total_votes']:,} votes ({primary['formal_count']:,} formal and {primary['informal_count']:,} informal), from {latest['totalEnrolled']:,} enrolled voters. Both published status labels are {escape(latest['countStatusLiteral'])}. These separate phase totals differ by two and are not added together."
+            else:
+                detail = f"ECQ's results data reports {latest['totalVotesCounted']:,} votes counted from {latest['totalEnrolled']:,} enrolled voters. The published status is {escape(latest['countStatusLiteral'])}."
+            count_card = f'''<article class="local-card"><h3>Count reported on {reported}</h3><p>{detail} No declaration is listed in these result files.</p><p>Earlier dataset and statement snapshots remain separately dated history. November candidate certification and current office are separate records.</p><p>{link(page, latest['sourceUrl'], 'Read the official result-summary data')}</p></article>''' + count_card
         support = proposal.get('postElectionSupport')
         postal_support = (f'''<p>{escape(proposal['postElectionSupport']['summary'])}</p><p>{link(page, proposal['postElectionSupport']['sourceUrl'], 'Read the 14 December postal-vote update')} · {link(page, proposal['source'], 'Check postal voting details')}</p>''' if support else f'''<p>{link(page, proposal['source'], 'Check postal voting details')}</p>''')
         intro = f'''

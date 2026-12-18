@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Redland result aggregate phases and declaration-state fields only; no candidate tally, nomination certification, current-office or whole-commission renewal.",
+  "nativeAccess": [
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+      "status": 200,
+      "observedAt": "2026-12-18T08:58:14.5971866Z",
+      "sha256": "d8eb69ca89a05b0f3942943b3b4416621e78f984a3d0674f1cf467f1a0fd4e5b"
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+      "status": 200,
+      "observedAt": "2026-12-18T08:58:14.7990190Z",
+      "sha256": "c68653326f8b13b788b027047cf07af962ca1600453953831fbeae30a30d81a3"
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "status": 200,
+      "observedAt": "2026-12-18T08:58:14.8973884Z",
+      "sha256": "801f2c6236b3a7812267b36a365980f103010a05231a97082c57ba4a53039901"
+    }
+  ],
+  "facts": {
+    "checked": "2026-12-18",
+    "sourceId": "election-review-redland-results-data-20261218",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-18T13:09:25.992041+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": null,
+    "countStatusLiteral": "72.97% counted",
+    "countStatusPercent": null,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 91444,
+        "informal_count": 1405,
+        "total_votes": 92849,
+        "formal_percentage": "98.49%",
+        "informal_percentage": "1.51%"
+      },
+      "primary": {
+        "formal_count": 91461,
+        "informal_count": 1386,
+        "total_votes": 92847,
+        "formal_percentage": "98.51%",
+        "informal_percentage": "1.49%"
+      }
+    },
+    "declarationCount": 0,
+    "declarations": [],
+    "declaredCandidates": [],
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
+    "countPhaseMeaning": "Preliminary and primary are separate published count phases. Their totals differ by two; do not add them or collapse them into one total.",
+    "countPhaseStatuses": {
+      "preliminary": {
+        "literal": "72.97% counted",
+        "percent": 72.97441741659134
+      },
+      "primary": {
+        "literal": "72.97% counted",
+        "percent": 72.97284552206547
+      }
+    }
+  },
+  "historicalSnapshotPreserved": {
+    "checked": "2026-12-16",
+    "sourceId": "election-review-redland-results-data-20261216",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-16T19:49:19.886722+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": 74974,
+    "countStatusLiteral": "58.93% counted",
+    "countStatusPercent": 58.92561009156285,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 73845,
+        "informal_count": 1129,
+        "total_votes": 74974,
+        "formal_percentage": "98.49%",
+        "informal_percentage": "1.51%"
+      },
+      "primary": {
+        "formal_count": 73860,
+        "informal_count": 1114,
+        "total_votes": 74974,
+        "formal_percentage": "98.51%",
+        "informal_percentage": "1.49%"
+      }
+    },
+    "declarationCount": 0,
+    "declarations": [],
+    "declaredCandidates": [],
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app."
+  },
+  "limits": [
+    "Dataset lastUpdated is not the exact time every ballot was counted.",
+    "Separate phase totals differ by two and must not be combined.",
+    "No child-division placeholder status is used.",
+    "No winner/current office is inferred from empty declaration arrays or aggregate count.",
+    "Expired nomination routines were not re-run. Main event/media reader copies are distinct from native result JSON."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts only.",
+  "delivery": "Source review only; build, commit, exact CI, live and browser receipts are separate."
+}
