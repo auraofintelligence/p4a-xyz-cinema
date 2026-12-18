@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Walcha final ballot roster/order and contested-election confirmation only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "checkedUTC": "2026-12-18T09:04:22.7437373Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "bytes": 128960,
+        "sha256": "85bf2958e9b62cead0adaf20a1a88d5874eb230d692c8cfeee829aa55bf0331d",
+        "pageLastUpdated": "Last updated 18 December 2026 at 12:02 PM"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+        "checkedUTC": "2026-12-18T09:04:23.5539428Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+        "bytes": 94918,
+        "sha256": "b00621e58a05dca4192c961bdfd5eceebe35539c276bb0c52a0fd09e54598790",
+        "pageLastUpdated": "Last updated 18 December 2026 at 8:54 AM"
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "publishedPageUpdated": {
+        "printed": "18 December 2026 at 12:02 PM",
+        "date": "2026-12-18",
+        "time": "12:02",
+        "timezone": null
+      }
+    },
+    {
+      "url": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+      "publishedPageUpdated": {
+        "printed": "18 December 2026 at 8:54 AM",
+        "date": "2026-12-18",
+        "time": "08:54",
+        "timezone": null
+      }
+    }
+  ],
+  "facts": {
+    "candidates": [
+      {
+        "ballotOrder": 1,
+        "name": "YOUNG Jim"
+      },
+      {
+        "ballotOrder": 2,
+        "name": "HAYTON Cameron"
+      },
+      {
+        "ballotOrder": 3,
+        "name": "BARDEN Fiona",
+        "party": "Independent"
+      }
+    ],
+    "receiptOrder": false,
+    "ballotOrderVerified": true,
+    "finalRoster": true,
+    "contested": true,
+    "seats": 1,
+    "pollingDate": "2027-01-16",
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false
+  },
+  "conservation": [
+    "Prior place identity, representatives, geometry and historical contests retained.",
+    "Whole prior place and changed state event archived exactly before modification.",
+    "Existing event checked/sourceId retain the original timetable review date; new scoped candidate/result review has its own date.",
+    "No personal contact details retained."
+  ],
+  "limits": [
+    "Printed page-update times have no timezone.",
+    "No individual nomination receipt dates or exact completed ballot-draw time is established.",
+    "No current-office review or election result is asserted.",
+    "Historical deadline-year conflict is preserved, not reinterpreted."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}
