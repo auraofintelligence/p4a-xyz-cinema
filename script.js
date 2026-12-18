@@ -836,8 +836,11 @@ Postcode: ${order.shipping_destination_postcode || '[postcode]'}
     renderDayMetrics(card, info);
 
     if (info.invalid) {
-      element.textContent = 'Awaiting confirmation to begin';
-      element.setAttribute('data-countdown-state', 'invalid');
+      const completedNoPoll = card?.getAttribute('data-timing-status') === 'completed-uncontested'
+        && !card.getAttribute('data-election-date')
+        && element.textContent.trim() === 'Declared elected unopposed; no poll required';
+      if (!completedNoPoll) element.textContent = 'Awaiting confirmation to begin';
+      element.setAttribute('data-countdown-state', completedNoPoll ? 'completed-uncontested' : 'invalid');
       return;
     }
 

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Tenterfield A Ward declared unopposed result and removal of the obsolete active polling clock only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+        "checkedUTC": "2026-12-18T09:04:19.5746670Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "finalUrl": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+        "bytes": 107994,
+        "sha256": "8edf7422e5e6aebb92bc7dc104c64fddf3a6c06ae49a48ea6bcb32770fec0609",
+        "pageLastUpdated": "Last updated 17 December 2026 at 4:45 PM"
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
+      "publishedPageUpdated": {
+        "printed": "17 December 2026 at 4:45 PM",
+        "date": "2026-12-17",
+        "time": "16:45",
+        "timezone": null
+      }
+    }
+  ],
+  "facts": {
+    "soleNominatedCandidate": {
+      "name": "PETERSON Andrew",
+      "party": "Independent"
+    },
+    "declaredWinner": "PETERSON Andrew",
+    "declaredDate": "2026-12-17",
+    "declarationTime": null,
+    "declarationTimezone": null,
+    "declaredOnAndFrom": "2026-12-17",
+    "uncontested": true,
+    "pollingDate": null,
+    "previouslyAdvertisedPollingDate": "2027-01-16",
+    "finalRoster": true,
+    "nominationClosureVerified": true,
+    "currentOfficeTransitionVerified": false
+  },
+  "conservation": [
+    "Prior place identity, representatives, geometry and historical contests retained.",
+    "Whole prior place and changed state event archived exactly before modification.",
+    "Existing event checked/sourceId retain the original timetable review date; new scoped candidate/result review has its own date.",
+    "No personal contact details retained."
+  ],
+  "limits": [
+    "The declaration has no printed hour or timezone.",
+    "No current council roster, oath or first-attendance verification is asserted.",
+    "The source retains a generic January timetable below its explicit uncontested declaration; that conditional programme is not treated as an active poll."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

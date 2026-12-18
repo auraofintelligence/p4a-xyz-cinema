@@ -428,3 +428,9 @@ Scoped 18 December 2026 Kempsey ballot review: NSWEC now publishes all six nomin
 Scoped 18 December 2026 Walcha ballot review: NSWEC now publishes the three nominated candidates in ballot paper draw order: Young, Hayton and Barden. Its event page was last updated 18 December 2026 at 12:02 PM; contested-election notice 3 was last updated that day at 8:54 AM. Neither update prints a timezone. The notice confirms a contested election for one Councillor on 16 January 2027. This verifies the ballot roster and order, with no declared winner or current-office transition. Young and Hayton have no printed ballot affiliation; none is inferred. Prior nomination observations and timetable checks retain their recorded dates, and the earlier receipt-order record is archived separately.
 
 [Scoped review](../../docs/releases/2026-12-18-walcha-ballot-order-20261218.md).
+
+## 18 December 2026 - Tenterfield A Ward unopposed declaration
+
+Scoped 18 December 2026 Tenterfield A Ward result review: NSWEC expressly confirms that, following the close of nominations, Andrew Peterson was the sole nominated candidate and was declared elected by the Returning Officer on and from Thursday 17 December 2026. The election was uncontested, so no 16 January 2027 poll is required and no polling countdown is retained. Declaration date 17 December is recorded separately from the null polling date. The source page was last updated 17 December 2026 at 4:45 PM, without a printed timezone. The previous advertised polling timetable, nomination lodgement instructions and receipt-order candidate observation are preserved in the archived prior record. This is a declared unopposed election result; current council office-holding and any oath or first attendance have not been reviewed.
+
+[Scoped review](../../docs/releases/2026-12-18-tenterfield-unopposed-declaration-20261218.md).

@@ -1,0 +1,7 @@
+# 18 December 2026 - Tenterfield A Ward unopposed declaration
+
+Scoped 18 December 2026 Tenterfield A Ward result review: NSWEC expressly confirms that, following the close of nominations, Andrew Peterson was the sole nominated candidate and was declared elected by the Returning Officer on and from Thursday 17 December 2026. The election was uncontested, so no 16 January 2027 poll is required and no polling countdown is retained. Declaration date 17 December is recorded separately from the null polling date. The source page was last updated 17 December 2026 at 4:45 PM, without a printed timezone. The previous advertised polling timetable, nomination lodgement instructions and receipt-order candidate observation are preserved in the archived prior record. This is a declared unopposed election result; current council office-holding and any oath or first attendance have not been reviewed.
+
+[Official source](https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election) | [Source evidence](../../content/places/sources/tenterfield-unopposed-declaration-20261218-2026-12-18.json) | [Prior records](../../content/places/history/tenterfield-unopposed-declaration-20261218-before-2026-12-18.json).
+
+Only reviewed records and actual generated dependants are changed. Publication, exact-commit CI/live verification and cloud browser review are recorded separately.

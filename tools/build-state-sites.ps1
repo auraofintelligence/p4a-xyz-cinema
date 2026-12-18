@@ -345,7 +345,7 @@ function Render-ElectionCard {
   $zone = if ($Event.timezone) { Escape-Html $Event.timezone } else { @{ qld="Australia/Brisbane"; nsw="Australia/Sydney"; vic="Australia/Melbourne"; tas="Australia/Hobart"; sa="Australia/Adelaide"; wa="Australia/Perth"; nt="Australia/Darwin"; act="Australia/Sydney" }[$State.slug] }
   $datePrecision = if ($Event.datePrecision -eq "day" -or $date -match "^\d{4}-\d{2}-\d{2}$") { "day" } else { "instant" }
   $timingStatus = Escape-Html $Event.timingStatus
-  $dateLabel = if ($Event.indicativeDate) { "Indicative statutory date: " + (Escape-Html $Event.indicativeDate) } else { Escape-Html (Format-DateLabel $Event.date) }
+  $dateLabel = if ([string]::IsNullOrWhiteSpace($date) -and $Event.timingStatus -eq "completed-uncontested" -and -not [string]::IsNullOrWhiteSpace([string]$Event.waitingLabel)) { "No poll required" } elseif ($Event.indicativeDate) { "Indicative statutory date: " + (Escape-Html $Event.indicativeDate) } else { Escape-Html (Format-DateLabel $Event.date) }
   $kind = Escape-Html $Event.kind
   $status = Escape-Html $Event.status
   $note = Escape-Html $Event.note
@@ -363,7 +363,7 @@ function Render-ElectionCard {
   $daysSinceSource = if ($null -ne $metrics -and -not [string]::IsNullOrWhiteSpace([string]$metrics.daysSinceSource)) { Escape-Html $metrics.daysSinceSource } else { "" }
   $daysSinceSourceLink = if ([string]::IsNullOrWhiteSpace($daysSinceSource)) { "" } else { "<a class=""timer-meta-link"" href=""$daysSinceSource"">Days-since source</a>" }
   $countdownAttribute = if ([string]::IsNullOrWhiteSpace($date)) { "" } else { "data-countdown=""$date""" }
-  $countdownText = if ([string]::IsNullOrWhiteSpace($date)) { "Awaiting confirmation to begin" } else { "Checking timer..." }
+  $countdownText = if ([string]::IsNullOrWhiteSpace($date)) { if ($Event.timingStatus -eq "completed-uncontested" -and -not [string]::IsNullOrWhiteSpace([string]$Event.waitingLabel)) { Escape-Html $Event.waitingLabel } else { "Awaiting confirmation to begin" } } else { "Checking timer..." }
   $dayMetricsHidden = if ([string]::IsNullOrWhiteSpace($date)) { " hidden" } else { "" }
   $untilFallback = if ([string]::IsNullOrWhiteSpace($date)) { "Awaiting confirmation to begin" } else { "Checking..." }
   $sinceFallback = if ([string]::IsNullOrWhiteSpace($date)) { if ($daysSinceDate) { "Historical reference retained" } else { "Awaiting confirmation to begin" } } else { "Checking..." }

@@ -132,22 +132,23 @@
     },
     {
       "label": "2027 Tenterfield A Ward by-election",
-      "date": "2027-01-16",
+      "date": null,
       "kind": "Council by-election",
       "scope": "local-government",
-      "status": "Nominations open - close at noon on 16 December 2026",
-      "note": "Gregory Purcell resigned effective 31 October 2026. The NSWEC expenditure-cap schedule, updated 19 November 2026, lists a Tenterfield Ward A by-election for one councillor on 16 January 2027. The date-only clock marks the start of that date in Sydney. NSWEC timetable checked 28 November 2026: Postal vote applications open 30 November. The 28 November timetable gives nominations from 7 to 16 December, closing at noon; that timetable did not print a general opening hour. Residential rolls and Braille applications close 7 December at 6 pm. The ballot draw is 17 December at 10 am, and postal packs begin distribution 21 December. Electoral material registration begins 16 December and closes 8 January at 5 pm. Candidate campaign registrations close 16 December; third-party campaigner registrations close 11 January, with no hours printed. Early voting opens 9 January and closes 15 January at 6 pm. Telephone-assisted applications and voting open 11 January at 8:30 am for eligible electors who are blind or have low vision; applications close 15 January at 6 pm and telephone voting closes 16 January at 1 pm. Postal applications close 11 January at 5 pm. Election-day voting is 16 January, 8 am to 6 pm. Postal vote receipt closes 29 January at 6 pm. Count completion on 1 February and declaration on 2 February are scheduled activities, not completed outcomes. Times are reproduced as published; the NSWEC timetable does not print a timezone label. The election-day counter marks the start of 16 January in Sydney. Polling hours are listed separately. NSWEC nomination update checked 7 December 2026: nominations are now open and close at noon on 16 December. In-person forms and the $125 deposit are lodged at Tenterfield Shire Council, 247 Rouse Street, Tenterfield NSW 2372. Notice 2 gives office hours of 9 am to 4:30 pm from 7 December, subject to the noon cutoff on 16 December. The event page instead gives 9:30 am for first-day council acceptance; both source-labelled opening values are retained without choosing one. The listed Returning Officer office is not open and does not receive nominations. An emailed form still requires the deposit to be paid in person before close. Source documents do not print a timezone. These physical-lodgement details supersede the earlier absence of office-opening information; other timetable observations retain their recorded dates. Scoped 15 December 2026 Tenterfield A Ward nomination review: the official event page lists PETERSON Andrew as an Independent nominated candidate, displayed in receipt order. The page prints an update of 14 December 2026 at 9:00 AM, with no timezone; this does not establish the nomination receipt date or time. Nominations remain open until noon on 16 December. No final ballot order, uncontested outcome or current-office transition is inferred. Existing timetable, lodgement observations, historical contests and original checks are retained.",
-      "source": "https://elections.nsw.gov.au/bulletins/tenterfield-shire-council-by-election-election-notice-2",
+      "status": "Declared elected unopposed on 17 December 2026; no poll required",
+      "note": "Scoped 18 December 2026 Tenterfield A Ward result review: NSWEC expressly confirms that, following the close of nominations, Andrew Peterson was the sole nominated candidate and was declared elected by the Returning Officer on and from Thursday 17 December 2026. The election was uncontested, so no 16 January 2027 poll is required and no polling countdown is retained. Declaration date 17 December is recorded separately from the null polling date. The source page was last updated 17 December 2026 at 4:45 PM, without a printed timezone. The previous advertised polling timetable, nomination lodgement instructions and receipt-order candidate observation are preserved in the archived prior record. This is a declared unopposed election result; current council office-holding and any oath or first attendance have not been reviewed.",
+      "source": "https://elections.nsw.gov.au/elections/local-government-elections/tenterfield-shire-council-a-ward-by-election",
       "timezone": "Australia/Sydney",
       "datePrecision": "day",
-      "timingStatus": "date-confirmed",
+      "timingStatus": "completed-uncontested",
       "dayMetrics": {
-        "displayDaysUntil": true,
+        "displayDaysUntil": false,
         "displayDaysSince": false,
-        "archiveDaysSince": true,
+        "archiveDaysSince": false,
         "cycleKey": "nsw-2027-tenterfield-a-ward-by-election",
         "archiveNote": "Preserve this event separately from the ordinary general-election cycle."
-      }
+      },
+      "waitingLabel": "Declared elected unopposed; no poll required"
     },
     {
       "label": "Moree Plains councillor vacancy following 25 November 2026 resignation notice",
