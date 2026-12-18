@@ -1079,3 +1079,9 @@ Scoped 18 December 2026 Walcha ballot review: NSWEC now publishes the three nomi
 Scoped 18 December 2026 Tenterfield A Ward result review: NSWEC expressly confirms that, following the close of nominations, Andrew Peterson was the sole nominated candidate and was declared elected by the Returning Officer on and from Thursday 17 December 2026. The election was uncontested, so no 16 January 2027 poll is required and no polling countdown is retained. Declaration date 17 December is recorded separately from the null polling date. The source page was last updated 17 December 2026 at 4:45 PM, without a printed timezone. The previous advertised polling timetable, nomination lodgement instructions and receipt-order candidate observation are preserved in the archived prior record. This is a declared unopposed election result; current council office-holding and any oath or first attendance have not been reviewed.
 
 [Scoped review](../docs/releases/2026-12-18-tenterfield-unopposed-declaration-20261218.md).
+
+## 18 December 2026 - Milngin declares John Bonson elected
+
+Scoped 18 December 2026 declaration review: NTEC now identifies John BONSON as duly elected to the one Milngin councillor vacancy after a two-candidate contest. The notice was last updated on 17 December. It supplies no actual declaration clock or current-office commencement. The earlier scheduled 17 December 10 am milestone retains its original evidence; no actual time is inferred. The 16 December provisional first-preference snapshot remains dated history. Candidate-certification checks, count figures and current representatives are unchanged. Native notice access returned403; the official reader copy was crawled today. The council roster failed native TLS and its reader copy was yesterday, so no current-office transition is verified.
+
+[Scoped review](../docs/releases/2026-12-18-milngin-declaration-20261218.md).

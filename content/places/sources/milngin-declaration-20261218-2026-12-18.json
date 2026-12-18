@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Milngin declared-result event only, mirrored on council and ward; no current-office or whole-territory review renewal.",
+  "facts": {
+    "checked": "2026-12-18",
+    "sourceId": "election-review-milngin-declaration-20261218",
+    "sourceUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+    "pageLastUpdated": "2026-12-17",
+    "observationKind": "official-reader-copy",
+    "reportedCrawlAge": "today",
+    "nativeStatusCode": 403,
+    "declaredWinner": "John BONSON",
+    "positions": 1,
+    "candidatesContested": 2,
+    "declarationObserved": true,
+    "actualDeclarationDate": null,
+    "actualDeclarationTime": null,
+    "printedTimezone": null,
+    "currentOfficeTransitionVerified": false,
+    "scope": "Actual declaration notice only. Last-updated date is not an asserted actual declaration instant; scheduled time, candidate checks and provisional counts remain separately dated."
+  },
+  "officialReaderEvidence": {
+    "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+    "openedOn": "2026-12-18",
+    "reportedCrawlAge": "today",
+    "title": "2026 Victoria Daly Regional Council, Milngin Ward by-election: Declaration of results",
+    "pageLastUpdated": "2026-12-17",
+    "finding": "The notice identifies John BONSON as duly elected after two candidates contested one councillor vacancy.",
+    "declarationObserved": true,
+    "actualDeclarationInstant": null
+  },
+  "nativeAccess": [
+    {
+      "url": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+      "observedOn": "2026-12-18",
+      "method": "Ordinary PowerShell GET, normal TLS",
+      "status": 403
+    },
+    {
+      "url": "https://www.victoriadaly.nt.gov.au/elected-members/",
+      "observedOn": "2026-12-18",
+      "method": "Ordinary PowerShell GET, normal TLS",
+      "status": null,
+      "error": "TLS connection failed"
+    }
+  ],
+  "currentRosterEvidence": {
+    "url": "https://www.victoriadaly.nt.gov.au/elected-members/",
+    "openedOn": "2026-12-18",
+    "reportedCrawlAge": "yesterday",
+    "finding": "Reader retains the September2025 ceremony and four named member profiles; no John Bonson profile or fresh current-office transition verified.",
+    "nativeAccess": "TLS failure"
+  },
+  "limits": [
+    "Native NTEC403 remains an access gap distinct from the official reader.",
+    "Notice last-updated date does not establish the actual declaration time.",
+    "Scheduled 17December10am and earlier timezone evidence remain historical; no unprinted actual time/timezone is supplied.",
+    "No oath, legal commencement or current-office transition is inferred from being declared elected.",
+    "Earlier provisional counts and candidate checks are not freshly certified."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts only.",
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}
