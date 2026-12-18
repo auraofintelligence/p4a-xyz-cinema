@@ -1097,3 +1097,9 @@ Scoped 18 December 2026 native official directory review: the Bridgetown-Greenbu
 Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred.
 
 [Scoped review](../docs/releases/2026-12-18-baird-nominees-20261218.md).
+
+## 18 December 2026 - final daily election publication receipts
+
+Seven prior source revisions completed 21 successful exact-commit workflows, 275 successful prepublication and supplemental runtime command results and native raw-byte verification of every changed file through direct custom-domain and recorded canonical-alias requests. Nine bounded jurisdiction scopes retain source-access, reader-age and current-office limits. This metadata appends only those seven source receipts and excludes its later deployment. Browser acceptance remains limited to the named tests in the pinned evidence.
+
+[Final report](../docs/releases/2026-12-18-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-18.json).
