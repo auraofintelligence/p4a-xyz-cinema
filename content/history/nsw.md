@@ -416,3 +416,9 @@ Scoped 16 December 2026 Kempsey nomination review: the native NSWEC event page l
 Scoped 16 December 2026 Walcha nomination review: the native NSWEC event page lists 3 nominated candidates in receipt order. Its printed last update is 16 December 2026 at 3:25 PM, without a timezone; this does not establish individual nomination receipt dates or times. Final candidate lists will be published in ballot draw order after the 17 December 10 am draw, according to the fresh NSWEC notice. The advertised noon 16 December nomination deadline is retained; no separate closure, final ballot order, uncontested outcome or current-office transition is inferred. The notice misprints the electoral-material cutoff year as 2026, while the exact event timetable gives 8 January 2027; the existing 2027 deadline is retained. Other timetable facts and historical records keep their own checks.
 
 [Scoped review](../../docs/releases/2026-12-16-walcha-nominees-20261216.md).
+
+## 18 December 2026 - Kempsey final ballot order and contested election
+
+Scoped 18 December 2026 Kempsey ballot review: NSWEC now publishes all six nominated candidates in ballot paper draw order: Sydenham, Wilson, Martin, Henshaw, Jones and Irwin. Its event page was last updated 18 December 2026 at 12:02 PM; contested-election notice 3 was last updated that day at 8:39 AM. Neither update prints a timezone. The notice confirms a contested election for one Councillor on 16 January 2027. This verifies the ballot roster and order, with no declared winner or current-office transition. Henshaw has no printed ballot affiliation; none is inferred. Prior nomination observations and timetable checks retain their recorded dates, and the earlier receipt-order record is archived separately.
+
+[Scoped review](../../docs/releases/2026-12-18-kempsey-ballot-order-20261218.md).

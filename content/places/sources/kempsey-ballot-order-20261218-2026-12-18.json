@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18",
+  "reviewBaselineCommit": "3be6148372250667e89908d29e1d86cbc3de1fec",
+  "scope": "Kempsey final ballot roster/order and contested-election confirmation only.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "checkedUTC": "2026-12-18T09:01:31.6677195Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "bytes": 129258,
+        "sha256": "58f6dcfdb1960d32b30f1554736fcec97c5b9bca939cad16db2af4efa0e47a2b",
+        "contentType": [
+          "text/html; charset=utf-8"
+        ],
+        "candidateOrderVisible": true,
+        "pageLastUpdated": "Last updated 18 December 2026 at 12:02 PM"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "checkedUTC": "2026-12-18T09:01:32.2524217Z",
+        "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass.",
+        "status": 200,
+        "bytes": 95160,
+        "sha256": "c8c7596683400330ae6621f6646d7c2e51e53949364e67889a2032170b6002f6",
+        "contentType": [
+          "text/html; charset=utf-8"
+        ],
+        "candidateOrderVisible": false,
+        "pageLastUpdated": "Last updated 18 December 2026 at 8:39 AM"
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+      "method": "Official web reader and ordinary native HTTP200.",
+      "publishedPageUpdated": {
+        "printed": "18 December 2026 at 12:02 PM",
+        "date": "2026-12-18",
+        "time": "12:02",
+        "timezone": null
+      }
+    },
+    {
+      "url": "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+      "method": "Official web reader and ordinary native HTTP200.",
+      "publishedPageUpdated": {
+        "printed": "18 December 2026 at 8:39 AM",
+        "date": "2026-12-18",
+        "time": "08:39",
+        "timezone": null
+      }
+    }
+  ],
+  "facts": {
+    "candidates": [
+      {
+        "ballotOrder": 1,
+        "name": "SYDENHAM Leanne",
+        "party": "Independent"
+      },
+      {
+        "ballotOrder": 2,
+        "name": "WILSON June",
+        "party": "Independent"
+      },
+      {
+        "ballotOrder": 3,
+        "name": "MARTIN Trevor",
+        "party": "Independent"
+      },
+      {
+        "ballotOrder": 4,
+        "name": "HENSHAW Jack"
+      },
+      {
+        "ballotOrder": 5,
+        "name": "JONES Damian",
+        "party": "Independent"
+      },
+      {
+        "ballotOrder": 6,
+        "name": "IRWIN Troy",
+        "party": "Independent"
+      }
+    ],
+    "receiptOrder": false,
+    "ballotOrderVerified": true,
+    "finalRoster": true,
+    "contested": true,
+    "seats": 1,
+    "pollingDate": "2027-01-16",
+    "nominationReceiptDates": null,
+    "nominationClosureVerified": false,
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false
+  },
+  "conservation": [
+    "Prior place identity, representatives, geometry and historical contests retained.",
+    "Existing event checked/sourceId, published timetable and nomination lodgement retained exactly.",
+    "Prior receipt-order roster/review archived with the whole prior place; matching state event receives only status and appended note.",
+    "No personal contact details retained."
+  ],
+  "limits": [
+    "Printed page-update times have no timezone.",
+    "No individual nomination receipt dates or exact completed ballot-draw time is established.",
+    "No current-office review or election result is asserted.",
+    "Historical deadline-year conflict is preserved, not reinterpreted."
+  ],
+  "delivery": "Source review only; exact-commit publication and cloud browser results are recorded separately."
+}

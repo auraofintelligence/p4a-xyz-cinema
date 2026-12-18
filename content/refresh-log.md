@@ -1055,3 +1055,9 @@ Twelve prior source revisions completed 36 successful exact-commit workflows, 37
 The VEC reports [88 final districts](https://www.vec.vic.gov.au/results/2026-results/district-election-page) and [eight final regions](https://www.vec.vic.gov.au/results/2026-results/region-election-page) as of 17 December 2026, 15:46:26 (timezone not printed). The Assembly elected 63 Liberals, 11 Nationals, nine Greens, three Labor and two One Nation members. Council totals by elected member are 14 Liberals, two Nationals, nine Greens, six Labor and nine One Nation. This separates members elected on joint tickets. The [declaration schedule](https://www.vec.vic.gov.au/voting/2026-state-election/declaration-schedule) is complete. The Melton recount decision and individual district dates remain recorded.
 
 Earlier ABC projections are in content/history/vic-2026-results-before-2026-12-17.json. Candidate, officeholder and boundary records retain their own dates. Cloud browser review remains outstanding.
+
+## 18 December 2026 - Kempsey final ballot order and contested election
+
+Scoped 18 December 2026 Kempsey ballot review: NSWEC now publishes all six nominated candidates in ballot paper draw order: Sydenham, Wilson, Martin, Henshaw, Jones and Irwin. Its event page was last updated 18 December 2026 at 12:02 PM; contested-election notice 3 was last updated that day at 8:39 AM. Neither update prints a timezone. The notice confirms a contested election for one Councillor on 16 January 2027. This verifies the ballot roster and order, with no declared winner or current-office transition. Henshaw has no printed ballot affiliation; none is inferred. Prior nomination observations and timetable checks retain their recorded dates, and the earlier receipt-order record is archived separately.
+
+[Scoped review](../docs/releases/2026-12-18-kempsey-ballot-order-20261218.md).
