@@ -327,3 +327,9 @@ Scoped 16 December 2026 native official directory and individual-profile review:
 Scoped 16 December 2026 native official directory and individual-profile review: the seven-name current directory now includes Councillor Wade Leeson, and his linked profile states term 2027. This resolves the earlier welcome-versus-directory gap. The six earlier representative records keep their original 17 October checks; exact oath, commencement and complete statutory membership remain unverified.
 
 [Official source](https://www.coolgardie.wa.gov.au/profiles/elected-members/cr-wade-leeson) | [Scoped review](../../docs/releases/2026-12-16-coolgardie-current-profile-20261216.md) | [Prior records](../../content/places/history/coolgardie-current-profile-before-2026-12-16.json).
+
+## 2026-12-18 - Bridgetown-Greenbushes official directory supplies eight current-designated member listings
+
+Scoped 18 December 2026 native official directory review: the Bridgetown-Greenbushes councillor page positively lists eight named members, including Shire President Stephen Carstairs, Deputy President Rebecca Redman and Councillor Michael Fletcher. These independently sourced website listings replace the older March 2026 WALGA snapshot for current-directory display. The exact nine prior rows, their spellings, links and dates are retained as history; no person-identity merger, statutory vacancy count, oath, appointment or commencement date is inferred. The separately verified 18 March 2027 postal election, historical events and all clock fields remain unchanged.
+
+[Official source](https://www.bridgetown.wa.gov.au/council/councillors.aspx) | [Scoped review](../../docs/releases/2026-12-18-bridgetown-current-directory-20261218.md) | [Prior records](../../content/places/history/bridgetown-current-directory-before-2026-12-18.json).
