@@ -24,6 +24,7 @@
     "28 November voting-hours correction: NTEC's voting-options page and dated 20 November media release specify Darwin early voting from 30 November to 2 December, 8:30 am to 4 pm; earlyVotingCloses is corrected from 6 pm to 4 pm on 2 December. The summary timetable updated 23 November prints 23 November for early voting, conflicting with both detailed HTML sources and the linked detailed programme; the retained opening is 30 November at 8:30 am. Candidate records and their 21 November dates, the source-name discrepancy, historical ballots, failed round, current-office evidence and all other event instants remain unchanged. Application deadlines, postal dispatch and ballot receipt remain distinct; the 6 pm summary counting row is not polling-close evidence. The timezone retains earlier provenance.",
     "Scoped 30 November Nauiyu voting review: NTEC's voting-options page, updated 27 November and read as an official web copy crawled today, lists remote voting at Nauiyu - Council office on 1 December from 11:30 am to 3:30 pm and on 2 December from 8:30 am to noon. These venue-specific sessions are recorded as literal dates and times with no printed timezone; they do not replace the separate general mobile-voting commencement. Darwin early voting remains 30 November to 2 December, 8:30 am to 4 pm. The summary timetable's conflicting 23 November opening remains explicit. Ordinary native NTEC requests returned HTTP 403 on 30 November; this review relies on the readable official retrieved copy. Candidate checks remain dated 21 November and all existing milestone instants retain their earlier evidence.",
     "Scoped 16 December 2026 Milngin primary-count review: NTEC's Results page and linked voting-centre PDF text now report Andrew Victor MCTAGGART 50 first preferences (48.5%) and John BONSON 53 (51.5%), with 103 formal (98.1%), two informal (1.9%) and 105 counted (29.3%) from enrolment 358. The primary count is labelled updated 16 Dec 2026 12:18 pm; no timezone is printed. The earlier 4 December 9:16 am snapshot is retained in resultsHistory. These are provisional first preferences, not a declared result or current-office change. The timetable still advertises declaration on 17 December at 10 am; that remains a scheduled milestone. Native NTEC page/PDF requests returned403; the official reader copies were labelled crawled today, and PDF screenshot access failed. Candidate checks, all existing event/receipt instants and their earlier timezone provenance remain unchanged.",
+    "Scoped 19 December 2026 Milngin declaration-clock review: the NT Government's Territory Stories archive identifies the deposited NTEC release as dated 17 December 2026. Its separately retrieved official indexed body says the completed declaration occurred at 10 am that morning and confirms John BONSON elected. This establishes the actual declaration's calendar date and literal clock, separately from the earlier advertised schedule. No timezone is printed, so no new offset-bearing instant is entered. The native archive metadata returned200; the declaration body was available as an official indexed copy crawled yesterday, while native NTEC pages returned403. The prior 18 December notice review and 16 December provisional count remain dated history. Candidate checks, existing scheduled instants and current representatives retain their earlier evidence; no oath or current-office commencement is verified.",
     "Declared scope is this place route, visible implementation date, breadcrumbs, choices and canonical place identity/boundary pins only.",
     "This manifest does not claim a complete civic journey, current source/legal correctness, full biographies or full historical contestant coverage.",
     "Geometry, people, candidate measures and timing received only the actual checks recorded in the linked national report; their missing coverage remains explicit there.",
@@ -36,7 +37,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-18"
+      "2026-12-19"
     ]
   },
   "routes": [
@@ -93,7 +94,8 @@
           "election-review-milngin-sessions-20261130",
           "election-review-milngin-primary-count-20261205",
           "election-review-milngin-primary-count-20261216",
-          "election-review-milngin-declaration-20261218"
+          "election-review-milngin-declaration-20261218",
+          "election-review-milngin-declaration-clock-20261219"
         ],
         "boundaryEdition": "Digital Atlas live item August 2026; service description November 2025; checked 17 October 2026",
         "representatives": [],
@@ -320,23 +322,48 @@
               }
             ],
             "declarationReview": {
-              "checked": "2026-12-18",
-              "sourceId": "election-review-milngin-declaration-20261218",
-              "sourceUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
-              "pageLastUpdated": "2026-12-17",
-              "observationKind": "official-reader-copy",
-              "reportedCrawlAge": "today",
-              "nativeStatusCode": 403,
+              "checked": "2026-12-19",
+              "sourceId": "election-review-milngin-declaration-clock-20261219",
+              "sourceUrl": "https://territorystories.nt.gov.au/10070/1058493/0",
+              "publicationDate": "2026-12-17",
+              "publicationDateBasis": "Native official archive Volume: Media release, 17 December 2026.",
+              "observationKind": "official-archive-indexed-body-with-separate-native-metadata",
+              "reportedCrawlAge": "yesterday",
+              "nativeStatusCode": null,
+              "nativeStatusMeaning": "Native archive metadata200, but the declaration body is not in that native HTML; native NTEC declaration notice403.",
               "declaredWinner": "John BONSON",
               "positions": 1,
               "candidatesContested": 2,
               "declarationObserved": true,
-              "actualDeclarationDate": null,
-              "actualDeclarationTime": null,
+              "actualDeclarationDate": "2026-12-17",
+              "actualDeclarationTime": "10:00",
               "printedTimezone": null,
+              "actualDeclarationInstant": null,
+              "actualDeclarationDateBasis": "Dated archive release17December and retrospective same-morning body statement, not archive ingestion/modified fields or the advertised timetable.",
+              "actualDeclarationTimeLiteral": "at 10am this morning",
               "currentOfficeTransitionVerified": false,
-              "scope": "Actual declaration notice only. Last-updated date is not an asserted actual declaration instant; scheduled time, candidate checks and provisional counts remain separately dated."
-            }
+              "scope": "Actual declaration calendar date and literal clock only; no new timezone, offset-bearing instant, oath or current-office commencement."
+            },
+            "declarationHistory": [
+              {
+                "checked": "2026-12-18",
+                "sourceId": "election-review-milngin-declaration-20261218",
+                "sourceUrl": "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+                "pageLastUpdated": "2026-12-17",
+                "observationKind": "official-reader-copy",
+                "reportedCrawlAge": "today",
+                "nativeStatusCode": 403,
+                "declaredWinner": "John BONSON",
+                "positions": 1,
+                "candidatesContested": 2,
+                "declarationObserved": true,
+                "actualDeclarationDate": null,
+                "actualDeclarationTime": null,
+                "printedTimezone": null,
+                "currentOfficeTransitionVerified": false,
+                "scope": "Actual declaration notice only. Last-updated date is not an asserted actual declaration instant; scheduled time, candidate checks and provisional counts remain separately dated."
+              }
+            ]
           }
         ],
         "sourceWardId": "wad03749a797707",
@@ -351,7 +378,8 @@
           "The 21 November direct review supersedes the 20 November candidate-verification gap: NTEC now declares two nominees for one Milngin councillor vacancy and a contested election. Display names follow the current candidate list; the declaration notice’s MCTAGGART/McTahhart spelling discrepancy is explicit. Early voting starts 30 November at 8:30 am, distinct from mobile voting on 23 November at 9 am. Historical ballots and the earlier failed round remain unchanged. Closing, postal-application/receipt and ACST evidence retain their earlier review; the updated summary instead labels the postal dates as dispatch cutoffs.",
           "28 November voting-hours correction: NTEC's voting-options page and dated 20 November media release specify Darwin early voting from 30 November to 2 December, 8:30 am to 4 pm; earlyVotingCloses is corrected from 6 pm to 4 pm on 2 December. The summary timetable updated 23 November prints 23 November for early voting, conflicting with both detailed HTML sources and the linked detailed programme; the retained opening is 30 November at 8:30 am. Candidate records and their 21 November dates, the source-name discrepancy, historical ballots, failed round, current-office evidence and all other event instants remain unchanged. Application deadlines, postal dispatch and ballot receipt remain distinct; the 6 pm summary counting row is not polling-close evidence. The timezone retains earlier provenance.",
           "Scoped 30 November Nauiyu voting review: NTEC's voting-options page, updated 27 November and read as an official web copy crawled today, lists remote voting at Nauiyu - Council office on 1 December from 11:30 am to 3:30 pm and on 2 December from 8:30 am to noon. These venue-specific sessions are recorded as literal dates and times with no printed timezone; they do not replace the separate general mobile-voting commencement. Darwin early voting remains 30 November to 2 December, 8:30 am to 4 pm. The summary timetable's conflicting 23 November opening remains explicit. Ordinary native NTEC requests returned HTTP 403 on 30 November; this review relies on the readable official retrieved copy. Candidate checks remain dated 21 November and all existing milestone instants retain their earlier evidence.",
-          "Scoped 16 December 2026 Milngin primary-count review: NTEC's Results page and linked voting-centre PDF text now report Andrew Victor MCTAGGART 50 first preferences (48.5%) and John BONSON 53 (51.5%), with 103 formal (98.1%), two informal (1.9%) and 105 counted (29.3%) from enrolment 358. The primary count is labelled updated 16 Dec 2026 12:18 pm; no timezone is printed. The earlier 4 December 9:16 am snapshot is retained in resultsHistory. These are provisional first preferences, not a declared result or current-office change. The timetable still advertises declaration on 17 December at 10 am; that remains a scheduled milestone. Native NTEC page/PDF requests returned403; the official reader copies were labelled crawled today, and PDF screenshot access failed. Candidate checks, all existing event/receipt instants and their earlier timezone provenance remain unchanged."
+          "Scoped 16 December 2026 Milngin primary-count review: NTEC's Results page and linked voting-centre PDF text now report Andrew Victor MCTAGGART 50 first preferences (48.5%) and John BONSON 53 (51.5%), with 103 formal (98.1%), two informal (1.9%) and 105 counted (29.3%) from enrolment 358. The primary count is labelled updated 16 Dec 2026 12:18 pm; no timezone is printed. The earlier 4 December 9:16 am snapshot is retained in resultsHistory. These are provisional first preferences, not a declared result or current-office change. The timetable still advertises declaration on 17 December at 10 am; that remains a scheduled milestone. Native NTEC page/PDF requests returned403; the official reader copies were labelled crawled today, and PDF screenshot access failed. Candidate checks, all existing event/receipt instants and their earlier timezone provenance remain unchanged.",
+          "Scoped 19 December 2026 Milngin declaration-clock review: the NT Government's Territory Stories archive identifies the deposited NTEC release as dated 17 December 2026. Its separately retrieved official indexed body says the completed declaration occurred at 10 am that morning and confirms John BONSON elected. This establishes the actual declaration's calendar date and literal clock, separately from the earlier advertised schedule. No timezone is printed, so no new offset-bearing instant is entered. The native archive metadata returned200; the declaration body was available as an official indexed copy crawled yesterday, while native NTEC pages returned403. The prior 18 December notice review and 16 December provisional count remain dated history. Candidate checks, existing scheduled instants and current representatives retain their earlier evidence; no oath or current-office commencement is verified."
         ],
         "representationStatus": "vacant",
         "representationReview": "Council confirms the Milngin Ward councillor vacancy. Its effective vacancy date is not established by the checked notice. The replacement by-election is confirmed for 3 December 2026; the failed August nomination round remains separate. No replacement councillor is inferred. Verified 1 November 2026."
