@@ -1,0 +1,7 @@
+# 2026-12-19 - Carnarvon unconfirmed minutes record Mark Young deputy selection and Declaration of Office
+
+Scoped 19 December 2026 review: the official meeting page now links unconfirmed minutes for 15 December 2026. Item 3.1, printed page 9, records Mark Young elected unopposed as Deputy Shire President, then making his Declaration of Office before the Chief Executive Officer. Resolution OCM 03/12/26 noting the election and declaration was carried 8/0. This resolves the earlier selection-date and meeting-outcome gaps for this role while retaining the minutes' unconfirmed status. The deputy role lasts until the next ordinary elections day; the retained 2029 ward term is a separate office term. No exact ceremony time, independently checked signed declaration, other member oath or legal Commissioner-cessation date is established. Election records, ward terms and clocks are unchanged.
+
+[Official unconfirmed minutes](https://www.carnarvon.wa.gov.au/council-meetings/ordinary-meeting-of-council/tuesday-15-december-2026-ordinary-council-meeting/278/documents/20261215-minutes-ocm-(final-draft).pdf) | [Source evidence](../../content/places/sources/carnarvon-deputy-selection-2026-12-19.json) | [Prior records](../../content/places/history/carnarvon-deputy-selection-before-2026-12-19.json).
+
+Only Mark Young's deputy selection and Declaration of Office recorded in the official unconfirmed minutes are in scope. Publication, exact-commit CI/live verification and cloud browser review remain separately recorded.

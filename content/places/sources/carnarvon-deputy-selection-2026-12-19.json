@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-19",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "ed37127fe542ae3dad805c25cb86041caabdbd69",
+  "sourceId": "election-review-carnarvon-deputy-selection-20261219",
+  "scope": "Carnarvon council and Coral Bay Ward: Mark Young Deputy Shire President selection and Declaration of Office in official unconfirmed minutes.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "id": "carnarvon-dec15-meeting",
+        "url": "https://www.carnarvon.wa.gov.au/council-meetings/ordinary-meeting-of-council/tuesday-15-december-2026-ordinary-council-meeting/278",
+        "checkedAtUTC": "2026-12-19T07:01:59.171630+00:00",
+        "method": "Ordinary public HTTPS urllib GET, normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.carnarvon.wa.gov.au/council-meetings/ordinary-meeting-of-council/tuesday-15-december-2026-ordinary-council-meeting/278",
+        "responseDate": "Sat, 19 Dec 2026 07:01:59 GMT",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 155347,
+        "sha256": "0abef4422a0566fff0b20d80b3efa87db874cdcc01e4e280b2a2b9490b3938de"
+      },
+      {
+        "id": "carnarvon-dec15-unconfirmed-minutes",
+        "url": "https://www.carnarvon.wa.gov.au/council-meetings/ordinary-meeting-of-council/tuesday-15-december-2026-ordinary-council-meeting/278/documents/20261215-minutes-ocm-(final-draft).pdf",
+        "checkedAtUTC": "2026-12-19T07:02:43.124271+00:00",
+        "method": "Ordinary public HTTPS urllib GET, normal TLS; no access bypass",
+        "status": 200,
+        "finalUrl": "https://www.carnarvon.wa.gov.au/council-meetings/ordinary-meeting-of-council/tuesday-15-december-2026-ordinary-council-meeting/278/documents/20261215-minutes-ocm-(final-draft).pdf",
+        "responseDate": "Sat, 19 Dec 2026 07:02:42 GMT",
+        "contentType": "application/pdf",
+        "bytes": 1392746,
+        "sha256": "d91a0f218f5be09f7d95e54a57ab1d444b5c17e8da4a73851b5d4947de0be832"
+      }
+    ]
+  },
+  "facts": {
+    "name": "Mark Young",
+    "role": "Deputy Shire President",
+    "selectionDate": "2026-12-15",
+    "selectionMethod": "elected unopposed",
+    "declarationOfOfficeDate": "2026-12-15",
+    "declarationOfOfficeWitness": "Chief Executive Officer",
+    "minutesStatus": "unconfirmed",
+    "meetingDate": "2026-12-15",
+    "printedPage": 9,
+    "item": "3.1",
+    "resolutionReference": "OCM 03/12/26",
+    "resolutionResult": "8/0",
+    "deputyRoleTermEndBasis": "next ordinary elections day",
+    "wardTermEndYearPreserved": "2029",
+    "exactCeremonyTime": null,
+    "signedDeclarationFormVerified": false,
+    "otherMemberOathsVerified": false,
+    "commissionerCessationDate": null,
+    "newClock": false
+  },
+  "verification": {
+    "textExtraction": "Fresh downloaded original PDF inspected with bundled pypdf; complete relevant pages 8-12 read.",
+    "visualReview": "Printed page 9 rendered with bundled Poppler and visually inspected; resolution and subsequent declaration note match the extraction.",
+    "browserSourceReview": "CUA inventory returned zero browser providers/tabs. Official meeting/PDF web reader opens failed as inaccessible. This is not recorded as a successful rendered browser source review.",
+    "confirmationLimit": "Official meeting label says Unconfirmed Minutes and the PDF cover confirmation fields are blank. No confirmation date is inferred."
+  },
+  "limits": [
+    "The official minutes record a completed Declaration of Office for this deputy role; this is distinct from an independently checked signed Form 7 or a separately established oath.",
+    "The review does not independently establish legal commencement or Commissioner-cessation dates, nor oaths or commencement for the other seven members.",
+    "The body mentions an ordinary-election day; this scoped role review does not adopt or change any ordinary-election clock.",
+    "Historical ward-election results, ward term expiry 2029, geometry, unrelated source dates and all election timers remain exact."
+  ],
+  "rights": "Source rights retained. Minimal normalized public professional facts only; no raw page bodies, contact lists, local images or private paths are included in publication.",
+  "delivery": "Source review only. Build, exact-commit CI/live publication and cloud browser acceptance are recorded separately."
+}
