@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-19",
+  "checkTimezone": "Australia/Brisbane",
+  "placeId": "federal-senate-sa",
+  "scope": "Only Leah Blyth current affiliation; not a full Senate roster, party balance, electoral event or oath review.",
+  "officialSource": {
+    "url": "https://handbookapi.aph.gov.au/api/individuals?$filter=PHID%20eq%20%27315170%27",
+    "method": "ordinary native GET; default TLS verification",
+    "observedAt": "2026-12-19T06:59:10.308677+00:00",
+    "statusCode": 200,
+    "bytes": 2254,
+    "sha256": "b6a2ccf1d5c0c50a36b292be49d2988c6a15bd9f26b2500c4882d2cbe66c0633",
+    "record": {
+      "PHID": "315170",
+      "DisplayName": "BLYTH, Leah",
+      "SenateState": "South Australia",
+      "MPorSenator": [
+        "Senator"
+      ],
+      "Party": "One Nation",
+      "PartyAbbrev": "ON",
+      "InCurrentParliament": "True"
+    },
+    "partyHistory": [
+      {
+        "Value": "Liberal Party of Australia",
+        "DateStart": "2025-02-06"
+      },
+      {
+        "Value": "One Nation",
+        "DateStart": "2026-11-26"
+      }
+    ],
+    "priorPartyEnd": "2026-11-26"
+  },
+  "meaning": "Scoped 19 December 2026 current-party review: the official Parliamentary Handbook positively lists Leah BLYTH as a current Senator for South Australia representing One Nation. Its party-service history records One Nation from 26 November 2026 and the prior Liberal affiliation ending on that date. Only her current representative affiliation and its source check change; the exact 17 October Liberal snapshot is retained in history. Other senators and their dated checks, historical contestant affiliations, election dates and clocks are unchanged. The explicitly current record's service-end field rolls to the retrieval date and is not a resignation or term-end notice. No vacancy, nomination, new poll, oath or complete party-balance reconciliation is inferred.",
+  "limits": [
+    "The service-end field equals the retrieval date for an explicitly current member and is not treated as a resignation or term end.",
+    "Party history is distinguished from historical candidacy and current office. No complete party-balance calculation or other senator check is asserted.",
+    "Full API bodies and personal fields stay outside the public repository."
+  ],
+  "delivery": "Source preparation only; actual validation and publication receipts are recorded separately."
+}

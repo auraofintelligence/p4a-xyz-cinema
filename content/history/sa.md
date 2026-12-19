@@ -277,3 +277,9 @@ Alexandrina Council advertises a candidate information session on 9 December 202
 Scoped 16 December 2026 requirement check: the ECSA notice now states that RSVPs are essential for both sessions. The advertised dates, venues and printed times are unchanged; no registration or booking was performed.
 
 [Official source](https://ecsa.sa.gov.au/lg-news/lg-15122026) | [Scoped review](../../docs/releases/2026-12-16-sa-ecsa-briefing-rsvp-20261216.md) | [Prior records](../../content/places/history/sa-ecsa-briefing-rsvp-before-2026-12-16.json).
+
+## 19 December 2026 - South Australia Senate: Leah Blyth current affiliation
+
+Scoped 19 December 2026 current-party review: the official Parliamentary Handbook positively lists Leah BLYTH as a current Senator for South Australia representing One Nation. Its party-service history records One Nation from 26 November 2026 and the prior Liberal affiliation ending on that date. Only her current representative affiliation and its source check change; the exact 17 October Liberal snapshot is retained in history. Other senators and their dated checks, historical contestant affiliations, election dates and clocks are unchanged. The explicitly current record's service-end field rolls to the retrieval date and is not a resignation or term-end notice. No vacancy, nomination, new poll, oath or complete party-balance reconciliation is inferred.
+
+[Scoped review](../../docs/releases/2026-12-19-blyth-current-party.md).

@@ -1103,3 +1103,9 @@ Scoped 18 December 2026 Baird Ward nomination review: the official VEC nominatio
 Seven prior source revisions completed 21 successful exact-commit workflows, 275 successful prepublication and supplemental runtime command results and native raw-byte verification of every changed file through direct custom-domain and recorded canonical-alias requests. Nine bounded jurisdiction scopes retain source-access, reader-age and current-office limits. This metadata appends only those seven source receipts and excludes its later deployment. Browser acceptance remains limited to the named tests in the pinned evidence.
 
 [Final report](../docs/releases/2026-12-18-daily-election-review.md) · [Normalized audit](places/sources/election-review-2026-12-18.json).
+
+## 19 December 2026 - Leah Blyth current Senate affiliation
+
+Scoped 19 December 2026 current-party review: the official Parliamentary Handbook positively lists Leah BLYTH as a current Senator for South Australia representing One Nation. Its party-service history records One Nation from 26 November 2026 and the prior Liberal affiliation ending on that date. Only her current representative affiliation and its source check change; the exact 17 October Liberal snapshot is retained in history. Other senators and their dated checks, historical contestant affiliations, election dates and clocks are unchanged. The explicitly current record's service-end field rolls to the retrieval date and is not a resignation or term-end notice. No vacancy, nomination, new poll, oath or complete party-balance reconciliation is inferred.
+
+[Scoped review](../docs/releases/2026-12-19-blyth-current-party.md).
