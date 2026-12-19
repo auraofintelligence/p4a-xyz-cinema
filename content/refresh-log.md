@@ -1109,3 +1109,9 @@ Seven prior source revisions completed 21 successful exact-commit workflows, 275
 Scoped 19 December 2026 current-party review: the official Parliamentary Handbook positively lists Leah BLYTH as a current Senator for South Australia representing One Nation. Its party-service history records One Nation from 26 November 2026 and the prior Liberal affiliation ending on that date. Only her current representative affiliation and its source check change; the exact 17 October Liberal snapshot is retained in history. Other senators and their dated checks, historical contestant affiliations, election dates and clocks are unchanged. The explicitly current record's service-end field rolls to the retrieval date and is not a resignation or term-end notice. No vacancy, nomination, new poll, oath or complete party-balance reconciliation is inferred.
 
 [Scoped review](../docs/releases/2026-12-19-blyth-current-party.md).
+
+## 19 December 2026 - Moree Plains by-election date confirmed for 13 February 2027
+
+Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred.
+
+[Scoped review](../docs/releases/2026-12-19-moree-election-date-20261219.md).

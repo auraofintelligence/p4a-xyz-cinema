@@ -149,23 +149,24 @@ window.P4A_STATE_DATA = [
         "waitingLabel": "Declared elected unopposed; no poll required"
       },
       {
-        "label": "Moree Plains councillor vacancy following 25 November 2026 resignation notice",
-        "date": null,
+        "label": "2027 Moree Plains Council by-election",
+        "date": "2027-02-13",
         "kind": "Council by-election",
         "scope": "local-government",
-        "status": "Vacancy confirmed; by-election date and timetable unconfirmed",
-        "timingStatus": "awaiting-confirmation",
-        "waitingLabel": "Awaiting official by-election date and timetable",
-        "note": "Council’s notice published 25 November 2026 confirms Peter Mailler resigned effective immediately. Council states a by-election will be held within the next three months and will provide further information over the coming weeks. No exact polling date, nomination period, voting timetable or source timezone is supplied; no exact countdown is supported. Checked 7 December 2026.",
-        "source": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+        "status": "By-election date confirmed; detailed timetable unverified",
+        "timingStatus": "date-confirmed",
+        "note": "Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred. Earlier 7 December 2026 vacancy observation: Council’s notice published 25 November 2026 confirms Peter Mailler resigned effective immediately. Council states a by-election will be held within the next three months and will provide further information over the coming weeks. No exact polling date, nomination period, voting timetable or source timezone is supplied; no exact countdown is supported. Checked 7 December 2026.",
+        "source": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
         "dayMetrics": {
-          "displayDaysUntil": false,
+          "displayDaysUntil": true,
           "displayDaysSince": false,
           "archiveDaysSince": false,
           "cycleKey": "nsw-moree-plains-vacancy-2026-11-25",
-          "daysSinceLabel": "By-election date not yet announced",
           "archiveNote": "This vacancy and any subsequent by-election are recorded separately from ordinary council elections."
-        }
+        },
+        "datePrecision": "day",
+        "timezone": "Australia/Sydney",
+        "milestoneLabel": "start of the by-election date"
       }
     ],
     "chambers": [
@@ -458,6 +459,14 @@ window.P4A_STATE_DATA = [
       {
         "label": "NSWEC Hunters Hill South Ward first-preference snapshot, observed 13 December 2026",
         "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html"
+      },
+      {
+        "label": "NSWEC Moree Plains election date in 2027 local-government expenditure-caps table (updated18December; read19December2026)",
+        "url": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections"
+      },
+      {
+        "label": "NSWEC Moree Plains EOI event LB2702 corroborates13February2027 election date (read19December2026)",
+        "url": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702"
       }
     ],
     "previousResearchRun": "2026-11-02",

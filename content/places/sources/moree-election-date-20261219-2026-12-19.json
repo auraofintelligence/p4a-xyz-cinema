@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-19",
+  "reviewBaselineCommit": "ed37127fe542ae3dad805c25cb86041caabdbd69",
+  "scope": "Date-only Moree Plains replacement by-election announcement and literal capped-period dates only. Prior vacancy and other office/candidate data retain their own checks.",
+  "facts": {
+    "checked": "2026-12-19",
+    "sourceId": "election-review-moree-election-date-20261219",
+    "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+    "corroboratingSourceId": "election-review-moree-election-date-20261219-eoi",
+    "corroboratingSourceUrl": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702",
+    "eventIdOnEoi": "LB2702",
+    "date": "2027-02-13",
+    "datePrecision": "day",
+    "pollOpeningTime": null,
+    "pollClosingTime": null,
+    "nominationPeriodVerified": false,
+    "detailedTimetableVerified": false,
+    "candidateRosterVerified": false,
+    "declaredResultVerified": false,
+    "currentOfficeTransitionVerified": false,
+    "sourcePrintedUpdate": {
+      "printed": "18 December 2026 at 1:11 PM",
+      "date": "2026-12-18",
+      "time": "13:11",
+      "timezone": null
+    },
+    "sourcePrintedTimezone": null,
+    "dateCountdownBasis": "Start of the confirmed civil calendar date in the pre-existing event timezone Australia/Sydney; not an asserted poll-opening instant."
+  },
+  "cappedExpenditurePeriod": {
+    "from": "2026-12-21",
+    "through": "2027-02-13",
+    "timezone": null,
+    "checked": "2026-12-19",
+    "sourceId": "election-review-moree-election-date-20261219",
+    "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+    "clockCreated": false
+  },
+  "nativeSources": [
+    {
+      "url": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+      "checkedUTC": "2026-12-19T07:02:06.7682485Z",
+      "status": 200,
+      "finalUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+      "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass; GET only",
+      "decodedBodyUtf8Sha256": "d2474e20b222fab291ec521170a634a0b9339e96688fc1e2c876e0856b457944"
+    },
+    {
+      "url": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702",
+      "checkedUTC": "2026-12-19T07:02:07.4690457Z",
+      "status": 200,
+      "finalUrl": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702",
+      "method": "Ordinary PowerShell Invoke-WebRequest -UseBasicParsing; default TLS; no bypass; GET only",
+      "decodedBodyUtf8Sha256": "28eefba5bb98b90a3f82be7283a27cebc6ccea07268f604315894578e27eab59"
+    }
+  ],
+  "sourceBasis": "Fresh ordinary native PowerShell HTTPS GET, default TLS, HTTP200 at both exact official URLs. The expenditure-caps table is primary date evidence; EOI is corroboration only. No forms were submitted.",
+  "limits": [
+    "Source prints no poll opening or closing hour, nomination period, detailed timetable or candidate roster.",
+    "Source printed page-update time and capped-period dates have no timezone labels; no exact cutoff clock is introduced.",
+    "Council resignation-source native TLS failed on19December; previous7December verification is retained.",
+    "The Tenterfield row in the caps table still carries a legacy January16 date; its exact unopposed declaration takes precedence for Tenterfield. The new Moree date is independently corroborated by its own EOI welcome page."
+  ],
+  "delivery": "Source review only; implementation, exact-commit publication and cloud browser results are recorded separately."
+}

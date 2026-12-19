@@ -30,7 +30,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-07"
+      "2026-12-19"
     ]
   },
   "routes": [
@@ -75,7 +75,9 @@
           "council-nsw-olg-directory",
           "council-nsw-legal-boundaries",
           "council-nsw-2024-moree-plains-councillors",
-          "election-review-moree-vacancy-20261207"
+          "election-review-moree-vacancy-20261207",
+          "election-review-moree-election-date-20261219",
+          "election-review-moree-election-date-20261219-eoi"
         ],
         "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
         "representatives": [
@@ -324,18 +326,73 @@
           },
           {
             "id": "nsw-council-15300-vacancy-2026-11-25",
-            "label": "Moree Plains councillor vacancy and by-election process",
-            "kind": "vacancy",
-            "status": "Vacancy confirmed; by-election date and timetable unconfirmed",
-            "date": null,
+            "label": "2027 Moree Plains Council by-election",
+            "kind": "by-election",
+            "status": "By-election date confirmed; detailed timetable unverified",
+            "date": "2027-02-13",
             "timezone": "Australia/Sydney",
-            "timingStatus": "awaiting-confirmation",
-            "waitingLabel": "Awaiting official by-election date and timetable",
-            "dateBasis": "Council notice published 25 November 2026 says Peter Mailler resigned effective immediately and states that the vacancy will be filled by a by-election within the next three months. No exact polling date, nominations or voting timetable is supplied; no date is calculated from that relative statement.",
-            "sourceUrl": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
-            "sourceId": "election-review-moree-vacancy-20261207",
-            "checked": "2026-12-07",
-            "candidates": []
+            "timingStatus": "date-confirmed",
+            "dateBasis": "NSW Electoral Commission's 2027 local-government expenditure-caps table lists the Moree Plains election date as 13 February 2027. The Commission's Moree Plains EOI welcome page for event LB2702 independently states that the by-election will be held on 13 February 2027. Checked 19 December 2026. The date-only countdown marks the start of this confirmed calendar date in Australia/Sydney.",
+            "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+            "sourceId": "election-review-moree-election-date-20261219",
+            "checked": "2026-12-19",
+            "candidates": [],
+            "datePrecision": "day",
+            "milestoneLabel": "start of the by-election date",
+            "eventHistory": [
+              {
+                "archivedOn": "2026-12-19",
+                "event": {
+                  "id": "nsw-council-15300-vacancy-2026-11-25",
+                  "label": "Moree Plains councillor vacancy and by-election process",
+                  "kind": "vacancy",
+                  "status": "Vacancy confirmed; by-election date and timetable unconfirmed",
+                  "date": null,
+                  "timezone": "Australia/Sydney",
+                  "timingStatus": "awaiting-confirmation",
+                  "waitingLabel": "Awaiting official by-election date and timetable",
+                  "dateBasis": "Council notice published 25 November 2026 says Peter Mailler resigned effective immediately and states that the vacancy will be filled by a by-election within the next three months. No exact polling date, nominations or voting timetable is supplied; no date is calculated from that relative statement.",
+                  "sourceUrl": "https://www.mpsc.nsw.gov.au/media-releases/2373-resignation-of-councillor-peter-mailler",
+                  "sourceId": "election-review-moree-vacancy-20261207",
+                  "checked": "2026-12-07",
+                  "candidates": []
+                }
+              }
+            ],
+            "dateReview": {
+              "checked": "2026-12-19",
+              "sourceId": "election-review-moree-election-date-20261219",
+              "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+              "corroboratingSourceId": "election-review-moree-election-date-20261219-eoi",
+              "corroboratingSourceUrl": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702",
+              "eventIdOnEoi": "LB2702",
+              "date": "2027-02-13",
+              "datePrecision": "day",
+              "pollOpeningTime": null,
+              "pollClosingTime": null,
+              "nominationPeriodVerified": false,
+              "detailedTimetableVerified": false,
+              "candidateRosterVerified": false,
+              "declaredResultVerified": false,
+              "currentOfficeTransitionVerified": false,
+              "sourcePrintedUpdate": {
+                "printed": "18 December 2026 at 1:11 PM",
+                "date": "2026-12-18",
+                "time": "13:11",
+                "timezone": null
+              },
+              "sourcePrintedTimezone": null,
+              "dateCountdownBasis": "Start of the confirmed civil calendar date in the pre-existing event timezone Australia/Sydney; not an asserted poll-opening instant."
+            },
+            "cappedExpenditurePeriod": {
+              "from": "2026-12-21",
+              "through": "2027-02-13",
+              "timezone": null,
+              "checked": "2026-12-19",
+              "sourceId": "election-review-moree-election-date-20261219",
+              "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+              "clockCreated": false
+            }
           }
         ],
         "coverageNotes": [

@@ -1,0 +1,7 @@
+# 19 December 2026 - Moree Plains by-election date confirmed for 13 February 2027
+
+Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred.
+
+[Official source](https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections) | [Source evidence](../../content/places/sources/moree-election-date-20261219-2026-12-19.json) | [Prior records](../../content/places/history/moree-election-date-20261219-before-2026-12-19.json).
+
+Only reviewed records and their generated dependants are changed. Publication, exact-commit CI/live verification and cloud browser review are recorded separately.
