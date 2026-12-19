@@ -1139,3 +1139,9 @@ Scoped 19 December 2026 review: the official meeting page now links unconfirmed 
 Scoped 19 December 2026 Milngin declaration-clock review: the NT Government's Territory Stories archive identifies the deposited NTEC release as dated 17 December 2026. Its separately retrieved official indexed body says the completed declaration occurred at 10 am that morning and confirms John BONSON elected. This establishes the actual declaration's calendar date and literal clock, separately from the earlier advertised schedule. No timezone is printed, so no new offset-bearing instant is entered. The native archive metadata returned200; the declaration body was available as an official indexed copy crawled yesterday, while native NTEC pages returned403. The prior 18 December notice review and 16 December provisional count remain dated history. Candidate checks, existing scheduled instants and current representatives retain their earlier evidence; no oath or current-office commencement is verified.
 
 [Scoped review](../docs/releases/2026-12-19-milngin-declaration-clock-20261219.md).
+
+## 19 December 2026 - final daily election source receipts
+
+Six source revisions are recorded after their actual 39-command checks, three exact-commit workflows and native delivery verification. The 113 prior publication records remain unchanged. This metadata revision excludes its own later receipt; native verification does not certify global browser acceptance.
+
+[Daily review](../docs/releases/2026-12-19-daily-election-review.md) · [Normalized sources](places/sources/election-review-2026-12-19.json).
