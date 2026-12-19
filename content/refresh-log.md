@@ -1115,3 +1115,9 @@ Scoped 19 December 2026 current-party review: the official Parliamentary Handboo
 Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred.
 
 [Scoped review](../docs/releases/2026-12-19-moree-election-date-20261219.md).
+
+## 19 December 2026 - Coffs Harbour progressive first-preference count
+
+Scoped 19 December 2026 Coffs Harbour first-preference snapshot: the native NSWEC report prints 18/12/2026 10:30:22 AM without a timezone. It records 44,770 formal votes, 2,909 informal and 47,679 total ballot papers. The displayed venue count status remains Continuing. Figures remain progressive first preferences; no elected result or current-office transition is established. The prior 2026-12-16 snapshot is retained in resultsHistory. Earlier ballot identities, nomination checks, voting status, postal deadline and provisional counting program retain their dates.
+
+[Scoped review](../docs/releases/2026-12-19-coffs-harbour-first-preferences-20261219.md).
