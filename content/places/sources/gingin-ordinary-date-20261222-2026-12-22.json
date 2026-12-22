@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-gingin-ordinary-date-20261222",
+  "checked": "2026-12-22",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Scoped 22 December 2026 official-source review confirms 16 October 2027 as Gingin's next ordinary local government election date. The WA government election page, last updated 24 November 2026 and freshly retrieved today, independently confirms the date expressly named in Gingin's adopted 20 October 2026 minutes, page 61, retrieved on 21 December. This fills the prior unknown calendar date only. Polling hours and the detailed roll, nomination and postal timetable remain unverified. The 17 November decision leaving the Jason Weeks vacancy unfilled until the 2027 ordinary election, historical events and representative checks remain preserved.",
+  "placeId": "wa-council-53570",
+  "eventId": "wa-council-53570-next-ordinary",
+  "sources": [
+    {
+      "url": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-20-october-2026/278/documents/final-minutes-ocm-20261020compressedsigned.pdf",
+      "supports": "Adopted 20 October 2026 Gingin minutes, page 61, positively name the local government election on 16 October 2027. The committee appointment resolution is carried 6/1.",
+      "checkedAtUTC": "2026-12-21T07:03:29.5542246+00:00",
+      "method": "Ordinary PowerShell Invoke-WebRequest GET, default client/default TLS, no custom headers",
+      "nativeStatusCode": 200,
+      "nativeBytes": 95680034,
+      "sha256": "61faf7a5a50fac4a939345cebd7e88e31c71f961db8319dc22d4374f9153343d",
+      "responseDate": "Mon, 21 Dec 2026 07:03:29 GMT",
+      "httpLastModified": "Fri, 20 Nov 2026 08:18:04 GMT",
+      "sourcePublishedOrUpdatedDate": null,
+      "meetingDate": "2026-10-20",
+      "publicationDateInferred": false,
+      "retainedEvidenceReviewedOn": "2026-12-22"
+    },
+    {
+      "url": "https://www.wa.gov.au/organisation/local-government/local-government-elections",
+      "supports": "The official WA government page explicitly gives 16 October 2027 as the next ordinary election date.",
+      "checkedAtUTC": "2026-12-22T06:58:26.1536144+00:00",
+      "method": "Ordinary PowerShell Invoke-WebRequest GET default client and default TLS; no custom headers, credentials or challenge interaction",
+      "nativeStatusCode": 200,
+      "nativeBytes": 115128,
+      "sha256": "2dd353c923e2f876ca7f1295469df364cad952d00b11c790c7b6c1ae327ffcb0",
+      "responseDate": "Tue, 22 Dec 2026 06:58:26 GMT",
+      "httpLastModified": "Tue, 22 Dec 2026 06:50:03 GMT",
+      "sourcePublishedOrUpdatedDate": "2026-11-24",
+      "meetingDate": null,
+      "publicationDateInferred": false
+    }
+  ],
+  "rights": "Original source rights retained. Full source pages, PDFs, directory contacts and private extraction paths are excluded. Only minimal normalized civic facts and source metadata are proposed for publication.",
+  "sourceId": "election-review-gingin-ordinary-date-20261222",
+  "reviewBaselineCommit": "9ff7235ba854986cb8774bc6c15a41d5afe847a1",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately.",
+  "facts": {
+    "nextOrdinaryDate": "2027-10-16",
+    "datePrecision": "day",
+    "printedPollingTime": null,
+    "printedTimezone": null,
+    "countdownTimezone": "Australia/Perth",
+    "vacancyDecisionUnchanged": true,
+    "newExtraordinaryElectionInferred": false,
+    "eventId": "wa-council-53570-next-ordinary",
+    "placeId": "wa-council-53570",
+    "dateOnlyCountdown": true,
+    "newOffsetBearingClock": false,
+    "pollingHoursVerified": false,
+    "detailedTimetableVerified": false
+  }
+}

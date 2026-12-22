@@ -10002,6 +10002,17 @@
       "rawFile": "content/places/sources/moree-timetable-20261222-2026-12-22.json",
       "sha256": "bdc0700916a0b278977a357303fced71171d903bf683db8a7e02cf8658bb3b92",
       "bytes": 16406
+    },
+    {
+      "id": "election-review-gingin-ordinary-date-20261222",
+      "title": "Gingin next ordinary election date confirmed from official council and WA government sources, checked 22 December 2026",
+      "url": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-20-october-2026/278/documents/final-minutes-ocm-20261020compressedsigned.pdf",
+      "checked": "2026-12-22",
+      "verificationMethod": "Scoped 22 December 2026 official-source review confirms 16 October 2027 as Gingin's next ordinary local government election date. The WA government election page, last updated 24 November 2026 and freshly retrieved today, independently confirms the date expressly named in Gingin's adopted 20 October 2026 minutes, page 61, retrieved on 21 December. This fills the prior unknown calendar date only. Polling hours and the detailed roll, nomination and postal timetable remain unverified. The 17 November decision leaving the Jason Weeks vacancy unfilled until the 2027 ordinary election, historical events and representative checks remain preserved.",
+      "licence": "Source rights retained. Minimal normalized civic facts and source metadata only; full originals and contacts remain private.",
+      "rawFile": "content/places/sources/gingin-ordinary-date-20261222-2026-12-22.json",
+      "sha256": "53db5be32dcd73334db1dfdb4dae46c720ff0e8bf895a4564012a8bd3b492384",
+      "bytes": 3688
     }
   ],
   "layers": [
@@ -202315,7 +202326,8 @@
         "council-wa-walga-2026-53570",
         "election-review-gingin-20261113",
         "election-review-gingin-agenda-20261114",
-        "election-review-gingin-decision-20261128"
+        "election-review-gingin-decision-20261128",
+        "election-review-gingin-ordinary-date-20261222"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -202434,12 +202446,17 @@
           "id": "wa-council-53570-next-ordinary",
           "label": "Next ordinary local government election",
           "kind": "ordinary",
-          "status": "date-not-verified",
-          "date": null,
-          "dateBasis": "Check the official timetable for this council. No inferred countdown date.",
+          "status": "announced",
+          "date": "2027-10-16",
+          "dateBasis": "The adopted Gingin 20 October 2026 minutes, page 61, expressly name the local government election on 16 October 2027. The official WA government Local government elections page, last updated 24 November 2026, independently gives that date for the next ordinary election. The date-only countdown marks the start of 16 October in Perth.",
           "timezone": "Australia/Perth",
-          "sourceUrl": "https://www.elections.wa.gov.au/elections/local",
-          "candidates": []
+          "sourceUrl": "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-20-october-2026/278/documents/final-minutes-ocm-20261020compressedsigned.pdf",
+          "candidates": [],
+          "sourceId": "election-review-gingin-ordinary-date-20261222",
+          "checked": "2026-12-22",
+          "datePrecision": "day",
+          "timingStatus": "date-confirmed",
+          "milestoneLabel": "start of the ordinary election date"
         },
         {
           "id": "wa-council-53570-vacancy-2026-11-03",
@@ -202462,7 +202479,8 @@
         "Names and professional roles come independently from the WALGA2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on17October2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "Previous2025 local-election contestant ballots remain unintegrated; no historical winner is inferred to hold current office.",
         "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
-        "Jason Weeks, elected in October 2023, resigned as councillor effective 3 November 2026. The published minutes of the 17 November Council meeting (item 11.1, pages 14-16) record a unanimous 7/0 decision to leave the vacancy unfilled until the 2027 ordinary local government election, noting the Electoral Commissioner's approval. The report refers to October 2027; no exact polling date, closing hour, nomination timetable or candidate is established by this decision. Decision checked 28 November 2026."
+        "Jason Weeks, elected in October 2023, resigned as councillor effective 3 November 2026. The published minutes of the 17 November Council meeting (item 11.1, pages 14-16) record a unanimous 7/0 decision to leave the vacancy unfilled until the 2027 ordinary local government election, noting the Electoral Commissioner's approval. The report refers to October 2027; no exact polling date, closing hour, nomination timetable or candidate is established by this decision. Decision checked 28 November 2026.",
+        "Scoped 22 December 2026 official-source review confirms 16 October 2027 as Gingin's next ordinary local government election date. The WA government election page, last updated 24 November 2026 and freshly retrieved today, independently confirms the date expressly named in Gingin's adopted 20 October 2026 minutes, page 61, retrieved on 21 December. This fills the prior unknown calendar date only. Polling hours and the detailed roll, nomination and postal timetable remain unverified. The 17 November decision leaving the Jason Weeks vacancy unfilled until the 2027 ordinary election, historical events and representative checks remain preserved."
       ],
       "representationReview": "Jason Weeks, elected in October 2023, resigned as councillor effective 3 November 2026. The published minutes of the 17 November Council meeting (item 11.1, pages 14-16) record a unanimous 7/0 decision to leave the vacancy unfilled until the 2027 ordinary local government election, noting the Electoral Commissioner's approval. The report refers to October 2027; no exact polling date, closing hour, nomination timetable or candidate is established by this decision. Decision checked 28 November 2026. Other retained roster entries keep their prior source checks."
     },
