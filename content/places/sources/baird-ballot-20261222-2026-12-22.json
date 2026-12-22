@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewBaselineCommit": "9ff7235ba854986cb8774bc6c15a41d5afe847a1",
+  "scope": "Baird Ward final ballot roster/order and positive nomination closure; council, ward and scoped Victoria context.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "observedUTC": "2026-12-22T06:58:09.0889400+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "bytes": 158091,
+        "sha256": "d1b66b8ecb3dfcde6f31bbb8aab4358e5b16138c077e9225f5d552e2230324dd"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "observedUTC": "2026-12-22T06:58:09.1014524+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "bytes": 141373,
+        "sha256": "3cdb2f47baae4db820fb7cef4cafb877b9742ee45471710b39177b612d36b535"
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "publicationDate": null,
+      "publishedPageUpdated": null
+    },
+    {
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+      "publicationDate": null,
+      "publishedPageUpdated": null
+    }
+  ],
+  "facts": {
+    "nominationsStatus": "closed",
+    "nominationClosureExplicit": true,
+    "ballotOrder": [
+      "HOLLAND, Tony",
+      "MASON, Rob",
+      "KELLY, Pat"
+    ],
+    "candidateCount": 3,
+    "finalRoster": true,
+    "declaredResultVerified": false,
+    "currentOfficeTransitionVerified": false
+  },
+  "officialReaderComparison": {
+    "retrievedForReview": "2026-12-22",
+    "conflict": "Indexed reader copy retained receipt-order wording and a conflicting August draw reference; fresh native response supplies current explicit ballot-order text. No draw date is inferred."
+  },
+  "conservation": [
+    "Complete original places and current state canonical archived before apply.",
+    "Original18December candidate check/source IDs for Kelly and Holland preserved, current ballot classification/position recorded separately.",
+    "All previous dateBasis, nomination/postal instants, resignation and office records preserved.",
+    "Broad Victoria snapshot, final state-election data and unrelated routes are unchanged."
+  ],
+  "limits": [
+    "No page publication/update timestamp or individual nomination receipt date/time printed.",
+    "No party affiliations or contact details retained.",
+    "Ballot draw date not inferred from conflicting indexed copy.",
+    "No result or current-office transition verified."
+  ],
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}

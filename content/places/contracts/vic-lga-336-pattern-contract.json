@@ -29,7 +29,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-12-18"
+      "2026-12-22"
     ]
   },
   "routes": [
@@ -80,7 +80,8 @@
           "election-review-baird-session-20261202-registration",
           "election-review-baird-voter-assistance-20261212",
           "election-review-baird-status-20261214",
-          "election-review-baird-nominees-20261218"
+          "election-review-baird-nominees-20261218",
+          "election-review-baird-ballot-20261222"
         ],
         "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
         "representatives": [
@@ -465,7 +466,7 @@
             "id": "vic-lga-336-baird-by-election-pending-2026",
             "label": "Baird Ward by-election",
             "kind": "by-election",
-            "status": "Nominations open; postal voting closes 5 February 2027",
+            "status": "Nominations closed; three candidates in ballot order",
             "date": "2027-02-05",
             "dateTime": "2027-02-05T18:00:00+11:00",
             "nominationsClose": "2026-12-22T12:00:00+11:00",
@@ -476,18 +477,28 @@
             "checked": "2026-11-07",
             "candidates": [
               {
-                "name": "KELLY, Pat",
-                "status": "Nominated; listed in nomination receipt order",
+                "name": "HOLLAND, Tony",
+                "status": "Nominated; ballot paper order",
                 "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
                 "sourceId": "election-review-baird-nominees-20261218",
-                "checked": "2026-12-18"
+                "checked": "2026-12-18",
+                "ballotPosition": 1
               },
               {
-                "name": "HOLLAND, Tony",
-                "status": "Nominated; listed in nomination receipt order",
+                "name": "MASON, Rob",
+                "status": "Nominated; ballot paper order",
+                "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+                "sourceId": "election-review-baird-ballot-20261222",
+                "checked": "2026-12-22",
+                "ballotPosition": 2
+              },
+              {
+                "name": "KELLY, Pat",
+                "status": "Nominated; ballot paper order",
                 "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
                 "sourceId": "election-review-baird-nominees-20261218",
-                "checked": "2026-12-18"
+                "checked": "2026-12-18",
+                "ballotPosition": 3
               }
             ],
             "milestoneLabel": "postal voting closes",
@@ -557,28 +568,34 @@
               ]
             },
             "nominationReview": {
-              "checked": "2026-12-14",
-              "sourceId": "election-review-baird-status-20261214",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-baird-ballot-20261222",
               "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
-              "status": "open",
-              "basis": "Current official event section explicitly states candidate nominations are open until 12 pm Tuesday 22 December.",
+              "status": "closed",
+              "basis": "Fresh VEC event and nominations pages explicitly state nominations are closed.",
               "deadlineChanged": false,
-              "candidateRosterVerified": false,
+              "candidateRosterVerified": true,
               "nominationSubmitted": false
             },
-            "candidateCoverage": "Two nominated candidates published in nomination receipt order as observed 18 December 2026. Nominations remain open; final roster and ballot order are unverified.",
-            "contestantNote": "Two nominated candidates published in nomination receipt order as observed 18 December 2026. Nominations remain open; final roster and ballot order are unverified.",
+            "candidateCoverage": "Three nominated candidates in final ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. Nominations closed, confirmed by VEC on 22 December 2026; no declared result.",
+            "contestantNote": "Three nominated candidates in final ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. Nominations closed, confirmed by VEC on 22 December 2026; no declared result.",
             "candidateReview": {
-              "checked": "2026-12-18",
-              "sourceId": "election-review-baird-nominees-20261218",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-baird-ballot-20261222",
               "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
               "publishedPageUpdated": null,
               "nominationReceiptDate": null,
-              "receiptOrder": true,
-              "ballotOrderVerified": false,
-              "finalRoster": false,
-              "nominationClosureVerified": false,
-              "currentOfficeTransitionVerified": false
+              "receiptOrder": false,
+              "ballotOrderVerified": true,
+              "finalRoster": true,
+              "nominationClosureVerified": true,
+              "currentOfficeTransitionVerified": false,
+              "ballotOrder": [
+                "HOLLAND, Tony",
+                "MASON, Rob",
+                "KELLY, Pat"
+              ],
+              "note": "Scoped 22 December 2026 Baird Ward ballot review: the fresh native VEC event and nominations pages explicitly confirm nominations are closed. The nominations page states that the three candidates are now listed in ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. This verifies the final three-name ballot roster and order, with no declared result or current-office transition. Kelly and Holland retain their original 18 December candidate observation dates and source IDs; their current ballot status and positions are verified in the separate 22 December candidate review. Rob Mason is observed in this current review without an inferred party, nomination receipt date or time. The earlier nomination receipt-order observations are archived. Original nomination and postal-voting instants, resignation evidence, other source checks and Victoria state-election records remain unchanged."
             }
           }
         ],

@@ -1145,3 +1145,9 @@ Scoped 19 December 2026 Milngin declaration-clock review: the NT Government's Te
 Six source revisions are recorded after their actual 39-command checks, three exact-commit workflows and native delivery verification. The 113 prior publication records remain unchanged. This metadata revision excludes its own later receipt; native verification does not certify global browser acceptance.
 
 [Daily review](../docs/releases/2026-12-19-daily-election-review.md) · [Normalized sources](places/sources/election-review-2026-12-19.json).
+
+## 22 December 2026 - Baird Ward nominations closed and final ballot order
+
+Scoped 22 December 2026 Baird Ward ballot review: the fresh native VEC event and nominations pages explicitly confirm nominations are closed. The nominations page states that the three candidates are now listed in ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. This verifies the final three-name ballot roster and order, with no declared result or current-office transition. Kelly and Holland retain their original 18 December candidate observation dates and source IDs; their current ballot status and positions are verified in the separate 22 December candidate review. Rob Mason is observed in this current review without an inferred party, nomination receipt date or time. The earlier nomination receipt-order observations are archived. Original nomination and postal-voting instants, resignation evidence, other source checks and Victoria state-election records remain unchanged.
+
+[Scoped review](../docs/releases/2026-12-22-baird-ballot-20261222.md).
