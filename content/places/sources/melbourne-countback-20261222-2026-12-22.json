@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewBaselineCommit": "9ff7235ba854986cb8774bc6c15a41d5afe847a1",
+  "scope": "Melbourne councillor countback schedule plus corroborated focused leadership correction; preserve all other representative checks and past elections.",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "observedUTC": "2026-12-22T06:59:27.0622900+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "bytes": 144574,
+        "sha256": "73df981dc0b14f218c7b834b9ce0564cc30a23c608d77ecbc479ae5d6ac4d9a0"
+      },
+      {
+        "url": "https://www.melbourne.vic.gov.au/lord-mayor-and-councillors",
+        "observedUTC": "2026-12-22T07:07:03.8823903+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.melbourne.vic.gov.au/lord-mayor-and-councillors",
+        "bytes": 586407,
+        "sha256": "3f3de605250f0107b444dab12dc55b9731cf80df0b658fdf3a72df5be99fdee0"
+      },
+      {
+        "url": "https://www.melbourne.vic.gov.au/deputy-lord-mayor-kevin-louey",
+        "observedUTC": "2026-12-22T07:08:07.3539717+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.melbourne.vic.gov.au/deputy-lord-mayor-kevin-louey",
+        "bytes": 556902,
+        "sha256": "7892e0cba4946025b2f2e23e15773e150f086427db295395cdc2fc60523b30ab"
+      },
+      {
+        "url": "https://www.melbourne.vic.gov.au/news/meet-deputy-lord-mayor-kevin-louey",
+        "observedUTC": "2026-12-22T07:08:07.3539954+00:00",
+        "method": "PowerShell7 Invoke-WebRequest ordinary GET; default verified TLS/default client; no bypass",
+        "status": 200,
+        "finalUrl": "https://www.melbourne.vic.gov.au/news/meet-deputy-lord-mayor-kevin-louey",
+        "bytes": 560615,
+        "sha256": "06df8965f2966d41c4604bab4eb9843b24f1acb13b80bed2aa9c20163eb79e33"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-22",
+    "sourceId": "election-review-melbourne-countback-20261222",
+    "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+    "noticePublished": "2026-12-22",
+    "vacancyCause": "Kevin Louey appointed Deputy Lord Mayor",
+    "appointmentDate": "2026-12-08",
+    "countbackDate": "2027-01-18",
+    "countbackStart": {
+      "time": "10:30",
+      "timezone": null,
+      "dateTime": null
+    },
+    "webinarAvailableFrom": {
+      "time": "10:00",
+      "timezone": null,
+      "dateTime": null
+    },
+    "viewingLinkAvailableFrom": "2027-01-18",
+    "originalElection": "October 2024 Melbourne City Council election",
+    "eligibleParticipants": "Remaining eligible candidates unsuccessful at the October 2024 council election",
+    "individualEligibleRosterVerified": false,
+    "declaredResultVerified": false,
+    "rosterReconciliationPerformed": "Focused Louey/Campbell leadership changes only",
+    "newExactOffsetClockCreated": false,
+    "formerDeputyLordMayor": "Roshena Campbell",
+    "resignationMonth": "2026-12",
+    "exactResignationDateVerified": false,
+    "leadershipSourceId": "election-review-melbourne-leadership-20261222"
+  },
+  "dateOnlyTimezone": "Australia/Melbourne",
+  "printedTimeZone": null,
+  "conservation": [
+    "Original complete council place including former current-roster entries archived before apply.",
+    "Only Louey current role/source/check and Campbell transition to former are reconciled; every other retained representative object is exact.",
+    "Campbell exact resignation day is not published in the reviewed council sources; month precision only.",
+    "Existing ordinary-election/context events preserved exactly.",
+    "Victoria broad snapshot date, prior Baird changes and unrelated events are retained through scoped leaf merge.",
+    "No eligible participant inferred from2024 results and no declared countback result."
+  ],
+  "limits": [
+    "Full individual council roster recensus was not performed; untouched entries retain2October dates.",
+    "No exact Campbell resignation day verified.",
+    "No printed timezone for10:30am countback or10am webinar; no exact offset-bearing countdown.",
+    "Viewing link target and attendance were not tested."
+  ],
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}

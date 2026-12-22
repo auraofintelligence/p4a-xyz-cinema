@@ -500,7 +500,7 @@ window.P4A_STATE_DATA = [
     "stateType": "State",
     "researchRun": "2026-10-31",
     "researchTimezone": "Australia/Melbourne",
-    "researchStatus": "Final VEC results checked 17 December 2026. The October chamber composition remains archived. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews. Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred. Scoped 22 December 2026 Baird Ward ballot review: the fresh native VEC event and nominations pages explicitly confirm nominations are closed. The nominations page states that the three candidates are now listed in ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. This verifies the final three-name ballot roster and order, with no declared result or current-office transition. Kelly and Holland retain their original 18 December candidate observation dates and source IDs; their current ballot status and positions are verified in the separate 22 December candidate review. Rob Mason is observed in this current review without an inferred party, nomination receipt date or time. The earlier nomination receipt-order observations are archived. Original nomination and postal-voting instants, resignation evidence, other source checks and Victoria state-election records remain unchanged.",
+    "researchStatus": "Final VEC results checked 17 December 2026. The October chamber composition remains archived. Earlier nomination, candidate, Parliament and council records retain their own check dates. 13 November: verified the VEC nomination totals, candidate directory and voting timetable for the 28 November state election. Focused 9 November Baird Ward timetable check: Knox confirms election day 6 February 2027 and postal voting close 5 February at 6 pm AEDT. Rolls close 25 November at 4 pm; nominations run 14–22 December, closing noon. Peter Lockwood resignation evidence retains its 31 October check. Kinglake, Parliament and campaign records retain their earlier reviews. Scoped 18 December 2026 Baird Ward nomination review: the official VEC nomination page lists KELLY, Pat followed by HOLLAND, Tony. The VEC explicitly lists candidates in the order they nominated, with the newest at the bottom, and will update the page as new nominations are processed. Nominations remain open until noon on 22 December. These are two currently published nominated candidates, not a final roster or ballot order. No party affiliation or individual nomination receipt date or time is printed, so none is assigned. No candidate contact details are republished. Existing nomination and postal-voting deadlines, the election date, prior resignation observations and their recorded checks remain. No election result or current-office transition is inferred. Scoped 22 December 2026 Baird Ward ballot review: the fresh native VEC event and nominations pages explicitly confirm nominations are closed. The nominations page states that the three candidates are now listed in ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. This verifies the final three-name ballot roster and order, with no declared result or current-office transition. Kelly and Holland retain their original 18 December candidate observation dates and source IDs; their current ballot status and positions are verified in the separate 22 December candidate review. Rob Mason is observed in this current review without an inferred party, nomination receipt date or time. The earlier nomination receipt-order observations are archived. Original nomination and postal-voting instants, resignation evidence, other source checks and Victoria state-election records remain unchanged. Scoped 22 December 2026 Melbourne City Council countback review: the VEC notice published today schedules a councillor countback for Monday 18 January 2027. It states the extraordinary councillor vacancy arose when Kevin Louey was appointed Deputy Lord Mayor on 8 December 2026. The countback will redistribute formal votes from the October 2024 council election among remaining eligible unsuccessful candidates. It is not a fresh public poll or an open nomination round. The published countback start is 10:30 am, with the online webinar available from 10 am and a viewing link to be shared that morning. No timezone is printed for these hours, so they remain literal with null timezone; only a date-only Australia/Melbourne calendar counter is introduced. No individual eligible-participant roster, successful candidate or declared result is verified. The current council leadership directory, Kevin Louey profile and 9 December appointment article corroborate that Louey is Deputy Lord Mayor and Roshena Campbell resigned from Council following her election to the Victorian Legislative Council. The Louey role is updated with the VEC-confirmed 8 December appointment date; Campbell is archived as a former representative with December 2026 month precision because no exact resignation day is published in these sources. All other retained representative checks remain dated 2 October.",
     "government": {
       "leaderTitle": "Premier",
       "leader": "Jess Wilson",
@@ -553,6 +553,26 @@ window.P4A_STATE_DATA = [
           "archiveNote": "Keep days-since visible while this event belongs to the current local cycle, then archive it with the next state or territory general election cycle."
         },
         "calendarTimezone": "Australia/Melbourne"
+      },
+      {
+        "label": "2027 Melbourne City Council councillor countback",
+        "date": "2027-01-18",
+        "kind": "Council countback",
+        "scope": "local-government",
+        "status": "Countback scheduled for 18 January; result pending",
+        "timingStatus": "date-confirmed",
+        "timezone": "Australia/Melbourne",
+        "datePrecision": "day",
+        "milestoneLabel": "countback date",
+        "note": "Scoped 22 December 2026 Melbourne City Council countback review: the VEC notice published today schedules a councillor countback for Monday 18 January 2027. It states the extraordinary councillor vacancy arose when Kevin Louey was appointed Deputy Lord Mayor on 8 December 2026. The countback will redistribute formal votes from the October 2024 council election among remaining eligible unsuccessful candidates. It is not a fresh public poll or an open nomination round. The published countback start is 10:30 am, with the online webinar available from 10 am and a viewing link to be shared that morning. No timezone is printed for these hours, so they remain literal with null timezone; only a date-only Australia/Melbourne calendar counter is introduced. No individual eligible-participant roster, successful candidate or declared result is verified. The current council leadership directory, Kevin Louey profile and 9 December appointment article corroborate that Louey is Deputy Lord Mayor and Roshena Campbell resigned from Council following her election to the Victorian Legislative Council. The Louey role is updated with the VEC-confirmed 8 December appointment date; Campbell is archived as a former representative with December 2026 month precision because no exact resignation day is published in these sources. All other retained representative checks remain dated 2 October.",
+        "source": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "dayMetrics": {
+          "displayDaysUntil": true,
+          "displayDaysSince": false,
+          "archiveDaysSince": true,
+          "cycleKey": "vic-melbourne-countback-2027-01-18",
+          "archiveNote": "Councillor countback of October2024 ballots; separate from ordinary election and deputy mayor appointment."
+        }
       }
     ],
     "chambers": [
@@ -784,6 +804,14 @@ window.P4A_STATE_DATA = [
       {
         "label": "VEC - Baird Ward closed nominations and final ballot order, checked 22 December 2026",
         "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations"
+      },
+      {
+        "label": "VEC Melbourne City Council countback notice published 22 December 2026",
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback"
+      },
+      {
+        "label": "City of Melbourne current leadership and Louey appointment article, checked22December2026",
+        "url": "https://www.melbourne.vic.gov.au/lord-mayor-and-councillors"
       }
     ],
     "previousResearchRun": "2026-10-29",

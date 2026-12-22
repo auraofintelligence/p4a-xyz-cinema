@@ -10013,6 +10013,28 @@
       "rawFile": "content/places/sources/gingin-ordinary-date-20261222-2026-12-22.json",
       "sha256": "53db5be32dcd73334db1dfdb4dae46c720ff0e8bf895a4564012a8bd3b492384",
       "bytes": 3688
+    },
+    {
+      "id": "election-review-melbourne-countback-20261222",
+      "title": "VEC Melbourne City Council countback notice, published22December2026",
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+      "checked": "2026-12-22",
+      "verificationMethod": "Fresh ordinary native HTTP200; notice expressly supplies18January2027 date, countback procedure and literal hours.",
+      "licence": "Original source rights retained; minimal notice facts only.",
+      "rawFile": "content/places/sources/melbourne-countback-20261222-2026-12-22.json",
+      "sha256": "39ce7ecb076120cf317ca92b13dd1fc3c33d22820b354d90b36ea390f9960373",
+      "bytes": 4768
+    },
+    {
+      "id": "election-review-melbourne-leadership-20261222",
+      "title": "City of Melbourne current leadership, Louey profile and9December appointment article, checked22December2026",
+      "url": "https://www.melbourne.vic.gov.au/lord-mayor-and-councillors",
+      "checked": "2026-12-22",
+      "verificationMethod": "Direct ordinary nativeHTTP200 currentleadership directory, linkedDeputyLordMayor profile and council9December article; VEC supplies exact8December appointment.",
+      "licence": "Original source rights retained; minimal role and departure facts only; no contacts republished.",
+      "rawFile": "content/places/sources/melbourne-countback-20261222-2026-12-22.json",
+      "sha256": "39ce7ecb076120cf317ca92b13dd1fc3c33d22820b354d90b36ea390f9960373",
+      "bytes": 4768
     }
   ],
   "layers": [
@@ -53947,7 +53969,9 @@
       "officialUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/melbourne-city-council",
       "sources": [
         "council-vic-retained",
-        "council-vic-roster-343"
+        "council-vic-roster-343",
+        "election-review-melbourne-countback-20261222",
+        "election-review-melbourne-leadership-20261222"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [
@@ -53962,24 +53986,16 @@
           "profileType": "official published council roster"
         },
         {
-          "name": "Roshena Campbell (Deputy Lord Mayor)",
-          "role": "Leadership Team",
-          "party": null,
-          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/melbourne-city-council",
-          "website": null,
-          "sourceId": "council-vic-roster-343",
-          "checked": "2026-10-02",
-          "profileType": "official published council roster"
-        },
-        {
           "name": "Kevin Louey",
-          "role": "Councillors",
+          "role": "Deputy Lord Mayor",
           "party": null,
-          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/melbourne-city-council",
+          "profileUrl": "https://www.melbourne.vic.gov.au/deputy-lord-mayor-kevin-louey",
           "website": null,
-          "sourceId": "council-vic-roster-343",
-          "checked": "2026-10-02",
-          "profileType": "official published council roster"
+          "sourceId": "election-review-melbourne-leadership-20261222",
+          "checked": "2026-12-22",
+          "profileType": "official council current leadership",
+          "roleStartDate": "2026-12-08",
+          "roleStartSourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback"
         },
         {
           "name": "Owen Guest",
@@ -54086,11 +54102,59 @@
           "timezone": "Australia/Melbourne",
           "sourceUrl": "https://www.vec.vic.gov.au/voting/types-of-elections/local-council-elections",
           "candidates": []
+        },
+        {
+          "id": "vic-lga-343-countback-2027-01-18",
+          "label": "Melbourne City Council councillor countback",
+          "kind": "countback",
+          "status": "Countback scheduled; result not yet available",
+          "timingStatus": "date-confirmed",
+          "date": "2027-01-18",
+          "datePrecision": "day",
+          "timezone": "Australia/Melbourne",
+          "milestoneLabel": "countback date",
+          "dateBasis": "VEC Notice of countback published 22 December 2026 expressly schedules the Melbourne City Council countback for Monday 18 January 2027. This counter marks the start of that confirmed calendar date in Australia/Melbourne; the published start and webinar hours are recorded separately.",
+          "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+          "sourceId": "election-review-melbourne-countback-20261222",
+          "checked": "2026-12-22",
+          "candidates": [],
+          "contestantNote": "Scoped 22 December 2026 Melbourne City Council countback review: the VEC notice published today schedules a councillor countback for Monday 18 January 2027. It states the extraordinary councillor vacancy arose when Kevin Louey was appointed Deputy Lord Mayor on 8 December 2026. The countback will redistribute formal votes from the October 2024 council election among remaining eligible unsuccessful candidates. It is not a fresh public poll or an open nomination round. The published countback start is 10:30 am, with the online webinar available from 10 am and a viewing link to be shared that morning. No timezone is printed for these hours, so they remain literal with null timezone; only a date-only Australia/Melbourne calendar counter is introduced. No individual eligible-participant roster, successful candidate or declared result is verified. The current council leadership directory, Kevin Louey profile and 9 December appointment article corroborate that Louey is Deputy Lord Mayor and Roshena Campbell resigned from Council following her election to the Victorian Legislative Council. The Louey role is updated with the VEC-confirmed 8 December appointment date; Campbell is archived as a former representative with December 2026 month precision because no exact resignation day is published in these sources. All other retained representative checks remain dated 2 October.",
+          "countbackReview": {
+            "checked": "2026-12-22",
+            "sourceId": "election-review-melbourne-countback-20261222",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+            "noticePublished": "2026-12-22",
+            "vacancyCause": "Kevin Louey appointed Deputy Lord Mayor",
+            "appointmentDate": "2026-12-08",
+            "countbackDate": "2027-01-18",
+            "countbackStart": {
+              "time": "10:30",
+              "timezone": null,
+              "dateTime": null
+            },
+            "webinarAvailableFrom": {
+              "time": "10:00",
+              "timezone": null,
+              "dateTime": null
+            },
+            "viewingLinkAvailableFrom": "2027-01-18",
+            "originalElection": "October 2024 Melbourne City Council election",
+            "eligibleParticipants": "Remaining eligible candidates unsuccessful at the October 2024 council election",
+            "individualEligibleRosterVerified": false,
+            "declaredResultVerified": false,
+            "rosterReconciliationPerformed": "Focused Louey/Campbell leadership changes only",
+            "newExactOffsetClockCreated": false,
+            "formerDeputyLordMayor": "Roshena Campbell",
+            "resignationMonth": "2026-12",
+            "exactResignationDateVerified": false,
+            "leadershipSourceId": "election-review-melbourne-leadership-20261222"
+          }
         }
       ],
       "coverageNotes": [
         "Retained published roster checked 2 October 2026. Subsequent vacancies and by-elections require scoped review.",
-        "Previous local-election contestant roster is not yet reconciled."
+        "Previous local-election contestant roster is not yet reconciled.",
+        "Current Louey Deputy Lord Mayor role and Campbell resignation reconciled22December2026 from direct council sources and the VEC countback notice. Other retained roster checks remain2October2026; the countback participant roster and outcome are not yet verified."
       ],
       "governance": "elected-council",
       "mapRefs": [
@@ -54099,7 +54163,26 @@
           "featureId": "3430120120419",
           "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024"
         }
-      ]
+      ],
+      "formerRepresentatives": [
+        {
+          "name": "Roshena Campbell (Deputy Lord Mayor)",
+          "role": "Leadership Team",
+          "party": null,
+          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/melbourne-city-council",
+          "website": null,
+          "sourceId": "council-vic-roster-343",
+          "checked": "2026-10-02",
+          "profileType": "official published council roster",
+          "status": "Resigned",
+          "endDate": null,
+          "endMonth": "2026-12",
+          "endDatePrecision": "month",
+          "endSourceUrl": "https://www.melbourne.vic.gov.au/news/meet-deputy-lord-mayor-kevin-louey",
+          "endChecked": "2026-12-22"
+        }
+      ],
+      "representationReview": "Scoped 22 December 2026 official council leadership and VEC countback review: Roshena Campbell resigned from Council in December 2026 following her election to the Victorian Legislative Council; no exact resignation day is assigned. Kevin Louey was appointed Deputy Lord Mayor on 8 December 2026, creating the councillor vacancy to be filled by countback on 18 January 2027. Other representative entries retain their earlier2October checks."
     },
     {
       "id": "vic-lga-358",
