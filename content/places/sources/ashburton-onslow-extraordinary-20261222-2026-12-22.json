@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-ashburton-onslow-extraordinary-20261222",
+  "sourceId": "election-review-ashburton-onslow-extraordinary-20261222",
+  "checked": "2026-12-22",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+  "reviewBaselineCommit": "9ff7235ba854986cb8774bc6c15a41d5afe847a1",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately.",
+  "facts": {
+    "council": "Ashburton",
+    "ward": "Onslow",
+    "electionDate": "2027-03-18",
+    "datePrecision": "day",
+    "countdownTimezone": "Australia/Perth",
+    "vacancies": 1,
+    "rollsClosePublishedLocalDateTime": "2027-01-20T17:00:00",
+    "nominationsClosePublishedLocalDateTime": "2027-02-02T16:00:00",
+    "publishedTimezone": null,
+    "publishedOffset": null,
+    "newOffsetBearingClock": false,
+    "publishedTerms": [
+      {
+        "VACANCY_EXPIRY_OF_TERM": "16 October 2027",
+        "VACANCY_TERM_DESCRIPTION": "1 year term",
+        "VACANCY_TOTAL": 1
+      }
+    ],
+    "emptyCountersTreatedAsFinalRoster": false,
+    "currentOfficeChangesInferred": false
+  },
+  "sources": [
+    {
+      "url": "https://eis.waec.wa.gov.au/api/localElections/council/Ashburton/4022de10-d15d-4266-92ae-f785d99f7a1e",
+      "publicEventUrl": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Ashburton",
+      "supports": "Positive date, ward, vacancy and literal roll/nomination deadline fields. Empty counters and profiles are not treated as final nomination coverage.",
+      "checkedAtUTC": "2026-12-22T07:02:34.1480262+00:00",
+      "method": "OrdinaryPowerShell defaultGET/defaultTLS public official productionAPI",
+      "nativeStatusCode": 200,
+      "nativeBytes": 1421,
+      "sha256": "8b5e6bff508f44f1679d8a7046f959cf5d0840ca99687cae1a3fd2e0888cb26f",
+      "responseDate": "Tue, 22 Dec 2026 07:02:34 GMT",
+      "sourcePublishedOrUpdatedDate": null,
+      "publicationDateInferred": false
+    }
+  ],
+  "rights": "Original source rights retained. Only minimal normalized civic facts and source metadata; contacts and full API responses remain private."
+}

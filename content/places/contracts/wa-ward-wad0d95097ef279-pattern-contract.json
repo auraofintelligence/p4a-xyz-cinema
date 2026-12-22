@@ -19,6 +19,7 @@
     "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
     "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy.",
     "Named ward members are projected only from an explicit WALGA published ward label with one exact parent-and-full-label match. The roster remains the declared March 2026 snapshot; subsequent replacements and individual profiles require separate review.",
+    "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
     "Declared scope is this place route, visible implementation date, breadcrumbs, choices and canonical place identity/boundary pins only.",
     "This manifest does not claim a complete civic journey, current source/legal correctness, full biographies or full historical contestant coverage.",
     "Geometry, people, candidate measures and timing received only the actual checks recorded in the linked national report; their missing coverage remains explicit there.",
@@ -31,7 +32,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-10-23"
+      "2026-12-22"
     ]
   },
   "routes": [
@@ -76,7 +77,8 @@
           "council-ward-supp-geoscape-wa-native",
           "council-ward-supp-geoscape-ward-item",
           "council-ward-supp-geoscape-lga-attributes",
-          "council-wa-walga-2026-50250"
+          "council-wa-walga-2026-50250",
+          "election-review-ashburton-onslow-extraordinary-20261222"
         ],
         "boundaryEdition": "Digital Atlas live item August 2026; service description November 2025; checked 17 October 2026",
         "representatives": [
@@ -94,7 +96,47 @@
             "wardLabel": "Onslow Ward"
           }
         ],
-        "elections": [],
+        "elections": [
+          {
+            "id": "wa-ward-wad0d95097ef279-extraordinary-2027-03-18",
+            "label": "2027 Ashburton Onslow Ward extraordinary councillor election",
+            "kind": "extraordinary",
+            "status": "Extraordinary councillor election announced for 18 March 2027",
+            "date": "2027-03-18",
+            "datePrecision": "day",
+            "timingStatus": "date-confirmed",
+            "milestoneLabel": "start of the extraordinary election date",
+            "dateBasis": "WAEC's official Ashburton event entry positively identifies 18 March 2027 as the extraordinary election date. Its council election list independently names the same event and date. The date-only countdown marks the start of 18 March in Perth.",
+            "timezone": "Australia/Perth",
+            "sourceUrl": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Ashburton",
+            "sourceId": "election-review-ashburton-onslow-extraordinary-20261222",
+            "checked": "2026-12-22",
+            "candidates": [],
+            "vacancies": 1,
+            "ward": "Onslow",
+            "timetableReview": {
+              "checked": "2026-12-22",
+              "sourceUrl": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Ashburton",
+              "sourceId": "election-review-ashburton-onslow-extraordinary-20261222",
+              "publishedTimezone": null,
+              "publishedOffset": null,
+              "rollsClose": {
+                "publishedLocalDateTime": "2027-01-20T17:00:00",
+                "timezone": null,
+                "offset": null
+              },
+              "nominationsClose": {
+                "publishedLocalDateTime": "2027-02-02T16:00:00",
+                "timezone": null,
+                "offset": null
+              },
+              "pollingHoursVerified": false,
+              "postalReceiptHoursVerified": false,
+              "nominationsOpenVerified": false,
+              "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+            }
+          }
+        ],
         "sourceWardId": "wad0d95097ef279",
         "sourceLgaId": "lga229c15cd02b0",
         "sourceLgaName": "Shire of Ashburton",
@@ -102,7 +144,8 @@
           "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
           "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
           "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy.",
-          "Named ward members are projected only from an explicit WALGA published ward label with one exact parent-and-full-label match. The roster remains the declared March 2026 snapshot; subsequent replacements and individual profiles require separate review."
+          "Named ward members are projected only from an explicit WALGA published ward label with one exact parent-and-full-label match. The roster remains the declared March 2026 snapshot; subsequent replacements and individual profiles require separate review.",
+          "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
         ]
       }
     }
