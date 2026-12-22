@@ -1205,3 +1205,9 @@ Scoped 22 December 2026 Kempsey Shire Council count-guide review: the results we
 Scoped 22 December 2026 Walcha Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The Walcha count guide repeats Kempsey pre-poll and South West Rocks pre-poll venue names. Those pre-poll venue entries are unverified and excluded from this record.
 
 [Scoped review](../docs/releases/2026-12-22-walcha-count-timetable-20261222.md).
+
+## 22 December 2026 - final daily election source receipts
+
+10 source revisions are recorded after 390 successful source publication commands, 2 separate focused regressions, three exact-commit workflows per source and native delivery verification. The 119 prior publication records remain unchanged. The metadata deployment is self-excluded; native delivery does not establish browser acceptance.
+
+[Daily review](../docs/releases/2026-12-22-daily-election-review.md) | [Normalized sources](places/sources/election-review-2026-12-22.json).
