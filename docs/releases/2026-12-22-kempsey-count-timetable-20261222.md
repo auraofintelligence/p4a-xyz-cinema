@@ -1,0 +1,7 @@
+# 22 December 2026 - Kempsey Shire Council future count timetable
+
+Scoped 22 December 2026 Kempsey Shire Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The count page browser title names Kiama while its visible event heading and substantive count text name Kempsey; the reviewed scope follows the visible Kempsey content.
+
+[Official source](https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election/vote-count-information) | [Source evidence](../../content/places/sources/kempsey-count-timetable-20261222-2026-12-22.json) | [Prior records](../../content/places/history/kempsey-count-timetable-20261222-before-2026-12-22.json).
+
+Publication, exact-commit CI/live and post-live browser results are recorded separately.
