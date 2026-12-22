@@ -10046,6 +10046,17 @@
       "rawFile": "content/places/sources/ashburton-onslow-extraordinary-20261222-2026-12-22.json",
       "sha256": "dbf44bf6a1b33537191d28c001339a7b0d85369ebc1d73868cf4d74489f2e034",
       "bytes": 2702
+    },
+    {
+      "id": "election-review-coorow-extraordinary-20261222",
+      "title": "Coorow official WAEC event and timetable details, checked 22 December 2026",
+      "url": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Coorow",
+      "checked": "2026-12-22",
+      "verificationMethod": "Scoped 22 December 2026 WAEC official event review confirms the Coorow extraordinary councillor election on 18 March 2027, for 3 council vacancies. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+      "licence": "Source rights retained; minimal normalized civic facts and source metadata.",
+      "rawFile": "content/places/sources/coorow-extraordinary-20261222-2026-12-22.json",
+      "sha256": "ec24c1d8135494426a654e27d66c225d3072e39eb79499e13655d67836234cd1",
+      "bytes": 2816
     }
   ],
   "layers": [
@@ -199166,7 +199177,8 @@
       "officialUrl": "https://www.coorow.wa.gov.au",
       "sources": [
         "council-abs-2026-lga",
-        "council-wa-walga-2026-52030"
+        "council-wa-walga-2026-52030",
+        "election-review-coorow-extraordinary-20261222"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -199279,13 +199291,53 @@
           "timezone": "Australia/Perth",
           "sourceUrl": "https://www.elections.wa.gov.au/elections/local",
           "candidates": []
+        },
+        {
+          "id": "wa-council-52030-extraordinary-2027-03-18",
+          "label": "2027 Coorow extraordinary councillor election",
+          "kind": "extraordinary",
+          "status": "Extraordinary councillor election announced for 18 March 2027",
+          "date": "2027-03-18",
+          "datePrecision": "day",
+          "timingStatus": "date-confirmed",
+          "milestoneLabel": "start of the extraordinary election date",
+          "dateBasis": "WAEC's official Coorow event entry positively identifies 18 March 2027 as the extraordinary election date. Its council election list independently names the same event and date. The date-only countdown marks the start of 18 March in Perth.",
+          "timezone": "Australia/Perth",
+          "sourceUrl": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Coorow",
+          "sourceId": "election-review-coorow-extraordinary-20261222",
+          "checked": "2026-12-22",
+          "candidates": [],
+          "vacancies": 3,
+          "ward": "Coorow",
+          "timetableReview": {
+            "checked": "2026-12-22",
+            "sourceUrl": "https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Coorow",
+            "sourceId": "election-review-coorow-extraordinary-20261222",
+            "publishedTimezone": null,
+            "publishedOffset": null,
+            "rollsClose": {
+              "publishedLocalDateTime": "2027-01-20T17:00:00",
+              "timezone": null,
+              "offset": null
+            },
+            "nominationsClose": {
+              "publishedLocalDateTime": "2027-02-02T16:00:00",
+              "timezone": null,
+              "offset": null
+            },
+            "pollingHoursVerified": false,
+            "postalReceiptHoursVerified": false,
+            "nominationsOpenVerified": false,
+            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+          }
         }
       ],
       "coverageNotes": [
         "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
         "Names and professional roles come independently from the WALGA2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on17October2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "Previous2025 local-election contestant ballots remain unintegrated; no historical winner is inferred to hold current office.",
-        "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled."
+        "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
+        "Scoped 22 December 2026 WAEC official event review confirms the Coorow extraordinary councillor election on 18 March 2027, for 3 council vacancies. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
       ]
     },
     {
