@@ -9969,6 +9969,39 @@
       "rawFile": "content/places/sources/redland-results-aggregate-2026-12-22.json",
       "sha256": "f466d01acceae3313b6b8829bf5c3646c00c9709281a91b2fe736dad67200939",
       "bytes": 8518
+    },
+    {
+      "id": "election-review-moree-timetable-20261222",
+      "title": "NSWEC Moree Plains detailed by-election timetable, checked 22 December 2026",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+      "checked": "2026-12-22",
+      "verificationMethod": "Fresh ordinary PowerShell7 Invoke-WebRequest HTTP200 with default verified TLS; literal event-specific dates/hours; no printed timezone.",
+      "licence": "Original source rights retained; minimal attributed timetable facts only.",
+      "rawFile": "content/places/sources/moree-timetable-20261222-2026-12-22.json",
+      "sha256": "bdc0700916a0b278977a357303fced71171d903bf683db8a7e02cf8658bb3b92",
+      "bytes": 16406
+    },
+    {
+      "id": "election-review-moree-timetable-20261222-notice",
+      "title": "NSWEC Moree Plains enrolment notice, 21 December 2026",
+      "url": "https://elections.nsw.gov.au/bulletins/moree-plains-shire-council-by-election-election-notice-1",
+      "checked": "2026-12-22",
+      "verificationMethod": "Fresh ordinary PowerShell7 Invoke-WebRequest HTTP200 with default verified TLS; literal event-specific dates/hours; no printed timezone.",
+      "licence": "Original source rights retained; minimal attributed timetable facts only.",
+      "rawFile": "content/places/sources/moree-timetable-20261222-2026-12-22.json",
+      "sha256": "bdc0700916a0b278977a357303fced71171d903bf683db8a7e02cf8658bb3b92",
+      "bytes": 16406
+    },
+    {
+      "id": "election-review-moree-timetable-20261222-candidate",
+      "title": "NSWEC Moree Plains candidate timetable and webinars, checked 22 December 2026",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+      "checked": "2026-12-22",
+      "verificationMethod": "Fresh ordinary PowerShell7 Invoke-WebRequest HTTP200 with default verified TLS; literal event-specific dates/hours; no printed timezone.",
+      "licence": "Original source rights retained; minimal attributed timetable facts only.",
+      "rawFile": "content/places/sources/moree-timetable-20261222-2026-12-22.json",
+      "sha256": "bdc0700916a0b278977a357303fced71171d903bf683db8a7e02cf8658bb3b92",
+      "bytes": 16406
     }
   ],
   "layers": [
@@ -141202,7 +141235,10 @@
         "council-nsw-2024-moree-plains-councillors",
         "election-review-moree-vacancy-20261207",
         "election-review-moree-election-date-20261219",
-        "election-review-moree-election-date-20261219-eoi"
+        "election-review-moree-election-date-20261219-eoi",
+        "election-review-moree-timetable-20261222",
+        "election-review-moree-timetable-20261222-notice",
+        "election-review-moree-timetable-20261222-candidate"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -141453,13 +141489,13 @@
           "id": "nsw-council-15300-vacancy-2026-11-25",
           "label": "2027 Moree Plains Council by-election",
           "kind": "by-election",
-          "status": "By-election date confirmed; detailed timetable unverified",
+          "status": "By-election date and timetable confirmed",
           "date": "2027-02-13",
           "timezone": "Australia/Sydney",
           "timingStatus": "date-confirmed",
-          "dateBasis": "NSW Electoral Commission's 2027 local-government expenditure-caps table lists the Moree Plains election date as 13 February 2027. The Commission's Moree Plains EOI welcome page for event LB2702 independently states that the by-election will be held on 13 February 2027. Checked 19 December 2026. The date-only countdown marks the start of this confirmed calendar date in Australia/Sydney.",
-          "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
-          "sourceId": "election-review-moree-election-date-20261219",
+          "dateBasis": "NSW Electoral Commission's 2027 local-government expenditure-caps table lists the Moree Plains election date as 13 February 2027. The Commission's Moree Plains EOI welcome page for event LB2702 independently states that the by-election will be held on 13 February 2027. Checked 19 December 2026. The date-only countdown marks the start of this confirmed calendar date in Australia/Sydney. Scoped 22 December 2026 date corroboration: the NSW Electoral Commission dedicated Moree Plains event page confirms the one-councillor by-election on 13 February 2027. The existing date-only countdown continues to mark the start of that confirmed calendar date in Australia/Sydney.",
+          "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+          "sourceId": "election-review-moree-timetable-20261222",
           "checked": "2026-12-19",
           "candidates": [],
           "datePrecision": "day",
@@ -141517,7 +141553,359 @@
             "sourceId": "election-review-moree-election-date-20261219",
             "sourceUrl": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
             "clockCreated": false
-          }
+          },
+          "publishedTimetable": [
+            {
+              "label": "Expressions of interest to work at election open",
+              "date": "2026-12-16",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Braille applications open",
+              "date": "2026-12-21",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Capped expenditure period begins",
+              "date": "2026-12-21",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Advertising of enrolments",
+              "date": "2026-12-21",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Postal vote applications open",
+              "date": "2026-12-29",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Nominations open",
+              "date": "2027-01-04",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Residential electoral roll closes",
+              "date": "2027-01-04",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Non-residential roll applications close",
+              "date": "2027-01-04",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/bulletins/moree-plains-shire-council-by-election-election-notice-1",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222-notice"
+            },
+            {
+              "label": "Braille applications close",
+              "date": "2027-01-04",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Regulated period for electoral material begins",
+              "date": "2027-01-04",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Nominations close",
+              "date": "2027-01-13",
+              "time": "12:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Electoral material registration begins",
+              "date": "2027-01-13",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Candidate campaign registrations close",
+              "date": "2027-01-13",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Ballot paper draw",
+              "date": "2027-01-14",
+              "time": "10:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Postal packs distribution begins",
+              "date": "2027-01-18",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Electoral material registration closes",
+              "date": "2027-02-05",
+              "time": "17:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Early voting opens",
+              "date": "2027-02-06",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Telephone-assisted applications and voting open (blind or low vision eligibility)",
+              "date": "2027-02-08",
+              "time": "08:30",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Postal vote applications close",
+              "date": "2027-02-08",
+              "time": "17:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Third-party campaigner registrations close",
+              "date": "2027-02-08",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Early voting closes",
+              "date": "2027-02-12",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Telephone-assisted voting applications close",
+              "date": "2027-02-12",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Election-day voting opens",
+              "date": "2027-02-13",
+              "time": "08:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Election-day voting closes",
+              "date": "2027-02-13",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Telephone-assisted voting closes",
+              "date": "2027-02-13",
+              "time": "13:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Regulated period for electoral material ends",
+              "date": "2027-02-13",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Capped expenditure period ends",
+              "date": "2027-02-13",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Postal vote receipt closes",
+              "date": "2027-02-26",
+              "time": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Scheduled count completion",
+              "date": "2027-03-01",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            },
+            {
+              "label": "Scheduled result declaration",
+              "date": "2027-03-02",
+              "time": null,
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+              "checked": "2026-12-22",
+              "sourceId": "election-review-moree-timetable-20261222"
+            }
+          ],
+          "nominationSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+          "nominationPeriodNote": "NSWEC publishes nominations from 4 January 2027 until noon 13 January 2027. No opening hour or source timezone is printed. Checked 21 December 2026; no new exact nomination clock.",
+          "timetableReview": {
+            "checked": "2026-12-22",
+            "sourceId": "election-review-moree-timetable-20261222",
+            "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+            "noticeSourceId": "election-review-moree-timetable-20261222-notice",
+            "noticeSourceUrl": "https://elections.nsw.gov.au/bulletins/moree-plains-shire-council-by-election-election-notice-1",
+            "candidateSourceId": "election-review-moree-timetable-20261222-candidate",
+            "candidateSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+            "sourcePrintedUpdate": {
+              "printed": "21 December 2026 at 2:35 PM",
+              "date": "2026-12-21",
+              "time": "14:35",
+              "timezone": null
+            },
+            "noticePrintedUpdate": {
+              "printed": "21 December 2026 at 9:00 AM",
+              "date": "2026-12-21",
+              "time": "09:00",
+              "timezone": null
+            },
+            "candidatePrintedUpdate": {
+              "printed": "21 December 2026 at 2:33 PM",
+              "date": "2026-12-21",
+              "time": "14:33",
+              "timezone": null
+            },
+            "detailedTimetableVerified": true,
+            "nominationPeriodVerified": true,
+            "sourcePrintedTimezone": null,
+            "publishedPollHours": {
+              "opens": "08:00",
+              "closes": "18:00",
+              "timezone": null
+            },
+            "newOffsetClocksCreated": false,
+            "scheduledCountCompletion": "2027-03-01",
+            "scheduledDeclaration": "2027-03-02",
+            "scheduledMilestonesOccurred": false,
+            "candidateRosterVerified": false,
+            "declaredResultVerified": false,
+            "currentOfficeTransitionVerified": false,
+            "limits": [
+              "Scheduled milestones do not prove actual commencement, dispatch, counting, declaration or office transition.",
+              "No source timezone is printed, so hours remain literal and receive no new exact countdown.",
+              "Nomination forms are advertised as becoming available soon; no form-target acceptance or nominee is established.",
+              "The 19 December dateReview remains an earlier dated review with its original scope, including then-unverified timetable fields."
+            ],
+            "summary": "Scoped 22 December 2026 Moree Plains timetable review: NSWEC now publishes the detailed timetable for the one-councillor by-election on 13 February 2027. Nominations run 4 January to noon 13 January; residential rolls, non-residential roll applications and braille applications close 4 January at 6 pm. Postal vote applications open 29 December and close 8 February at 5 pm; postal pack distribution is scheduled to begin 18 January. Early voting is scheduled from 6 February to 12 February at 6 pm; election-day hours are 8 am to 6 pm on 13 February, and postal receipt closes 26 February at 6 pm. Count completion on 1 March and declaration on 2 March are scheduled milestones, not completed events. Candidate information webinars are advertised for 11 January and 25 January at 12:30 pm. The event, enrolment notice and candidate page print no timezone for these hours. Literal hours are recorded with null timezone and no new offset-bearing countdown; the existing date-only 13 February Australia/Sydney clock remains. The original 19 December date/caps/EOI evidence, earlier vacancy history and representative checks retain their dates. No accepted nominee, final ballot, result or office transition is established."
+          },
+          "informationSessions": [
+            {
+              "label": "Election participant webinar 1",
+              "date": "2027-01-11",
+              "time": "12:30",
+              "timezone": null,
+              "dateTime": null,
+              "mode": "Online Microsoft Teams webinar",
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+              "sourceId": "election-review-moree-timetable-20261222-candidate",
+              "checked": "2026-12-22",
+              "registrationTargetDetailsVerified": false,
+              "attendanceVerified": false
+            },
+            {
+              "label": "Election participant webinar 2",
+              "date": "2027-01-25",
+              "time": "12:30",
+              "timezone": null,
+              "dateTime": null,
+              "mode": "Online Microsoft Teams webinar",
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+              "sourceId": "election-review-moree-timetable-20261222-candidate",
+              "checked": "2026-12-22",
+              "registrationTargetDetailsVerified": false,
+              "attendanceVerified": false
+            }
+          ],
+          "candidateCoverage": "Nominations are advertised for 4 January–13 January 2027. No accepted nominee or final candidate roster is verified; no candidacy inferred from registration, office holding or prior contests."
         }
       ],
       "coverageNotes": [

@@ -155,10 +155,10 @@
       "date": "2027-02-13",
       "kind": "Council by-election",
       "scope": "local-government",
-      "status": "By-election date confirmed; detailed timetable unverified",
+      "status": "By-election date and timetable confirmed",
       "timingStatus": "date-confirmed",
-      "note": "Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred. Earlier 7 December 2026 vacancy observation: Council’s notice published 25 November 2026 confirms Peter Mailler resigned effective immediately. Council states a by-election will be held within the next three months and will provide further information over the coming weeks. No exact polling date, nomination period, voting timetable or source timezone is supplied; no exact countdown is supported. Checked 7 December 2026.",
-      "source": "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2027-nsw-local-government-by-elections",
+      "note": "Scoped 19 December 2026 Moree Plains by-election date review: NSWEC’s official 2027 local-government expenditure-caps table expressly gives 13 February 2027 as the date of the Moree Plains election, corroborated by the official Moree Plains employment EOI welcome page (event LB2702). The table prints a capped expenditure period of 21 December 2026 to 13 February 2027 and was last updated 18 December 2026 at 1:11 PM without a timezone. This supports a date-only by-election countdown to the start of 13 February in Australia/Sydney; polling hours and the detailed nomination and voting timetable remain unverified. The earlier vacancy notice and former representative remain dated history; the other eight serving entries retain their previous checks. No nominee, final candidate roster, result or current-office transition is inferred. Earlier 7 December 2026 vacancy observation: Council’s notice published 25 November 2026 confirms Peter Mailler resigned effective immediately. Council states a by-election will be held within the next three months and will provide further information over the coming weeks. No exact polling date, nomination period, voting timetable or source timezone is supplied; no exact countdown is supported. Checked 7 December 2026. Scoped 22 December 2026 Moree Plains timetable review: NSWEC now publishes the detailed timetable for the one-councillor by-election on 13 February 2027. Nominations run 4 January to noon 13 January; residential rolls, non-residential roll applications and braille applications close 4 January at 6 pm. Postal vote applications open 29 December and close 8 February at 5 pm; postal pack distribution is scheduled to begin 18 January. Early voting is scheduled from 6 February to 12 February at 6 pm; election-day hours are 8 am to 6 pm on 13 February, and postal receipt closes 26 February at 6 pm. Count completion on 1 March and declaration on 2 March are scheduled milestones, not completed events. Candidate information webinars are advertised for 11 January and 25 January at 12:30 pm. The event, enrolment notice and candidate page print no timezone for these hours. Literal hours are recorded with null timezone and no new offset-bearing countdown; the existing date-only 13 February Australia/Sydney clock remains. The original 19 December date/caps/EOI evidence, earlier vacancy history and representative checks retain their dates. No accepted nominee, final ballot, result or office transition is established.",
+      "source": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
       "dayMetrics": {
         "displayDaysUntil": true,
         "displayDaysSince": false,
@@ -469,6 +469,18 @@
     {
       "label": "NSWEC Moree Plains EOI event LB2702 corroborates13February2027 election date (read19December2026)",
       "url": "https://eoi.elections.nsw.gov.au/EOI/?EEID=LB2702"
+    },
+    {
+      "label": "NSWEC Moree Plains detailed by-election timetable, checked 22 December 2026",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election"
+    },
+    {
+      "label": "NSWEC Moree Plains enrolment notice, 21 December 2026",
+      "url": "https://elections.nsw.gov.au/bulletins/moree-plains-shire-council-by-election-election-notice-1"
+    },
+    {
+      "label": "NSWEC Moree Plains candidate timetable and webinar information, checked 22 December 2026",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate"
     }
   ],
   "previousResearchRun": "2026-11-02",
