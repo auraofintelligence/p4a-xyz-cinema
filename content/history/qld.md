@@ -312,3 +312,9 @@ Scoped 16 December 2026 result-data review: ECQ's official Redland summary JSON,
 Scoped 18 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-18T13:09:25.992041+10:00 reports separate preliminary 91,444 formal plus 1,405 informal (92,849 total), and primary 91,461 formal plus 1,386 informal (92,847 total), from enrolment 127,235. Both published status labels are 72.97% counted; the exact percentages remain separate in the source record. These phase totals differ by two and are neither added nor presented as one total. Declaration count remains zero and both declaration arrays are empty. No winner or current-office transition is verified. The 16 December dataset and earlier statement snapshots remain dated history; candidate checks, postal deadlines and assistance evidence are unchanged.
 
 [Review and sources](../../docs/releases/2026-12-18-redland-results-aggregate.md).
+
+## 22 December 2026 - Redland revised count phases and declaration monitor
+
+Scoped 22 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-22T16:59:49.759160+10:00 reports preliminary 94,403 formal plus 1,480 informal (95,883 total), and primary 92,028 formal plus 1,407 informal (93,435 total), from enrolment 127,235. The preliminary status is 75.36% counted (75.35898141234723); the primary status is 73.43% counted (73.4349825126734). These separate phase totals differ by 2,448 and are not added together. Declaration count is zero and both declaration arrays are empty. No winner or current-office transition is verified. The 18 and 16 December datasets and earlier statement snapshots remain separately dated history. Candidate records and their original checks, postal deadlines and assistance evidence remain unchanged.
+
+[Review and sources](../../docs/releases/2026-12-22-redland-results-aggregate.md).

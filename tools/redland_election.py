@@ -195,7 +195,20 @@ def render(page, election, link):
             if latest.get('countPhaseStatuses'):
                 preliminary = latest['countPhases']['preliminary']
                 primary = latest['countPhases']['primary']
-                detail = f"ECQ's results data reports preliminary {preliminary['total_votes']:,} votes ({preliminary['formal_count']:,} formal and {preliminary['informal_count']:,} informal), and primary {primary['total_votes']:,} votes ({primary['formal_count']:,} formal and {primary['informal_count']:,} informal), from {latest['totalEnrolled']:,} enrolled voters. Both published status labels are {escape(latest['countStatusLiteral'])}. These separate phase totals differ by two and are not added together."
+                difference = abs(preliminary['total_votes'] - primary['total_votes'])
+                if difference:
+                    difference_label = {1: 'one', 2: 'two'}.get(difference, f'{difference:,}')
+                    phase_note = f'These separate phase totals differ by {difference_label} and are not added together.'
+                else:
+                    phase_note = 'These separate count phases have equal totals and are not added together.'
+                statuses = latest['countPhaseStatuses']
+                preliminary_status = statuses['preliminary']['literal']
+                primary_status = statuses['primary']['literal']
+                if preliminary_status == primary_status:
+                    status_note = f"Both published status labels are {escape(preliminary_status)}."
+                else:
+                    status_note = f"The preliminary status is {escape(preliminary_status)}; the primary status is {escape(primary_status)}."
+                detail = f"ECQ's results data reports preliminary {preliminary['total_votes']:,} votes ({preliminary['formal_count']:,} formal and {preliminary['informal_count']:,} informal), and primary {primary['total_votes']:,} votes ({primary['formal_count']:,} formal and {primary['informal_count']:,} informal), from {latest['totalEnrolled']:,} enrolled voters. {status_note} {phase_note}"
             else:
                 detail = f"ECQ's results data reports {latest['totalVotesCounted']:,} votes counted from {latest['totalEnrolled']:,} enrolled voters. The published status is {escape(latest['countStatusLiteral'])}."
             count_card = f'''<article class="local-card"><h3>Count reported on {reported}</h3><p>{detail} No declaration is listed in these result files.</p><p>Earlier dataset and statement snapshots remain separately dated history. November candidate certification and current office are separate records.</p><p>{link(page, latest['sourceUrl'], 'Read the official result-summary data')}</p></article>''' + count_card

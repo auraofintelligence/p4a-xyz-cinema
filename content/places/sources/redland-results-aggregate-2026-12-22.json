@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewBaselineCommit": "9ff7235ba854986cb8774bc6c15a41d5afe847a1",
+  "scope": "Redland aggregate count phases and declaration-state fields only; candidate objects are conserved in full and no candidate-level tally or certification is refreshed.",
+  "nativeAccess": [
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "status": 200,
+      "observedAt": "2026-12-22T17:04:53.3053853+10:00",
+      "receivedAt": "2026-12-22T17:04:53.5037942+10:00",
+      "sha256": "801f2c6236b3a7812267b36a365980f103010a05231a97082c57ba4a53039901",
+      "bytes": 30,
+      "method": "ordinary PowerShell Invoke-WebRequest default client and verified TLS"
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+      "status": 200,
+      "observedAt": "2026-12-22T17:04:53.5227613+10:00",
+      "receivedAt": "2026-12-22T17:04:53.6210170+10:00",
+      "sha256": "542181e73f5c5cd6cc54b4a97acdd1aae52726c330d3a039ecc9685462933239",
+      "bytes": 6595,
+      "method": "ordinary PowerShell Invoke-WebRequest default client and verified TLS"
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+      "status": 200,
+      "observedAt": "2026-12-22T17:04:53.6219365+10:00",
+      "receivedAt": "2026-12-22T17:04:53.7208820+10:00",
+      "sha256": "4b7a5b5d920d8dbcf1ce581ea29aa978564dceb696b963fc45cfab9e7790716e",
+      "bytes": 977,
+      "method": "ordinary PowerShell Invoke-WebRequest default client and verified TLS"
+    }
+  ],
+  "facts": {
+    "checked": "2026-12-22",
+    "sourceId": "election-review-redland-results-data-20261222",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-22T16:59:49.759160+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": null,
+    "countStatusLiteral": "Preliminary 75.36% counted; primary 73.43% counted",
+    "countStatusPercent": null,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 94403,
+        "informal_count": 1480,
+        "total_votes": 95883,
+        "formal_percentage": "98.46%",
+        "informal_percentage": "1.54%"
+      },
+      "primary": {
+        "formal_count": 92028,
+        "informal_count": 1407,
+        "total_votes": 93435,
+        "formal_percentage": "98.49%",
+        "informal_percentage": "1.51%"
+      }
+    },
+    "declarationCount": 0,
+    "declarations": [],
+    "declaredCandidates": [],
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
+    "countPhaseMeaning": "Preliminary and primary are separate published count phases. Their totals differ by 2,448 at this snapshot; do not add them or collapse them into one total.",
+    "countPhaseStatuses": {
+      "preliminary": {
+        "literal": "75.36% counted",
+        "percent": 75.35898141234723
+      },
+      "primary": {
+        "literal": "73.43% counted",
+        "percent": 73.4349825126734
+      }
+    }
+  },
+  "historicalSnapshotPreserved": {
+    "checked": "2026-12-18",
+    "sourceId": "election-review-redland-results-data-20261218",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-18T13:09:25.992041+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": null,
+    "countStatusLiteral": "72.97% counted",
+    "countStatusPercent": null,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 91444,
+        "informal_count": 1405,
+        "total_votes": 92849,
+        "formal_percentage": "98.49%",
+        "informal_percentage": "1.51%"
+      },
+      "primary": {
+        "formal_count": 91461,
+        "informal_count": 1386,
+        "total_votes": 92847,
+        "formal_percentage": "98.51%",
+        "informal_percentage": "1.49%"
+      }
+    },
+    "declarationCount": 0,
+    "declarations": [],
+    "declaredCandidates": [],
+    "declaredWinner": null,
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
+    "countPhaseMeaning": "Preliminary and primary are separate published count phases. Their totals differ by two; do not add them or collapse them into one total.",
+    "countPhaseStatuses": {
+      "preliminary": {
+        "literal": "72.97% counted",
+        "percent": 72.97441741659134
+      },
+      "primary": {
+        "literal": "72.97% counted",
+        "percent": 72.97284552206547
+      }
+    }
+  },
+  "earlierSnapshotsPreserved": [
+    {
+      "checked": "2026-12-16",
+      "sourceId": "election-review-redland-results-data-20261216",
+      "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+      "datasetUpdated": "2026-12-16T19:49:19.886722+10:00",
+      "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+      "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+      "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "totalEnrolled": 127235,
+      "totalVotesCounted": 74974,
+      "countStatusLiteral": "58.93% counted",
+      "countStatusPercent": 58.92561009156285,
+      "countPhases": {
+        "preliminary": {
+          "formal_count": 73845,
+          "informal_count": 1129,
+          "total_votes": 74974,
+          "formal_percentage": "98.49%",
+          "informal_percentage": "1.51%"
+        },
+        "primary": {
+          "formal_count": 73860,
+          "informal_count": 1114,
+          "total_votes": 74974,
+          "formal_percentage": "98.51%",
+          "informal_percentage": "1.49%"
+        }
+      },
+      "declarationCount": 0,
+      "declarations": [],
+      "declaredCandidates": [],
+      "declaredWinner": null,
+      "currentOfficeTransitionVerified": false,
+      "candidateTalliesVerified": false,
+      "candidateCertificationRechecked": false,
+      "nativeStatusCode": 200,
+      "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app."
+    }
+  ],
+  "limits": [
+    "Dataset lastUpdated is the dataset timestamp, not an exact ballot-count or declaration instant.",
+    "The two phase totals differ by 2,448; preliminary and primary must not be added or treated as a single total.",
+    "Subordinate-division Uncontested placeholders are not 2026 divisional outcomes.",
+    "No candidate-level tally, re-certification, winner, oath or office transition was verified.",
+    "The sourced postal-receipt cutoff is 22 December 2026 at 17:00+10:00; reaching it does not establish a declaration.",
+    "ECQ native hub/event/media403 remain distinct from genuine native result data200; no expired nomination routine was run."
+  ],
+  "rights": "Original source rights retained; minimal normalized civic facts only.",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately.",
+  "nativeAccessTiming": "Exact captured request/response offset-bearing timestamps; dataset lastUpdated is distinct.",
+  "verificationWindowMeaning": "Final bounded post-cutoff retrieval at 17:04:53 Brisbane on22December. Dataset lastUpdated16:59:49.759160+10:00 is separate and precedes the postalreceipt cutoff. Empty declaration files are observation, not proof no future declaration."
+}
