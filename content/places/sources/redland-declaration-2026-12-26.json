@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-26",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "Redland declared result and separate count phases",
+  "facts": {
+    "checked": "2026-12-26",
+    "sourceId": "election-review-redland-declaration-20261226",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+    "datasetUpdated": "2026-12-25T00:40:32.486340+10:00",
+    "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+    "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+    "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "totalEnrolled": 127235,
+    "totalVotesCounted": null,
+    "countStatusLiteral": "Both preliminary and primary: 76.13% counted",
+    "countStatusPercent": null,
+    "countPhases": {
+      "preliminary": {
+        "formal_count": 95377,
+        "informal_count": 1481,
+        "total_votes": 96858,
+        "formal_percentage": "98.47%",
+        "informal_percentage": "1.53%"
+      },
+      "primary": {
+        "formal_count": 95377,
+        "informal_count": 1481,
+        "total_votes": 96858,
+        "formal_percentage": "98.47%",
+        "informal_percentage": "1.53%"
+      }
+    },
+    "declarationCount": 1,
+    "declarations": [
+      {
+        "candidatePartyCode": null,
+        "candidatePartyName": null,
+        "count": 1
+      }
+    ],
+    "declaredCandidates": [
+      {
+        "electorateId": 1018,
+        "electionStub": "RCCMayor2026",
+        "eventName": "2026 Redland City Council Mayoral By-election",
+        "contest": "mayor",
+        "declaredCandidate": "TALTY, Julie Kim",
+        "declaredCandidateBallotOrder": 12,
+        "declarationDate": "24 Dec 2026"
+      }
+    ],
+    "declaredWinner": "TALTY, Julie Kim",
+    "currentOfficeTransitionVerified": false,
+    "candidateTalliesVerified": false,
+    "candidateCertificationRechecked": false,
+    "nativeStatusCode": 200,
+    "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
+    "countPhaseMeaning": "Separate published phases have equal totals and are not added.",
+    "countPhaseStatuses": {
+      "preliminary": {
+        "literal": "76.13% counted",
+        "percent": 76.12527999371243
+      },
+      "primary": {
+        "literal": "76.13% counted",
+        "percent": 76.12527999371243
+      }
+    },
+    "declarationDate": "2026-12-24",
+    "summary": "ECQ declared Julie Kim Talty elected Mayor of Redland on 24 December 2026. Checked 26 December. Both separate count phases show 96,858 votes and 76.13% counted; they are not added. A council current-office transition has not been independently verified."
+  },
+  "declaration": {
+    "checked": "2026-12-26",
+    "date": "2026-12-24",
+    "winner": "Julie Kim Talty",
+    "officialName": "TALTY, Julie Kim",
+    "candidateId": "julie-talty",
+    "ballotOrder": 12,
+    "sourceId": "election-review-redland-declaration-20261226",
+    "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+    "currentOfficeTransitionVerified": false
+  },
+  "nativeAccess": [
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+      "observedAtUTC": "2026-12-26T07:02:24.8907295+00:00",
+      "receivedAtUTC": "2026-12-26T07:02:25.9674369+00:00",
+      "bytes": 1077,
+      "sha256": "b63e3bd715a8a9a754fe35ca30a16c51027bd033e344dfac45e7353ab0561ec7",
+      "status": 200,
+      "captureRepresentation": "PowerShell byte array losslessly coerced to decimal ASCII tokens; original response bytes recovered offline without a new HTTP request.",
+      "representationBytes": 3643
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+      "observedAtUTC": "2026-12-26T07:02:25.9825615+00:00",
+      "receivedAtUTC": "2026-12-26T07:02:26.0874935+00:00",
+      "bytes": 6621,
+      "sha256": "26525bf7824c6b487212fa3827b26d972f1830b0403ac3f8f59c1bda4bce98b4",
+      "status": 200,
+      "captureRepresentation": "PowerShell byte array losslessly coerced to decimal ASCII tokens; original response bytes recovered offline without a new HTTP request.",
+      "representationBytes": 22819
+    },
+    {
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "observedAtUTC": "2026-12-26T07:02:26.0880565+00:00",
+      "receivedAtUTC": "2026-12-26T07:02:26.2221895+00:00",
+      "bytes": 888,
+      "sha256": "2af197687e33664bc75fe93f46ea46761f5dcc7963d46c0643f207d304157017",
+      "status": 200,
+      "captureRepresentation": "PowerShell byte array losslessly coerced to decimal ASCII tokens; original response bytes recovered offline without a new HTTP request.",
+      "representationBytes": 3053
+    }
+  ],
+  "sourceGaps": [
+    {
+      "status": 403,
+      "observedAtUTC": "2026-12-26T07:02:26.2226329+00:00",
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "url": "https://www.ecq.qld.gov.au/",
+      "retries": 0
+    },
+    {
+      "status": 403,
+      "observedAtUTC": "2026-12-26T07:02:26.6143522+00:00",
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "url": "https://www.ecq.qld.gov.au/elections/election-events",
+      "retries": 0
+    },
+    {
+      "status": 403,
+      "observedAtUTC": "2026-12-26T07:02:26.6574310+00:00",
+      "error": "Response status code does not indicate success: 403 (Forbidden).",
+      "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+      "retries": 0
+    }
+  ],
+  "rights": "Original source rights retained; minimal attributed facts only. Raw bodies remain private.",
+  "limits": [
+    "No candidate vote totals or current-office transition established.",
+    "Candidate certification dates unchanged."
+  ]
+}

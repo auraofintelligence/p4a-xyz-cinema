@@ -103,7 +103,12 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
   for (const route of ['index.html', 'candidates/index.html']) {
     const html = await readFile(new URL('../states/qld/councils/redland/' + route, import.meta.url), 'utf8');
     assert.doesNotMatch(html, /data-redland-milestone|redland-election-clock|possible elections/);
-    assert.ok(html.includes('Counting is underway'));
+    if (data.byElection.resultDeclaration) {
+      assert.ok(html.includes('Julie Kim Talty declared elected Mayor'));
+      assert.ok(html.includes('24 December 2026'));
+      assert.ok(!html.includes('It will declare the result once the outcome is certain.'));
+      assert.ok(html.includes('Council current-office records have not been independently reverified here.'));
+    } else assert.ok(html.includes('Counting is underway'));
     const count = data.byElection.counting;
     const available = Number(count.availableOnElectionNightApprox).toLocaleString('en-AU');
     const aggregate = count.aggregateReview;

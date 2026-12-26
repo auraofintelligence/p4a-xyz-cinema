@@ -1211,3 +1211,9 @@ Scoped 22 December 2026 Walcha Council count-guide review: the results website i
 10 source revisions are recorded after 390 successful source publication commands, 2 separate focused regressions, three exact-commit workflows per source and native delivery verification. The 119 prior publication records remain unchanged. The metadata deployment is self-excluded; native delivery does not establish browser acceptance.
 
 [Daily review](../docs/releases/2026-12-22-daily-election-review.md) | [Normalized sources](places/sources/election-review-2026-12-22.json).
+
+## 26 December 2026 - Redland declared result
+
+Scoped 26 December 2026 review: ECQ declares Julie Kim Talty elected Mayor of Redland in a notice dated 24 December 2026. The summary dataset lastUpdated is 25 December 2026 at 00:40:32.486340 AEST and records one declaration. Preliminary and primary each report 96,858 votes, comprising 95,377 formal and 1,481 informal, from 127,235 enrolled voters; these separate phases are not added. No candidate vote tally or council current-office transition is inferred. Earlier count snapshots, original candidate certification, polling dates and postal deadlines are preserved. ECQ's home, event and media hubs returned HTTP403; the three official result-data endpoints returned HTTP200.
+
+[Review](../docs/releases/2026-12-26-redland-declaration.md).

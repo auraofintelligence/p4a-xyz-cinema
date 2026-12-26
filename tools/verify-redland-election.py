@@ -108,7 +108,7 @@ for suffix in ['index.html', 'candidates/index.html', 'sources/index.html']:
             assert escape(candidate['statusLabel']) in text
             assert escape(candidate['source'], quote=True) in text
             assert candidate['sourceId'] in {s['id'] for s in data['byElection']['sources']}
-        assert not parsed.panels and 'Counting is underway' in text
+        assert not parsed.panels and ('Julie Kim Talty declared elected Mayor' if data['byElection'].get('resultDeclaration') else 'Counting is underway') in text
         assert data['byElection']['counting']['resultsUrl'] in text
         assert data['byElection']['postalVoting']['receiptDeadline'] in text
         assert 'Jos Mitchell' in text and 'Julie Talty' in text

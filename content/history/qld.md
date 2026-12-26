@@ -318,3 +318,9 @@ Scoped 18 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-18
 Scoped 22 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-22T16:59:49.759160+10:00 reports preliminary 94,403 formal plus 1,480 informal (95,883 total), and primary 92,028 formal plus 1,407 informal (93,435 total), from enrolment 127,235. The preliminary status is 75.36% counted (75.35898141234723); the primary status is 73.43% counted (73.4349825126734). These separate phase totals differ by 2,448 and are not added together. Declaration count is zero and both declaration arrays are empty. No winner or current-office transition is verified. The 18 and 16 December datasets and earlier statement snapshots remain separately dated history. Candidate records and their original checks, postal deadlines and assistance evidence remain unchanged.
 
 [Review and sources](../../docs/releases/2026-12-22-redland-results-aggregate.md).
+
+## 26 December 2026 - Redland declared result
+
+Scoped 26 December 2026 review: ECQ declares Julie Kim Talty elected Mayor of Redland in a notice dated 24 December 2026. The summary dataset lastUpdated is 25 December 2026 at 00:40:32.486340 AEST and records one declaration. Preliminary and primary each report 96,858 votes, comprising 95,377 formal and 1,481 informal, from 127,235 enrolled voters; these separate phases are not added. No candidate vote tally or council current-office transition is inferred. Earlier count snapshots, original candidate certification, polling dates and postal deadlines are preserved. ECQ's home, event and media hubs returned HTTP403; the three official result-data endpoints returned HTTP200.
+
+[Review](../../docs/releases/2026-12-26-redland-declaration.md).

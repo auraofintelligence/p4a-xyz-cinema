@@ -10090,6 +10090,16 @@
       "rawFile": "content/places/sources/walcha-count-timetable-20261222-2026-12-22.json",
       "sha256": "666855b1e02138ab09116d163f7c1bd95d63e273957d914db90a59c35aca5e37",
       "bytes": 14060
+    },
+    {
+      "id": "election-review-redland-declaration-20261226",
+      "title": "ECQ Redland declared result, checked 26 December 2026",
+      "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+      "checked": "2026-12-26",
+      "licence": "Original source rights retained; minimal attributed facts.",
+      "rawFile": "content/places/sources/redland-declaration-2026-12-26.json",
+      "sha256": "08d82f4c971173ac7ab3388b7780a138bfe5f04d86ce4e2607f8774b5f097248",
+      "bytes": 5980
     }
   ],
   "layers": [
@@ -29267,7 +29277,8 @@
         "election-review-redland-aggregate-count-20261215",
         "election-review-redland-results-data-20261216",
         "election-review-redland-results-data-20261218",
-        "election-review-redland-results-data-20261222"
+        "election-review-redland-results-data-20261222",
+        "election-review-redland-declaration-20261226"
       ],
       "boundaryEdition": "Current Queensland administrative local-government boundary service snapshot, retrieved 17 October 2026",
       "representatives": [
@@ -29728,9 +29739,9 @@
           "id": "redland-mayoral-vacancy-2026-10-28",
           "label": "Redland City mayoral by-election",
           "kind": "by-election",
-          "status": "Voting closed on 12 December. ECQ is counting first preferences.",
+          "status": "Declared: Julie Kim Talty elected Mayor, 24 December 2026",
           "date": "2026-12-12",
-          "dateBasis": "About 69,000 votes were available to count on election night. This figure describes ballots on hand. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. ECQ will declare the result once the outcome is certain. Scoped 15 December 2026 review: ECQ’s statement dated 14 December reports 68,483 votes counted, about 53.82% of voters, as of “Sunday” (the preceding Sunday, 13 December, by calendar context). No clock time or timezone is printed for that snapshot. Counting continues and a declaration is expected most likely after the 22 December postal-return cutoff. No candidate tally, declaration or current-office transition was verified. The earlier approximate 69,000 ballots available on election night is retained separately; it is not the number counted. Candidate certification checks and existing timetable instants retain their original evidence. The same 14 December statement advertises hand-delivery of completed postal votes at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these hours and no live opening or ballot acceptance was tested. Scoped 16 December 2026 result-data review: ECQ's official Redland summary JSON, dataset lastUpdated 2026-12-16T19:49:19.886722+10:00, reports 74,974 votes counted from enrolment 127,235. The status JSON labels the count 58.93% counted. Separate published buckets report preliminary 73,845 formal and 1,129 informal, and primary 73,860 formal and 1,114 informal; both total 74,974 and are not added together. The summary has declarationCount 0 and no declarations, and the declared-candidates JSON is empty. No elected winner or current-office transition is established. The earlier 14 December statement's 68,483 counted as of Sunday 13 December, and about 69,000 ballots available on election night, remain separately dated history. November candidate-certification dates, postal-vote deadlines and assistance evidence remain unchanged. Scoped 18 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-18T13:09:25.992041+10:00 reports separate preliminary 91,444 formal plus 1,405 informal (92,849 total), and primary 91,461 formal plus 1,386 informal (92,847 total), from enrolment 127,235. Both published status labels are 72.97% counted; the exact percentages remain separate in the source record. These phase totals differ by two and are neither added nor presented as one total. Declaration count remains zero and both declaration arrays are empty. No winner or current-office transition is verified. The 16 December dataset and earlier statement snapshots remain dated history; candidate checks, postal deadlines and assistance evidence are unchanged. Scoped 22 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-22T16:59:49.759160+10:00 reports preliminary 94,403 formal plus 1,480 informal (95,883 total), and primary 92,028 formal plus 1,407 informal (93,435 total), from enrolment 127,235. The preliminary status is 75.36% counted (75.35898141234723); the primary status is 73.43% counted (73.4349825126734). These separate phase totals differ by 2,448 and are not added together. Declaration count is zero and both declaration arrays are empty. No winner or current-office transition is verified. The 18 and 16 December datasets and earlier statement snapshots remain separately dated history. Candidate records and their original checks, postal deadlines and assistance evidence remain unchanged.",
+          "dateBasis": "ECQ announced on 5 November 2026 that the by-election will be held on 12 December by full postal ballot. The countdown is to the start of that Brisbane calendar date, not the opening of polling or a postal deadline.",
           "timezone": "Australia/Brisbane",
           "sourceUrl": "https://results.elections.qld.gov.au/",
           "candidates": [
@@ -29906,7 +29917,7 @@
             "advertisedHoursOnly": true,
             "liveOpenStatusVerified": false
           },
-          "countStage": "preliminary",
+          "countStage": "declared",
           "countReview": {
             "checked": "2026-12-15",
             "sourceId": "election-review-redland-aggregate-count-20261215",
@@ -29945,53 +29956,71 @@
             "summary": "ECQ’s 14 December statement says completed postal votes can be handed to the Returning Officer at 233 Middle St, Cleveland, on weekdays from 10 am to 2 pm. No timezone is printed for these advertised hours; live opening and ballot acceptance were not tested."
           },
           "resultDataReview": {
-            "checked": "2026-12-22",
-            "sourceId": "election-review-redland-results-data-20261222",
+            "checked": "2026-12-26",
+            "sourceId": "election-review-redland-declaration-20261226",
             "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
-            "datasetUpdated": "2026-12-22T16:59:49.759160+10:00",
+            "datasetUpdated": "2026-12-25T00:40:32.486340+10:00",
             "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
             "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
             "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
             "totalEnrolled": 127235,
             "totalVotesCounted": null,
-            "countStatusLiteral": "Preliminary 75.36% counted; primary 73.43% counted",
+            "countStatusLiteral": "Both preliminary and primary: 76.13% counted",
             "countStatusPercent": null,
             "countPhases": {
               "preliminary": {
-                "formal_count": 94403,
-                "informal_count": 1480,
-                "total_votes": 95883,
-                "formal_percentage": "98.46%",
-                "informal_percentage": "1.54%"
+                "formal_count": 95377,
+                "informal_count": 1481,
+                "total_votes": 96858,
+                "formal_percentage": "98.47%",
+                "informal_percentage": "1.53%"
               },
               "primary": {
-                "formal_count": 92028,
-                "informal_count": 1407,
-                "total_votes": 93435,
-                "formal_percentage": "98.49%",
-                "informal_percentage": "1.51%"
+                "formal_count": 95377,
+                "informal_count": 1481,
+                "total_votes": 96858,
+                "formal_percentage": "98.47%",
+                "informal_percentage": "1.53%"
               }
             },
-            "declarationCount": 0,
-            "declarations": [],
-            "declaredCandidates": [],
-            "declaredWinner": null,
+            "declarationCount": 1,
+            "declarations": [
+              {
+                "candidatePartyCode": null,
+                "candidatePartyName": null,
+                "count": 1
+              }
+            ],
+            "declaredCandidates": [
+              {
+                "electorateId": 1018,
+                "electionStub": "RCCMayor2026",
+                "eventName": "2026 Redland City Council Mayoral By-election",
+                "contest": "mayor",
+                "declaredCandidate": "TALTY, Julie Kim",
+                "declaredCandidateBallotOrder": 12,
+                "declarationDate": "24 Dec 2026"
+              }
+            ],
+            "declaredWinner": "TALTY, Julie Kim",
             "currentOfficeTransitionVerified": false,
             "candidateTalliesVerified": false,
             "candidateCertificationRechecked": false,
             "nativeStatusCode": 200,
             "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
-            "countPhaseMeaning": "Preliminary and primary are separate published count phases. Their totals differ by 2,448 at this snapshot; do not add them or collapse them into one total.",
+            "countPhaseMeaning": "Separate published phases have equal totals and are not added.",
             "countPhaseStatuses": {
               "preliminary": {
-                "literal": "75.36% counted",
-                "percent": 75.35898141234723
+                "literal": "76.13% counted",
+                "percent": 76.12527999371243
               },
               "primary": {
-                "literal": "73.43% counted",
-                "percent": 73.4349825126734
+                "literal": "76.13% counted",
+                "percent": 76.12527999371243
               }
-            }
+            },
+            "declarationDate": "2026-12-24",
+            "summary": "ECQ declared Julie Kim Talty elected Mayor of Redland on 24 December 2026. Checked 26 December. Both separate count phases show 96,858 votes and 76.13% counted; they are not added. A council current-office transition has not been independently verified."
           },
           "resultDataHistory": [
             {
@@ -30080,8 +30109,68 @@
                   "percent": 72.97284552206547
                 }
               }
+            },
+            {
+              "checked": "2026-12-22",
+              "sourceId": "election-review-redland-results-data-20261222",
+              "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+              "datasetUpdated": "2026-12-22T16:59:49.759160+10:00",
+              "datasetTimestampMeaning": "Published dataset lastUpdated field, not a candidate-certification or declaration timestamp.",
+              "statusSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+              "declaredCandidatesSourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+              "totalEnrolled": 127235,
+              "totalVotesCounted": null,
+              "countStatusLiteral": "Preliminary 75.36% counted; primary 73.43% counted",
+              "countStatusPercent": null,
+              "countPhases": {
+                "preliminary": {
+                  "formal_count": 94403,
+                  "informal_count": 1480,
+                  "total_votes": 95883,
+                  "formal_percentage": "98.46%",
+                  "informal_percentage": "1.54%"
+                },
+                "primary": {
+                  "formal_count": 92028,
+                  "informal_count": 1407,
+                  "total_votes": 93435,
+                  "formal_percentage": "98.49%",
+                  "informal_percentage": "1.51%"
+                }
+              },
+              "declarationCount": 0,
+              "declarations": [],
+              "declaredCandidates": [],
+              "declaredWinner": null,
+              "currentOfficeTransitionVerified": false,
+              "candidateTalliesVerified": false,
+              "candidateCertificationRechecked": false,
+              "nativeStatusCode": 200,
+              "method": "Ordinary PowerShell GET, normal TLS; data endpoints discovered in the published official result app.",
+              "countPhaseMeaning": "Preliminary and primary are separate published count phases. Their totals differ by 2,448 at this snapshot; do not add them or collapse them into one total.",
+              "countPhaseStatuses": {
+                "preliminary": {
+                  "literal": "75.36% counted",
+                  "percent": 75.35898141234723
+                },
+                "primary": {
+                  "literal": "73.43% counted",
+                  "percent": 73.4349825126734
+                }
+              }
             }
-          ]
+          ],
+          "resultDeclaration": {
+            "checked": "2026-12-26",
+            "date": "2026-12-24",
+            "winner": "Julie Kim Talty",
+            "officialName": "TALTY, Julie Kim",
+            "candidateId": "julie-talty",
+            "ballotOrder": 12,
+            "sourceId": "election-review-redland-declaration-20261226",
+            "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+            "currentOfficeTransitionVerified": false
+          }
         }
       ],
       "coverageNotes": [
