@@ -1271,3 +1271,9 @@ Scoped 26 December 2026 official current-role review: City of Palmerston's curre
 Implemented 26 December 2026 from retained official Bathurst evidence last verified on 23 December: Ben Fry is Mayor, Sophie Wright is Deputy Mayor and Robert Taylor is Councillor. The official 16 September 2026 minutes, resolution ORD2026-237, record the selection of Fry and Wright that day. Taylor's councillor term start is not established here. A 26 December native roster refresh returned HTTP403; these roles and source checks retain 23 December and are not claimed as freshly verified. The three earlier role objects are archived. All other representatives, their original checks and historical election records remain unchanged; no new poll, nomination, councillor vacancy or start day is inferred.
 
 [Review](../docs/releases/2026-12-26-bathurst-retained23-leadership-20261226.md).
+
+## 26 December 2026 - final daily election source receipts
+
+10 source revisions are recorded after 390 successful source publication commands, 11 focused regression executions recorded in saved build logs, 0 separately recorded full-site QA command attempts and 10 exact-parent punctuation comparisons (20 actual QA executions), three exact-commit workflows per source and native delivery verification. The 129 prior publication records remain unchanged. The metadata deployment is self-excluded; native delivery does not establish browser acceptance.
+
+[Daily review](../docs/releases/2026-12-26-daily-election-review.md) | [Normalized sources](places/sources/election-review-2026-12-26.json).
