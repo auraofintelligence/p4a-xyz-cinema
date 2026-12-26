@@ -363,3 +363,9 @@ Scoped 22 December 2026 WAEC official event review confirms the Coorow extraordi
 Scoped 22 December 2026 WAEC official event review adds roll and nomination close details for the separately verified Bridgetown-Greenbushes 18 March 2027 extraordinary postal election and identifies one councillor vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the prior date-only Perth countdown and Council-appointed postal method remain unchanged. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.
 
 [Official WAEC event](https://www.elections.wa.gov.au/elections/local/election/#/4022de10-d15d-4266-92ae-f785d99f7a1e/Bridgetown-Greenbushes) | [Scoped review](../../docs/releases/2026-12-22-bridgetown-timetable-20261222.md) | [Prior records](../../content/places/history/bridgetown-timetable-20261222-before-2026-12-22.json).
+
+## 26 December 2026 - WA March extraordinary elections nomination opening
+
+Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created.
+
+[Review](../../docs/releases/2026-12-26-wa-march-nominations-open-20261226.md).

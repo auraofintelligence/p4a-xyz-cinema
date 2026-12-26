@@ -1253,3 +1253,9 @@ Scoped 26 December 2026 Macedon Ranges Shire Council, West Ward review: VEC conf
 Scoped 26 December 2026 Moorabool Shire Council review: VEC confirms a councillor vacancy following Jarrod James Bingham's resignation and schedules a countback on 18 January 2027 at 11:30, with the viewing webinar available from 11:00. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The exact council resignation day is not verified; the parliamentary election referenced by VEC on 15 December is not substituted for it. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. The event notice misprints 15 January 2026 in its vacancy-cause paragraph while the event body says 15 December; neither is assigned as a council resignation day. Other representatives and historical contestants retain their original checks and records.
 
 [Scoped review](../docs/releases/2026-12-26-moorabool-countback-20261226.md).
+
+## 26 December 2026 - WA March extraordinary elections nomination opening
+
+Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created.
+
+[Review](../docs/releases/2026-12-26-wa-march-nominations-open-20261226.md).

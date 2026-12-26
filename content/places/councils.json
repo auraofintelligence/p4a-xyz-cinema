@@ -10166,6 +10166,17 @@
       "rawFile": "content/places/sources/moorabool-countback-20261226-2026-12-26.json",
       "sha256": "ca2c62d9b8c1b210e0b2d64af5507a3525de72135e50878bc7e23042cb0fc77d",
       "bytes": 4787
+    },
+    {
+      "id": "election-review-wa-march-nominations-open-20261226",
+      "title": "WA March extraordinary elections nomination opening, checked 26 December 2026",
+      "url": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+      "checked": "2026-12-26",
+      "sourcePublishedOrUpdatedDate": null,
+      "licence": "Official source rights retained; normalized minimal civic facts and metadata only.",
+      "rawFile": "content/places/sources/wa-march-nominations-open-20261226-2026-12-26.json",
+      "sha256": "523c057635be10e572923ee64494afae8617796e5b67aab44bcb76271629a7c9",
+      "bytes": 1854
     }
   ],
   "layers": [
@@ -195850,7 +195861,8 @@
         "council-ward-supp-geoscape-wa-native",
         "council-ward-supp-geoscape-lga-attributes",
         "council-wa-walga-2026-50250",
-        "election-review-ashburton-onslow-extraordinary-20261222"
+        "election-review-ashburton-onslow-extraordinary-20261222",
+        "election-review-wa-march-nominations-open-20261226"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -196031,8 +196043,30 @@
             },
             "pollingHoursVerified": false,
             "postalReceiptHoursVerified": false,
-            "nominationsOpenVerified": false,
-            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+            "nominationsOpenVerified": true,
+            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified. Nominations open on 26 January 2027. The opening hour and timezone are not printed.",
+            "nominationsOpen": {
+              "date": "2027-01-26",
+              "datePrecision": "day",
+              "publishedOpeningTime": null,
+              "timezone": null,
+              "offset": null,
+              "checked": "2026-12-26",
+              "sourceId": "election-review-wa-march-nominations-open-20261226",
+              "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+              "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
+            }
+          },
+          "nominationOpeningReview": {
+            "date": "2027-01-26",
+            "datePrecision": "day",
+            "publishedOpeningTime": null,
+            "timezone": null,
+            "offset": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-wa-march-nominations-open-20261226",
+            "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+            "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
           }
         }
       ],
@@ -196042,7 +196076,8 @@
         "Names and professional roles come independently from the WALGA2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on17October2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "Previous2025 local-election contestant ballots remain unintegrated; no historical winner is inferred to hold current office.",
         "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
-        "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
+        "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+        "Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created."
       ]
     },
     {
@@ -197085,7 +197120,8 @@
         "election-review-bridgetown-20261113",
         "election-review-bridgetown-20261120",
         "election-review-bridgetown-current-directory-20261218",
-        "election-review-bridgetown-timetable-20261222"
+        "election-review-bridgetown-timetable-20261222",
+        "election-review-wa-march-nominations-open-20261226"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -197238,8 +197274,30 @@
             },
             "pollingHoursVerified": false,
             "postalReceiptHoursVerified": false,
-            "nominationsOpenVerified": false,
-            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+            "nominationsOpenVerified": true,
+            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified. Nominations open on 26 January 2027. The opening hour and timezone are not printed.",
+            "nominationsOpen": {
+              "date": "2027-01-26",
+              "datePrecision": "day",
+              "publishedOpeningTime": null,
+              "timezone": null,
+              "offset": null,
+              "checked": "2026-12-26",
+              "sourceId": "election-review-wa-march-nominations-open-20261226",
+              "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+              "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
+            }
+          },
+          "nominationOpeningReview": {
+            "date": "2027-01-26",
+            "datePrecision": "day",
+            "publishedOpeningTime": null,
+            "timezone": null,
+            "offset": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-wa-march-nominations-open-20261226",
+            "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+            "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
           }
         }
       ],
@@ -197250,7 +197308,8 @@
         "Historical source limitation, superseded for current website-directory display by the 18 December 2026 review: Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "The 5 November 2026 minutes record adopted resolution SCM 182-26/27, carried 6/0 by absolute majority: the Electoral Commissioner will conduct the extraordinary election by post, and the resolution notes the Commissioner-set date of Thursday 18 March 2027. The calendar-day countdown marks that date in Perth. A postal receipt hour, roll and nomination timetable, and candidates await separate official notices. The resignation-date discrepancy between the 9 October notice and later meeting papers remains attributed in the prior source review. Other retained roster entries were not freshly verified.",
         "Scoped 18 December 2026 native official directory review: the Bridgetown-Greenbushes councillor page positively lists eight named members, including Shire President Stephen Carstairs, Deputy President Rebecca Redman and Councillor Michael Fletcher. These independently sourced website listings replace the older March 2026 WALGA snapshot for current-directory display. The exact nine prior rows, their spellings, links and dates are retained as history; no person-identity merger, statutory vacancy count, oath, appointment or commencement date is inferred. The separately verified 18 March 2027 postal election, historical events and all clock fields remain unchanged.",
-        "Scoped 22 December 2026 WAEC official event review adds roll and nomination close details for the separately verified Bridgetown-Greenbushes 18 March 2027 extraordinary postal election and identifies one councillor vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the prior date-only Perth countdown and Council-appointed postal method remain unchanged. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
+        "Scoped 22 December 2026 WAEC official event review adds roll and nomination close details for the separately verified Bridgetown-Greenbushes 18 March 2027 extraordinary postal election and identifies one councillor vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the prior date-only Perth countdown and Council-appointed postal method remain unchanged. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+        "Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created."
       ],
       "representationReview": "Scoped 18 December 2026 native official directory review: the Bridgetown-Greenbushes councillor page positively lists eight named members, including Shire President Stephen Carstairs, Deputy President Rebecca Redman and Councillor Michael Fletcher. These independently sourced website listings replace the older March 2026 WALGA snapshot for current-directory display. The exact nine prior rows, their spellings, links and dates are retained as history; no person-identity merger, statutory vacancy count, oath, appointment or commencement date is inferred. The separately verified 18 March 2027 postal election, historical events and all clock fields remain unchanged.",
       "rosterHistory": [
@@ -200474,7 +200533,8 @@
       "sources": [
         "council-abs-2026-lga",
         "council-wa-walga-2026-52030",
-        "election-review-coorow-extraordinary-20261222"
+        "election-review-coorow-extraordinary-20261222",
+        "election-review-wa-march-nominations-open-20261226"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -200623,8 +200683,30 @@
             },
             "pollingHoursVerified": false,
             "postalReceiptHoursVerified": false,
-            "nominationsOpenVerified": false,
-            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+            "nominationsOpenVerified": true,
+            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified. Nominations open on 26 January 2027. The opening hour and timezone are not printed.",
+            "nominationsOpen": {
+              "date": "2027-01-26",
+              "datePrecision": "day",
+              "publishedOpeningTime": null,
+              "timezone": null,
+              "offset": null,
+              "checked": "2026-12-26",
+              "sourceId": "election-review-wa-march-nominations-open-20261226",
+              "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+              "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
+            }
+          },
+          "nominationOpeningReview": {
+            "date": "2027-01-26",
+            "datePrecision": "day",
+            "publishedOpeningTime": null,
+            "timezone": null,
+            "offset": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-wa-march-nominations-open-20261226",
+            "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+            "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
           }
         }
       ],
@@ -200633,7 +200715,8 @@
         "Names and professional roles come independently from the WALGA2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on17October2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
         "Previous2025 local-election contestant ballots remain unintegrated; no historical winner is inferred to hold current office.",
         "Names and professional roles come independently from the WALGA 2026 directory, which states its information is up-to-date as of March2026. Checking the retained source on 17 October 2026 does not establish subsequent currentness. Individual biographies and later vacancies/replacements are not reconciled.",
-        "Scoped 22 December 2026 WAEC official event review confirms the Coorow extraordinary councillor election on 18 March 2027, for 3 council vacancies. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
+        "Scoped 22 December 2026 WAEC official event review confirms the Coorow extraordinary councillor election on 18 March 2027, for 3 council vacancies. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+        "Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created."
       ]
     },
     {
@@ -264337,7 +264420,8 @@
         "council-ward-supp-geoscape-ward-item",
         "council-ward-supp-geoscape-lga-attributes",
         "council-wa-walga-2026-50250",
-        "election-review-ashburton-onslow-extraordinary-20261222"
+        "election-review-ashburton-onslow-extraordinary-20261222",
+        "election-review-wa-march-nominations-open-20261226"
       ],
       "boundaryEdition": "Digital Atlas live item August 2026; service description November 2025; checked 17 October 2026",
       "representatives": [
@@ -264391,8 +264475,30 @@
             },
             "pollingHoursVerified": false,
             "postalReceiptHoursVerified": false,
-            "nominationsOpenVerified": false,
-            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified."
+            "nominationsOpenVerified": true,
+            "summary": "Rolls close 20 January 2027 at 17:00; nominations close 2 February 2027 at 16:00. The official source prints no timezone or offset for these times, so they are shown literally. Candidate nominations and polling or postal receipt hours remain unverified. Nominations open on 26 January 2027. The opening hour and timezone are not printed.",
+            "nominationsOpen": {
+              "date": "2027-01-26",
+              "datePrecision": "day",
+              "publishedOpeningTime": null,
+              "timezone": null,
+              "offset": null,
+              "checked": "2026-12-26",
+              "sourceId": "election-review-wa-march-nominations-open-20261226",
+              "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+              "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
+            }
+          },
+          "nominationOpeningReview": {
+            "date": "2027-01-26",
+            "datePrecision": "day",
+            "publishedOpeningTime": null,
+            "timezone": null,
+            "offset": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-wa-march-nominations-open-20261226",
+            "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+            "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
           }
         }
       ],
@@ -264404,7 +264510,8 @@
         "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
         "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy.",
         "Named ward members are projected only from an explicit WALGA published ward label with one exact parent-and-full-label match. The roster remains the declared March 2026 snapshot; subsequent replacements and individual profiles require separate review.",
-        "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review."
+        "Scoped 22 December 2026 WAEC official event review confirms the Ashburton extraordinary councillor election on 18 March 2027, for 1 Onslow Ward vacancy. The public event data publishes roll close on 20 January 2027 at 17:00 and nomination close on 2 February 2027 at 16:00 without a printed timezone or offset. These hours remain literal source values; the calendar countdown marks the start of 18 March in Perth. Polling and postal receipt hours, nomination opening, candidates and current-office changes are not established by this review.",
+        "Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created."
       ]
     },
     {
