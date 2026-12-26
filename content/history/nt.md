@@ -300,3 +300,9 @@ Scoped 18 December 2026 declaration review: NTEC now identifies John BONSON as d
 Scoped 19 December 2026 Milngin declaration-clock review: the NT Government's Territory Stories archive identifies the deposited NTEC release as dated 17 December 2026. Its separately retrieved official indexed body says the completed declaration occurred at 10 am that morning and confirms John BONSON elected. This establishes the actual declaration's calendar date and literal clock, separately from the earlier advertised schedule. No timezone is printed, so no new offset-bearing instant is entered. The native archive metadata returned200; the declaration body was available as an official indexed copy crawled yesterday, while native NTEC pages returned403. The prior 18 December notice review and 16 December provisional count remain dated history. Candidate checks, existing scheduled instants and current representatives retain their earlier evidence; no oath or current-office commencement is verified.
 
 [Scoped review](../../docs/releases/2026-12-19-milngin-declaration-clock-20261219.md).
+
+## 26 December 2026 - Palmerston current Deputy Mayor and councillor roles
+
+Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks.
+
+[Review](../../docs/releases/2026-12-26-palmerston-current-roles-20261226.md).

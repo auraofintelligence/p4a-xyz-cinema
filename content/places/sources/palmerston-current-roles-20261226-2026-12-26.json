@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-palmerston-current-roles-20261226",
+  "sourceId": "election-review-palmerston-current-roles-20261226",
+  "checked": "2026-12-26",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks.",
+  "facts": {
+    "Sarah Henderson": {
+      "role": "Deputy Mayor",
+      "roleSelectionDate": null,
+      "roleCommencementDate": null,
+      "printedCouncilReelectionYear": 2025
+    },
+    "Wayne Bayliss": {
+      "role": "Councillor",
+      "roleCommencementDate": null,
+      "printedCouncilElectionYear": 2025
+    },
+    "allOtherRepresentativeChecksPreserved": true,
+    "electionEventsChanged": false,
+    "newVacancyOrPollInferred": false
+  },
+  "sources": [
+    {
+      "sha256": "ed8268e0afd89ce47744286cba7e18dfd064a3598b95607e31643b185c04f4ca",
+      "checkedAtUTC": "2026-12-26T07:04:35.6381603Z",
+      "bytes": 78691,
+      "url": "https://palmerston.nt.gov.au/your-council/elected-members",
+      "method": "Ordinary native GET/default TLS, no custom headers/credentials/challenge interaction",
+      "status": 200,
+      "lastModified": "Fri, 25 Dec 2026 02:49:40 GMT",
+      "age": "",
+      "responseDate": "Fri, 25 Dec 2026 02:49:42 GMT"
+    },
+    {
+      "sha256": "efb9f21b45208169e22dcd94d7f595c4066c5d73cb6012ebcca25288f9a380fc",
+      "lastModified": "Fri, 25 Dec 2026 17:53:06 GMT",
+      "age": "",
+      "method": "Ordinary native GET/default TLS, no custom headers/credentials/challenge interaction",
+      "bytes": 69126,
+      "status": 200,
+      "url": "https://palmerston.nt.gov.au/deputy-mayor-sarah-henderson",
+      "checkedAtUTC": "2026-12-26T07:06:21.4937850Z",
+      "responseDate": "Fri, 25 Dec 2026 17:53:06 GMT"
+    },
+    {
+      "sha256": "4a16b9aeca1294c43414042c5b017400ab657b0ed61238235d390eff4e60e0a6",
+      "lastModified": "Fri, 25 Dec 2026 04:31:34 GMT",
+      "age": "",
+      "method": "Ordinary native GET/default TLS, no custom headers/credentials/challenge interaction",
+      "bytes": 68975,
+      "status": 200,
+      "url": "https://palmerston.nt.gov.au/councillor-wayne-bayliss",
+      "checkedAtUTC": "2026-12-26T07:06:21.6709083Z",
+      "responseDate": "Fri, 25 Dec 2026 04:31:34 GMT"
+    }
+  ],
+  "rights": "Original rights retained. Minimal normalized facts only; personal contacts and raw/private paths excluded.",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}

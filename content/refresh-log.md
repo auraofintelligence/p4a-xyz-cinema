@@ -1259,3 +1259,9 @@ Scoped 26 December 2026 Moorabool Shire Council review: VEC confirms a councillo
 Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created.
 
 [Review](../docs/releases/2026-12-26-wa-march-nominations-open-20261226.md).
+
+## 26 December 2026 - Palmerston current Deputy Mayor and councillor roles
+
+Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks.
+
+[Review](../docs/releases/2026-12-26-palmerston-current-roles-20261226.md).

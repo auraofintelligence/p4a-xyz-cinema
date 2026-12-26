@@ -10177,6 +10177,17 @@
       "rawFile": "content/places/sources/wa-march-nominations-open-20261226-2026-12-26.json",
       "sha256": "523c057635be10e572923ee64494afae8617796e5b67aab44bcb76271629a7c9",
       "bytes": 1854
+    },
+    {
+      "id": "election-review-palmerston-current-roles-20261226",
+      "title": "Palmerston current Deputy Mayor and councillor roles, checked 26 December 2026",
+      "url": "https://palmerston.nt.gov.au/your-council/elected-members",
+      "checked": "2026-12-26",
+      "sourcePublishedOrUpdatedDate": null,
+      "licence": "Official source rights retained; normalized minimal civic facts and metadata only.",
+      "rawFile": "content/places/sources/palmerston-current-roles-20261226-2026-12-26.json",
+      "sha256": "5ae6d197618b18e96d32df563795c36e6e6a9fba25ecc557716b5ce47f81e608",
+      "bytes": 3036
     }
   ],
   "layers": [
@@ -235785,7 +235796,8 @@
         "council-nt-roster-palmerston",
         "council-nt-2025-ballot-palmerston-palmerston-councillor",
         "council-nt-2025-ballot-palmerston-palmerston-mayor",
-        "election-review-palmerston-20261108"
+        "election-review-palmerston-20261108",
+        "election-review-palmerston-current-roles-20261226"
       ],
       "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
       "representatives": [
@@ -235799,11 +235811,12 @@
         },
         {
           "name": "Wayne Bayliss",
-          "role": "Deputy Mayor",
-          "profileUrl": "https://palmerston.nt.gov.au/deputy-mayor-wayne-bayliss",
-          "profileType": "official individual profile",
-          "sourceId": "council-nt-roster-palmerston",
-          "checked": "2026-10-17"
+          "role": "Councillor",
+          "profileUrl": "https://palmerston.nt.gov.au/councillor-wayne-bayliss",
+          "profileType": "official individual current councillor profile",
+          "sourceId": "election-review-palmerston-current-roles-20261226",
+          "checked": "2026-12-26",
+          "status": "Current role positively listed by official roster and individual profile; leadership selection and commencement dates unverified"
         },
         {
           "name": "Mark Fraser",
@@ -235823,11 +235836,12 @@
         },
         {
           "name": "Sarah Henderson",
-          "role": "Councillor",
-          "profileUrl": "https://palmerston.nt.gov.au/councillor-sarah-henderson",
-          "profileType": "official individual profile",
-          "sourceId": "council-nt-roster-palmerston",
-          "checked": "2026-10-17"
+          "role": "Deputy Mayor",
+          "profileUrl": "https://palmerston.nt.gov.au/deputy-mayor-sarah-henderson",
+          "profileType": "official individual current councillor profile",
+          "sourceId": "election-review-palmerston-current-roles-20261226",
+          "checked": "2026-12-26",
+          "status": "Current role positively listed by official roster and individual profile; leadership selection and commencement dates unverified"
         },
         {
           "name": "Lucy Morrison",
@@ -236086,7 +236100,8 @@
       ],
       "coverageNotes": [
         "ABS statistical boundary navigation retains source coordinates exactly; it is not the gazetted legal boundary or an address eligibility service.",
-        "Dated official council roster snapshot checked 17 October 2026, independently of election results. Full original pages, contacts and biographies remain local-only. Individual profile URLs are retained where explicitly supplied; a roster link is labelled as such."
+        "Dated official council roster snapshot checked 17 October 2026, independently of election results. Full original pages, contacts and biographies remain local-only. Individual profile URLs are retained where explicitly supplied; a roster link is labelled as such.",
+        "Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks."
       ],
       "formerRepresentatives": [
         {
@@ -236102,7 +236117,34 @@
           "endChecked": "2026-11-08"
         }
       ],
-      "representationReview": "Council confirms Yolanda Kanyai resigned on 3 November 2026. The vacancy will be filled through a by-election; nominations, voting arrangements and election date remain unconfirmed. Other retained roles keep their earlier source dates. Checked 8 November 2026."
+      "representationReview": "Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks.",
+      "representationHistory": [
+        {
+          "checked": "2026-12-26",
+          "sourceId": "election-review-palmerston-current-roles-20261226",
+          "sourceUrl": "https://palmerston.nt.gov.au/your-council/elected-members",
+          "kind": "prior current-role objects, not departure from council",
+          "previousCurrentOffice": [
+            {
+              "name": "Wayne Bayliss",
+              "role": "Deputy Mayor",
+              "profileUrl": "https://palmerston.nt.gov.au/deputy-mayor-wayne-bayliss",
+              "profileType": "official individual profile",
+              "sourceId": "council-nt-roster-palmerston",
+              "checked": "2026-10-17"
+            },
+            {
+              "name": "Sarah Henderson",
+              "role": "Councillor",
+              "profileUrl": "https://palmerston.nt.gov.au/councillor-sarah-henderson",
+              "profileType": "official individual profile",
+              "sourceId": "council-nt-roster-palmerston",
+              "checked": "2026-10-17"
+            }
+          ],
+          "previousRepresentationReview": "Council confirms Yolanda Kanyai resigned on 3 November 2026. The vacancy will be filled through a by-election; nominations, voting arrangements and election date remain unconfirmed. Other retained roles keep their earlier source dates. Checked 8 November 2026."
+        }
+      ]
     },
     {
       "id": "nt-council-73600",
