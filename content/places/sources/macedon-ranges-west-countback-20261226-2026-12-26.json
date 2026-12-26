@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-26",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "Macedon Ranges Shire Council, West Ward countback and focused council vacancy only",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "observedUTC": "2026-12-26T07:03:42.8023582+00:00",
+        "status": 200,
+        "bytes": 149532,
+        "sha256": "f3bede21e1c66e9f64a51fdf5dd38fd3cbbbd1c3215dc4db7e105f166c3206e9"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-macedon-ranges-shire-council",
+        "observedUTC": "2026-12-26T07:05:28.4657603+00:00",
+        "status": 200,
+        "bytes": 145645,
+        "sha256": "824bd48ff4d7cac674a8925c61bc4645804437ff4fb9ed6f7a9e7c51e4f44f31"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/macedon-ranges-shire-council",
+        "observedUTC": "2026-12-26T07:05:29.5466948+00:00",
+        "status": 200,
+        "bytes": 149668,
+        "sha256": "b1a10f5b8dd2073575547cda90362ee70689e02ec11824b0668902643f9be2b9"
+      }
+    ]
+  },
+  "facts": {
+    "eventKind": "countback",
+    "status": "scheduled",
+    "date": "2027-01-18",
+    "dateBasis": "Official VEC event/public notice and 23 December media release; countback of formal 2024 general-election votes among remaining eligible unsuccessful candidates.",
+    "timezoneForDateOnlyClock": "Australia/Melbourne",
+    "publishedStart": {
+      "time": "14:30",
+      "timezone": null,
+      "dateTime": null
+    },
+    "webinarAvailableFrom": {
+      "time": "14:00",
+      "timezone": null,
+      "dateTime": null
+    },
+    "noticePublished": "2026-12-22",
+    "mediaPublished": "2026-12-23",
+    "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+    "mediaUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-macedon-ranges-shire-council",
+    "vacancyConfirmed": true,
+    "formerCouncilMember": "Kate Kendall",
+    "resignationDate": null,
+    "resignationDateBasis": "Council notice last updated 18 December says formal resignation notice was received on 16 December. Record noticeReceivedDate 2026-12-16 separately; no printed effective resignation date verified.",
+    "noticeReceivedDate": "2026-12-16",
+    "councilCorroborationUrl": "https://www.mrsc.vic.gov.au/About-Council/News/Latest-News/Kate-Kendall-resigns-as-West-Ward-Councillor",
+    "remainingEligibleParticipantRosterVerified": false,
+    "declaredReplacementVerified": false,
+    "newParliamentaryCurrentOfficeVerified": false,
+    "newOffsetBearingClockCreated": false,
+    "noticeReceiptEvidenceChecked": "2026-12-23"
+  },
+  "summary": "Scoped 26 December 2026 Macedon Ranges Shire Council, West Ward review: VEC confirms a councillor vacancy following Kate Kendall's resignation and schedules a countback on 18 January 2027 at 14:30, with the viewing webinar available from 14:00. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. Council received formal notice of Kendall’s resignation on 16 December; a separate effective departure day is not verified. The parliamentary election referenced by VEC on 15 December is a different stage. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records. The council notice-receipt detail retains its 23 December reader check; a fresh 26 December council request returned403 and was not retried.",
+  "sourceConflicts": [
+    "VEC council profile has explicit Current vacancies notice but still lists Kate Kendall in its Current councillors section. VEC event references parliamentary election on 15 December; council received resignation notice on 16 December. These are distinct stages."
+  ],
+  "conservation": [
+    "No fresh parliamentary current-office status inferred.",
+    "Unrelated representative checks, historical contestants and geometry preserved."
+  ],
+  "limits": [
+    "Literal hours have no printed timezone or exact offset.",
+    "No replacement, eligible-participant roster or completed count verified."
+  ],
+  "rights": "Original source rights retained; minimal attributed notice facts only.",
+  "earlierCouncilCorroboration": {
+    "url": "https://www.mrsc.vic.gov.au/About-Council/News/Latest-News/Kate-Kendall-resigns-as-West-Ward-Councillor",
+    "checked": "2026-12-23",
+    "sourcePrintedUpdate": "2026-12-18",
+    "noticeReceivedDate": "2026-12-16",
+    "effectiveDepartureDate": null,
+    "fresh26DecemberHTTPStatus": 403,
+    "earlierEvidenceRetained": true
+  },
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}

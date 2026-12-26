@@ -3955,11 +3955,6 @@ window.P4A_VIC_ELECTORATES = {
           "role": "South Ward"
         },
         {
-          "name": "Kate Kendall",
-          "party": "Affiliation not verified",
-          "role": "West Ward"
-        },
-        {
           "name": "Jennifer Anderson",
           "party": "Affiliation not verified",
           "role": "West Ward"
@@ -9218,11 +9213,6 @@ window.P4A_VIC_ELECTORATES = {
       "body": "ward",
       "level": "local",
       "members": [
-        {
-          "name": "Kate Kendall",
-          "party": "Affiliation not verified",
-          "role": "West Ward"
-        },
         {
           "name": "Jennifer Anderson",
           "party": "Affiliation not verified",
