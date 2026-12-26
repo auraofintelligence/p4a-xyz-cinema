@@ -1217,3 +1217,9 @@ Scoped 22 December 2026 Walcha Council count-guide review: the results website i
 Scoped 26 December 2026 review: ECQ declares Julie Kim Talty elected Mayor of Redland in a notice dated 24 December 2026. The summary dataset lastUpdated is 25 December 2026 at 00:40:32.486340 AEST and records one declaration. Preliminary and primary each report 96,858 votes, comprising 95,377 formal and 1,481 informal, from 127,235 enrolled voters; these separate phases are not added. No candidate vote tally or council current-office transition is inferred. Earlier count snapshots, original candidate certification, polling dates and postal deadlines are preserved. ECQ's home, event and media hubs returned HTTP403; the three official result-data endpoints returned HTTP200.
 
 [Review](../docs/releases/2026-12-26-redland-declaration.md).
+
+## 26 December 2026 - City of Coffs Harbour Council conditional final postal count timetable
+
+Scoped 26 December 2026 City of Coffs Harbour Council count-guide review: the guide, last updated 24 December at 11:55 am, splits postal scrutiny on 29 December into 9 am to 4 pm for progressive count 5 and 4 pm to 6 pm for progressive count 6. Count 6 will occur after 6 pm only if postal votes are received and accepted in scrutiny between 4 pm and 6 pm. Postal receipt at 6 pm on 29 December, preference distribution at 9 am on 30 December and the 31 December declaration remain scheduled milestones. Published hours have no timezone and receive no new offset clock. The result URL currently returns a holiday service-availability page, not results; no fresh count, final result or office transition is verified. The older progressive count, candidate checks, polling/postal deadlines and historical records retain their original dates.
+
+[Scoped review](../docs/releases/2026-12-26-nsw-coffs-count-timetable-20261226.md).

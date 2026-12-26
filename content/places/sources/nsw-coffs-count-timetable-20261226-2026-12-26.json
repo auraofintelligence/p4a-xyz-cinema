@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-26",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "City of Coffs Harbour Council future count guide only",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "observedUTC": "2026-12-26T07:05:32.1811159+00:00",
+        "status": 200,
+        "bytes": 105548,
+        "sha256": "a1315867dc5dfc97441ef2f1fa2349ba470c5578c2d07da48369061e0ebce869"
+      },
+      {
+        "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "observedUTC": "2026-12-26T07:03:39.9918645+00:00",
+        "status": 200,
+        "bytes": 90868,
+        "sha256": "8e74864a3321176aade4a87f5644f69eb7058464c9fcb5d9eb19dd1d4cd5cd3d"
+      },
+      {
+        "url": "https://elections.nsw.gov.au/",
+        "observedUTC": "2026-12-26T07:03:36.1413904+00:00",
+        "status": 200,
+        "bytes": 97846,
+        "sha256": "30e2b4cc747f24b2a7346e69f38ec1f333ffca603e14005ef2dca5e3bac1cc30"
+      }
+    ]
+  },
+  "facts": {
+    "checked": "2026-12-26",
+    "sourceId": "election-review-nsw-coffs-count-timetable-20261226",
+    "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+    "sourcePrintedUpdate": {
+      "printed": "24 December 2026 at 11:55 AM",
+      "date": "2026-12-24",
+      "time": "11:55",
+      "timezone": null
+    },
+    "scope": "Future postal scrutiny and conditional count6 only",
+    "summary": "Scoped 26 December 2026 City of Coffs Harbour Council count-guide review: the guide, last updated 24 December at 11:55 am, splits postal scrutiny on 29 December into 9 am to 4 pm for progressive count 5 and 4 pm to 6 pm for progressive count 6. Count 6 will occur after 6 pm only if postal votes are received and accepted in scrutiny between 4 pm and 6 pm. Postal receipt at 6 pm on 29 December, preference distribution at 9 am on 30 December and the 31 December declaration remain scheduled milestones. Published hours have no timezone and receive no new offset clock. The result URL currently returns a holiday service-availability page, not results; no fresh count, final result or office transition is verified. The older progressive count, candidate checks, polling/postal deadlines and historical records retain their original dates.",
+    "postalScrutinyWindows": [
+      {
+        "date": "2026-12-29",
+        "opens": "09:00",
+        "closes": "16:00",
+        "progressiveCount": 5,
+        "timezone": null,
+        "scheduledOnly": true
+      },
+      {
+        "date": "2026-12-29",
+        "opens": "16:00",
+        "closes": "18:00",
+        "progressiveCount": 6,
+        "timezone": null,
+        "scheduledOnly": true
+      }
+    ],
+    "conditionalFinalCount": {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "timeQualifier": "after",
+      "timezone": null,
+      "progressiveCount": 6,
+      "condition": "Only if postal votes are received and accepted in scrutiny between 4 pm and 6 pm",
+      "scheduledOnly": true
+    },
+    "scheduledPostalReceipt": {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "timezone": null,
+      "scheduledOnly": true
+    },
+    "scheduledPreferenceDistribution": {
+      "date": "2026-12-30",
+      "time": "09:00",
+      "timezone": null,
+      "scheduledOnly": true
+    },
+    "scheduledDeclaration": {
+      "date": "2026-12-31",
+      "time": null,
+      "timezone": null,
+      "scheduledOnly": true
+    },
+    "resultsAccess": {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+      "httpStatus": 200,
+      "contentClass": "holiday-service-maintenance; not results",
+      "sourceWindowLiteral": "5pm 24 December 2026 to 9am 4 January 2027",
+      "timezone": null,
+      "countVerificationAdvanced": false
+    },
+    "freshCountVerified": false,
+    "declaredResultVerified": false,
+    "currentOfficeTransitionVerified": false,
+    "newOffsetClocksCreated": false,
+    "postalReceiptReconciliation": {
+      "retainedEventDeadline": "2026-12-29T18:00:00+11:00",
+      "eventDeadlineChanged": false,
+      "guidePrintedDeadline": "6pm Tuesday, 29 December 2026",
+      "guidePrintedTimezone": null,
+      "guideMatchesRetainedCalendarDayAndLocalHour": true,
+      "conditionalScrutinyChangesReceiptDeadline": false,
+      "scope": "The16:00to18:00 scrutiny window and conditional count6 after18:00 do not extend or replace the postal ballot receipt deadline. No new timezone or offset is assigned.",
+      "otherSourceConflict": {
+        "url": "https://elections.nsw.gov.au/",
+        "printedLiteral": "Completed postal votes must be returned to us by 6pm, Tuesday, 31 December.",
+        "comparison": "The homepage banner gives31December; both election-specific count guides explicitly give6pmTuesday29December2026. The retained event deadline is unchanged.",
+        "resolution": "Retain the event-specific29December deadline; do not substitute the conflicting homepage banner."
+      }
+    }
+  },
+  "summary": "Scoped 26 December 2026 City of Coffs Harbour Council count-guide review: the guide, last updated 24 December at 11:55 am, splits postal scrutiny on 29 December into 9 am to 4 pm for progressive count 5 and 4 pm to 6 pm for progressive count 6. Count 6 will occur after 6 pm only if postal votes are received and accepted in scrutiny between 4 pm and 6 pm. Postal receipt at 6 pm on 29 December, preference distribution at 9 am on 30 December and the 31 December declaration remain scheduled milestones. Published hours have no timezone and receive no new offset clock. The result URL currently returns a holiday service-availability page, not results; no fresh count, final result or office transition is verified. The older progressive count, candidate checks, polling/postal deadlines and historical records retain their original dates.",
+  "limits": [
+    "No new or updated count totals, winner, office transition or candidate verification.",
+    "Future schedules remain subject to change; no timezone/offset inferred.",
+    "The NSWEC homepage banner separately prints31December for receipt; both election-specific guides explicitly print29December. The existing29December18:00+11 event deadline is retained; conditional scrutiny changes no receipt deadline."
+  ],
+  "conservation": [
+    "Original 19 December progressive snapshot and earlier counting-program observations remain intact.",
+    "All candidate/current-office/history/geometry checks retain original dates."
+  ],
+  "rights": "Original source rights retained; minimal notice facts only.",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}
