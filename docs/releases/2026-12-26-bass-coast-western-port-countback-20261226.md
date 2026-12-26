@@ -1,0 +1,7 @@
+# 26 December 2026 - Bass Coast Shire Council, Western Port Ward countback scheduled for 18 January
+
+Scoped 26 December 2026 Bass Coast Shire Council, Western Port Ward review: VEC confirms a councillor vacancy following Rochelle Halstead's resignation and schedules a countback on 18 January 2027 at 12:30, with the viewing webinar available from 12:00. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The exact council resignation day is not verified; the parliamentary election referenced by VEC on 15 December is not substituted for it. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records.
+
+[Official source](https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback) | [Source evidence](../../content/places/sources/bass-coast-western-port-countback-20261226-2026-12-26.json) | [Prior records](../../content/places/history/bass-coast-western-port-countback-20261226-before-2026-12-26.json).
+
+Publication, exact-commit CI/live and post-live browser results are recorded separately.

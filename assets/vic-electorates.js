@@ -5899,11 +5899,6 @@ window.P4A_VIC_ELECTORATES = {
           "role": "Island Ward"
         },
         {
-          "name": "Rochelle Halstead",
-          "party": "Affiliation not verified",
-          "role": "Western Port Ward"
-        },
-        {
           "name": "Jon Temby",
           "party": "Affiliation not verified",
           "role": "Western Port Ward"
@@ -20039,11 +20034,6 @@ window.P4A_VIC_ELECTORATES = {
       "body": "ward",
       "level": "local",
       "members": [
-        {
-          "name": "Rochelle Halstead",
-          "party": "Affiliation not verified",
-          "role": "Western Port Ward"
-        },
         {
           "name": "Jon Temby",
           "party": "Affiliation not verified",
