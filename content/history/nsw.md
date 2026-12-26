@@ -482,3 +482,9 @@ Scoped 26 December 2026 City of Coffs Harbour Council count-guide review: the gu
 Scoped 26 December 2026 Hunter's Hill Council South Ward count-guide review: the guide, last updated 24 December at 11:55 am, splits postal scrutiny on 29 December into 9 am to 4 pm for progressive count 5 and 4 pm to 6 pm for progressive count 6. Count 6 will occur after 6 pm only if postal votes are received and accepted in scrutiny between 4 pm and 6 pm. Postal receipt at 6 pm on 29 December, preference distribution at 9 am on 30 December and the 31 December declaration remain scheduled milestones. Published hours have no timezone and receive no new offset clock. The result URL currently returns a holiday service-availability page, not results; no fresh count, final result or office transition is verified. The older progressive count, candidate checks, polling/postal deadlines and historical records retain their original dates.
 
 [Scoped review](../../docs/releases/2026-12-26-nsw-hunters-hill-count-timetable-20261226.md).
+
+## 26 December 2026 - Bathurst leadership roles corrected from retained 23 December evidence
+
+Implemented 26 December 2026 from retained official Bathurst evidence last verified on 23 December: Ben Fry is Mayor, Sophie Wright is Deputy Mayor and Robert Taylor is Councillor. The official 16 September 2026 minutes, resolution ORD2026-237, record the selection of Fry and Wright that day. Taylor's councillor term start is not established here. A 26 December native roster refresh returned HTTP403; these roles and source checks retain 23 December and are not claimed as freshly verified. The three earlier role objects are archived. All other representatives, their original checks and historical election records remain unchanged; no new poll, nomination, councillor vacancy or start day is inferred.
+
+[Review](../../docs/releases/2026-12-26-bathurst-retained23-leadership-20261226.md).

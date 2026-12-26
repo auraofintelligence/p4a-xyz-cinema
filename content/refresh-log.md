@@ -1265,3 +1265,9 @@ Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub
 Scoped 26 December 2026 official current-role review: City of Palmerston's current roster and linked individual profiles identify Sarah Henderson as Deputy Mayor and Wayne Bayliss as Councillor. The two earlier role objects are archived exactly. No deputy-selection, oath or role-commencement date is printed, and the profiles' 2025 councillor election/re-election years are not substituted for such dates. The other five representative records and every election/candidate/vacancy/timetable record retain their earlier checks.
 
 [Review](../docs/releases/2026-12-26-palmerston-current-roles-20261226.md).
+
+## 26 December 2026 - Bathurst leadership roles corrected from retained 23 December evidence
+
+Implemented 26 December 2026 from retained official Bathurst evidence last verified on 23 December: Ben Fry is Mayor, Sophie Wright is Deputy Mayor and Robert Taylor is Councillor. The official 16 September 2026 minutes, resolution ORD2026-237, record the selection of Fry and Wright that day. Taylor's councillor term start is not established here. A 26 December native roster refresh returned HTTP403; these roles and source checks retain 23 December and are not claimed as freshly verified. The three earlier role objects are archived. All other representatives, their original checks and historical election records remain unchanged; no new poll, nomination, councillor vacancy or start day is inferred.
+
+[Review](../docs/releases/2026-12-26-bathurst-retained23-leadership-20261226.md).

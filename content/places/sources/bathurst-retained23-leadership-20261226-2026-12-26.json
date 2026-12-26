@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-23",
+  "lastVerifiedSourceDate": "2026-12-23",
+  "implementationReviewDate": "2026-12-26",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "Retained 23 December evidence: Bathurst three-role correction only",
+  "sourceId": "role-review-bathurst-retained23-implemented20261226",
+  "facts": {
+    "Ben Fry": {
+      "role": "Mayor",
+      "selectionDate": "2026-09-16"
+    },
+    "Sophie Wright": {
+      "role": "Deputy Mayor",
+      "selectionDate": "2026-09-16"
+    },
+    "Robert Taylor": {
+      "role": "Councillor",
+      "formerRole": "Mayor",
+      "formerMayoralRoleEnded": "2026-09-16"
+    }
+  },
+  "sourceUrls": [
+    "https://www.bathurst.nsw.gov.au/Council/Councillors",
+    "https://www.bathurst.nsw.gov.au/files/content/public/v/1/minutes-and-agendas/ordinary-meeting-of-council-21-october-2026/ordinary-meeting-of-council-21-october-2026/reports/6.1-confirmation-of-minutes-ordinary-council-meeting-16-september-2026/6-1-confirmation-of-minutes-ordinary-council-meeting.pdf"
+  ],
+  "retainedEvidence": {
+    "checked": "2026-12-23",
+    "verificationMethod": "Official-source web reader current roster and official dated minutes; native DNS failed.",
+    "access": "The official roster and dated minutes were read through the official-source web reader on 23 December 2026. The 23 December native exact roster request failed DNS resolution.",
+    "fresh26DecemberRoleVerificationClaimed": false
+  },
+  "refreshAttempts": [
+    {
+      "url": "https://www.bathurst.nsw.gov.au/Council/Councillors",
+      "observedUTC": "2026-12-26T07:03:44.8842495+00:00",
+      "httpStatus": 403,
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
+    }
+  ],
+  "summary": "Bathurst's official roster and minutes, last verified on 23 December 2026, support Ben Fry as Mayor, Sophie Wright as Deputy Mayor and Robert Taylor as Councillor. This retained-evidence correction was implemented on 26 December; that day's roster refresh returned HTTP403 and did not refresh the role checks.",
+  "implementationNote": "Implemented 26 December 2026 from retained official Bathurst evidence last verified on 23 December: Ben Fry is Mayor, Sophie Wright is Deputy Mayor and Robert Taylor is Councillor. The official 16 September 2026 minutes, resolution ORD2026-237, record the selection of Fry and Wright that day. Taylor's councillor term start is not established here. A 26 December native roster refresh returned HTTP403; these roles and source checks retain 23 December and are not claimed as freshly verified. The three earlier role objects are archived. All other representatives, their original checks and historical election records remain unchanged; no new poll, nomination, councillor vacancy or start day is inferred.",
+  "sourceConflicts": [
+    "Robert Taylor individual-profile reader was crawled four months ago and still labels Mayor; current roster and16Septemberminutes support Councillor."
+  ],
+  "limits": [
+    "Roles and source checks remain last verified on 23 December; the 26 December HTTP403 is an access observation only.",
+    "Only Fry and Wright have sourced 16 September leadership selection dates; Robert Taylor has no new councillor roleSince.",
+    "No new election, councillor vacancy, result, nomination, clock or fresh all-person audit is inferred."
+  ],
+  "rights": "Original source rights retained; minimal attributed role and selection facts only."
+}
