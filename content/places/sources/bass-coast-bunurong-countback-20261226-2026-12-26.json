@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-26",
+  "reviewBaselineCommit": "6b955c7d33f28b87acee0fd47eba33f6d71f0639",
+  "scope": "Bass Coast Shire Council, Bunurong Ward countback and focused council vacancy only",
+  "nativeAccess": {
+    "reads": [
+      {
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "observedUTC": "2026-12-26T07:03:41.6987516+00:00",
+        "status": 200,
+        "bytes": 149564,
+        "sha256": "a124c6372cd6b0f70412b488b3980c88dbcf89f4774395c56f9d7abf76e5be94"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-bass-coast-shire-council-bunurong-ward",
+        "observedUTC": "2026-12-26T07:05:27.4316320+00:00",
+        "status": 200,
+        "bytes": 145668,
+        "sha256": "23a6349353633c1d375b0f54e506fa269085479c67cfbb4909008358b66c8cb7"
+      },
+      {
+        "url": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
+        "observedUTC": "2026-12-26T07:05:29.1579876+00:00",
+        "status": 200,
+        "bytes": 150202,
+        "sha256": "d64a3e98cfd39853e4d4e48415faf83d50befa1e45b92fb790c1d179752f5ebe"
+      }
+    ]
+  },
+  "facts": {
+    "eventKind": "countback",
+    "status": "scheduled",
+    "date": "2027-01-18",
+    "dateBasis": "Official VEC event/public notice and 23 December media release; countback of formal 2024 general-election votes among remaining eligible unsuccessful candidates.",
+    "timezoneForDateOnlyClock": "Australia/Melbourne",
+    "publishedStart": {
+      "time": "16:00",
+      "timezone": null,
+      "dateTime": null
+    },
+    "webinarAvailableFrom": {
+      "time": "15:30",
+      "timezone": null,
+      "dateTime": null
+    },
+    "noticePublished": "2026-12-23",
+    "mediaPublished": "2026-12-23",
+    "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+    "mediaUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-bass-coast-shire-council-bunurong-ward",
+    "vacancyConfirmed": true,
+    "formerCouncilMember": "Mat Morgan",
+    "resignationDate": "2026-12-17",
+    "resignationDateBasis": "VEC event notice expressly says Mat Morgan resigned on 17 December 2026.",
+    "noticeReceivedDate": null,
+    "councilCorroborationUrl": null,
+    "remainingEligibleParticipantRosterVerified": false,
+    "declaredReplacementVerified": false,
+    "newParliamentaryCurrentOfficeVerified": false,
+    "newOffsetBearingClockCreated": false,
+    "noticeReceiptEvidenceChecked": null
+  },
+  "summary": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records.",
+  "sourceConflicts": [
+    "VEC council profile has explicit Current vacancies notice but still lists Mat Morgan in its Current councillors section. Native event notice says published23December; indexed reader copy had22December, so native evidence is used."
+  ],
+  "conservation": [
+    "No fresh parliamentary current-office status inferred.",
+    "Unrelated representative checks, historical contestants and geometry preserved."
+  ],
+  "limits": [
+    "Literal hours have no printed timezone or exact offset.",
+    "No replacement, eligible-participant roster or completed count verified."
+  ],
+  "rights": "Original source rights retained; minimal attributed notice facts only.",
+  "delivery": "Source review only; build, exact-commit CI/live and post-live browser results are recorded separately."
+}

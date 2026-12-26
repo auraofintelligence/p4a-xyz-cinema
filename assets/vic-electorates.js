@@ -5884,11 +5884,6 @@ window.P4A_VIC_ELECTORATES = {
           "role": "Bunurong Ward"
         },
         {
-          "name": "Mat Morgan",
-          "party": "Affiliation not verified",
-          "role": "Bunurong Ward"
-        },
-        {
           "name": "Ron Bauer",
           "party": "Affiliation not verified",
           "role": "Island Ward"
@@ -17059,11 +17054,6 @@ window.P4A_VIC_ELECTORATES = {
         },
         {
           "name": "Meg Edwards",
-          "party": "Affiliation not verified",
-          "role": "Bunurong Ward"
-        },
-        {
-          "name": "Mat Morgan",
           "party": "Affiliation not verified",
           "role": "Bunurong Ward"
         }

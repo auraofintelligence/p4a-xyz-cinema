@@ -10122,6 +10122,17 @@
       "rawFile": "content/places/sources/nsw-hunters-hill-count-timetable-20261226-2026-12-26.json",
       "sha256": "fd820cc999f09811c9d2a0418e9b0f3f16494aea0d8bdcb9a1b7b35a095d6485",
       "bytes": 6994
+    },
+    {
+      "id": "election-review-bass-coast-bunurong-countback-20261226",
+      "title": "Bass Coast Shire Council, Bunurong Ward countback scheduled for 18 January, freshly checked 26 December 2026",
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+      "checked": "2026-12-26",
+      "verificationMethod": "Ordinary native HTTP200 with verified TLS/default client; no access bypass.",
+      "licence": "Original source rights retained; minimal attributed election facts only.",
+      "rawFile": "content/places/sources/bass-coast-bunurong-countback-20261226-2026-12-26.json",
+      "sha256": "655fe20d1a86b8162685484a14080e6bc3d5b1a74d993dc26c14718a358485a8",
+      "bytes": 4330
     }
   ],
   "layers": [
@@ -51064,7 +51075,8 @@
       "sources": [
         "council-vic-retained",
         "council-vic-2024-304",
-        "council-vic-roster-304"
+        "council-vic-roster-304",
+        "election-review-bass-coast-bunurong-countback-20261226"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [
@@ -51080,16 +51092,6 @@
         },
         {
           "name": "Meg Edwards",
-          "role": "Bunurong Ward",
-          "party": null,
-          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
-          "website": null,
-          "sourceId": "council-vic-roster-304",
-          "checked": "2026-10-02",
-          "profileType": "official published council roster"
-        },
-        {
-          "name": "Mat Morgan",
           "role": "Bunurong Ward",
           "party": null,
           "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
@@ -51445,13 +51447,84 @@
           "timezone": "Australia/Melbourne",
           "sourceUrl": "https://www.vec.vic.gov.au/voting/types-of-elections/local-council-elections",
           "candidates": []
+        },
+        {
+          "id": "vic-ward-3040120240528-countback-2027-01-18",
+          "label": "Bass Coast Shire Council, Bunurong Ward councillor countback",
+          "kind": "countback",
+          "status": "Countback scheduled; result not yet available",
+          "timingStatus": "date-confirmed",
+          "date": "2027-01-18",
+          "datePrecision": "day",
+          "timezone": "Australia/Melbourne",
+          "milestoneLabel": "countback date",
+          "dateBasis": "Official VEC event notice and 23 December 2026 media release schedule the countback for 18 January 2027. The date-only clock marks the start of that calendar date in Australia/Melbourne; the literal start and webinar hours are recorded separately.",
+          "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+          "sourceId": "election-review-bass-coast-bunurong-countback-20261226",
+          "checked": "2026-12-26",
+          "candidates": [],
+          "contestantNote": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records.",
+          "countbackReview": {
+            "eventKind": "countback",
+            "status": "scheduled",
+            "date": "2027-01-18",
+            "dateBasis": "Official VEC event/public notice and 23 December media release; countback of formal 2024 general-election votes among remaining eligible unsuccessful candidates.",
+            "timezoneForDateOnlyClock": "Australia/Melbourne",
+            "publishedStart": {
+              "time": "16:00",
+              "timezone": null,
+              "dateTime": null
+            },
+            "webinarAvailableFrom": {
+              "time": "15:30",
+              "timezone": null,
+              "dateTime": null
+            },
+            "noticePublished": "2026-12-23",
+            "mediaPublished": "2026-12-23",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+            "mediaUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-bass-coast-shire-council-bunurong-ward",
+            "vacancyConfirmed": true,
+            "formerCouncilMember": "Mat Morgan",
+            "resignationDate": "2026-12-17",
+            "resignationDateBasis": "VEC event notice expressly says Mat Morgan resigned on 17 December 2026.",
+            "noticeReceivedDate": null,
+            "councilCorroborationUrl": null,
+            "remainingEligibleParticipantRosterVerified": false,
+            "declaredReplacementVerified": false,
+            "newParliamentaryCurrentOfficeVerified": false,
+            "newOffsetBearingClockCreated": false,
+            "noticeReceiptEvidenceChecked": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-bass-coast-bunurong-countback-20261226",
+            "summary": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records."
+          }
         }
       ],
       "coverageNotes": [
         "Retained published roster checked 2 October 2026. Subsequent vacancies and by-elections require scoped review.",
-        "Previous local-election contestant roster is not yet reconciled."
+        "Previous local-election contestant roster is not yet reconciled.",
+        "Focused 26 December vacancy review; explicit VEC vacancy notices take precedence over its lagging councillor list. No successor inferred."
       ],
-      "governance": "elected-council"
+      "governance": "elected-council",
+      "formerRepresentatives": [
+        {
+          "name": "Mat Morgan",
+          "role": "Bunurong Ward",
+          "party": null,
+          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
+          "website": null,
+          "sourceId": "council-vic-roster-304",
+          "checked": "2026-10-02",
+          "profileType": "official published council roster",
+          "status": "Resigned",
+          "endDate": "2026-12-17",
+          "endDatePrecision": "day",
+          "endSourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+          "endChecked": "2026-12-26"
+        }
+      ],
+      "representationReview": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records."
     },
     {
       "id": "vic-lga-357",
@@ -99550,7 +99623,8 @@
       "sources": [
         "council-vic-retained",
         "council-vic-2024-304",
-        "council-vic-roster-304"
+        "council-vic-roster-304",
+        "election-review-bass-coast-bunurong-countback-20261226"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [
@@ -99564,14 +99638,6 @@
         },
         {
           "name": "Meg Edwards",
-          "role": "Bunurong Ward",
-          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
-          "sourceId": "council-vic-roster-304",
-          "checked": "2026-10-02",
-          "profileType": "official published council roster"
-        },
-        {
-          "name": "Mat Morgan",
           "role": "Bunurong Ward",
           "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
           "sourceId": "council-vic-roster-304",
@@ -99706,13 +99772,82 @@
           "timezone": "Australia/Melbourne",
           "sourceUrl": "https://www.vec.vic.gov.au/voting/types-of-elections/local-council-elections",
           "candidates": []
+        },
+        {
+          "id": "vic-ward-3040120240528-countback-2027-01-18",
+          "label": "Bass Coast Shire Council, Bunurong Ward councillor countback",
+          "kind": "countback",
+          "status": "Countback scheduled; result not yet available",
+          "timingStatus": "date-confirmed",
+          "date": "2027-01-18",
+          "datePrecision": "day",
+          "timezone": "Australia/Melbourne",
+          "milestoneLabel": "countback date",
+          "dateBasis": "Official VEC event notice and 23 December 2026 media release schedule the countback for 18 January 2027. The date-only clock marks the start of that calendar date in Australia/Melbourne; the literal start and webinar hours are recorded separately.",
+          "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+          "sourceId": "election-review-bass-coast-bunurong-countback-20261226",
+          "checked": "2026-12-26",
+          "candidates": [],
+          "contestantNote": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records.",
+          "countbackReview": {
+            "eventKind": "countback",
+            "status": "scheduled",
+            "date": "2027-01-18",
+            "dateBasis": "Official VEC event/public notice and 23 December media release; countback of formal 2024 general-election votes among remaining eligible unsuccessful candidates.",
+            "timezoneForDateOnlyClock": "Australia/Melbourne",
+            "publishedStart": {
+              "time": "16:00",
+              "timezone": null,
+              "dateTime": null
+            },
+            "webinarAvailableFrom": {
+              "time": "15:30",
+              "timezone": null,
+              "dateTime": null
+            },
+            "noticePublished": "2026-12-23",
+            "mediaPublished": "2026-12-23",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+            "mediaUrl": "https://www.vec.vic.gov.au/about-us/media/media-releases/vacancy-on-bass-coast-shire-council-bunurong-ward",
+            "vacancyConfirmed": true,
+            "formerCouncilMember": "Mat Morgan",
+            "resignationDate": "2026-12-17",
+            "resignationDateBasis": "VEC event notice expressly says Mat Morgan resigned on 17 December 2026.",
+            "noticeReceivedDate": null,
+            "councilCorroborationUrl": null,
+            "remainingEligibleParticipantRosterVerified": false,
+            "declaredReplacementVerified": false,
+            "newParliamentaryCurrentOfficeVerified": false,
+            "newOffsetBearingClockCreated": false,
+            "noticeReceiptEvidenceChecked": null,
+            "checked": "2026-12-26",
+            "sourceId": "election-review-bass-coast-bunurong-countback-20261226",
+            "summary": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records."
+          }
         }
       ],
       "coverageNotes": [
         "Retained published roster checked 2 October 2026. Subsequent vacancies and by-elections require scoped review.",
-        "Previous local-election contestant roster is not yet reconciled."
+        "Previous local-election contestant roster is not yet reconciled.",
+        "Focused 26 December vacancy review; explicit VEC vacancy notices take precedence over its lagging councillor list. No successor inferred."
       ],
-      "parentId": "vic-lga-304"
+      "parentId": "vic-lga-304",
+      "formerRepresentatives": [
+        {
+          "name": "Mat Morgan",
+          "role": "Bunurong Ward",
+          "profileUrl": "https://www.vec.vic.gov.au/electoral-boundaries/local-councils/bass-coast-shire-council",
+          "sourceId": "council-vic-roster-304",
+          "checked": "2026-10-02",
+          "profileType": "official published council roster",
+          "status": "Resigned",
+          "endDate": "2026-12-17",
+          "endDatePrecision": "day",
+          "endSourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+          "endChecked": "2026-12-26"
+        }
+      ],
+      "representationReview": "Scoped 26 December 2026 Bass Coast Shire Council, Bunurong Ward review: VEC confirms a councillor vacancy following Mat Morgan's resignation and schedules a countback on 18 January 2027 at 16:00, with the viewing webinar available from 15:30. The countback redistributes formal October 2024 council-election votes among remaining eligible unsuccessful candidates; it is not an open nomination round or a fresh public poll. The printed hours have no timezone and remain literal with no offset-bearing clock. No eligible-participant roster, replacement or declared result is verified. The VEC notice gives 17 December 2026 as the resignation day. VEC’s council profile still lists the departing person under Current councillors despite its explicit Current vacancies notice. The focused vacancy evidence is retained with this source conflict. Other representatives and historical contestants retain their original checks and records."
     },
     {
       "id": "vic-ward-3030120200423",

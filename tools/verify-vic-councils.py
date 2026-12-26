@@ -1,8 +1,26 @@
 import pathlib,json,hashlib,collections
 R=pathlib.Path(__file__).resolve().parents[1];d=json.loads((R/'content/councils/vic.json').read_text(encoding='utf-8'))
 assert collections.Counter(r['kind'] for r in d['lga'])=={'municipality':79,'unincorporated':8}
-assert len(d['ward'])==467 and sum(len(r['members']) for r in d['lga'])==646
-assert sum(x['status']=='vacant' for r in d['lga'] for x in r['roster'])==1
+departure_manifest={
+ 'bass-coast-bunurong-countback-20261226':('vic-councillor-304-mat-morgan','vic-lga-304',['vic-lga-304','vic-ward-3040120240528'],'Mat Morgan','https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback',-1,1),
+ 'bass-coast-western-port-countback-20261226':('vic-councillor-304-rochelle-halstead','vic-lga-304',['vic-lga-304','vic-ward-3040320240528'],'Rochelle Halstead','https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback',-1,1),
+ 'macedon-ranges-west-countback-20261226':('vic-councillor-339-kate-kendall','vic-lga-339',['vic-lga-339','vic-ward-3390320050801'],'Kate Kendall','https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback',-1,1),
+ 'moorabool-countback-20261226':('vic-councillor-350-jarrod-james-bingham','vic-lga-350',['vic-lga-350','vic-ward-3500120240215'],'Jarrod James Bingham','https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback',-1,1)}
+departures=d.get('scopedDepartureReviews20261226',[]);reviewed_people=set();reviewed_names=set();expected_current=646;expected_vacancies=1
+for review in departures:
+ assert review['name'] in departure_manifest and review['name'] not in reviewed_names
+ person,lga,areas,name,url,current_delta,vacancy_delta=departure_manifest[review['name']]
+ assert review['personId']==person and person not in reviewed_people
+ assert review['lgaId']==lga and review['legacyIds']==areas and review['formerName']==name and review['sourceUrl']==url and review['checked']=='2026-12-26'
+ reviewed_people.add(person);reviewed_names.add(review['name']);expected_current+=current_delta;expected_vacancies+=vacancy_delta
+ for layer in ['lga','ward']:
+  for row in d[layer]:
+   if row['id'] not in areas:continue
+   assert not any(x['name']==name for x in row['members'])
+   assert any(x['status']=='vacant' and x.get('sourceUrl')==url for x in row['roster'])
+   assert any(x.get('sourceId')==review['sourceId'] and any(y['name']==name for y in x['previousRoster']) for x in row['representationHistory'])
+assert len(d['ward'])==467 and sum(len(r['members']) for r in d['lga'])==expected_current
+assert sum(x['status']=='vacant' for r in d['lga'] for x in r['roster'])==expected_vacancies
 verified_replacements={'vic-ward-3030220200423':'Nicola Rooks','vic-ward-3250720240215':'David Thorpe','vic-ward-3520320240215':'Christine Leahy','vic-ward-3370620240215':'Rob Moffatt','vic-ward-3350820200709':'Nikki Kaur','vic-ward-3750620240215':'Kim McAliney'}
 for area,name in verified_replacements.items():
  row=next(r for r in d['ward'] if r['id']==area)
@@ -31,4 +49,4 @@ for r in d['lga']:
  assert all(x['id'].startswith('vic-assembly-') for x in r['overlaps']['assembly'])
 assert all(v is None for v in d['finance']['values'].values())
 page=(R/'states/vic/map/index.html').read_text(encoding='utf-8');assert page.count('class="vic-local-record"')==554
-print('PASS: 79 municipalities, 8 unincorporated areas, 467 ward records, 646 councillors/1 vacancy; seven sourced replacements; 1975 annual population values, source hashes, financial nulls and no-JS profiles.')
+print('PASS: 79 municipalities, 8 unincorporated areas, 467 ward records, reviewed current councillor/vacancy totals; seven sourced replacements; 1975 annual population values, source hashes, financial nulls and no-JS profiles.')
