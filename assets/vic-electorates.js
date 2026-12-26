@@ -7788,11 +7788,6 @@ window.P4A_VIC_ELECTORATES = {
           "role": "Council-wide"
         },
         {
-          "name": "Jarrod James Bingham",
-          "party": "Affiliation not verified",
-          "role": "Council-wide"
-        },
-        {
           "name": "Steven Venditti Taylor",
           "party": "Affiliation not verified",
           "role": "Council-wide"
@@ -16025,11 +16020,6 @@ window.P4A_VIC_ELECTORATES = {
         },
         {
           "name": "Ally Munari",
-          "party": "Affiliation not verified",
-          "role": "Council-wide"
-        },
-        {
-          "name": "Jarrod James Bingham",
           "party": "Affiliation not verified",
           "role": "Council-wide"
         },
