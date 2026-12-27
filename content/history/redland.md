@@ -198,3 +198,9 @@ Scoped 22 December 2026 result-data review: ECQ's dataset lastUpdated 2026-12-22
 Scoped 26 December 2026 review: ECQ declares Julie Kim Talty elected Mayor of Redland in a notice dated 24 December 2026. The summary dataset lastUpdated is 25 December 2026 at 00:40:32.486340 AEST and records one declaration. Preliminary and primary each report 96,858 votes, comprising 95,377 formal and 1,481 informal, from 127,235 enrolled voters; these separate phases are not added. No candidate vote tally or council current-office transition is inferred. Earlier count snapshots, original candidate certification, polling dates and postal deadlines are preserved. ECQ's home, event and media hubs returned HTTP403; the three official result-data endpoints returned HTTP200.
 
 [Review](../../docs/releases/2026-12-26-redland-declaration.md).
+
+## 27 December 2026 - Redland mayoral result and handover
+
+ECQ declared Julie Kim Talty elected on 24 December 2026. Julie Talty received 21.73% of first preferences. After preferences, Talty received 25,288 votes and Melissa Millar received 24,227. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027. ECQ recorded 96,858 returned ballots from 127,235 enrolled voters (76.13% turnout). Checked 27 December 2026. The exact ceremony date and commencement in office remain unverified.
+
+[Sources and scope](../../docs/releases/2026-12-27-mayor-redland.md).

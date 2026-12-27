@@ -10,7 +10,7 @@
   "stateType": "State",
   "researchRun": "2026-11-01",
   "researchTimezone": "Australia/Brisbane",
-  "researchStatus": "Focused Tablelands review 13 November: ECQ declared Greg English elected in Division 1. Council confirms he took office on 11 November. Postal completion closed 31 October at 6 pm AEST and receipt closed 10 November at 5 pm AEST. Redland update on 13 December 2026. Voting closed on 12 December. ECQ is counting first preferences. ECQ must receive completed postal votes by 5 pm AEST on Tuesday 22 December 2026. Parliament composition and Townsville records retain their 23 October checks; historical Stafford percentages retain their July check. Other council/federal coverage remains partial.",
+  "researchStatus": "Focused Tablelands review 13 November: ECQ declared Greg English elected in Division 1. Council confirms he took office on 11 November. Postal completion closed 31 October at 6 pm AEST and receipt closed 10 November at 5 pm AEST. Redland update on 27 December 2026. ECQ declared Julie Talty elected on 24 December. Council lists her as Mayor-elect pending the January 2027 ceremony. Parliament composition and Townsville records retain their 23 October checks; historical Stafford percentages retain their July check. Other council/federal coverage remains partial.",
   "government": {
     "leaderTitle": "Premier",
     "leader": "David Crisafulli",
@@ -85,8 +85,8 @@
       "kind": "Council by-election",
       "scope": "local-government",
       "status": "Declared: Julie Kim Talty elected Mayor, 24 December 2026",
-      "note": "ECQ declared Julie Kim Talty elected Mayor of Redland on 24 December 2026. Checked 26 December. Both separate count phases show 96,858 votes and 76.13% counted; they are not added. A council current-office transition has not been independently verified.",
-      "source": "https://results.elections.qld.gov.au/",
+      "note": "ECQ declared Julie Kim Talty elected on 24 December 2026. Julie Talty received 21.73% of first preferences. After preferences, Talty received 25,288 votes and Melissa Millar received 24,227. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027. ECQ recorded 96,858 returned ballots from 127,235 enrolled voters (76.13% turnout). Checked 27 December 2026. The exact ceremony date and commencement in office remain unverified.",
+      "source": "https://www.ecq.qld.gov.au/media/2026-media-statements",
       "nominationDeadline": null,
       "timingStatus": "confirmed",
       "dayMetrics": {
@@ -214,6 +214,14 @@
     {
       "label": "ECQ Redland declaration checked 26 December 2026",
       "url": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json"
+    },
+    {
+      "label": "ECQ, Redland mayoral by-election declaration, 24 December 2026",
+      "url": "https://www.ecq.qld.gov.au/media/2026-media-statements"
+    },
+    {
+      "label": "Council, New Mayor declared for Redlands Coast, 24 December 2026",
+      "url": "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/"
     }
   ],
   "previousResearchRun": "2026-10-23",

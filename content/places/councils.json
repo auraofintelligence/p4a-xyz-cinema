@@ -10200,6 +10200,56 @@
       "rawFile": "content/places/sources/bathurst-retained23-leadership-20261226-2026-12-26.json",
       "sha256": "b4367d374ed5777ed09d49b3a8287aad7c6b305942597863baecfd5f2d144bbb",
       "bytes": 3488
+    },
+    {
+      "id": "election-review-redland-mayor-elect-20261227",
+      "title": "ECQ, Redland mayoral by-election declaration, 24 December 2026",
+      "url": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+      "checked": "2026-12-27",
+      "licence": "Original source rights retained. Only attributed facts are reproduced.",
+      "rawFile": "content/places/sources/redland-mayor-elect-20261227.json",
+      "sha256": "952492fcc16425b8ffc12a235e0bd0450a300835224ec3bbe3d8879adbd64112",
+      "bytes": 2916
+    },
+    {
+      "id": "election-review-redland-mayor-elect-20261227-2",
+      "title": "Council, New Mayor declared for Redlands Coast, 24 December 2026",
+      "url": "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+      "checked": "2026-12-27",
+      "licence": "Original source rights retained. Only attributed facts are reproduced.",
+      "rawFile": "content/places/sources/redland-mayor-elect-20261227.json",
+      "sha256": "952492fcc16425b8ffc12a235e0bd0450a300835224ec3bbe3d8879adbd64112",
+      "bytes": 2916
+    },
+    {
+      "id": "election-review-redland-mayor-elect-20261227-3",
+      "title": "Council, mayoral by-election questions and answers",
+      "url": "https://www.redland.qld.gov.au/News-events-and-have-your-say/Council-news/Your-questions-answered/Your-questions-answered-Redland-City-Council-Mayoral-by-election",
+      "checked": "2026-12-27",
+      "licence": "Original source rights retained. Only attributed facts are reproduced.",
+      "rawFile": "content/places/sources/redland-mayor-elect-20261227.json",
+      "sha256": "952492fcc16425b8ffc12a235e0bd0450a300835224ec3bbe3d8879adbd64112",
+      "bytes": 2916
+    },
+    {
+      "id": "election-review-redland-mayor-elect-20261227-4",
+      "title": "Council, Redland mayoral by-election result",
+      "url": "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Redland-City-Council-Mayoral-By-Election",
+      "checked": "2026-12-27",
+      "licence": "Original source rights retained. Only attributed facts are reproduced.",
+      "rawFile": "content/places/sources/redland-mayor-elect-20261227.json",
+      "sha256": "952492fcc16425b8ffc12a235e0bd0450a300835224ec3bbe3d8879adbd64112",
+      "bytes": 2916
+    },
+    {
+      "id": "election-review-redland-mayor-elect-20261227-5",
+      "title": "Council profile of Mayor-elect Julie Talty",
+      "url": "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Mayor-and-councillor-profiles/Division-6-Mt-Cotton-Redland-Bay",
+      "checked": "2026-12-27",
+      "licence": "Original source rights retained. Only attributed facts are reproduced.",
+      "rawFile": "content/places/sources/redland-mayor-elect-20261227.json",
+      "sha256": "952492fcc16425b8ffc12a235e0bd0450a300835224ec3bbe3d8879adbd64112",
+      "bytes": 2916
     }
   ],
   "layers": [
@@ -29378,18 +29428,23 @@
         "election-review-redland-results-data-20261216",
         "election-review-redland-results-data-20261218",
         "election-review-redland-results-data-20261222",
-        "election-review-redland-declaration-20261226"
+        "election-review-redland-declaration-20261226",
+        "election-review-redland-mayor-elect-20261227",
+        "election-review-redland-mayor-elect-20261227-2",
+        "election-review-redland-mayor-elect-20261227-3",
+        "election-review-redland-mayor-elect-20261227-4",
+        "election-review-redland-mayor-elect-20261227-5"
       ],
       "boundaryEdition": "Current Queensland administrative local-government boundary service snapshot, retrieved 17 October 2026",
       "representatives": [
         {
           "name": "Julie Talty",
-          "role": "Acting Mayor",
-          "profileUrl": "https://www.redlandscoasttoday.com.au/2026/10/council-confirms-mayoral-vacancy-following-resignation/",
-          "profileType": "official council vacancy and acting arrangement notice",
-          "sourceId": "election-review-redland-20261030",
-          "checked": "2026-10-30",
-          "status": "Acting Mayor; mayoral office vacant following resignation received 28 October 2026"
+          "role": "Mayor-elect",
+          "profileUrl": "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Mayor-and-councillor-profiles/Division-6-Mt-Cotton-Redland-Bay",
+          "profileType": "official council profile",
+          "sourceId": "election-review-redland-mayor-elect-20261227-5",
+          "checked": "2026-12-27",
+          "status": "Declaration of Office planned for early January 2027"
         }
       ],
       "elections": [
@@ -30270,6 +30325,28 @@
             "sourceId": "election-review-redland-declaration-20261226",
             "sourceUrl": "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
             "currentOfficeTransitionVerified": false
+          },
+          "preferenceReview": {
+            "checked": "2026-12-27",
+            "sourceId": "election-review-redland-mayor-elect-20261227",
+            "sourceUrl": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+            "published": "2026-12-24",
+            "eventId": "redland-mayoral-vacancy-2026-10-28",
+            "firstPreferencePercent": {
+              "Julie Talty": 21.73
+            },
+            "votesAfterDistribution": {
+              "Julie Talty": 25288,
+              "Melissa Millar": 24227
+            },
+            "turnoutPercent": 76.13,
+            "ballotsReturned": 96858,
+            "enrolled": 127235,
+            "officeStatus": "Mayor-elect",
+            "councilUrl": "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+            "ceremonyExpected": "early January 2027",
+            "swornInDate": null,
+            "summary": "Julie Talty received 21.73% of first preferences. After preferences, Talty received 25,288 votes and Melissa Millar received 24,227. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027. ECQ recorded 96,858 returned ballots from 127,235 enrolled voters (76.13% turnout)."
           }
         }
       ],
@@ -30282,7 +30359,7 @@
         "Official council website independently published in the Queensland Government directory, checked 17 October 2026.",
         "This source supplies the published mayor independently of2024 election results. Complete current councillor rosters and individual biographies remain unpopulated except where separately sourced. The page-wide16 October 2026 update is not an individual office-commencement date."
       ],
-      "representationReview": "Redland City Council received Jos Mitchell’s resignation on 28 October 2026. Julie Talty is Acting Mayor during the vacancy. Voting closed on 12 December. ECQ is counting first preferences."
+      "representationReview": "Council received Jos Mitchell’s resignation on 28 October 2026. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027."
     },
     {
       "id": "qld-council-6300",

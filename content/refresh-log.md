@@ -1277,3 +1277,9 @@ Implemented 26 December 2026 from retained official Bathurst evidence last verif
 10 source revisions are recorded after 390 successful source publication commands, 11 focused regression executions recorded in saved build logs, 0 separately recorded full-site QA command attempts and 10 exact-parent punctuation comparisons (20 actual QA executions), three exact-commit workflows per source and native delivery verification. The 129 prior publication records remain unchanged. The metadata deployment is self-excluded; native delivery does not establish browser acceptance.
 
 [Daily review](../docs/releases/2026-12-26-daily-election-review.md) | [Normalized sources](places/sources/election-review-2026-12-26.json).
+
+## 27 December 2026 - Redland mayoral result and handover
+
+ECQ declared Julie Kim Talty elected on 24 December 2026. Julie Talty received 21.73% of first preferences. After preferences, Talty received 25,288 votes and Melissa Millar received 24,227. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027. ECQ recorded 96,858 returned ballots from 127,235 enrolled voters (76.13% turnout). Checked 27 December 2026. The exact ceremony date and commencement in office remain unverified.
+
+[Sources and scope](../docs/releases/2026-12-27-mayor-redland.md).

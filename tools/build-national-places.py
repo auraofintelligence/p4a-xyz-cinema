@@ -299,6 +299,10 @@ def elections_section(page, place):
         timetable_note = '<p class="civic-note">'+esc(timetable_summary)+'</p>' if timetable_summary else ''
         result_summary = (event.get('resultDataReview') or {}).get('summary')
         result_note = '<p class="civic-note">'+esc(result_summary)+'</p>' if result_summary else ''
+        preferences = event.get('preferenceReview')
+        if preferences:
+            result_note = ('<p class="civic-note">' + esc(preferences['summary']) + ' '
+                           + link(page, preferences['sourceUrl'], 'ECQ preference totals') + '</p>')
         sections.append(f'<article class="civic-panel civic-event" id="event-{slug(event.get("id",str(index)))}"><h3>{esc(label)}</h3><p>{esc(status)} · {esc(event.get("kind","election"))}</p>{clock}<p>{"<time datetime=" + chr(34) + esc(date) + chr(34) + ">" + esc(date) + "</time> · " if date else ""}{esc(basis)}</p>{indicative_note}<p class="civic-note">{esc(zone)} · {time_note} The clock does not refresh results or declare a winner. {esc(event.get("boundaryEdition", ""))}</p><p>{source_link}</p>{timetable_note}{result_note}{table}</article>')
     if not sections:
         sections.append('<p>No verified election/timetable record is populated here yet. Use the official electoral authority and place directory; no exact future countdown has been invented.</p>')

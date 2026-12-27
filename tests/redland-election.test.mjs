@@ -107,7 +107,11 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
       assert.ok(html.includes('Julie Kim Talty declared elected Mayor'));
       assert.ok(html.includes('24 December 2026'));
       assert.ok(!html.includes('It will declare the result once the outcome is certain.'));
-      assert.ok(html.includes('Council current-office records have not been independently reverified here.'));
+      assert.equal(data.byElection.resultDeclaration.currentOfficeTransitionVerified, false);
+      assert.ok(html.includes('Mayor-elect'));
+      assert.ok(html.includes('21.73% of first preferences'));
+      assert.ok(html.includes('25,288 votes and Melissa Millar received 24,227'));
+      assert.ok(html.includes('early January 2027'));
     } else assert.ok(html.includes('Counting is underway'));
     const count = data.byElection.counting;
     const available = Number(count.availableOnElectionNightApprox).toLocaleString('en-AU');
