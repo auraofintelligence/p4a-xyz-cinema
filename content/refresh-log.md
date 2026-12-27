@@ -1289,3 +1289,9 @@ ECQ declared Julie Kim Talty elected on 24 December 2026. Julie Talty received 2
 Julie Talty’s election as Mayor triggers a by-election for the Division 6 councillor vacancy. Only eligible Division 6 voters can take part. Council and ECQ will organise the by-election in early 2027. They have yet to announce polling and nomination dates. Checked 27 December 2026. No countdown is active.
 
 [Sources and scope](../docs/releases/2026-12-27-division6-redland.md).
+
+## 27 December 2026 - Coorow councillors and three vacancies
+
+The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.
+
+[Review](../docs/releases/2026-12-27-coorow.md).

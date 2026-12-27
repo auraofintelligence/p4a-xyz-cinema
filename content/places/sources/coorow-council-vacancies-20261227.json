@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-coorow-council-vacancies-20261227",
+  "sourceId": "election-review-coorow-council-vacancies-20261227",
+  "checked": "2026-12-27",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "0dec13a6a540a84282dc01260201b04fdbbf5ff0",
+  "placeId": "wa-council-52030",
+  "scope": "The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.",
+  "facts": {
+    "directory": [
+      {
+        "name": "Colin Hassell",
+        "role": "President",
+        "retiringYear": "2029"
+      },
+      {
+        "name": "Durwin Melbin",
+        "role": "Deputy President",
+        "retiringYear": "2029"
+      },
+      {
+        "name": "Gene Hannington",
+        "role": "Councillor",
+        "retiringYear": "2029"
+      },
+      {
+        "name": "Dirk Gericke",
+        "role": "Councillor",
+        "retiringYear": "2027"
+      }
+    ],
+    "vacancies": 3,
+    "electionId": "wa-council-52030-extraordinary-2027-03-18",
+    "poll": "2027-03-18",
+    "deputySelectionDate": "2026-10-21",
+    "limits": "The Shire reported three resignations after its September meeting. Its notice does not name the three members or give their resignation dates. The March 2026 WALGA directory is retained as a historical snapshot. No role commencement, oath or replacement is inferred."
+  },
+  "sources": [
+    {
+      "url": "https://coorow.wa.gov.au/council-and-staff/councillors/",
+      "sha256": "5476911b70520595e92731f8b2ffe19863f4178f04d801c796236a5d27c56229",
+      "checked": "2026-12-27",
+      "published": null,
+      "status": 200,
+      "method": "Direct public HTTPS read",
+      "supports": "Four current councillors, their roles and listed retirement years."
+    },
+    {
+      "url": "https://coorow.wa.gov.au/september-council-meeting-updates/",
+      "sha256": "9ee6152e3960dc20d27149b3728f40f08f6eaf1e971859f0f7cf6870b7d1787e",
+      "checked": "2026-12-27",
+      "published": "2026-09-25",
+      "status": 200,
+      "method": "Direct public HTTPS read",
+      "supports": "Colin Hassell elected Shire President. Three elected members, including the then deputy, tendered resignations after the September ordinary meeting."
+    },
+    {
+      "url": "https://coorow.wa.gov.au/october-2026-council-meeting-update/",
+      "sha256": "3e9a4524adc34dee85656e88c5ef9f728b992806b57148b33b8c7ea925f053af",
+      "checked": "2026-12-27",
+      "published": "2026-10-27",
+      "status": 200,
+      "method": "Direct public HTTPS read",
+      "supports": "Durwin Melbin elected Deputy Shire President at the ordinary meeting on 21 October 2026."
+    },
+    {
+      "url": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+      "sha256": "5ec2c7c16c1dc4095fe2c5780be786541e761d2580cdd8f38fc9206a56c52cfa",
+      "checked": "2026-12-27",
+      "published": null,
+      "status": 200,
+      "method": "Direct public HTTPS read",
+      "supports": "Coorow is among the extraordinary elections on 18 March 2027."
+    },
+    {
+      "url": "https://eis.waec.wa.gov.au/api/localElections/council/Coorow/4022de10-d15d-4266-92ae-f785d99f7a1e",
+      "sha256": "474feaa6172b261d7e63706eb58a021803008540da4d0befa49d5221bb3235ba",
+      "checked": "2026-12-27",
+      "published": null,
+      "status": 200,
+      "method": "Direct public HTTPS read",
+      "supports": "Three Coorow councillor vacancies. The count has not started. A candidate count of zero before nominations open is not a final roster."
+    }
+  ],
+  "rights": "Official source rights retained. Only public names, roles, retirement years and election facts are recorded.",
+  "delivery": "Source review only. Publication and browser checks are separate."
+}

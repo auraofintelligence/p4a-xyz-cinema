@@ -369,3 +369,9 @@ Scoped 22 December 2026 WAEC official event review adds roll and nomination clos
 Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub confirms nominations open on 26 January 2027 for Ashburton Onslow Ward, Coorow and Bridgetown-Greenbushes. The published opening is a calendar date only; no hour, timezone or offset is printed. Existing 18 March election dates, roll and nomination-closing fields, candidates and current representatives retain their original checks. No new offset-bearing clock is created.
 
 [Review](../../docs/releases/2026-12-26-wa-march-nominations-open-20261226.md).
+
+## 27 December 2026 - Coorow councillors and three vacancies
+
+The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.
+
+[Review](../../docs/releases/2026-12-27-coorow.md).
