@@ -231,12 +231,24 @@ def render(page, election, link):
         postal_followup = 'This deadline is preserved as election history.' if declaration else 'If you completed your ballot by the voting deadline and still have it, ECQ asks you to post it as soon as possible.'
         vacancy_copy = "Council's October notice named Julie Talty as Acting Mayor during the vacancy." if declaration else 'Julie Talty is Acting Mayor during the vacancy.'
         review_date = (preferences or declaration or count)['checked']
+        division_notice = ''
+        division = election.get('division6ByElection')
+        if division:
+            review = division['timetableReview']
+            division_notice = (
+                '<article class="local-card" id="division-6-election"><h3>' + escape(division['label']) + '</h3>'
+                + '<p>' + escape(review['summary']) + '</p><p>'
+                + link(page, 'states/qld/councils/redland/divisions/6/index.html#public-records', 'Division 6 vacancy')
+                + ' · ' + link(page, review['sourceUrl'], 'Who can vote') + ' · '
+                + link(page, division['sourceUrl'], 'ECQ announcement') + '</p></article>'
+            )
         intro = f'''
 <section class="local-panel accent" id="redland-mayoral-update" aria-labelledby="election-title">
 <p class="local-kicker">Redland City · Mayoral by-election · Checked {date.fromisoformat(review_date):%d %B %Y}</p>
 <h2 id="election-title">{election_heading}</h2>
 <p>{election_intro}</p><p>Voting closed at 6 pm AEST on <time datetime="{escape(bye['date'])}">12 December 2026</time>.</p>
 <p class="local-related">{link(page, count['resultsUrl'], 'View ECQ results' if declaration else 'Follow the ECQ count')}{link(page, '#redland-current-candidates', 'See the candidates')}</p>
+{division_notice}
 <div class="local-grid two">
 {count_card}
 <article class="local-card"><h3>Postal votes</h3><p>{postal_instruction} <strong><time datetime="{receipt.isoformat()}" style="white-space: normal; overflow-wrap: anywhere">{receipt_label}</time></strong>. {postal_followup}</p>{postal_support}</article>

@@ -124,7 +124,10 @@ def initial():
     for d in rd['divisions']:
         number=d['id'];f=next(f for f in redfeatures if int(re.search(r'\d+',f['properties']['elect_div']).group())==number)
         person=d['representative'];pid='qld-redland-division-'+str(number)
-        data['places'].append({'id':pid,'name':d['label'],'slug':'division-'+str(number),'jurisdiction':'qld','kind':'ward','parentId':'qld-council-6250','layerId':'council-redland-divisions','featureId':str(f['properties']['objectid']),'officialUrl':person['url'],'sources':[sid,rsid],'boundaryEdition':rs['boundaryEdition'],'representatives':[{'name':person['name'],'role':person['role'],'profileUrl':person['url'],'sourceId':rsid,'checked':person['checked']}],'elections':election('qld',pid),'coverageNotes':['Original Redland division and published councillor listing retained. Previous contestants require ECQ result reconciliation.']})
+        historical = person.get('current') is False
+        note = (d['vacancy']['status'] if historical else
+                'Original Redland division and published councillor listing retained. Previous contestants require ECQ result reconciliation.')
+        data['places'].append({'id':pid,'name':d['label'],'slug':'division-'+str(number),'jurisdiction':'qld','kind':'ward','parentId':'qld-council-6250','layerId':'council-redland-divisions','featureId':str(f['properties']['objectid']),'officialUrl':person['url'],'sources':[sid,rsid],'boundaryEdition':rs['boundaryEdition'],'representatives':[] if historical else [{'name':person['name'],'role':person['role'],'profileUrl':person['url'],'sourceId':rsid,'checked':person['checked']}],'elections':election('qld',pid),'coverageNotes':[note]})
     if not OUT.exists():save()
 
 def retained_national():

@@ -61,8 +61,8 @@ def _default_shell():
     return module.shell
 
 
-def build_pages(shell_fn=None):
-    """Write and return ten {relative_path: HTML} division overview pages.
+def build_pages(shell_fn=None, *, only_division=None, write=True):
+    """Return division overviews, optionally limiting the selection or skipping writes.
 
     ``shell_fn`` has the existing build-redland.py shell signature. Returning
     the outputs also lets the main generator include them in its own checks.
@@ -73,6 +73,10 @@ def build_pages(shell_fn=None):
     divisions = data["divisions"]
     if sorted(item["id"] for item in divisions) != list(range(1, 11)):
         raise ValueError("The reviewed Redland division directory must contain exactly divisions 1–10.")
+    if only_division is not None:
+        divisions = [row for row in divisions if row["id"] == only_division]
+        if not divisions:
+            raise ValueError("Unknown Redland division")
     outputs = {}
 
     for division in divisions:
@@ -81,8 +85,29 @@ def build_pages(shell_fn=None):
         page = BASE + f"divisions/{number}/index.html"
         selected_map = BASE + f"divisions/index.html?division={number}#redland-division-map"
         representative = division["representative"]
-        councillor = representative["role"] + " " + representative["name"]
-        role_note = (f'<p class="local-source">Acting mayoral arrangement checked {_escape(representative["roleChecked"])}. {_link(page, representative["roleSource"], "Official council vacancy notice")}</p>' if representative.get("roleSource") else "")
+        vacancy = division.get("vacancy")
+        if vacancy:
+            if representative.get("current") is not False:
+                raise ValueError("A vacant seat must mark the previous listing as historical")
+            people_path = "Check the councillor vacancy, who can vote and what happens next."
+            links = " · ".join(_link(page, source["url"], source["title"]) for source in vacancy["sources"])
+            checked = _escape(vacancy["checked"])
+            public_record = f"""
+<h2>{_escape(vacancy['status'])}</h2>
+<p>{_escape(vacancy['reason'])}</p>
+<p>{_escape(vacancy['process'])}</p>
+<p class="local-source">Vacancy checked <time datetime="{checked}">{checked}</time>. {links}</p>"""
+        else:
+            if representative.get("current") is False:
+                raise ValueError("A historical listing cannot be displayed as a current councillor")
+            people_path = "Find the listed divisional councillor, official records and the decision behind a claim."
+            councillor = representative["role"] + " " + representative["name"]
+            role_note = (f'<p class="local-source">Acting mayoral arrangement checked {_escape(representative["roleChecked"])}. {_link(page, representative["roleSource"], "Official council vacancy notice")}</p>' if representative.get("roleSource") else "")
+            public_record = f'''{role_note}
+<h2>{_escape(councillor)}</h2>
+<p>Council lists this representative for {_escape(label)}. Read the official profile for contact routes, published background, interests and newsletters where provided. A representative profile is one source; a particular decision still needs its own record.</p>
+<p>{_link(page, representative['url'], 'Open the official councillor profile', 'local-button')} {_link(page, data['sources'][0]['url'], 'Check the full current directory', 'local-button')}</p>
+<p class="local-source">Source: {_link(page, data['sources'][0]['url'], data['sources'][0]['title'])}. Published listing checked <time datetime="2026-10-17">17 October 2026</time>. Roles and links need another check when conditions change.</p>'''
         body = f'''<section class="local-panel accent" aria-labelledby="selected-place">
 <p class="local-kicker">Your selected division</p>
 <h2 id="selected-place">{_escape(division['localities'])}</h2>
@@ -94,7 +119,7 @@ def build_pages(shell_fn=None):
 <p class="local-kicker">A few useful paths</p><h2 id="division-paths">What would you like to follow?</h2>
 <div class="local-grid two">
 {_card(page, '01', 'An everyday question', 'A broken path, a caring role, a journey or an idea. Bring the place and lived experience together, then follow the evidence.', '#local-questions', 'Bring your own question')}
-{_card(page, '02', 'People and decisions', 'Find the listed divisional councillor, official records and the decision behind a claim.', '#public-records', 'Inspect the public trail')}
+{_card(page, '02', 'People and decisions', people_path, '#public-records', 'Inspect the public trail')}
 {_card(page, '03', 'A connected system', 'Link a local observation to civic twins, legal sources, chosen contribution and broader possibilities.', BASE + 'possibilities/index.html', 'Connect the local and the wider system')}
 {_card(page, '04', 'Maps and statistics', 'Keep the boundary, source period and measure together. See what is known and what still needs a matched division-level source.', '#division-data', 'Check the data and its limits')}
 </div></section>
@@ -102,11 +127,7 @@ def build_pages(shell_fn=None):
 <p>Bring your own observation, question or correction. Keep the location, date and supporting evidence together; a proposed system is not evidence of a local complaint or community support.</p>
 <p>{_link(page, BASE + 'explore/index.html', 'Explore connected systems and public evidence')} · {_link(page, BASE + 'action/index.html', 'Prepare your own observation, correction or offer')}</p>
 </section>
-<section class="local-section" id="public-records"><p class="local-kicker">Public representative and evidence</p>{role_note}
-<h2>{_escape(councillor)}</h2>
-<p>Council lists this representative for {_escape(label)}. Read the official profile for contact routes, published background, interests and newsletters where provided. A representative profile is one source; a particular decision still needs its own record.</p>
-<p>{_link(page, representative['url'], 'Open the official councillor profile', 'local-button')} {_link(page, data['sources'][0]['url'], 'Check the full current directory', 'local-button')}</p>
-<p class="local-source">Source: {_link(page, data['sources'][0]['url'], data['sources'][0]['title'])}. Published listing checked <time datetime="2026-10-17">17 October 2026</time>. Roles and links need another check when conditions change.</p>
+<section class="local-section" id="public-records"><p class="local-kicker">Public representative and evidence</p>{public_record}
 <div class="local-grid two">
 {_card(page, 'The decision', 'What happened, and who voted?', 'Follow the agenda item, minute, motion and recorded vote where available. A speech or newsletter can add context; it cannot replace the formal decision record.', data['sources'][2]['url'], 'Open official council meeting records')}
 {_card(page, 'The explanation', 'What is the evidence for why?', 'Link an explicit public explanation when one exists. Label a plausible interpretation as an interpretation, preserve other explanations and leave motive unknown where evidence is missing.', BASE + 'candidates/index.html', 'Follow the people and evidence pathway')}
@@ -145,12 +166,13 @@ def build_pages(shell_fn=None):
         # These pages were first created today; do not inherit the earlier
         # council page's first-build date as their own creation date.
         rendered = rendered.replace('Started 16 October · Updated ', 'Added 17 October · Reviewed ')
-        output = ROOT / page
-        output.parent.mkdir(parents=True, exist_ok=True)
-        output.write_text(rendered + '\n', encoding='utf-8')
+        if write:
+            output = ROOT / page
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(rendered + '\n', encoding='utf-8', newline='\n')
         outputs[page] = rendered
 
-    print(f"Generated {len(outputs)} Redland division pages. Representative listings checked 2026-10-17; division statistics remain unfilled.")
+    print(f"Generated {len(outputs)} Redland division pages. See each page for its source dates.")
     return outputs
 
 

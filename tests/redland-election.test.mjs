@@ -141,3 +141,23 @@ test('official deadline, exact AEST expiry and certified-candidate link stay dis
     assert.ok(!html.includes('nomination-deadline panel remains inactive'));
   }
 });
+
+test('Division 6 is a separate vote with its own schedule', async () => {
+  const {readFile} = await import('node:fs/promises');
+  const read = path => readFile(new URL('../' + path, import.meta.url), 'utf8');
+  const {division6ByElection: division, byElection: mayor} = JSON.parse(await read('content/local/redland-election.json'));
+  assert.equal(division.triggerEventId, mayor.id);
+  assert.notEqual(division.id, mayor.id);
+  assert.equal(division.timezone, 'Australia/Brisbane');
+  if (division.timingStatus === 'awaiting-confirmation') {
+    assert.equal(division.date, null);
+    assert.equal(division.dateTime, undefined);
+    for (const path of ['index.html', 'candidates/index.html']) {
+      const html = await read('states/qld/councils/redland/' + path);
+      const notice = html.split('id="division-6-election">')[1].split('</article>')[0];
+      assert.ok(notice.includes(division.label));
+      assert.ok(notice.includes('Only eligible Division 6 voters'));
+      assert.doesNotMatch(notice, /data-countdown|data-redland-milestone/);
+    }
+  }
+});

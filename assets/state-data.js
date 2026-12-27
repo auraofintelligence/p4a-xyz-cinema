@@ -1038,6 +1038,24 @@ window.P4A_STATE_DATA = [
         "timezone": "Australia/Brisbane",
         "datePrecision": "day",
         "nominationsOpen": "2026-11-10"
+      },
+      {
+        "label": "Redland City Division 6 by-election",
+        "date": null,
+        "kind": "Council by-election",
+        "scope": "local-government",
+        "status": "By-election required. Polling date pending.",
+        "note": "Julie Talty’s election as Mayor triggers a by-election for the Division 6 councillor vacancy. Only eligible Division 6 voters can take part. Council and ECQ will organise the by-election in early 2027. They have yet to announce polling and nomination dates. Checked 27 December 2026. No countdown is active.",
+        "source": "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "dayMetrics": {
+          "displayDaysUntil": true,
+          "displayDaysSince": false,
+          "archiveDaysSince": true,
+          "cycleKey": "qld-redland-division-6-by-election-20261224",
+          "archiveNote": "Keep this event separate from the mayoral election and the ordinary council cycle."
+        },
+        "timezone": "Australia/Brisbane",
+        "timingStatus": "awaiting-confirmation"
       }
     ],
     "chambers": [
@@ -1161,6 +1179,10 @@ window.P4A_STATE_DATA = [
       {
         "label": "Council, New Mayor declared for Redlands Coast, 24 December 2026",
         "url": "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/"
+      },
+      {
+        "label": "Council guidance on the Division 6 by-election",
+        "url": "https://www.redland.qld.gov.au/News-events-and-have-your-say/Council-news/Your-questions-answered/Your-questions-answered-Redland-City-Council-Mayoral-by-election"
       }
     ],
     "previousResearchRun": "2026-10-23",
