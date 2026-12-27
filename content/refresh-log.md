@@ -1295,3 +1295,7 @@ Julie Talty’s election as Mayor triggers a by-election for the Division 6 coun
 The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.
 
 [Review](../docs/releases/2026-12-27-coorow.md).
+
+## 27 December 2026 - National election review
+
+Three source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-27-daily-election-review.md).

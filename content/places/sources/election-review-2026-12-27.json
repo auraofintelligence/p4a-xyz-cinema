@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-27",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Nine commissions and selected vacancy, role and election notice checks. Reader coverage and direct access differ.",
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "sourceUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/Elections/supplementary_by_elections/",
+        "https://www.aec.gov.au/media/media-releases.htm",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Senate_composition",
+        "https://www.aph.gov.au/Senators_and_Members/Members/House_of_Representatives_Seating_Plan"
+      ],
+      "findings": [
+        "The AEC homepage, by-election table and release index matched the 26 December responses byte for byte. No additional poll identified."
+      ],
+      "gaps": [
+        "Parliamentary membership checks returned HTTP 403."
+      ]
+    },
+    {
+      "jurisdiction": "nsw",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "https://www.kempsey.nsw.gov.au/Home",
+        "https://elections.nsw.gov.au/service-maintenance-schedule",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/voting-is-compulsory-by-elections-city-of-coffs-harbour-hunters-hill-councils",
+        "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"
+      ],
+      "findings": [
+        "Kempsey remains a six-candidate contest on 16 January 2027. The early voting period excludes Sunday 10 January. Moree postal applications are scheduled to open 29 December. Coffs Harbour and Hunter’s Hill retain the specific postal receipt deadline of 6 pm on 29 December."
+      ],
+      "gaps": [
+        "Direct event and result reads returned HTTP 403. Official reader copies support the dates. Holiday service limitations and earlier conflicting general banner remain relevant. No fresh counts inferred."
+      ]
+    },
+    {
+      "jurisdiction": "vic",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+      ],
+      "findings": [
+        "VEC still lists the 18 January countbacks, the Baird ballot and the previously reported state results. No new elections or replacements verified in these checks."
+      ],
+      "gaps": [
+        "Countback schedules do not identify the successful candidates."
+      ]
+    },
+    {
+      "jurisdiction": "qld",
+      "sourceUrls": [
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors",
+        "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+        "https://www.redland.qld.gov.au/News-events-and-have-your-say/Council-news/Your-questions-answered/Your-questions-answered-Redland-City-Council-Mayoral-by-election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Redland-City-Council-Mayoral-By-Election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Mayor-and-councillor-profiles/Division-6-Mt-Cotton-Redland-Bay",
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election"
+      ],
+      "findings": [
+        "The ECQ declaration statement and council notices confirm preference totals, Mayor-elect status and the separate Division 6 by-election. Only eligible Division 6 electors can vote. Council plans the swearing-in for early January 2027."
+      ],
+      "gaps": [
+        "Direct ECQ and generic roster requests returned HTTP 403. Readable official notices supplied the new facts. No exact ceremony, nomination or Division 6 poll dates verified."
+      ]
+    },
+    {
+      "jurisdiction": "wa",
+      "sourceUrls": [
+        "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Bridgetown-Greenbushes/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Ashburton/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Coorow/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://coorow.wa.gov.au/council-and-staff/councillors/",
+        "https://coorow.wa.gov.au/september-council-meeting-updates/",
+        "https://coorow.wa.gov.au/october-2026-council-meeting-update/"
+      ],
+      "findings": [
+        "Gingin’s 17 November resolution leaves the vacancy open until the 16 October 2027 ordinary election. The Bridgetown-Greenbushes postal poll remains 18 March. Onslow and Coorow share that date. WAEC retains 20 January rolls, 26 January nominations opening and 2 February nominations closing. The Shire lists four current members in Coorow, where three seats are to be filled."
+      ],
+      "gaps": [
+        "Bridgetown-Greenbushes retains the previously noted October date discrepancy. No final March ballot inferred. Ashburton council homepage unavailable."
+      ]
+    },
+    {
+      "jurisdiction": "sa",
+      "sourceUrls": [
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election",
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+        "https://www.councilelections.sa.gov.au/about/key-dates"
+      ],
+      "findings": [
+        "The published council timetable retains 4 January for roll closure, 26 January to noon 9 February for nominations and 7 April for the close of voting."
+      ],
+      "gaps": [
+        "The separate key dates portal returned HTTP 403. The published notices do not establish final nominees."
+      ]
+    },
+    {
+      "jurisdiction": "tas",
+      "sourceUrls": [
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+      ],
+      "findings": [
+        "The official TEC vacancy page read through the public reader lists no current local government vacancies. No exact new polling date established."
+      ],
+      "gaps": [
+        "Direct TEC and council requests returned HTTP 403. The Derwent Valley roster could not be independently refreshed."
+      ]
+    },
+    {
+      "jurisdiction": "act",
+      "sourceUrls": [
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+        "https://www.parliament.act.gov.au/members/current"
+      ],
+      "findings": [
+        "The Assembly retains the earlier Rattenbury to Vassarotti countback. A change in Peter Cain’s affiliation on 28 November did not create a vacancy. Current party composition needs separate review."
+      ],
+      "gaps": [
+        "Direct commission and Assembly requests returned HTTP 403. Official reader copies supplied the updates. Further redistribution dates remain pending."
+      ]
+    },
+    {
+      "jurisdiction": "nt",
+      "sourceUrls": [
+        "https://ntec.nt.gov.au/",
+        "https://palmerston.nt.gov.au/your-council/elected-members",
+        "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+        "https://www.victoriadaly.nt.gov.au/elected-members/",
+        "https://territorystories.nt.gov.au/10070/1058493/0",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+        "https://palmerston.nt.gov.au/your-council/local-elections"
+      ],
+      "findings": [
+        "Palmerston retains the November resignation and the same seven listed members. No new election timetable verified. The earlier Milngin declaration remains separate from taking office."
+      ],
+      "gaps": [
+        "NTEC direct requests returned HTTP 403. Some reader pages predate the declaration. The Victoria Daly directory did not complete TLS."
+      ]
+    }
+  ],
+  "verifiedReleases": [
+    {
+      "release": "redland-mayor-elect-20261227",
+      "commit": "45efe65882d87bb01216b67fc2b5a9faee46a076",
+      "verifiedAt": "2026-12-27T07:38:00.811899+00:00",
+      "changedPaths": 30,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52075678682",
+      "review": "ECQ declared Julie Kim Talty elected on 24 December 2026. Julie Talty received 21.73% of first preferences. After preferences, Talty received 25,288 votes and Melissa Millar received 24,227. Council lists Julie Talty as Mayor-elect. It plans to swear her in at a Declaration of Office ceremony in early January 2027. ECQ recorded 96,858 returned ballots from 127,235 enrolled voters (76.13% turnout). Checked 27 December 2026. The exact ceremony date and commencement in office remain unverified.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "redland-division-6-vacancy-20261227",
+      "commit": "0dec13a6a540a84282dc01260201b04fdbbf5ff0",
+      "verifiedAt": "2026-12-27T07:57:03.301916+00:00",
+      "changedPaths": 45,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52077668294",
+      "review": "Julie Talty’s election as Mayor triggers a by-election for the Division 6 councillor vacancy. Only eligible Division 6 voters can take part. Council and ECQ will organise the by-election in early 2027. They have yet to announce polling and nomination dates. Checked 27 December 2026. No countdown is active.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "coorow-council-vacancies-20261227",
+      "commit": "8c72748571265d95b3e523b052f2a762c275843f",
+      "verifiedAt": "2026-12-27T08:21:34.871076+00:00",
+      "changedPaths": 123,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52080453570",
+      "review": "The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    }
+  ]
+}
