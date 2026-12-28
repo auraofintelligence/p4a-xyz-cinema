@@ -17,7 +17,7 @@
   "coverageNotes": [
     "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
     "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
-    "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy.",
+    "Previous ward contestant histories remain incomplete. The Shire directory supplies current representation.",
     "Declared scope is this place route, visible implementation date, breadcrumbs, choices and canonical place identity/boundary pins only.",
     "This manifest does not claim a complete civic journey, current source/legal correctness, full biographies or full historical contestant coverage.",
     "Geometry, people, candidate measures and timing received only the actual checks recorded in the linked national report; their missing coverage remains explicit there.",
@@ -30,7 +30,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-10-23"
+      "2026-12-28"
     ]
   },
   "routes": [
@@ -70,14 +70,27 @@
         "parentId": "wa-council-50250",
         "layerId": "council-ward-supp-wa",
         "featureId": "wdpGRZ7DHYzK27A",
-        "officialUrl": "https://walga.asn.au/about-walga/local-government-directory",
+        "officialUrl": "https://www.ashburton.wa.gov.au/profiles/elected-members",
         "sources": [
           "council-ward-supp-geoscape-wa-native",
           "council-ward-supp-geoscape-ward-item",
-          "council-ward-supp-geoscape-lga-attributes"
+          "council-ward-supp-geoscape-lga-attributes",
+          "election-review-ashburton-onslow-postal-20261228"
         ],
         "boundaryEdition": "Digital Atlas live item August 2026; service description November 2025; checked 17 October 2026",
-        "representatives": [],
+        "representatives": [
+          {
+            "name": "Rory De Pledge",
+            "role": "Councillor",
+            "profileUrl": "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-rory-de-pledge",
+            "profileType": "official Shire profile",
+            "status": "Listed for Ashburton-Tablelands Ward",
+            "sourceId": "election-review-ashburton-onslow-postal-20261228",
+            "checked": "2026-12-28",
+            "termEndYear": "2027",
+            "wardLabel": "Ashburton-Tablelands Ward"
+          }
+        ],
         "elections": [],
         "sourceWardId": "wad3_AsLjgZ5Zbv",
         "sourceLgaId": "lga229c15cd02b0",
@@ -85,7 +98,7 @@
         "coverageNotes": [
           "Actual official published ward polygons, not a generated division of the council. Native GDA94 coordinates, original polygon parts, holes and source IDs retained without simplification or rounding.",
           "The live source item says August 2026 while the service description still says November 2025; later ward amendments need separate official reconciliation.",
-          "Current ward representative profiles and previous ward-contestant histories require separate official reconciliation; the geometry source does not establish current office or candidacy."
+          "Previous ward contestant histories remain incomplete. The Shire directory supplies current representation."
         ]
       }
     }

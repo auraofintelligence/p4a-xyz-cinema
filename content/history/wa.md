@@ -375,3 +375,9 @@ Scoped 26 December 2026 review: WAEC's official March extraordinary-election hub
 The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy President and Gene Hannington and Dirk Gericke as councillors. The Western Australian Electoral Commission lists three council vacancies for the extraordinary election on 18 March 2027.
 
 [Review](../../docs/releases/2026-12-27-coorow.md).
+
+## 28 December 2026 - Onslow Ward postal election and Ashburton roster
+
+Onslow Ward is vacant. The Returning Officer must receive postal votes by 6 pm AWST on Thursday 18 March 2027. The elected councillor’s term ends on 16 October 2027.
+
+[Review](../../docs/releases/2026-12-28-ashburton-onslow.md).

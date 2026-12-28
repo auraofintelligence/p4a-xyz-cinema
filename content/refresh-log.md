@@ -1299,3 +1299,9 @@ The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy Pr
 ## 27 December 2026 - National election review
 
 Three source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-27-daily-election-review.md).
+
+## 28 December 2026 - Onslow Ward postal election and Ashburton roster
+
+Onslow Ward is vacant. The Returning Officer must receive postal votes by 6 pm AWST on Thursday 18 March 2027. The elected councillor’s term ends on 16 October 2027.
+
+[Review](../docs/releases/2026-12-28-ashburton-onslow.md).
