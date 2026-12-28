@@ -241,7 +241,7 @@ Open `index.html` in a browser, or refresh the existing in-app browser tab.
 
 ## Licence
 
-See [LICENCE.md](LICENCE.md) for the P4A public licence covering public-interest reuse, attribution, creative works, and the current pre-party status of the movement.
+The [Strange But True Public Source Licence](LICENCE.md) covers Luke’s original work in this cinematic edition. The credit in the licence names [p4a_xyz](https://github.com/auraofintelligence/p4a_xyz), the original project. When citing the cinematic edition, include [p4a-xyz-cinema](https://github.com/auraofintelligence/p4a-xyz-cinema) alongside that credit. Third-party sources and assets retain their own terms.
 
 ---
 
