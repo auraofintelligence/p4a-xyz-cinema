@@ -488,3 +488,9 @@ Scoped 26 December 2026 Hunter's Hill Council South Ward count-guide review: the
 Implemented 26 December 2026 from retained official Bathurst evidence last verified on 23 December: Ben Fry is Mayor, Sophie Wright is Deputy Mayor and Robert Taylor is Councillor. The official 16 September 2026 minutes, resolution ORD2026-237, record the selection of Fry and Wright that day. Taylor's councillor term start is not established here. A 26 December native roster refresh returned HTTP403; these roles and source checks retain 23 December and are not claimed as freshly verified. The three earlier role objects are archived. All other representatives, their original checks and historical election records remain unchanged; no new poll, nomination, councillor vacancy or start day is inferred.
 
 [Review](../../docs/releases/2026-12-26-bathurst-retained23-leadership-20261226.md).
+
+## 28 December 2026 - Moree Plains candidate briefings
+
+Moree Plains Shire Council will explain the role of a councillor on 5 January 2027 from 6 pm to 7 pm, 7 January from 1 pm to 2 pm and 11 January from 6 pm to 7 pm. Anyone considering nomination can attend at Council Chambers, Level 1, 30 Heber St, Moree, without registering. For Microsoft Teams access, the council asks people to register their interest by email through its 23 December notice.
+
+[Review](../../docs/releases/2026-12-28-moree-plains-candidate-briefings.md).

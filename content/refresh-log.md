@@ -1305,3 +1305,9 @@ Three source releases passed checks and matched the deployed files. Cloud browse
 Onslow Ward is vacant. The Returning Officer must receive postal votes by 6 pm AWST on Thursday 18 March 2027. The elected councillor’s term ends on 16 October 2027.
 
 [Review](../docs/releases/2026-12-28-ashburton-onslow.md).
+
+## 28 December 2026 - Moree Plains candidate briefings
+
+Moree Plains Shire Council will explain the role of a councillor on 5 January 2027 from 6 pm to 7 pm, 7 January from 1 pm to 2 pm and 11 January from 6 pm to 7 pm. Anyone considering nomination can attend at Council Chambers, Level 1, 30 Heber St, Moree, without registering. For Microsoft Teams access, the council asks people to register their interest by email through its 23 December notice.
+
+[Review](../docs/releases/2026-12-28-moree-plains-candidate-briefings.md).
