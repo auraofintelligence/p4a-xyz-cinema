@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-28",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "dcbbd5ffe0c3a2c46f1ca88f1e8fb32289499a3a",
+  "eventId": "sa-2027-periodic-council-elections-postal-receipt-deadline",
+  "sourceId": "election-review-sa-council-roll-close-20261228",
+  "sourceUrl": "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+  "scope": "Enrolment for South Australian council elections closes at 5 pm on Monday 4 January 2027 for both the state and council rolls. ECSA will mail ballot packs from 11 to 17 March 2027.",
+  "facts": {
+    "rolls": [
+      "South Australian electoral roll",
+      "Council voters rolls"
+    ],
+    "rollsClose": "2027-01-04T17:00:00",
+    "nominationsOpen": "2027-01-26",
+    "nominationsClose": "2027-02-09T12:00:00",
+    "mailOutFrom": "2027-03-11",
+    "mailOutThrough": "2027-03-17",
+    "postalReceiptClose": "2027-04-07T17:00:00",
+    "jurisdictionTimezone": "Australia/Adelaide",
+    "printedOffset": null,
+    "printedTimezone": null,
+    "limits": "The notice gives local times without an offset. The mailing window describes dispatch. Individual delivery dates are unknown."
+  },
+  "factsSha256": "44c254579e9e93c32d73769122bc2390864e15423f96ac6f7c0956e1f2e931b2",
+  "sources": [
+    {
+      "url": "https://www.ecsa.sa.gov.au/lg-news/notices-03122026",
+      "checked": "2026-12-28",
+      "published": "2026-12-03",
+      "method": "Official notice read through the public web reader",
+      "supports": "Enrolment closes at 5 pm on 4 January 2027."
+    },
+    {
+      "url": "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+      "checked": "2026-12-28",
+      "status": 200,
+      "method": "Direct public HTTPS and official page through the web reader",
+      "observedAt": "2026-12-28T07:04:28.244405+00:00",
+      "bytes": 46073,
+      "sha256": "690cb2c9058eba7414fcfcceaedd6a89f987689f971248fb48c80d6eaa669ae7",
+      "supports": "Both rolls, nominations, ballot dispatch from 11 to 17 March and the postal receipt deadline."
+    },
+    {
+      "url": "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+      "checked": "2026-12-28",
+      "published": "2026-12-10",
+      "status": 200,
+      "method": "Direct public HTTPS",
+      "observedAt": "2026-12-28T07:04:29.036720+00:00",
+      "bytes": 46237,
+      "sha256": "7e41b14efe3cbf3e22edeed9ee9eb8c29f04c1c29b883d196b6c6c8ed006c2a2",
+      "supports": "Nominations open on 26 January and close at noon on 9 February 2027."
+    },
+    {
+      "url": "https://www.councilelections.sa.gov.au/about/key-dates",
+      "checked": "2026-12-28",
+      "directStatus": 403,
+      "method": "Official calendar read through the public web reader",
+      "supports": "The calendar agrees with the ECSA roll, nomination, dispatch and receipt dates."
+    }
+  ],
+  "rights": "Official source rights retained. Only relevant public facts are included.",
+  "delivery": "Source review only. Build, deployment and cloud browser checks are recorded separately."
+}

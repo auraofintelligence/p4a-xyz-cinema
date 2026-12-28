@@ -283,3 +283,9 @@ Scoped 16 December 2026 requirement check: the ECSA notice now states that RSVPs
 Scoped 19 December 2026 current-party review: the official Parliamentary Handbook positively lists Leah BLYTH as a current Senator for South Australia representing One Nation. Its party-service history records One Nation from 26 November 2026 and the prior Liberal affiliation ending on that date. Only her current representative affiliation and its source check change; the exact 17 October Liberal snapshot is retained in history. Other senators and their dated checks, historical contestant affiliations, election dates and clocks are unchanged. The explicitly current record's service-end field rolls to the retrieval date and is not a resignation or term-end notice. No vacancy, nomination, new poll, oath or complete party-balance reconciliation is inferred.
 
 [Scoped review](../../docs/releases/2026-12-19-blyth-current-party.md).
+
+## 28 December 2026 - South Australian council enrolment and ballot delivery
+
+Enrolment for South Australian council elections closes at 5 pm on Monday 4 January 2027 for both the state and council rolls. ECSA will mail ballot packs from 11 to 17 March 2027.
+
+[Review](../../docs/releases/2026-12-28-sa-council-roll-close.md) | [Official timetable](https://www.ecsa.sa.gov.au/lg-news/lg-08072026).
