@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-28",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Nine commissions and selected vacancy, role and election notice checks. Reader coverage and direct access differ.",
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "sourceUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/Elections/supplementary_by_elections/",
+        "https://www.aec.gov.au/media/media-releases.htm",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Senate_composition",
+        "https://www.aph.gov.au/Senators_and_Members/Members/House_of_Representatives_Seating_Plan",
+        "https://www.aec.gov.au/media/",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Listing_of_All_Senators",
+        "https://www.aph.gov.au/Senators_and_Members/Members"
+      ],
+      "findings": [
+        "The AEC election hub, by-election history and release list showed no additional poll."
+      ],
+      "gaps": [
+        "Direct requests to the parliamentary membership pages returned HTTP 403."
+      ]
+    },
+    {
+      "jurisdiction": "nsw",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+        "https://www.mpsc.nsw.gov.au/media-releases",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "https://www.kempsey.nsw.gov.au/Home",
+        "https://elections.nsw.gov.au/service-maintenance-schedule",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/voting-is-compulsory-by-elections-city-of-coffs-harbour-hunters-hill-councils",
+        "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections"
+      ],
+      "findings": [
+        "Kempsey has six candidates for 16 January 2027. Moree Plains has three council briefings. The NSW Electoral Commission gives 4 January as the opening date for nominations. Coffs Harbour and Hunter’s Hill retain a 6 pm postal receipt deadline on 29 December 2026."
+      ],
+      "gaps": [
+        "The council notice uses different wording for nominations. Both result links went to holiday maintenance, so no fresh count was verified. The Moree council notice was available through the public reader."
+      ]
+    },
+    {
+      "jurisdiction": "vic",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/"
+      ],
+      "findings": [
+        "VEC retains the five 18 January countbacks, Baird Ward ballot and previously reported state results."
+      ],
+      "gaps": [
+        "The countback timetables do not establish the winners."
+      ]
+    },
+    {
+      "jurisdiction": "qld",
+      "sourceUrls": [
+        "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors",
+        "https://www.redland.qld.gov.au/News-events-and-have-your-say/Council-news/Your-questions-answered/Your-questions-answered-Redland-City-Council-Mayoral-by-election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Redland-City-Council-Mayoral-By-Election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Mayor-and-councillor-profiles/Division-6-Mt-Cotton-Redland-Bay",
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+        "https://www.ecq.qld.gov.au/elections/election-events/current-elections",
+        "https://www.redlandscoasttoday.com.au/",
+        "https://www.parliament.qld.gov.au/Members/Current-Members/Member-List"
+      ],
+      "findings": [
+        "ECQ results, its declaration statement and the council announcement confirm Julie Talty as Redland Mayor-elect on 24 December. Division 6 will have a separate by-election."
+      ],
+      "gaps": [
+        "Some ECQ and council pages returned HTTP 403. The official statement was readable through the public reader. No swearing-in or Division 6 polling and nomination dates were verified."
+      ]
+    },
+    {
+      "jurisdiction": "wa",
+      "sourceUrls": [
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward/election-information.aspx",
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members",
+        "https://www.ashburton.wa.gov.au/Profiles/ashburton/Assets/ClientData/FAQ_2027_Extraordinary_Election_Onslow_Ward.pdf",
+        "https://www.ashburton.wa.gov.au/news/shire-mourns-the-passing-of-former-president-and-long-serving-councillor-kerry-white/2274?c=2",
+        "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Ashburton/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/audra-smith",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-alana-sullivan",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-brie-noone",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-clay-rogers",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-kieren-day",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-linton-rumble",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-rory-de-pledge",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/cr-tom-fox",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members/onslow",
+        "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_2124.htm/%24FILE/Standard%20Time%20Act%202005%20-%20%5B00-a0-08%5D.html?OpenElement=",
+        "https://www.ashburton.wa.gov.au/council/our-council/wards.aspx",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Bridgetown-Greenbushes/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Coorow/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://coorow.wa.gov.au/council-and-staff/councillors/",
+        "https://coorow.wa.gov.au/september-council-meeting-updates/",
+        "https://coorow.wa.gov.au/october-2026-council-meeting-update/",
+        "https://www.elections.wa.gov.au/"
+      ],
+      "findings": [
+        "Ashburton lists eight elected members and one Onslow Ward vacancy. Postal votes must arrive by 6 pm AWST on 18 March 2027. The offset follows the Standard Time Act 2005. Gingin will leave its seat vacant until 16 October 2027. Bridgetown-Greenbushes and Coorow retain 18 March polls."
+      ],
+      "gaps": [
+        "The Onslow receipt time applies only to Onslow. No further election dates were verified."
+      ]
+    },
+    {
+      "jurisdiction": "sa",
+      "sourceUrls": [
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-03122026",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+        "https://www.councilelections.sa.gov.au/about/key-dates",
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election"
+      ],
+      "findings": [
+        "The state and council rolls close at 5 pm on 4 January 2027. ECSA plans to mail ballot packs from 11 to 17 March."
+      ],
+      "gaps": [
+        "The separate key dates portal returned HTTP 403 on direct access. ECSA published the timetable."
+      ]
+    },
+    {
+      "jurisdiction": "tas",
+      "sourceUrls": [
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+      ],
+      "findings": [
+        "The Tasmanian Electoral Commission lists no current local government vacancies."
+      ],
+      "gaps": [
+        "The Derwent Valley roster returned HTTP 403 on direct access."
+      ]
+    },
+    {
+      "jurisdiction": "act",
+      "sourceUrls": [
+        "https://www.parliament.act.gov.au/members/current",
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+        "https://www.parliament.act.gov.au/members/find",
+        "https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/2628840/Eleventh-Assembly-seating-plan-November-2026-version.PDF"
+      ],
+      "findings": [
+        "All 25 Assembly seats remain filled. The November change of affiliation in Ginninderra did not create a vacancy."
+      ],
+      "gaps": [
+        "The October party breakdown needs separate review. Elections ACT has yet to publish dates for the proposed redistribution and objections."
+      ]
+    },
+    {
+      "jurisdiction": "nt",
+      "sourceUrls": [
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+        "https://ntec.nt.gov.au/",
+        "https://palmerston.nt.gov.au/your-council/elected-members",
+        "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+        "https://www.victoriadaly.nt.gov.au/elected-members/",
+        "https://territorystories.nt.gov.au/10070/1058493/0",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+        "https://palmerston.nt.gov.au/your-council/local-elections",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://parliament.nt.gov.au/members/by-name",
+        "https://www.victoriadaly.nt.gov.au/milngin-ward-supplementary-by-election-result/"
+      ],
+      "findings": [
+        "Palmerston lists seven members following the November resignation. No by-election timetable was verified. The NTEC declaration for Milngin stands. Assembly names match the recorded roster."
+      ],
+      "gaps": [
+        "Direct NTEC requests returned HTTP 403. The official declaration was readable through the public reader. The Victoria Daly directory failed to load directly. The Milngin councillor’s start in office remains unverified."
+      ]
+    }
+  ],
+  "verifiedReleases": [
+    {
+      "release": "ashburton-onslow-postal-20261228",
+      "commit": "f4905168bbeffd4d0d4bb3b48374ad5db59c3349",
+      "verifiedAt": "2026-12-28T07:41:56.495470+00:00",
+      "changedPaths": 140,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52249139044",
+      "review": "Onslow Ward is vacant. The Returning Officer must receive postal votes by 6 pm AWST on Thursday 18 March 2027. The elected councillor’s term ends on 16 October 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "moree-plains-candidate-briefings-20261228",
+      "commit": "dcbbd5ffe0c3a2c46f1ca88f1e8fb32289499a3a",
+      "verifiedAt": "2026-12-28T08:10:22.459599+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52253321329",
+      "review": "Moree Plains Shire Council will explain the role of a councillor on 5 January 2027 from 6 pm to 7 pm, 7 January from 1 pm to 2 pm and 11 January from 6 pm to 7 pm. Anyone considering nomination can attend at Council Chambers, Level 1, 30 Heber St, Moree, without registering. For Microsoft Teams access, the council asks people to register their interest by email through its 23 December notice.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "sa-council-roll-close-20261228",
+      "commit": "27e4c96300003c74a688889ba597954fe1f4ac21",
+      "verifiedAt": "2026-12-28T08:32:20.712575+00:00",
+      "changedPaths": 13,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52256690124",
+      "review": "Enrolment for South Australian council elections closes at 5 pm on Monday 4 January 2027 for both the state and council rolls. ECSA will mail ballot packs from 11 to 17 March 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    }
+  ]
+}

@@ -1317,3 +1317,7 @@ Moree Plains Shire Council will explain the role of a councillor on 5 January 20
 Enrolment for South Australian council elections closes at 5 pm on Monday 4 January 2027 for both the state and council rolls. ECSA will mail ballot packs from 11 to 17 March 2027.
 
 [Review](../docs/releases/2026-12-28-sa-council-roll-close.md) | [Official timetable](https://www.ecsa.sa.gov.au/lg-news/lg-08072026).
+
+## 28 December 2026 - National election review
+
+Three source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-28-daily-election-review.md).
