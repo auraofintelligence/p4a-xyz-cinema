@@ -1339,3 +1339,9 @@ On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers f
 Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027.
 
 [Review](../docs/releases/2026-12-29-vic-baird-postal-calendar.md) | [Official timetable](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election).
+
+## 29 December 2026 - South Australian council ballot order, candidate profiles and counting
+
+For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.
+
+[Review](../docs/releases/2026-12-29-sa-council-scrutiny.md) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).

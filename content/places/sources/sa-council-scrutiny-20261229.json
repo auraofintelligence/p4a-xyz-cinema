@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-29",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4273730459e2fbbc5334f7ce4df96ec23da615d3",
+  "eventId": "sa-2027-periodic-council-elections-postal-receipt-deadline",
+  "sourceId": "election-review-sa-council-scrutiny-20261229",
+  "sourceUrl": "https://ecsa.sa.gov.au/parties-and-candidates/council-elections",
+  "scope": "For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.",
+  "facts": {
+    "ballotOrderDraw": "2027-02-10T09:00:00",
+    "candidateProfilesOnlineBy": "2027-02-23",
+    "scrutinyAndCountStart": "2027-04-10T09:00:00",
+    "postalReceiptClose": "2027-04-07T17:00:00",
+    "jurisdictionTimezone": "Australia/Adelaide",
+    "printedOffset": null,
+    "printedTimezone": null,
+    "limits": "The periodic election timetable excludes Roxby Downs. A poll requires a contest. ECSA gives no time for online profiles and no date for declaring results in this timetable."
+  },
+  "factsSha256": "877b65b9b2ad77cfdf94894afb8b1d58544856818996dd2fa5bc464a54083d12",
+  "sources": [
+    {
+      "url": "https://ecsa.sa.gov.au/parties-and-candidates/council-elections",
+      "checked": "2026-12-29",
+      "status": 200,
+      "method": "Direct public HTTPS and official page through the web reader",
+      "httpDate": "2026-12-29T07:06:02+00:00",
+      "bytes": 54907,
+      "sha256": "3ead5aaa5682ef86d61ef59980b7896c20fae36642188fe251cfe89114ea300c",
+      "supports": "The ballot order draw, latest date for online profiles, close of voting and start of counting."
+    },
+    {
+      "url": "https://ecsa.sa.gov.au/elections/current-elections",
+      "checked": "2026-12-29",
+      "status": 200,
+      "method": "Direct public HTTPS and official page through the web reader",
+      "httpDate": "2026-12-29T07:06:03+00:00",
+      "bytes": 49632,
+      "sha256": "9537cf1deb7b089c8db85f46087b67dff789a4b115b0d19845a03f207a53c815",
+      "supports": "Voting closes on 7 April. Scrutiny and counting are scheduled for 10 April 2027."
+    },
+    {
+      "url": "https://ecsa.sa.gov.au/voting/counting-the-votes-for-council-elections",
+      "checked": "2026-12-29",
+      "status": 200,
+      "method": "Direct public HTTPS",
+      "httpDate": "2026-12-29T07:06:03+00:00",
+      "bytes": 45030,
+      "sha256": "1ae5ff48f5be8469b0c78d668a9ea2eceb8480c8918541bbc04312ed8e54012d",
+      "supports": "Counting begins on 10 April 2027."
+    },
+    {
+      "url": "https://ecsa.sa.gov.au/images/Council_elections/2027CE/LG%2020%20Candidate%20Handbook%20WEB_FINAL.pdf",
+      "checked": "2026-12-29",
+      "method": "Official candidate handbook through the public web reader",
+      "supports": "Page 7 lists the ballot draw and count times. Page 8 describes online profiles within 14 days of nomination close."
+    }
+  ],
+  "rights": "Official source rights retained. Only relevant public facts are included.",
+  "delivery": "Source review only. Build, deployment and cloud browser checks are recorded separately."
+}

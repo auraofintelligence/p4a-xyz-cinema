@@ -289,3 +289,9 @@ Scoped 19 December 2026 current-party review: the official Parliamentary Handboo
 Enrolment for South Australian council elections closes at 5 pm on Monday 4 January 2027 for both the state and council rolls. ECSA will mail ballot packs from 11 to 17 March 2027.
 
 [Review](../../docs/releases/2026-12-28-sa-council-roll-close.md) | [Official timetable](https://www.ecsa.sa.gov.au/lg-news/lg-08072026).
+
+## 29 December 2026 - South Australian council ballot order, candidate profiles and counting
+
+For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.
+
+[Review](../../docs/releases/2026-12-29-sa-council-scrutiny.md) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).
