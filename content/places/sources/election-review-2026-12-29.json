@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-29",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Nine commissions and selected vacancy, role and election notice checks. Reader coverage and direct access differ.",
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "sourceUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/Elections/supplementary_by_elections/",
+        "https://www.aec.gov.au/media/media-releases.htm",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Senate_composition",
+        "https://www.aph.gov.au/Senators_and_Members/Members/House_of_Representatives_Seating_Plan",
+        "https://www.aec.gov.au/media/",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Listing_of_All_Senators",
+        "https://www.aph.gov.au/Senators_and_Members/Members",
+        "https://www.aec.gov.au/elections/"
+      ],
+      "findings": [
+        "The AEC election pages, by-election history and media releases showed no additional federal poll."
+      ],
+      "gaps": [
+        "Direct requests for parliamentary membership and seating information returned HTTP 403."
+      ]
+    },
+    {
+      "jurisdiction": "nsw",
+      "sourceUrls": [
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+        "https://map.elections.nsw.gov.au/Text/PR/LB2701-116",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://map.elections.nsw.gov.au/Text/PR/LB2701-060",
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+        "https://www.mpsc.nsw.gov.au/media-releases",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "https://www.kempsey.nsw.gov.au/Home",
+        "https://elections.nsw.gov.au/service-maintenance-schedule",
+        "https://elections.nsw.gov.au/about-us/media-centre/news-and-media-releases/voting-is-compulsory-by-elections-city-of-coffs-harbour-hunters-hill-councils",
+        "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections"
+      ],
+      "findings": [
+        "NSW first preference reports showed 45,026 formal votes in Coffs Harbour and 3,634 in Hunters Hill South Ward. Both reports carried the time 6:05:32 pm on 29 December 2026. Moree Plains nominations open on 4 January 2027. Early voting for Kempsey and Walcha starts on 9 January. Walcha Council Chambers opens for voting on 11 January."
+      ],
+      "gaps": [
+        "Both counts were provisional. The reports gave no time zone and did not declare a winner. Direct access failed for the Moree Plains council news page and the Kempsey council home page."
+      ]
+    },
+    {
+      "jurisdiction": "vic",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027",
+        "https://business.vic.gov.au/business-information/daylight-saving",
+        "https://invest.vic.gov.au/understand-the-market/learn-about-infrastructure-and-connectivity/time-zones",
+        "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election/nominations",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/"
+      ],
+      "findings": [
+        "The VEC lists five council countbacks for 18 January 2027. Baird Ward voters must post or hand deliver their ballots by 6 pm Melbourne time on 5 February, ahead of election day on 6 February."
+      ],
+      "gaps": [
+        "The countback schedules do not establish the winners. The Baird Ward deadline is for posting or hand delivery."
+      ]
+    },
+    {
+      "jurisdiction": "qld",
+      "sourceUrls": [
+        "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "https://www.ecq.qld.gov.au/",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors",
+        "https://www.redland.qld.gov.au/News-events-and-have-your-say/Council-news/Your-questions-answered/Your-questions-answered-Redland-City-Council-Mayoral-by-election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Redland-City-Council-Mayoral-By-Election",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors/Mayor-and-councillor-profiles/Division-6-Mt-Cotton-Redland-Bay",
+        "https://www.ecq.qld.gov.au/elections/election-events/redland-city-council-mayoral-by-election",
+        "https://www.ecq.qld.gov.au/elections/election-events/current-elections",
+        "https://www.redlandscoasttoday.com.au/",
+        "https://www.parliament.qld.gov.au/Members/Current-Members/Member-List",
+        "https://www.ecq.qld.gov.au/elections"
+      ],
+      "findings": [
+        "The ECQ declaration names Julie Talty as the elected Redland mayor. Council announced the result on 24 December and said Division 6 would need a by-election."
+      ],
+      "gaps": [
+        "ECQ result files were accessible. Some ECQ, council and parliament pages returned HTTP 403. No swearing-in date or Division 6 election timetable was verified."
+      ]
+    },
+    {
+      "jurisdiction": "wa",
+      "sourceUrls": [
+        "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward/election-information.aspx",
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward",
+        "https://www.ashburton.wa.gov.au/profiles/elected-members",
+        "https://www.ashburton.wa.gov.au/Profiles/ashburton/Assets/ClientData/FAQ_2027_Extraordinary_Election_Onslow_Ward.pdf",
+        "https://www.ashburton.wa.gov.au/news/shire-mourns-the-passing-of-former-president-and-long-serving-councillor-kerry-white/2274?c=2",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Ashburton/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Bridgetown-Greenbushes/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://eis.waec.wa.gov.au/api/localElections/council/Coorow/4022de10-d15d-4266-92ae-f785d99f7a1e",
+        "https://coorow.wa.gov.au/council-and-staff/councillors/",
+        "https://coorow.wa.gov.au/september-council-meeting-updates/",
+        "https://coorow.wa.gov.au/october-2026-council-meeting-update/",
+        "https://www.elections.wa.gov.au/",
+        "https://www.bridgetown.wa.gov.au/documents/1195/council-resolutions-register",
+        "https://www.wa.gov.au/organisation/local-government/local-government-elections"
+      ],
+      "findings": [
+        "WAEC lists polls for Bridgetown-Greenbushes, Coorow and Onslow Ward on 18 March 2027. Gingin council voted to leave its seat vacant until 16 October 2027."
+      ],
+      "gaps": [
+        "Only Onslow Ward had a verified postal receipt deadline of 6 pm AWST. Individual Ashburton member profiles were outside this review."
+      ]
+    },
+    {
+      "jurisdiction": "sa",
+      "sourceUrls": [
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+        "https://ecsa.sa.gov.au/parties-and-candidates/council-elections",
+        "https://ecsa.sa.gov.au/elections/current-elections",
+        "https://ecsa.sa.gov.au/voting/counting-the-votes-for-council-elections",
+        "https://ecsa.sa.gov.au/images/Council_elections/2027CE/LG%2020%20Candidate%20Handbook%20WEB_FINAL.pdf",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-03122026",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+        "https://www.councilelections.sa.gov.au/about/key-dates",
+        "https://www.ecsa.sa.gov.au/",
+        "https://www.ecsa.sa.gov.au/2027-council-election"
+      ],
+      "findings": [
+        "South Australian council rolls close at 5 pm on 4 January 2027. For contested elections, ECSA schedules the ballot order draw for 9 am on 10 February, online candidate profiles by 23 February and scrutiny and counting from 9 am on 10 April."
+      ],
+      "gaps": [
+        "ECSA gives no publication hour for candidate profiles or time zone for the draw and count. The key dates portal returned HTTP 403 on direct access."
+      ]
+    },
+    {
+      "jurisdiction": "tas",
+      "sourceUrls": [
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+      ],
+      "findings": [
+        "The Tasmanian Electoral Commission lists no current council vacancies. Derwent, Mersey and Windermere are due for Legislative Council elections in May 2027."
+      ],
+      "gaps": [
+        "No specific polling day was verified. The Derwent Valley directory returned HTTP 403 on direct access."
+      ]
+    },
+    {
+      "jurisdiction": "act",
+      "sourceUrls": [
+        "https://www.parliament.act.gov.au/members/current",
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution",
+        "https://www.parliament.act.gov.au/members/find",
+        "https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/2628840/Eleventh-Assembly-seating-plan-November-2026-version.PDF"
+      ],
+      "findings": [
+        "The Assembly lists all 25 members. Peter Cain changed affiliation in November and retained his seat in Ginninderra."
+      ],
+      "gaps": [
+        "The older party breakdown needs a separate review. The redistribution page gave no confirmed dates for the proposal and objections."
+      ]
+    },
+    {
+      "jurisdiction": "nt",
+      "sourceUrls": [
+        "https://palmerston.nt.gov.au/your-council/elected-members",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices",
+        "https://ntec.nt.gov.au/",
+        "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+        "https://www.victoriadaly.nt.gov.au/elected-members/",
+        "https://territorystories.nt.gov.au/10070/1058493/0",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+        "https://palmerston.nt.gov.au/your-council/local-elections",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://parliament.nt.gov.au/members/by-name",
+        "https://www.victoriadaly.nt.gov.au/milngin-ward-supplementary-by-election-result/"
+      ],
+      "findings": [
+        "Palmerston lists seven members following the November resignation. The NTEC declaration names John Bonson for Milngin Ward."
+      ],
+      "gaps": [
+        "Direct requests to NTEC and the Assembly directory returned HTTP 403. The official declaration was available through a public reader. The Victoria Daly pages did not load directly. No start date in office for John Bonson or Palmerston by-election timetable was verified."
+      ]
+    }
+  ],
+  "verifiedReleases": [
+    {
+      "release": "coffs-harbour-first-preferences-20261229",
+      "commit": "46e4cc7c5d716b99e751c8fa97e9c0abc38206ac",
+      "verifiedAt": "2026-12-29T07:32:09.800679+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52472868076",
+      "review": "On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers for Coffs Harbour, including 45,026 formal votes and 2,917 informal votes. First preferences are provisional. No winner has been declared.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "hunters-hill-first-preferences-20261229",
+      "commit": "452d8dcc26ac13a364be240ae10d280bbbc59506",
+      "verifiedAt": "2026-12-29T07:50:18.331228+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52475590372",
+      "review": "On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers for Hunters Hill South Ward, including 3,634 formal votes and 55 informal votes. First preferences are provisional. No winner has been declared.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "vic-baird-postal-calendar-20261229",
+      "commit": "4273730459e2fbbc5334f7ce4df96ec23da615d3",
+      "verifiedAt": "2026-12-29T08:06:43.670510+00:00",
+      "changedPaths": 13,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52477924353",
+      "review": "Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "sa-council-scrutiny-20261229",
+      "commit": "38cb6d0820f361f3ac8266274f6cdf1a0d63cca7",
+      "verifiedAt": "2026-12-29T08:23:09.518580+00:00",
+      "changedPaths": 13,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52480408850",
+      "review": "For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "walcha-early-voting-venues-20261229",
+      "commit": "a37c19792c932db242dd98782ec7cc918edf45ff",
+      "verifiedAt": "2026-12-29T08:42:21.557404+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52483208796",
+      "review": "Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "kempsey-early-voting-venues-20261229",
+      "commit": "19d02e2aa82a3db9e9624ad4b6f3a691f65466d4",
+      "verifiedAt": "2026-12-29T09:02:19.169511+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52486129233",
+      "review": "Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    }
+  ]
+}

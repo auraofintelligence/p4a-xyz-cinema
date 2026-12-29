@@ -1357,3 +1357,7 @@ Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:
 Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January.
 
 [Review](../docs/releases/2026-12-29-kempsey-early-voting-venues.md).
+
+## 29 December 2026 - National election review
+
+Six source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-29-daily-election-review.md).
