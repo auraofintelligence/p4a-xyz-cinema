@@ -500,3 +500,9 @@ Moree Plains Shire Council will explain the role of a councillor on 5 January 20
 On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers for Coffs Harbour, including 45,026 formal votes and 2,917 informal votes. First preferences are provisional. No winner has been declared.
 
 [Review](../../docs/releases/2026-12-29-coffs-harbour-first-preferences.md).
+
+## 29 December 2026 - Hunters Hill South Ward provisional first preferences
+
+On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers for Hunters Hill South Ward, including 3,634 formal votes and 55 informal votes. First preferences are provisional. No winner has been declared.
+
+[Review](../../docs/releases/2026-12-29-hunters-hill-first-preferences.md).

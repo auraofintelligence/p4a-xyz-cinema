@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-hunters-hill-first-preferences-20261229",
+  "sourceId": "election-review-hunters-hill-first-preferences-20261229",
+  "checked": "2026-12-29",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "46e4cc7c5d716b99e751c8fa97e9c0abc38206ac",
+  "scope": "On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers for Hunters Hill South Ward, including 3,634 formal votes and 55 informal votes. First preferences are provisional. No winner has been declared.",
+  "method": "Two direct HTTPS reads of the NSW Electoral Commission report agreed on all table rows. Venue and declaration subtotals, candidate votes, totals and percentages reconciled. The response digest refers to the later read.",
+  "sources": [
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward first preferences",
+      "checked": "2026-12-29",
+      "reportUpdated": {
+        "printed": "29/12/2026 6:05:32 PM",
+        "date": "2026-12-29",
+        "time": "18:05:32",
+        "timezone": null
+      },
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-29T07:09:19.863975+00:00",
+      "sha256": "9bee31d8e1e90f284e7fafd799e30272d132a17e1c9c77e3a3591bbc7fb4b6e5",
+      "bytes": 22890
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+      "title": "By-election and voting deadlines",
+      "checked": "2026-12-29",
+      "sha256": "6110203665689ce03ebab558dae2e51c30a98bed007885796bb4ce05b3cde15b"
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "title": "Provisional count schedule",
+      "checked": "2026-12-29",
+      "sha256": "864659f22ed53243f26ad5a5248fa15f777f6146943c77b3c4a84bfa4a5fcd33"
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-14100",
+    "eventId": "nsw-council-14100-by-election-2026-12-12",
+    "provisional": true,
+    "declaredWinner": null,
+    "printedUpdate": {
+      "printed": "29/12/2026 6:05:32 PM",
+      "date": "2026-12-29",
+      "time": "18:05:32",
+      "timezone": null
+    },
+    "totals": {
+      "formal": 3634,
+      "informal": 55,
+      "totalBallotPapers": 3689
+    },
+    "candidates": [
+      {
+        "ballotOrder": 1,
+        "printedName": "JAMES Craig (IND)",
+        "firstPreferences": 432
+      },
+      {
+        "ballotOrder": 2,
+        "printedName": "MORGAN David Bruce (IND)",
+        "firstPreferences": 64
+      },
+      {
+        "ballotOrder": 3,
+        "printedName": "YAP Nick (LIB)",
+        "firstPreferences": 1671
+      },
+      {
+        "ballotOrder": 4,
+        "printedName": "TIMP Stephanie (IND)",
+        "firstPreferences": 1467
+      }
+    ],
+    "ordinaryPapers": 3243,
+    "declarationPapers": 446,
+    "postalPapersIncluded": 389,
+    "displayedVenueStatus": "Continuing"
+  },
+  "factsSha256": "f6c3e3c3cb4c2a3af29302d4ff93cbe9d17c091ce706d4e77072e9308fff51ff",
+  "limits": [
+    "The report shows 6:05:32 pm without a time zone.",
+    "All venue rows show Continuing. Preferences and the declaration remain outstanding."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}
