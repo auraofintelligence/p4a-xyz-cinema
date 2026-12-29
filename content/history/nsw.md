@@ -494,3 +494,9 @@ Implemented 26 December 2026 from retained official Bathurst evidence last verif
 Moree Plains Shire Council will explain the role of a councillor on 5 January 2027 from 6 pm to 7 pm, 7 January from 1 pm to 2 pm and 11 January from 6 pm to 7 pm. Anyone considering nomination can attend at Council Chambers, Level 1, 30 Heber St, Moree, without registering. For Microsoft Teams access, the council asks people to register their interest by email through its 23 December notice.
 
 [Review](../../docs/releases/2026-12-28-moree-plains-candidate-briefings.md).
+
+## 29 December 2026 - Coffs Harbour provisional first preferences
+
+On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers for Coffs Harbour, including 45,026 formal votes and 2,917 informal votes. First preferences are provisional. No winner has been declared.
+
+[Review](../../docs/releases/2026-12-29-coffs-harbour-first-preferences.md).
