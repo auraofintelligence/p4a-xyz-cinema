@@ -1333,3 +1333,9 @@ On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers 
 On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers for Hunters Hill South Ward, including 3,634 formal votes and 55 informal votes. First preferences are provisional. No winner has been declared.
 
 [Review](../docs/releases/2026-12-29-hunters-hill-first-preferences.md).
+
+## 29 December 2026 - Knox City Council, Baird Ward postal voting deadline
+
+Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027.
+
+[Review](../docs/releases/2026-12-29-vic-baird-postal-calendar.md) | [Official timetable](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election).

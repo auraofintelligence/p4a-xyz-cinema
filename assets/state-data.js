@@ -677,6 +677,27 @@ window.P4A_STATE_DATA = [
           "cycleKey": "moorabool-countback-20261226",
           "archiveNote": "Countback of October 2024 ballots; separate from ordinary election and parliamentary office."
         }
+      },
+      {
+        "label": "2027 Knox City Council, Baird Ward by-election",
+        "date": "2027-02-05T18:00:00+11:00",
+        "kind": "Council by-election",
+        "scope": "local-government",
+        "status": "Nominations closed. Postal voting closes on 5 February 2027.",
+        "timingStatus": "confirmed",
+        "timezone": "Australia/Melbourne",
+        "datePrecision": "instant",
+        "milestoneLabel": "postal voting closes",
+        "note": "The VEC will mail ballot packs from Monday 18 January 2027. Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027. Election day is Saturday 6 February 2027.",
+        "source": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "dayMetrics": {
+          "displayDaysUntil": true,
+          "displayDaysSince": false,
+          "archiveDaysSince": true,
+          "cycleKey": "vic-knox-baird-postal-close-2027-02-05",
+          "archiveNote": "Keep this postal voting deadline separate from election day and the ordinary council election cycle."
+        },
+        "calendarTimezone": "Australia/Melbourne"
       }
     ],
     "chambers": [
@@ -932,6 +953,14 @@ window.P4A_STATE_DATA = [
       {
         "label": "Moorabool Shire Council countback scheduled for 18 January, checked 26 December 2026",
         "url": "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback"
+      },
+      {
+        "label": "VEC Baird Ward postal voting and ballot packs, checked 29 December 2026",
+        "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election"
+      },
+      {
+        "label": "Knox City Council Baird Ward by-election timetable, checked 29 December 2026",
+        "url": "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027"
       }
     ],
     "previousResearchRun": "2026-10-29",

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-29",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "452d8dcc26ac13a364be240ae10d280bbbc59506",
+  "eventId": "vic-knox-baird-postal-close-2027-02-05",
+  "sourceId": "election-review-vic-baird-postal-calendar-20261229",
+  "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+  "scope": "Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027.",
+  "facts": {
+    "jurisdictionTimezone": "Australia/Melbourne",
+    "postalVotingCloses": "2027-02-05T18:00:00+11:00",
+    "electionDay": "2027-02-06",
+    "ballotMailingStarts": "2027-01-18",
+    "nominations": "Closed",
+    "printedTimezone": null,
+    "printedOffset": null,
+    "dateBasis": "VEC and Knox give 6 pm on 5 February 2027 as the close of postal voting. Knox lists 6 February 2027 as election day.",
+    "offsetBasis": "Victoria observes daylight saving from 4 October 2026 to 4 April 2027. Melbourne uses UTC+11 during this period.",
+    "limits": "The deadline applies to posting or delivery to the election office. No postal receipt date or result is inferred."
+  },
+  "factsSha256": "802dc6df01e982f8d2ea91e1ecc85ea42213aaa899837ec0bc33663e511ba5ca",
+  "sources": [
+    {
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "checked": "2026-12-29",
+      "method": "Official page read through the public web reader",
+      "supports": "Nominations have closed. Mail-out starts on 18 January 2027. Voting closes at 6 pm on 5 February 2027."
+    },
+    {
+      "url": "https://www.knox.vic.gov.au/our-council/councillors-and-meetings/council-elections/baird-ward-election-2027",
+      "checked": "2026-12-29",
+      "method": "Official page read through the public web reader",
+      "supports": "Ballots must be in the mail or delivered to the election office by the voting deadline. Election day is 6 February 2027."
+    },
+    {
+      "url": "https://business.vic.gov.au/business-information/daylight-saving",
+      "checked": "2026-12-29",
+      "method": "Official page read through the public web reader",
+      "supports": "Victoria observes daylight saving on the postal voting deadline."
+    },
+    {
+      "url": "https://invest.vic.gov.au/understand-the-market/learn-about-infrastructure-and-connectivity/time-zones",
+      "checked": "2026-12-29",
+      "method": "Official page read through the public web reader",
+      "supports": "Melbourne uses Australian Eastern Daylight Time, UTC+11, during daylight saving."
+    }
+  ],
+  "rights": "Official source rights retained. Only relevant public facts are included.",
+  "delivery": "Source review only. Build, deployment and cloud browser checks are recorded separately."
+}
