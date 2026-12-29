@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-walcha-early-voting-venues-20261229",
+  "sourceId": "election-review-walcha-early-voting-venues-20261229",
+  "checked": "2026-12-29",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "38cb6d0820f361f3ac8266274f6cdf1a0d63cca7",
+  "scope": "Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027.",
+  "method": "Official pages read through the public web reader. The digest covers extracted facts only.",
+  "facts": {
+    "placeId": "nsw-council-17850",
+    "eventId": "nsw-council-17850-vacancy-2026-10-23",
+    "earlyVotingVenueReview": {
+      "checked": "2026-12-29",
+      "sourceId": "election-review-walcha-early-voting-venues-20261229",
+      "sourceUrl": "https://map.elections.nsw.gov.au/Text/PR/LB2701-116",
+      "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "printedTimezone": null,
+      "generalPeriod": {
+        "opens": "2027-01-11",
+        "openingTime": "08:30",
+        "closes": "2027-01-15",
+        "closingTime": "18:00",
+        "timezone": null,
+        "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election"
+      },
+      "venues": [
+        {
+          "name": "Nowendoc Memorial Hall",
+          "address": "Brackendale Road, Nowendoc NSW 2354",
+          "accessibility": "Fully wheelchair accessible",
+          "type": "Mobile pre-poll",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "opens": "10:00",
+              "closes": "14:00",
+              "timezone": null
+            }
+          ]
+        },
+        {
+          "name": "Walcha Council Chambers",
+          "address": "2 Hamilton Street, Walcha NSW 2354",
+          "accessibility": "Fully wheelchair accessible",
+          "type": "Pre-poll",
+          "sessions": [
+            {
+              "date": "2027-01-11",
+              "opens": "09:00",
+              "closes": "16:30",
+              "timezone": null
+            },
+            {
+              "date": "2027-01-12",
+              "opens": "09:00",
+              "closes": "16:30",
+              "timezone": null
+            },
+            {
+              "date": "2027-01-13",
+              "opens": "09:00",
+              "closes": "16:30",
+              "timezone": null
+            },
+            {
+              "date": "2027-01-14",
+              "opens": "09:00",
+              "closes": "16:30",
+              "timezone": null
+            },
+            {
+              "date": "2027-01-15",
+              "opens": "09:00",
+              "closes": "16:30",
+              "timezone": null
+            }
+          ]
+        }
+      ],
+      "subjectToChange": true,
+      "summary": "Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027. The broader early voting period runs from 8:30 am on 11 January to 6 pm on 15 January. Use the shorter hours above for the Chambers. Mobile voting at Nowendoc Memorial Hall, Brackendale Road, runs from 10 am to 2 pm on Saturday 9 January. The NSW Electoral Commission lists both venues as fully wheelchair accessible. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026.",
+      "newOffsetClocksCreated": false
+    },
+    "newClocks": 0
+  },
+  "factsSha256": "a7826f4175655802cd3854ebee5c0149ea1be48fbd6a254c586ab4a4ad48f9d6",
+  "sources": [
+    {
+      "url": "https://map.elections.nsw.gov.au/Text/PR/LB2701-116",
+      "title": "NSW Electoral Commission, Walcha Council early voting locations, hours and access",
+      "checked": "2026-12-29",
+      "directStatus": 403,
+      "access": "NSWEC event page, early voting List view",
+      "supports": "Venue names, street addresses, accessibility, opening hours and the warning that details may change."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "title": "Walcha Council by-election",
+      "checked": "2026-12-29",
+      "supports": "Election date, general early voting period and link to the relevant local venue list."
+    }
+  ],
+  "previousTimetableReview": {
+    "checked": "2026-12-22",
+    "sourceId": "election-review-walcha-count-timetable-20261222",
+    "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election/vote-count-information",
+    "summary": "Scoped 22 December 2026 Walcha Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The Walcha count guide repeats Kempsey pre-poll and South West Rocks pre-poll venue names. Those pre-poll venue entries are unverified and excluded from this record."
+  },
+  "interpretation": "The 8:30 am opening and 6 pm closing in the general timetable refer to the entire early voting period. The local venue list gives different daily hours for the Chambers. The earlier count guide names two Kempsey venues. The Walcha event page links directly to the Walcha list used here.",
+  "limits": "The official venue list was readable through the election page using the early voting List view. A separate direct HTTPS request returned HTTP 403. The review uses the listed dates and times only. It makes no claim about whether a venue is open now.",
+  "rights": "Original source rights retained. Only attributed public facts are recorded."
+}

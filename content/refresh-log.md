@@ -1345,3 +1345,9 @@ Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time 
 For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.
 
 [Review](../docs/releases/2026-12-29-sa-council-scrutiny.md) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).
+
+## 29 December 2026 - Walcha Council early voting venues
+
+Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027.
+
+[Review](../docs/releases/2026-12-29-walcha-early-voting-venues.md).

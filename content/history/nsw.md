@@ -506,3 +506,9 @@ On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers 
 On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers for Hunters Hill South Ward, including 3,634 formal votes and 55 informal votes. First preferences are provisional. No winner has been declared.
 
 [Review](../../docs/releases/2026-12-29-hunters-hill-first-preferences.md).
+
+## 29 December 2026 - Walcha Council early voting venues
+
+Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027.
+
+[Review](../../docs/releases/2026-12-29-walcha-early-voting-venues.md).
