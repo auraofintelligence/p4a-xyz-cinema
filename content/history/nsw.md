@@ -512,3 +512,9 @@ On 29 December 2026, the NSW Electoral Commission reported 3,689 ballot papers f
 Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027.
 
 [Review](../../docs/releases/2026-12-29-walcha-early-voting-venues.md).
+
+## 29 December 2026 - Kempsey Shire Council early voting venues
+
+Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January.
+
+[Review](../../docs/releases/2026-12-29-kempsey-early-voting-venues.md).

@@ -10346,6 +10346,17 @@
       "rawFile": "content/places/sources/walcha-early-voting-venues-20261229.json",
       "sha256": "63919953606068731dbeda9c236f114b673f8c82e5c8fcf70c6652855adb3598",
       "bytes": 6330
+    },
+    {
+      "id": "election-review-kempsey-early-voting-venues-20261229",
+      "title": "NSW Electoral Commission, Kempsey Shire Council early voting locations, hours and access",
+      "url": "https://map.elections.nsw.gov.au/Text/PR/LB2701-060",
+      "checked": "2026-12-29",
+      "verificationMethod": "NSW Electoral Commission early voting List view checked against the event timetable.",
+      "licence": "Original source rights retained. Only attributed public facts are recorded.",
+      "rawFile": "content/places/sources/kempsey-early-voting-venues-20261229.json",
+      "sha256": "92ce21b8e5e7d257a196d7b5b0cf82ed912a9e85aa8a68280f55f2baaa3a2575",
+      "bytes": 7631
     }
   ],
   "layers": [
@@ -135061,7 +135072,8 @@
         "election-review-kempsey-nominations-20261207",
         "election-review-kempsey-nominees-20261216",
         "election-review-kempsey-ballot-order-20261218",
-        "election-review-kempsey-count-timetable-20261222"
+        "election-review-kempsey-count-timetable-20261222",
+        "election-review-kempsey-early-voting-venues-20261229"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -135889,7 +135901,7 @@
               "time": "09:00",
               "timezone": null
             },
-            "summary": "Scoped 22 December 2026 Kempsey Shire Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The count page browser title names Kiama while its visible event heading and substantive count text name Kempsey; the reviewed scope follows the visible Kempsey content.",
+            "summary": "Scoped 22 December 2026 Kempsey Shire Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The count page browser title names Kiama while its visible event heading and substantive count text name Kempsey; the reviewed scope follows the visible Kempsey content. Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January. The venues close at 5:30 pm on Saturday and Monday to Wednesday, 8 pm on Thursday 14 January and 6 pm on Friday 15 January. Kempsey Anglican Church, 28-30 Kemp Street, is fully wheelchair accessible. Assisted access is available at South West Rocks CWA Rooms, 47 Landsborough Street. The building has lips or steps and no designated accessible parking or toilet. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026.",
             "scope": "Count guide and future publication/scrutiny schedule only",
             "countSchedule": [
               {
@@ -136116,6 +136128,125 @@
               "Recounts may delay the scheduled declaration. Actual outcome remains unverified.",
               "The count page browser title names Kiama while its visible event heading and substantive count text name Kempsey; the reviewed scope follows the visible Kempsey content."
             ]
+          },
+          "earlyVotingVenueReview": {
+            "checked": "2026-12-29",
+            "sourceId": "election-review-kempsey-early-voting-venues-20261229",
+            "sourceUrl": "https://map.elections.nsw.gov.au/Text/PR/LB2701-060",
+            "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+            "printedTimezone": null,
+            "generalPeriod": {
+              "opens": "2027-01-09",
+              "openingTime": null,
+              "closes": "2027-01-15",
+              "closingTime": "18:00",
+              "timezone": null,
+              "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election"
+            },
+            "venues": [
+              {
+                "name": "Kempsey Anglican Church",
+                "address": "28-30 Kemp Street, Kempsey NSW 2440",
+                "accessibility": "Fully wheelchair accessible",
+                "type": "Pre-poll",
+                "closedDates": [
+                  "2027-01-10"
+                ],
+                "sessions": [
+                  {
+                    "date": "2027-01-09",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-11",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-12",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-13",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-14",
+                    "opens": "08:30",
+                    "closes": "20:00",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-15",
+                    "opens": "08:30",
+                    "closes": "18:00",
+                    "timezone": null
+                  }
+                ]
+              },
+              {
+                "name": "South West Rocks CWA Rooms",
+                "address": "47 Landsborough Street, South West Rocks NSW 2431",
+                "accessibility": "Assisted access",
+                "accessNotes": [
+                  "No designated accessible parking",
+                  "No designated accessible toilet",
+                  "Building has lips or steps"
+                ],
+                "type": "Pre-poll",
+                "closedDates": [
+                  "2027-01-10"
+                ],
+                "sessions": [
+                  {
+                    "date": "2027-01-09",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-11",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-12",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-13",
+                    "opens": "08:30",
+                    "closes": "17:30",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-14",
+                    "opens": "08:30",
+                    "closes": "20:00",
+                    "timezone": null
+                  },
+                  {
+                    "date": "2027-01-15",
+                    "opens": "08:30",
+                    "closes": "18:00",
+                    "timezone": null
+                  }
+                ]
+              }
+            ],
+            "subjectToChange": true,
+            "summary": "Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January. The venues close at 5:30 pm on Saturday and Monday to Wednesday, 8 pm on Thursday 14 January and 6 pm on Friday 15 January. Kempsey Anglican Church, 28-30 Kemp Street, is fully wheelchair accessible. Assisted access is available at South West Rocks CWA Rooms, 47 Landsborough Street. The building has lips or steps and no designated accessible parking or toilet. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026.",
+            "newOffsetClocksCreated": false
           }
         }
       ],
