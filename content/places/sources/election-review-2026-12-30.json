@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-30",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Nine commissions and selected vacancy, role and election notice checks. Reader coverage and direct access differ.",
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "sourceUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/Elections/supplementary_by_elections/",
+        "https://www.aec.gov.au/media/media-releases.htm",
+        "https://www.aec.gov.au/elections/",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Senate_composition",
+        "https://www.aph.gov.au/Senators_and_Members/Members/House_of_Representatives_Seating_Plan",
+        "https://www.aph.gov.au/Senators_and_Members/Members"
+      ],
+      "findings": [
+        "The AEC election, media and by-election pages showed no new federal poll."
+      ],
+      "gaps": [
+        "Parliamentary membership and seating pages returned HTTP 403. This was a targeted vacancy check."
+      ]
+    },
+    {
+      "jurisdiction": "nsw",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "https://www.kempsey.nsw.gov.au/Home"
+      ],
+      "findings": [
+        "First preferences are complete in Coffs Harbour. The final distribution in Hunters Hill South lists Nick Yap as elected. Moree Plains nominations open on 4 January. Kempsey early voting starts on 9 January. Walcha Council Chambers opens for early voting on 11 January."
+      ],
+      "gaps": [
+        "Both written declarations were scheduled for 31 December and remained unconfirmed. No change of office was inferred. The Coffs Harbour distribution page was inactive at the check. Direct access to the Kempsey council home page failed."
+      ]
+    },
+    {
+      "jurisdiction": "vic",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback"
+      ],
+      "findings": [
+        "VEC lists five separate council countbacks on 18 January. Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on 5 February."
+      ],
+      "gaps": [
+        "The schedules establish no countback winners. A date in the Moorabool notice still conflicts with the December state results."
+      ]
+    },
+    {
+      "jurisdiction": "qld",
+      "sourceUrls": [
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors"
+      ],
+      "findings": [
+        "ECQ declared Julie Talty elected as Redland mayor on 24 December. Council confirmed a Division 6 by-election will be needed."
+      ],
+      "gaps": [
+        "No exact swearing-in date or Division 6 timetable was verified. Some commission, council and parliamentary requests returned HTTP 403."
+      ]
+    },
+    {
+      "jurisdiction": "wa",
+      "sourceUrls": [
+        "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://www.bridgetown.wa.gov.au/documents/1195/council-resolutions-register",
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward/election-information.aspx",
+        "https://www.gingin.wa.gov.au/councillors",
+        "https://www.bridgetown.wa.gov.au/council/councillors.aspx"
+      ],
+      "findings": [
+        "Gingin resolved to leave the vacant seat open until the ordinary election on 16 October 2027. WAEC confirms polls for Bridgetown-Greenbushes, Coorow and Onslow Ward on 18 March 2027. The rolls close at 5 pm on 20 January. Nominations run from 26 January to 4 pm on 2 February."
+      ],
+      "gaps": [
+        "Only Onslow Ward has a verified 6 pm AWST postal receipt cutoff. Some council pages required the public reader."
+      ]
+    },
+    {
+      "jurisdiction": "sa",
+      "sourceUrls": [
+        "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+        "https://ecsa.sa.gov.au/parties-and-candidates/council-elections",
+        "https://ecsa.sa.gov.au/images/Council_elections/2027CE/LG%2020%20Candidate%20Handbook%20WEB_FINAL.pdf",
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+        "https://www.councilelections.sa.gov.au/about/key-dates"
+      ],
+      "findings": [
+        "The council rolls close at 5 pm on 4 January. Nomination profiles are due with nominations by noon on 9 February. ECSA publishes them online by 23 February."
+      ],
+      "gaps": [
+        "No profile publication hour or additional time zone was supplied. The separate key dates portal was not directly readable."
+      ]
+    },
+    {
+      "jurisdiction": "tas",
+      "sourceUrls": [
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+      ],
+      "findings": [
+        "TEC lists no current council vacancies. The Legislative Council elections for Derwent, Mersey and Windermere remain due in May 2027."
+      ],
+      "gaps": [
+        "No exact polling day was verified. Earlier direct requests for some pages failed and the public reader assisted the review."
+      ]
+    },
+    {
+      "jurisdiction": "act",
+      "sourceUrls": [
+        "https://www.parliament.act.gov.au/members/current",
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.parliament.act.gov.au/members/find",
+        "https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/2628840/Eleventh-Assembly-seating-plan-November-2026-version.PDF",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/current-members-of-the-legislative-assembly",
+        "https://www.parliament.act.gov.au/members/current/cain",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution"
+      ],
+      "findings": [
+        "The Assembly lists 25 members. Peter Cain retained Ginninderra and became independent on 28 November. The four current groups have 10, 7, 4 and 4 seats."
+      ],
+      "gaps": [
+        "The Elections ACT list still gives his former affiliation. The dated Assembly change and December seating plan agree. No new redistribution timetable was verified."
+      ]
+    },
+    {
+      "jurisdiction": "nt",
+      "sourceUrls": [
+        "https://www.victoriadaly.nt.gov.au/milngin-ward-supplementary-by-election-result/",
+        "https://palmerston.nt.gov.au/your-council/elected-members",
+        "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+        "https://palmerston.nt.gov.au/your-council/local-elections",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://parliament.nt.gov.au/members/by-name"
+      ],
+      "findings": [
+        "Victoria Daly and the NTEC declaration confirm John Bonson was elected in Milngin Ward. Palmerston still has a vacancy after the November resignation."
+      ],
+      "gaps": [
+        "No office commencement date or Palmerston timetable was verified. Direct access to the NTEC and Assembly pages was limited. The official declaration was available through the public reader."
+      ]
+    }
+  ],
+  "verifiedReleases": [
+    {
+      "release": "coffs-harbour-first-preferences-20261230",
+      "commit": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+      "verifiedAt": "2026-12-30T07:39:47.910397+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704219982",
+      "review": "On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "hunters-hill-distribution-20261230",
+      "commit": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+      "verifiedAt": "2026-12-30T07:58:02.043083+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706927988",
+      "review": "The NSW Electoral Commission’s final distribution on 30 December lists Nick Yap as elected in Hunters Hill South Ward with 1,767 votes to Stephanie Timp’s 1,655. A further 212 votes were exhausted. The written declaration and start in office remain unverified.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "moree-plains-nomination-lodgement-20261230",
+      "commit": "6777f5774900a4e6f9ab8b81ad56fe7d5150b160",
+      "verifiedAt": "2026-12-30T08:16:08.697036+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709488000",
+      "review": "Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "sa-council-profiles-20261230",
+      "commit": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+      "verifiedAt": "2026-12-30T08:33:13.568026+00:00",
+      "changedPaths": 13,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712079332",
+      "review": "Candidates must include a profile of up to 1,000 characters with their nomination. ECSA will publish profiles online by Tuesday 23 February 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "act-ginninderra-affiliation-20261230",
+      "commit": "a0c4a6e97e70359269caefe25be86d1042d71c4a",
+      "verifiedAt": "2026-12-30T08:52:39.533159+00:00",
+      "changedPaths": 20,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715039176",
+      "review": "Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    }
+  ]
+}

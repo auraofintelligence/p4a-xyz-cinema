@@ -1391,3 +1391,7 @@ Candidates must include a profile of up to 1,000 characters with their nominatio
 Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra. The ACT Legislative Assembly has 10 Labor, 7 Liberal, 4 Green and 4 independent members.
 
 [Review](../docs/releases/2026-12-30-act-ginninderra-affiliation.md).
+
+## 30 December 2026 - National election review
+
+Five source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-30-daily-election-review.md).

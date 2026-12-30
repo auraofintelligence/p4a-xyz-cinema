@@ -74581,6 +74581,3251 @@
           "observedAt": "2026-12-29T09:02:17.897079+00:00"
         }
       ]
+    },
+    {
+      "commit": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+      "tree": "8729fe642a181d34ee116719f8cf3d1f22e761e4",
+      "verifiedAt": "2026-12-30T07:39:47.910397+00:00",
+      "deliveryVerifiedOn": "2026-12-30",
+      "scope": "On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704219982",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704221205",
+      "liveVerification": "Every changed path matched its committed Git bytes at p4a.xyz. Each GitHub Pages alias request redirected once with HTTP 301 to the same path and release query on p4a.xyz.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/nsw.md",
+        "content/places/contracts/nsw-council-11800-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/coffs-harbour-first-preferences-20261230.json",
+        "content/refresh-log.md",
+        "content/states/nsw.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-30-coffs-harbour-first-preferences.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/nsw/councils/coffs-harbour/index.html",
+        "states/nsw/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704221218",
+        "supplementalQA": [
+          {
+            "kind": "supplemental punctuation QA",
+            "script": "tools/publication-qa/punctuation-qa.py",
+            "result": "SCOPED-PASS",
+            "wholeSiteResult": "FAIL",
+            "wholeSiteQAPassed": false,
+            "scopedNoNewErrorsResult": "PASS",
+            "acceptanceScope": "No new punctuation errors compared with the exact Git parent.",
+            "baselineErrorCount": 4250,
+            "currentErrorCount": 4250,
+            "newErrorCount": 0,
+            "comparisonEvidenceSha256": "a3f80701e99f299b174e8e8fcdd54f9f22f396a1781522282135290cb7844dc7",
+            "qaImplementationSha256": "7173105b041936c4c65ffa3230d25cb244c83c6d2ab4bc56dbc538e2d9cedc90",
+            "comparatorImplementationSha256": "af02d5e381dd572e6c3491e745ba605d093da1d3547ec22974aeea414ffcfd64"
+          }
+        ]
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "not-established-by-native-proof",
+        "outcome": "Live cloud browser review remains outstanding.",
+        "globalVisualBrowserAcceptance": false
+      },
+      "releaseName": "coffs-harbour-first-preferences-20261230",
+      "evidence": "content/places/sources/election-review-2026-12-30.json",
+      "note": "Only the deployed source revision is counted. The later publication log update is excluded.",
+      "workflowChecks": [
+        {
+          "name": "Site storage checks",
+          "id": 52704221218,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704221218",
+          "headSha": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:35:49Z"
+        },
+        {
+          "name": "Civic place checks",
+          "id": 52704221205,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704221205",
+          "headSha": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:39:07Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 52704219982,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52704219982",
+          "headSha": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:37:15Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 174684,
+          "sha256": "d59cfd2231b43936d1348ad806fb49be1861bea94bbd5930e2faca7e8f214275",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:37.727203+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 72233,
+          "sha256": "96edb6cd71d2f10aaa846f72e0e16e38e7c1b95374ce85ceeafb8e0678e6091c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:36.942750+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1647349,
+          "sha256": "03381e7633eeec22a7c1b49ffd4c6ed9fb8fbc0fda6eee213d6b2c302301e501",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:37.550340+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://p4a.xyz/content/history/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 48331,
+          "sha256": "26e77be6817e9da9752a5b9e9f189ab3c1646b995e488db2a8dd9e45889920e3",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:37.911279+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 90654,
+          "sha256": "c686ae26597a710f650057c6cf67a0e16d8695be7f77d75a6311c54c0f795b7e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:38.353118+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://p4a.xyz/content/places/councils.json",
+          "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 16063470,
+          "sha256": "9ccad4354602f2d46aa6a193c44b799d371874447a7e05544c1596401b6998dc",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:40.642085+00:00"
+        },
+        {
+          "path": "content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json",
+          "url": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 73667,
+          "sha256": "68caec7a54bec4e073a5ebb42acc3946f73cae4c7eced852fa8171ec95f34934",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:38.601152+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "5a8b51846d2a783966a2b6c58cfeb52ad9ed6d1520599764862e71f99c504c3e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:39.220702+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 846046,
+          "sha256": "597f5a85fdc7ec1eef3e757d4196648387d9c847bc30005fe3ca3206f3a7e0ff",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:40.259129+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "bc7a2426b152e91a2d126846cda07746cc5fe2453e154d07a21e2c1117e28294",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:40.566874+00:00"
+        },
+        {
+          "path": "content/places/sources/coffs-harbour-first-preferences-20261230.json",
+          "url": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 3589,
+          "sha256": "733e2930378f2e3243dfdbcd2a5f0c7e86364dc7becec3e717f377eac9edb04e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:40.806595+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 213016,
+          "sha256": "9000a878fe4584b36361bc9b94d1215fb911d6a0eb06f0a55bfd47ee75b92316",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:40.912408+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://p4a.xyz/content/states/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 46788,
+          "sha256": "78597f4a3fd361e325f5a03df051ece749dca5260cfda168f084ac5a61066110",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:41.075854+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 65104,
+          "sha256": "8a89780dd3d44c05b8b880cf5b772ded8a8808e1e68ff3160375da5906d9c3a6",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:41.387310+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-coffs-harbour-first-preferences.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 2072,
+          "sha256": "0a5d5f355f01074bc21f9c45606d980aa1a8450676dd2303be042036f697367c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:41.322059+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 146751,
+          "sha256": "27f788d94a9a6e26946aa61c570f1056b8ad082d31600122abce3abe5685141d",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:41.749667+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://p4a.xyz/sitemap.xml",
+          "requestedUrl": "https://p4a.xyz/sitemap.xml?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "9d6f65d089444dc54c458c4bd33361220c844e1ffb8ad7c58fb1818a66e9d3eb",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:41.737280+00:00"
+        },
+        {
+          "path": "states/nsw/councils/coffs-harbour/index.html",
+          "url": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 193106,
+          "sha256": "771359dd45442b2e4d85483ec5f0aac3c0df78213b401190b552dd38f5b8383f",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:42.160475+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://p4a.xyz/states/nsw/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=6c88a07faf71",
+          "redirects": [],
+          "status": 200,
+          "bytes": 63844,
+          "sha256": "24362763fc591aef0e4d579f115b51fafb8c72d70c8010de1b2076150c20113c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:39:42.112440+00:00"
+        },
+        {
+          "path": "assets/state-data.js",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=6c88a07faf71",
+              "location": "https://p4a.xyz/assets/state-data.js?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/assets/state-data.js?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 174684,
+          "sha256": "d59cfd2231b43936d1348ad806fb49be1861bea94bbd5930e2faca7e8f214275",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:42.798765+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 72233,
+          "sha256": "96edb6cd71d2f10aaa846f72e0e16e38e7c1b95374ce85ceeafb8e0678e6091c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:43.419454+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 1647349,
+          "sha256": "03381e7633eeec22a7c1b49ffd4c6ed9fb8fbc0fda6eee213d6b2c302301e501",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:43.256341+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/history/nsw.md?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/history/nsw.md?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 48331,
+          "sha256": "26e77be6817e9da9752a5b9e9f189ab3c1646b995e488db2a8dd9e45889920e3",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:43.562210+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-11800-pattern-contract.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/contracts/nsw-council-11800-pattern-contract.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 90654,
+          "sha256": "c686ae26597a710f650057c6cf67a0e16d8695be7f77d75a6311c54c0f795b7e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:43.732328+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/councils.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/councils.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 16063470,
+          "sha256": "9ccad4354602f2d46aa6a193c44b799d371874447a7e05544c1596401b6998dc",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:45.370464+00:00"
+        },
+        {
+          "path": "content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/history/coffs-harbour-first-preferences-20261230-before-2026-12-30.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 73667,
+          "sha256": "68caec7a54bec4e073a5ebb42acc3946f73cae4c7eced852fa8171ec95f34934",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:44.040371+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/qa/contract-set.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "5a8b51846d2a783966a2b6c58cfeb52ad9ed6d1520599764862e71f99c504c3e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:44.402456+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/qa/national-validation.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 846046,
+          "sha256": "597f5a85fdc7ec1eef3e757d4196648387d9c847bc30005fe3ca3206f3a7e0ff",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:44.858574+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "bc7a2426b152e91a2d126846cda07746cc5fe2453e154d07a21e2c1117e28294",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:45.215737+00:00"
+        },
+        {
+          "path": "content/places/sources/coffs-harbour-first-preferences-20261230.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/coffs-harbour-first-preferences-20261230.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/places/sources/coffs-harbour-first-preferences-20261230.json?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 3589,
+          "sha256": "733e2930378f2e3243dfdbcd2a5f0c7e86364dc7becec3e717f377eac9edb04e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:45.544052+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/refresh-log.md?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/refresh-log.md?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 213016,
+          "sha256": "9000a878fe4584b36361bc9b94d1215fb911d6a0eb06f0a55bfd47ee75b92316",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:45.713265+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=6c88a07faf71",
+              "location": "https://p4a.xyz/content/states/nsw.md?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/content/states/nsw.md?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 46788,
+          "sha256": "78597f4a3fd361e325f5a03df051ece749dca5260cfda168f084ac5a61066110",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:45.849264+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+              "location": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 65104,
+          "sha256": "8a89780dd3d44c05b8b880cf5b772ded8a8808e1e68ff3160375da5906d9c3a6",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.054968+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-coffs-harbour-first-preferences.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-coffs-harbour-first-preferences.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+              "location": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-12-30-coffs-harbour-first-preferences.md?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 2072,
+          "sha256": "0a5d5f355f01074bc21f9c45606d980aa1a8450676dd2303be042036f697367c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.163128+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=6c88a07faf71",
+              "location": "https://p4a.xyz/pages/states.html?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/pages/states.html?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 146751,
+          "sha256": "27f788d94a9a6e26946aa61c570f1056b8ad082d31600122abce3abe5685141d",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.410568+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=6c88a07faf71",
+              "location": "https://p4a.xyz/sitemap.xml?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/sitemap.xml?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "9d6f65d089444dc54c458c4bd33361220c844e1ffb8ad7c58fb1818a66e9d3eb",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.515308+00:00"
+        },
+        {
+          "path": "states/nsw/councils/coffs-harbour/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/coffs-harbour/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+              "location": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/states/nsw/councils/coffs-harbour/index.html?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 193106,
+          "sha256": "771359dd45442b2e4d85483ec5f0aac3c0df78213b401190b552dd38f5b8383f",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.768554+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=6c88a07faf71",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=6c88a07faf71",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=6c88a07faf71",
+              "location": "https://p4a.xyz/states/nsw/index.html?release=6c88a07faf71",
+              "toUrl": "https://p4a.xyz/states/nsw/index.html?release=6c88a07faf71"
+            }
+          ],
+          "status": 200,
+          "bytes": 63844,
+          "sha256": "24362763fc591aef0e4d579f115b51fafb8c72d70c8010de1b2076150c20113c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:39:46.852245+00:00"
+        }
+      ]
+    },
+    {
+      "commit": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+      "tree": "2d3aff90b2e5c365fd2aa8e55129215c918543d5",
+      "verifiedAt": "2026-12-30T07:58:02.043083+00:00",
+      "deliveryVerifiedOn": "2026-12-30",
+      "scope": "The NSW Electoral Commission’s final distribution on 30 December lists Nick Yap as elected in Hunters Hill South Ward with 1,767 votes to Stephanie Timp’s 1,655. A further 212 votes were exhausted. The written declaration and start in office remain unverified.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706927988",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706930293",
+      "liveVerification": "Every changed path matched its committed Git bytes at p4a.xyz. Each GitHub Pages alias request redirected once with HTTP 301 to the same path and release query on p4a.xyz.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/nsw.md",
+        "content/places/contracts/nsw-council-14100-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/hunters-hill-distribution-20261230.json",
+        "content/refresh-log.md",
+        "content/states/nsw.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-30-hunters-hill-first-preferences.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/nsw/councils/hunters-hill/index.html",
+        "states/nsw/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706930319",
+        "supplementalQA": [
+          {
+            "kind": "supplemental punctuation QA",
+            "script": "tools/publication-qa/punctuation-qa.py",
+            "result": "SCOPED-PASS",
+            "wholeSiteResult": "FAIL",
+            "wholeSiteQAPassed": false,
+            "scopedNoNewErrorsResult": "PASS",
+            "acceptanceScope": "No new punctuation errors compared with the exact Git parent.",
+            "baselineErrorCount": 4250,
+            "currentErrorCount": 4250,
+            "newErrorCount": 0,
+            "comparisonEvidenceSha256": "41cca613cd920cb0b4238cde0acb886d60bf217030fcfe71d34aac8e441f5c8a",
+            "qaImplementationSha256": "7173105b041936c4c65ffa3230d25cb244c83c6d2ab4bc56dbc538e2d9cedc90",
+            "comparatorImplementationSha256": "af02d5e381dd572e6c3491e745ba605d093da1d3547ec22974aeea414ffcfd64"
+          }
+        ]
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "not-established-by-native-proof",
+        "outcome": "Live cloud browser review remains outstanding.",
+        "globalVisualBrowserAcceptance": false
+      },
+      "releaseName": "hunters-hill-distribution-20261230",
+      "evidence": "content/places/sources/election-review-2026-12-30.json",
+      "note": "Only the deployed source revision is counted. The later publication log update is excluded.",
+      "workflowChecks": [
+        {
+          "name": "Site storage checks",
+          "id": 52706930319,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706930319",
+          "headSha": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:55:03Z"
+        },
+        {
+          "name": "Civic place checks",
+          "id": 52706930293,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706930293",
+          "headSha": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:57:41Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 52706927988,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52706927988",
+          "headSha": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T07:55:43Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 174693,
+          "sha256": "a317991e5d6132cb4dd54dd25f377feef089b8d0b39dcce5e78d29973efb141b",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:54.456150+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 72498,
+          "sha256": "5299cd28d119a19c0664a398e887357f403e216b5372b3de8f564ac2370f77f6",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:54.047398+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1647879,
+          "sha256": "338b50fda90530805bf98fc0b479105b08c2f40990378872af02600a5afccefe",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:54.450149+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://p4a.xyz/content/history/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 48751,
+          "sha256": "c8e0b99836fa5947828ff4faa7c8dfe9c9aa16d296b5001a5e71152d2c26bf00",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:54.707807+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 66379,
+          "sha256": "2c56a501fcd01caabf0ed8f2e0c7a862cfd323a1d4b75af5bc9f1707f89e7595",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:54.874430+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://p4a.xyz/content/places/councils.json",
+          "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 16074268,
+          "sha256": "dc3386bdf698320025aed83c76b1bd3ff438ca0133648cdbcc38390701d3c2d1",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.214506+00:00"
+        },
+        {
+          "path": "content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json",
+          "url": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 50783,
+          "sha256": "233c9963d6cf7cdeb9bd0851a4cf143b47e2ed27174b2ea64d790af03c205317",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:55.107066+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "7e2b1d25eefbef24af7e8f6b269560c11a8087f31e7b0118774ffd5ac2e56b11",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:55.387763+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 846248,
+          "sha256": "9e597c0928b7ab14710aebe0cfcd190b55c5a8d9b0c27bf86f1ddc9e40d5916f",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:55.750492+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "9dc53f4bdb2a16d6b978df759b5eed4e15ff9821ac37ca8bca7ccee6688fbdbe",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:56.034491+00:00"
+        },
+        {
+          "path": "content/places/sources/hunters-hill-distribution-20261230.json",
+          "url": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 4730,
+          "sha256": "d9339a017cef69065a32a2253b94d4cc361286a0622a1a26fc0496f7ad6bc2e7",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:56.331255+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 213433,
+          "sha256": "8b02190a7b7cd84b42158a12de583630be00a6548bbfc172e8fdbaeca7a30705",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:56.725475+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://p4a.xyz/content/states/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 46797,
+          "sha256": "8c345d68e96199cdec5002d344cb5659b0ded10e94f54710b5e79c65e6e4ab32",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.167480+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 65369,
+          "sha256": "404e5f535d5f5685a95cada3c191301d110c46601a443f6c20572b440b8a510c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.455675+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-hunters-hill-first-preferences.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 2206,
+          "sha256": "b98bf95d681219ba0144c1d9f37ac5bc3c4302f60ae9906e242cac828a2fdc79",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.459679+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 146760,
+          "sha256": "4adbb587bbf3593d8fdc11cb60b1a2b92e69e497159cdaef481b0cd1e7ac2ebe",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.766379+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://p4a.xyz/sitemap.xml",
+          "requestedUrl": "https://p4a.xyz/sitemap.xml?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "3a6812879511e71fca6f70434b6273a2ea207a7b2a5908ae6e1d36aa91377169",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:57.753374+00:00"
+        },
+        {
+          "path": "states/nsw/councils/hunters-hill/index.html",
+          "url": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 178494,
+          "sha256": "0205f5d049df565a976970502285111d3e50f445c71f2402cc676812eb9647e3",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:58.028550+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://p4a.xyz/states/nsw/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=4c73332e03b3",
+          "redirects": [],
+          "status": 200,
+          "bytes": 63853,
+          "sha256": "2a636137a75c1196bd25dbd4456218d2477a9e9b50db96c979af4cdea6fe8dd1",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T07:57:58.075093+00:00"
+        },
+        {
+          "path": "assets/state-data.js",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=4c73332e03b3",
+              "location": "https://p4a.xyz/assets/state-data.js?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/assets/state-data.js?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 174693,
+          "sha256": "a317991e5d6132cb4dd54dd25f377feef089b8d0b39dcce5e78d29973efb141b",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:58.156151+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 72498,
+          "sha256": "5299cd28d119a19c0664a398e887357f403e216b5372b3de8f564ac2370f77f6",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:58.215183+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 1647879,
+          "sha256": "338b50fda90530805bf98fc0b479105b08c2f40990378872af02600a5afccefe",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:58.432541+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/history/nsw.md?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/history/nsw.md?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 48751,
+          "sha256": "c8e0b99836fa5947828ff4faa7c8dfe9c9aa16d296b5001a5e71152d2c26bf00",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:58.352302+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-14100-pattern-contract.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/contracts/nsw-council-14100-pattern-contract.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 66379,
+          "sha256": "2c56a501fcd01caabf0ed8f2e0c7a862cfd323a1d4b75af5bc9f1707f89e7595",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:58.762747+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/councils.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/councils.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 16074268,
+          "sha256": "dc3386bdf698320025aed83c76b1bd3ff438ca0133648cdbcc38390701d3c2d1",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:59.998076+00:00"
+        },
+        {
+          "path": "content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/history/hunters-hill-distribution-20261230-before-2026-12-30.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 50783,
+          "sha256": "233c9963d6cf7cdeb9bd0851a4cf143b47e2ed27174b2ea64d790af03c205317",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:59.221285+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/qa/contract-set.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "7e2b1d25eefbef24af7e8f6b269560c11a8087f31e7b0118774ffd5ac2e56b11",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:57:59.610189+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/qa/national-validation.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 846248,
+          "sha256": "9e597c0928b7ab14710aebe0cfcd190b55c5a8d9b0c27bf86f1ddc9e40d5916f",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.051609+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "9dc53f4bdb2a16d6b978df759b5eed4e15ff9821ac37ca8bca7ccee6688fbdbe",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.125154+00:00"
+        },
+        {
+          "path": "content/places/sources/hunters-hill-distribution-20261230.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/hunters-hill-distribution-20261230.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/places/sources/hunters-hill-distribution-20261230.json?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 4730,
+          "sha256": "d9339a017cef69065a32a2253b94d4cc361286a0622a1a26fc0496f7ad6bc2e7",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.371290+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/refresh-log.md?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/refresh-log.md?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 213433,
+          "sha256": "8b02190a7b7cd84b42158a12de583630be00a6548bbfc172e8fdbaeca7a30705",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.242731+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=4c73332e03b3",
+              "location": "https://p4a.xyz/content/states/nsw.md?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/content/states/nsw.md?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 46797,
+          "sha256": "8c345d68e96199cdec5002d344cb5659b0ded10e94f54710b5e79c65e6e4ab32",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.349286+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+              "location": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 65369,
+          "sha256": "404e5f535d5f5685a95cada3c191301d110c46601a443f6c20572b440b8a510c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.515860+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-hunters-hill-first-preferences.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-hunters-hill-first-preferences.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+              "location": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-12-30-hunters-hill-first-preferences.md?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 2206,
+          "sha256": "b98bf95d681219ba0144c1d9f37ac5bc3c4302f60ae9906e242cac828a2fdc79",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.797058+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=4c73332e03b3",
+              "location": "https://p4a.xyz/pages/states.html?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/pages/states.html?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 146760,
+          "sha256": "4adbb587bbf3593d8fdc11cb60b1a2b92e69e497159cdaef481b0cd1e7ac2ebe",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.636444+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=4c73332e03b3",
+              "location": "https://p4a.xyz/sitemap.xml?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/sitemap.xml?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "3a6812879511e71fca6f70434b6273a2ea207a7b2a5908ae6e1d36aa91377169",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.806058+00:00"
+        },
+        {
+          "path": "states/nsw/councils/hunters-hill/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/hunters-hill/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+              "location": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/states/nsw/councils/hunters-hill/index.html?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 178494,
+          "sha256": "0205f5d049df565a976970502285111d3e50f445c71f2402cc676812eb9647e3",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:01.173779+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=4c73332e03b3",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=4c73332e03b3",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=4c73332e03b3",
+              "location": "https://p4a.xyz/states/nsw/index.html?release=4c73332e03b3",
+              "toUrl": "https://p4a.xyz/states/nsw/index.html?release=4c73332e03b3"
+            }
+          ],
+          "status": 200,
+          "bytes": 63853,
+          "sha256": "2a636137a75c1196bd25dbd4456218d2477a9e9b50db96c979af4cdea6fe8dd1",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T07:58:00.963165+00:00"
+        }
+      ]
+    },
+    {
+      "commit": "6777f5774900a4e6f9ab8b81ad56fe7d5150b160",
+      "tree": "bcf88f9613dba2a8746e034883fe4c6bb9b97d17",
+      "verifiedAt": "2026-12-30T08:16:08.697036+00:00",
+      "deliveryVerifiedOn": "2026-12-30",
+      "scope": "Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709488000",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709490384",
+      "liveVerification": "Every changed path matched its committed Git bytes at p4a.xyz. Each GitHub Pages alias request redirected once with HTTP 301 to the same path and release query on p4a.xyz.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/nsw.md",
+        "content/places/contracts/nsw-council-15300-pattern-contract.json",
+        "content/places/councils.json",
+        "content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/moree-plains-nomination-lodgement-20261230.json",
+        "content/refresh-log.md",
+        "content/states/nsw.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-30-moree-plains-nomination-lodgement.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/nsw/councils/moree-plains/index.html",
+        "states/nsw/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709490454",
+        "supplementalQA": [
+          {
+            "kind": "supplemental punctuation QA",
+            "script": "tools/publication-qa/punctuation-qa.py",
+            "result": "SCOPED-PASS",
+            "wholeSiteResult": "FAIL",
+            "wholeSiteQAPassed": false,
+            "scopedNoNewErrorsResult": "PASS",
+            "acceptanceScope": "No new punctuation errors compared with the exact Git parent.",
+            "baselineErrorCount": 4250,
+            "currentErrorCount": 4250,
+            "newErrorCount": 0,
+            "comparisonEvidenceSha256": "9633ee20befaea771ad54e36e91ceef3b2832cbe262300ae66435e044e3d30cf",
+            "qaImplementationSha256": "7173105b041936c4c65ffa3230d25cb244c83c6d2ab4bc56dbc538e2d9cedc90",
+            "comparatorImplementationSha256": "af02d5e381dd572e6c3491e745ba605d093da1d3547ec22974aeea414ffcfd64"
+          }
+        ]
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "not-established-by-native-proof",
+        "outcome": "Live cloud browser review remains outstanding.",
+        "globalVisualBrowserAcceptance": false
+      },
+      "releaseName": "moree-plains-nomination-lodgement-20261230",
+      "evidence": "content/places/sources/election-review-2026-12-30.json",
+      "note": "Only the deployed source revision is counted. The later publication log update is excluded.",
+      "workflowChecks": [
+        {
+          "name": "Civic place checks",
+          "id": 52709490384,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709490384",
+          "headSha": "6777f5774900a4e6f9ab8b81ad56fe7d5150b160",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:15:49Z"
+        },
+        {
+          "name": "Site storage checks",
+          "id": 52709490454,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709490454",
+          "headSha": "6777f5774900a4e6f9ab8b81ad56fe7d5150b160",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:12:33Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 52709488000,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52709488000",
+          "headSha": "6777f5774900a4e6f9ab8b81ad56fe7d5150b160",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:13:33Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 175399,
+          "sha256": "593adb9cb74f65e78e3f0d162d19fc5dc0d98acb86f7526ee57e5e023a83236d",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:15:59.554053+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 72652,
+          "sha256": "9726b98ea6e3b5fd890f5f6f897bf93f6ce708886554562d5b363bfa93e093b2",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:15:59.612079+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1648187,
+          "sha256": "7d46d97a7cac143e960b01e66aba11a38475748eb14e288d4a8a62b1fbe01483",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:15:59.984362+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://p4a.xyz/content/history/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/history/nsw.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 49052,
+          "sha256": "4662c50ed07e9c09671bfce0ddd67072672be3efb7a0775de85ad48a774ffa70",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:15:59.874264+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-15300-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 54863,
+          "sha256": "14e62463daf4ac7e2dceb7412deb545b3b67cb4be702baec95d236c18e2ec069",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:00.115934+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://p4a.xyz/content/places/councils.json",
+          "requestedUrl": "https://p4a.xyz/content/places/councils.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 16078966,
+          "sha256": "528aadd8b69ace6bab307234a76d06f068235b8c4c6587753084ea36cb25ad1b",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.506892+00:00"
+        },
+        {
+          "path": "content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json",
+          "url": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 92468,
+          "sha256": "e6849742281f880affb8dbdc2595840574a8495c265d06242dcfef502e66dd07",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:00.447661+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "6e94feafceb6a21496c6636749898fbdcca67e3648b34e1ac3abecebb47308be",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:00.945323+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 846458,
+          "sha256": "f908aac297cf8789b4e4130389f22f773df144f776f3c8b76418fa674318a49b",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.108438+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "3703396c4fc79375130e7e56c94d1f29f84657f961f4d6edb1bf6c25ac32d8b6",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.387988+00:00"
+        },
+        {
+          "path": "content/places/sources/moree-plains-nomination-lodgement-20261230.json",
+          "url": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 5585,
+          "sha256": "bf767ee9b8b2ef0336f76ab47ce250bd8355a5e7d3513deb690474837ab7a73e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.619528+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 213731,
+          "sha256": "97a88ea2d42c0e4a5a276ebcb9ab32d8ea88a61221ad05d985cfcfd03624f9a4",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.788712+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://p4a.xyz/content/states/nsw.md",
+          "requestedUrl": "https://p4a.xyz/content/states/nsw.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 47503,
+          "sha256": "bf92140ef00cbfab0b47d6f32bfccd3818e805e3eb089248ad10105d00f3a87f",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:02.879803+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 65523,
+          "sha256": "d43197a093ce95a614b1f21e63e3ddff1a06df9da670025bebbee106356c3703",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.069041+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-moree-plains-nomination-lodgement.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 2076,
+          "sha256": "e5a6ccda30eccb0ff727352d2b40a2dc2b6fee02fed06205b76f628c80ebd7bf",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.136097+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 147466,
+          "sha256": "c6108dfc69723d7c0bd941879a526707d9150ddee06e8bcf49e3f979e41f399a",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.348841+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://p4a.xyz/sitemap.xml",
+          "requestedUrl": "https://p4a.xyz/sitemap.xml?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "f6d064252f829b5ca84cc1376132e97ee18e15771a98c21a9c288ef595c5685c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.631144+00:00"
+        },
+        {
+          "path": "states/nsw/councils/moree-plains/index.html",
+          "url": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 173582,
+          "sha256": "4644b76d4322db7fc81f44f9ec621b3a3e889c8040c3787d50a953e658d7ab6a",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.825308+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://p4a.xyz/states/nsw/index.html",
+          "requestedUrl": "https://p4a.xyz/states/nsw/index.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=6777f5774900",
+          "redirects": [],
+          "status": 200,
+          "bytes": 64559,
+          "sha256": "92c48c87926576ccef7cfcf9e04abfef430932467f2b75767f19d7df76a9d515",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:16:03.881856+00:00"
+        },
+        {
+          "path": "assets/state-data.js",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=6777f5774900",
+              "location": "https://p4a.xyz/assets/state-data.js?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/assets/state-data.js?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 175399,
+          "sha256": "593adb9cb74f65e78e3f0d162d19fc5dc0d98acb86f7526ee57e5e023a83236d",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:04.786661+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 72652,
+          "sha256": "9726b98ea6e3b5fd890f5f6f897bf93f6ce708886554562d5b363bfa93e093b2",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:05.019287+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 1648187,
+          "sha256": "7d46d97a7cac143e960b01e66aba11a38475748eb14e288d4a8a62b1fbe01483",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:05.016770+00:00"
+        },
+        {
+          "path": "content/history/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/history/nsw.md?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/nsw.md?release=6777f5774900",
+              "location": "https://p4a.xyz/content/history/nsw.md?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/history/nsw.md?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 49052,
+          "sha256": "4662c50ed07e9c09671bfce0ddd67072672be3efb7a0775de85ad48a774ffa70",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:05.169458+00:00"
+        },
+        {
+          "path": "content/places/contracts/nsw-council-15300-pattern-contract.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-15300-pattern-contract.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/contracts/nsw-council-15300-pattern-contract.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 54863,
+          "sha256": "14e62463daf4ac7e2dceb7412deb545b3b67cb4be702baec95d236c18e2ec069",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:05.429219+00:00"
+        },
+        {
+          "path": "content/places/councils.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/councils.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/councils.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/councils.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/councils.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 16078966,
+          "sha256": "528aadd8b69ace6bab307234a76d06f068235b8c4c6587753084ea36cb25ad1b",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:06.761097+00:00"
+        },
+        {
+          "path": "content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/history/moree-plains-nomination-lodgement-20261230-before-2026-12-30.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 92468,
+          "sha256": "e6849742281f880affb8dbdc2595840574a8495c265d06242dcfef502e66dd07",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:05.880550+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/qa/contract-set.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "6e94feafceb6a21496c6636749898fbdcca67e3648b34e1ac3abecebb47308be",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:06.231394+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/qa/national-validation.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 846458,
+          "sha256": "f908aac297cf8789b4e4130389f22f773df144f776f3c8b76418fa674318a49b",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:06.748092+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "3703396c4fc79375130e7e56c94d1f29f84657f961f4d6edb1bf6c25ac32d8b6",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:06.869173+00:00"
+        },
+        {
+          "path": "content/places/sources/moree-plains-nomination-lodgement-20261230.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/moree-plains-nomination-lodgement-20261230.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+              "location": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/places/sources/moree-plains-nomination-lodgement-20261230.json?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 5585,
+          "sha256": "bf767ee9b8b2ef0336f76ab47ce250bd8355a5e7d3513deb690474837ab7a73e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.119335+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=6777f5774900",
+              "location": "https://p4a.xyz/content/refresh-log.md?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/refresh-log.md?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 213731,
+          "sha256": "97a88ea2d42c0e4a5a276ebcb9ab32d8ea88a61221ad05d985cfcfd03624f9a4",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:06.985744+00:00"
+        },
+        {
+          "path": "content/states/nsw.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/content/states/nsw.md?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/nsw.md?release=6777f5774900",
+              "location": "https://p4a.xyz/content/states/nsw.md?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/content/states/nsw.md?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 47503,
+          "sha256": "bf92140ef00cbfab0b47d6f32bfccd3818e805e3eb089248ad10105d00f3a87f",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.087818+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+              "location": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 65523,
+          "sha256": "d43197a093ce95a614b1f21e63e3ddff1a06df9da670025bebbee106356c3703",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.248924+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-moree-plains-nomination-lodgement.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+              "location": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-12-30-moree-plains-nomination-lodgement.md?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 2076,
+          "sha256": "e5a6ccda30eccb0ff727352d2b40a2dc2b6fee02fed06205b76f628c80ebd7bf",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.481576+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=6777f5774900",
+              "location": "https://p4a.xyz/pages/states.html?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/pages/states.html?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 147466,
+          "sha256": "c6108dfc69723d7c0bd941879a526707d9150ddee06e8bcf49e3f979e41f399a",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.362503+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=6777f5774900",
+              "location": "https://p4a.xyz/sitemap.xml?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/sitemap.xml?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "f6d064252f829b5ca84cc1376132e97ee18e15771a98c21a9c288ef595c5685c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.504092+00:00"
+        },
+        {
+          "path": "states/nsw/councils/moree-plains/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/moree-plains/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+              "location": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/states/nsw/councils/moree-plains/index.html?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 173582,
+          "sha256": "4644b76d4322db7fc81f44f9ec621b3a3e889c8040c3787d50a953e658d7ab6a",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.843475+00:00"
+        },
+        {
+          "path": "states/nsw/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=6777f5774900",
+          "finalUrl": "https://p4a.xyz/states/nsw/index.html?release=6777f5774900",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/nsw/index.html?release=6777f5774900",
+              "location": "https://p4a.xyz/states/nsw/index.html?release=6777f5774900",
+              "toUrl": "https://p4a.xyz/states/nsw/index.html?release=6777f5774900"
+            }
+          ],
+          "status": 200,
+          "bytes": 64559,
+          "sha256": "92c48c87926576ccef7cfcf9e04abfef430932467f2b75767f19d7df76a9d515",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:16:07.642191+00:00"
+        }
+      ]
+    },
+    {
+      "commit": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+      "tree": "ab8daf1aff0bbb231318f0d8f0c9b358bd638d9b",
+      "verifiedAt": "2026-12-30T08:33:13.568026+00:00",
+      "deliveryVerifiedOn": "2026-12-30",
+      "scope": "Candidates must include a profile of up to 1,000 characters with their nomination. ECSA will publish profiles online by Tuesday 23 February 2027.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712079332",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712081060",
+      "liveVerification": "Every changed path matched its committed Git bytes at p4a.xyz. Each GitHub Pages alias request redirected once with HTTP 301 to the same path and release query on p4a.xyz.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/history/sa.md",
+        "content/places/history/sa-council-profiles-20261230-before-2026-12-30.json",
+        "content/places/sources/sa-council-profiles-20261230.json",
+        "content/refresh-log.md",
+        "content/states/sa.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-30-sa-council-profiles.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/sa/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712080920",
+        "supplementalQA": [
+          {
+            "kind": "supplemental punctuation QA",
+            "script": "tools/publication-qa/punctuation-qa.py",
+            "result": "SCOPED-PASS",
+            "wholeSiteResult": "FAIL",
+            "wholeSiteQAPassed": false,
+            "scopedNoNewErrorsResult": "PASS",
+            "acceptanceScope": "No new punctuation errors compared with the exact Git parent.",
+            "baselineErrorCount": 4250,
+            "currentErrorCount": 4250,
+            "newErrorCount": 0,
+            "comparisonEvidenceSha256": "0607764ec4bc6edbed6d28ac03df52becaef3ac6c3ee7d005002ec68cff2215b",
+            "qaImplementationSha256": "7173105b041936c4c65ffa3230d25cb244c83c6d2ab4bc56dbc538e2d9cedc90",
+            "comparatorImplementationSha256": "af02d5e381dd572e6c3491e745ba605d093da1d3547ec22974aeea414ffcfd64"
+          }
+        ]
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "not-established-by-native-proof",
+        "outcome": "Live cloud browser review remains outstanding.",
+        "globalVisualBrowserAcceptance": false
+      },
+      "releaseName": "sa-council-profiles-20261230",
+      "evidence": "content/places/sources/election-review-2026-12-30.json",
+      "note": "Only the deployed source revision is counted. The later publication log update is excluded.",
+      "workflowChecks": [
+        {
+          "name": "Site storage checks",
+          "id": 52712080920,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712080920",
+          "headSha": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:29:46Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 52712079332,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712079332",
+          "headSha": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:31:03Z"
+        },
+        {
+          "name": "Civic place checks",
+          "id": 52712081060,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52712081060",
+          "headSha": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:32:32Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 175680,
+          "sha256": "c26436a8cc7ab3cb2d30ad037bbd15c227d922d60a610eb6068d2fdd1a123380",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.119302+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 72798,
+          "sha256": "2178e6cfb861e808d10454841eb129ef6bbf91c0cd544fd88a75be62fae25ec0",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.067744+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1648333,
+          "sha256": "7e5a8fe42c1da9119d1c7ec05061059cae5decefc5ab2719723480e1b3449c14",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.674320+00:00"
+        },
+        {
+          "path": "content/history/sa.md",
+          "url": "https://p4a.xyz/content/history/sa.md",
+          "requestedUrl": "https://p4a.xyz/content/history/sa.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/sa.md?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 15546,
+          "sha256": "857cdf5dc1ae52762783af95fe336d0b828a14e49d0145942823a595898d96a3",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.434073+00:00"
+        },
+        {
+          "path": "content/places/history/sa-council-profiles-20261230-before-2026-12-30.json",
+          "url": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 2182,
+          "sha256": "42c0fa4b39812847fdc07902c10ccf06a1075f835389274ee527a58af7dfd646",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.669318+00:00"
+        },
+        {
+          "path": "content/places/sources/sa-council-profiles-20261230.json",
+          "url": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 3006,
+          "sha256": "07b7545e71c177f72d4b48451f39dbb91808658a8db2407954ab09133668c045",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:09.993618+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 214196,
+          "sha256": "ff3ee16a79c9c9b3ffe5acf8d610123adc5fff1a3414efc9aed3ec394d0ea66e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:10.156378+00:00"
+        },
+        {
+          "path": "content/states/sa.md",
+          "url": "https://p4a.xyz/content/states/sa.md",
+          "requestedUrl": "https://p4a.xyz/content/states/sa.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/states/sa.md?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 10754,
+          "sha256": "950b99b39ebc7a29d593cb4b1054fe3b47febc74397a9cdf5c1a3a24940f3196",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:10.303018+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 65669,
+          "sha256": "fbc335cfee70ce9bd013a0f7af5710ae3b8c5bec402cd712fb19538a8a76b900",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:10.463182+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-sa-council-profiles.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1560,
+          "sha256": "a18c07148e681cc82b63f6ecc2cb836abb66fe40af1902122fafedd34bf2c3e5",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:10.602342+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 147549,
+          "sha256": "1c604fc92d665eff7e9e965c8b3c70870e7effddae516960dad7bf67f2f1ee33",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:10.860019+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://p4a.xyz/sitemap.xml",
+          "requestedUrl": "https://p4a.xyz/sitemap.xml?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "c14df33309d753205f3ffa6346acb8844af5d8be8c44da4f412df567b9f317fc",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:11.114171+00:00"
+        },
+        {
+          "path": "states/sa/index.html",
+          "url": "https://p4a.xyz/states/sa/index.html",
+          "requestedUrl": "https://p4a.xyz/states/sa/index.html?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/states/sa/index.html?release=84ffdfdadbdd",
+          "redirects": [],
+          "status": 200,
+          "bytes": 21999,
+          "sha256": "37f1137cd87a5e1f030241b7d6c80289f8ed12d37e21a44c39e9c246e954b1d7",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:33:11.170223+00:00"
+        },
+        {
+          "path": "assets/state-data.js",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/assets/state-data.js?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/assets/state-data.js?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 175680,
+          "sha256": "c26436a8cc7ab3cb2d30ad037bbd15c227d922d60a610eb6068d2fdd1a123380",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.241273+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 72798,
+          "sha256": "2178e6cfb861e808d10454841eb129ef6bbf91c0cd544fd88a75be62fae25ec0",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.301312+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 1648333,
+          "sha256": "7e5a8fe42c1da9119d1c7ec05061059cae5decefc5ab2719723480e1b3449c14",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.509007+00:00"
+        },
+        {
+          "path": "content/history/sa.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/sa.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/sa.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/history/sa.md?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/sa.md?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/history/sa.md?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/history/sa.md?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 15546,
+          "sha256": "857cdf5dc1ae52762783af95fe336d0b828a14e49d0145942823a595898d96a3",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.598077+00:00"
+        },
+        {
+          "path": "content/places/history/sa-council-profiles-20261230-before-2026-12-30.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/places/history/sa-council-profiles-20261230-before-2026-12-30.json?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 2182,
+          "sha256": "42c0fa4b39812847fdc07902c10ccf06a1075f835389274ee527a58af7dfd646",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.799202+00:00"
+        },
+        {
+          "path": "content/places/sources/sa-council-profiles-20261230.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/sa-council-profiles-20261230.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/places/sources/sa-council-profiles-20261230.json?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 3006,
+          "sha256": "07b7545e71c177f72d4b48451f39dbb91808658a8db2407954ab09133668c045",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.910770+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/refresh-log.md?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/refresh-log.md?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 214196,
+          "sha256": "ff3ee16a79c9c9b3ffe5acf8d610123adc5fff1a3414efc9aed3ec394d0ea66e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:11.905770+00:00"
+        },
+        {
+          "path": "content/states/sa.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/sa.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/sa.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/content/states/sa.md?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/sa.md?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/content/states/sa.md?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/content/states/sa.md?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 10754,
+          "sha256": "950b99b39ebc7a29d593cb4b1054fe3b47febc74397a9cdf5c1a3a24940f3196",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.239989+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 65669,
+          "sha256": "fbc335cfee70ce9bd013a0f7af5710ae3b8c5bec402cd712fb19538a8a76b900",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.045864+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-sa-council-profiles.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-sa-council-profiles.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-12-30-sa-council-profiles.md?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 1560,
+          "sha256": "a18c07148e681cc82b63f6ecc2cb836abb66fe40af1902122fafedd34bf2c3e5",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.371068+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/pages/states.html?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/pages/states.html?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 147549,
+          "sha256": "1c604fc92d665eff7e9e965c8b3c70870e7effddae516960dad7bf67f2f1ee33",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.343554+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/sitemap.xml?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/sitemap.xml?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "c14df33309d753205f3ffa6346acb8844af5d8be8c44da4f412df567b9f317fc",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.499764+00:00"
+        },
+        {
+          "path": "states/sa/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/sa/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/sa/index.html?release=84ffdfdadbdd",
+          "finalUrl": "https://p4a.xyz/states/sa/index.html?release=84ffdfdadbdd",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/sa/index.html?release=84ffdfdadbdd",
+              "location": "https://p4a.xyz/states/sa/index.html?release=84ffdfdadbdd",
+              "toUrl": "https://p4a.xyz/states/sa/index.html?release=84ffdfdadbdd"
+            }
+          ],
+          "status": 200,
+          "bytes": 21999,
+          "sha256": "37f1137cd87a5e1f030241b7d6c80289f8ed12d37e21a44c39e9c246e954b1d7",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:33:12.729417+00:00"
+        }
+      ]
+    },
+    {
+      "commit": "a0c4a6e97e70359269caefe25be86d1042d71c4a",
+      "tree": "271c6c59bd16b078eed2c4b0e45422e5f74f5591",
+      "verifiedAt": "2026-12-30T08:52:39.533159+00:00",
+      "deliveryVerifiedOn": "2026-12-30",
+      "scope": "Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra.",
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715039176",
+      "ciRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715041502",
+      "liveVerification": "Every changed path matched its committed Git bytes at p4a.xyz. Each GitHub Pages alias request redirected once with HTTP 301 to the same path and release query on p4a.xyz.",
+      "verifiedPaths": [
+        "assets/state-data.js",
+        "content/history/act.md",
+        "content/history/civic-page-review-register-2026-10-17.json",
+        "content/history/national-place-review-register-2026-10-17.json",
+        "content/places/contracts/state-act-act18-pattern-contract.json",
+        "content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json",
+        "content/places/qa/contract-set.json",
+        "content/places/qa/national-validation.json",
+        "content/places/qa/shared-contract-evidence.json",
+        "content/places/sources/act-ginninderra-affiliation-20261230.json",
+        "content/places/state.json",
+        "content/refresh-log.md",
+        "content/states/act.md",
+        "docs/releases/2026-10-17-page-and-rule-register.md",
+        "docs/releases/2026-12-30-act-ginninderra-affiliation.md",
+        "pages/states.html",
+        "sitemap.xml",
+        "states/act/constitution/index.html",
+        "states/act/electorates/districts/ginninderra/index.html",
+        "states/act/index.html"
+      ],
+      "nonBrowserChecks": {
+        "civicCI": "passed",
+        "storageCI": "passed",
+        "storageRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715041456",
+        "supplementalQA": [
+          {
+            "kind": "supplemental punctuation QA",
+            "script": "tools/publication-qa/punctuation-qa.py",
+            "result": "SCOPED-PASS",
+            "wholeSiteResult": "FAIL",
+            "wholeSiteQAPassed": false,
+            "scopedNoNewErrorsResult": "PASS",
+            "acceptanceScope": "No new punctuation errors compared with the exact Git parent.",
+            "baselineErrorCount": 4250,
+            "currentErrorCount": 4250,
+            "newErrorCount": 0,
+            "comparisonEvidenceSha256": "5e8cb1d6cd5bf9f1e085386005966fea3b01063fbb28003e90bbc0d35efbb749",
+            "qaImplementationSha256": "7173105b041936c4c65ffa3230d25cb244c83c6d2ab4bc56dbc538e2d9cedc90",
+            "comparatorImplementationSha256": "af02d5e381dd572e6c3491e745ba605d093da1d3547ec22974aeea414ffcfd64"
+          }
+        ]
+      },
+      "postDeploymentBrowserChecks": {
+        "status": "not-established-by-native-proof",
+        "outcome": "Live cloud browser review remains outstanding.",
+        "globalVisualBrowserAcceptance": false
+      },
+      "releaseName": "act-ginninderra-affiliation-20261230",
+      "evidence": "content/places/sources/election-review-2026-12-30.json",
+      "note": "Only the deployed source revision is counted. The later publication log update is excluded.",
+      "workflowChecks": [
+        {
+          "name": "Site storage checks",
+          "id": 52715041456,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715041456",
+          "headSha": "a0c4a6e97e70359269caefe25be86d1042d71c4a",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:49:06Z"
+        },
+        {
+          "name": "Civic place checks",
+          "id": 52715041502,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715041502",
+          "headSha": "a0c4a6e97e70359269caefe25be86d1042d71c4a",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:51:48Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "id": 52715039176,
+          "url": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52715039176",
+          "headSha": "a0c4a6e97e70359269caefe25be86d1042d71c4a",
+          "status": "completed",
+          "conclusion": "success",
+          "updatedAt": "2026-12-30T08:50:14Z"
+        }
+      ],
+      "livePathEvidence": [
+        {
+          "path": "assets/state-data.js",
+          "url": "https://p4a.xyz/assets/state-data.js",
+          "requestedUrl": "https://p4a.xyz/assets/state-data.js?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 176016,
+          "sha256": "b47d55bb928e3cf512e0873f8ff31af16b1cb83133897731fc655723ee8cf921",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:30.141655+00:00"
+        },
+        {
+          "path": "content/history/act.md",
+          "url": "https://p4a.xyz/content/history/act.md",
+          "requestedUrl": "https://p4a.xyz/content/history/act.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/act.md?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 10995,
+          "sha256": "8dac4550cd451695517f5fc9807ee771c8da1ba41865de31622a57134304d07e",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:29.963989+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 72935,
+          "sha256": "96569bb61f97c60046eb698ab98523917ca26909d95a436870d16573bce0a237",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:30.270163+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1648744,
+          "sha256": "1bd472747b2dbb0d49af5dafb956746433e7fc56273f7eaf354eab2d5342dd7b",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:30.776899+00:00"
+        },
+        {
+          "path": "content/places/contracts/state-act-act18-pattern-contract.json",
+          "url": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json",
+          "requestedUrl": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 24267,
+          "sha256": "48074fac1919750add93a3a30d0cc5c3a2bdf3782b8d6d830211d98c861dcac2",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:30.568788+00:00"
+        },
+        {
+          "path": "content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json",
+          "url": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 19937,
+          "sha256": "c33078c44b5e12cc9afd916f710c95d1c8244b1acc59999c512bf3d9e2bb75ed",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:30.925000+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://p4a.xyz/content/places/qa/contract-set.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "fb89483b6dbbb2a5958d65d567e43d1dcad60dc4d91e7abba6294516f1cfeff7",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:31.275492+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://p4a.xyz/content/places/qa/national-validation.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 846662,
+          "sha256": "76a3b601a66cb670a684e41bc531e269e728e27e5cdf21115a17b6c194f80fa4",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:31.488033+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "63c597ef697751f712c16ba589e13974e54b499600d63afb445ccbcc13a804b0",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:31.522567+00:00"
+        },
+        {
+          "path": "content/places/sources/act-ginninderra-affiliation-20261230.json",
+          "url": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json",
+          "requestedUrl": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 4135,
+          "sha256": "c13620866d4dc42d9975601cb22d9204a73a1ad752d765980e4a4fb45d653f00",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:31.746757+00:00"
+        },
+        {
+          "path": "content/places/state.json",
+          "url": "https://p4a.xyz/content/places/state.json",
+          "requestedUrl": "https://p4a.xyz/content/places/state.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/state.json?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 3466816,
+          "sha256": "712708099d62afd41cb8db153e0adee1887dc7f9099399163c004483f7c2a630",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.338441+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://p4a.xyz/content/refresh-log.md",
+          "requestedUrl": "https://p4a.xyz/content/refresh-log.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 214550,
+          "sha256": "afbdeae33b0e8d9244c7a02b1aa24f374aabbb569fbdf79ab9e0d030316b39b5",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.097136+00:00"
+        },
+        {
+          "path": "content/states/act.md",
+          "url": "https://p4a.xyz/content/states/act.md",
+          "requestedUrl": "https://p4a.xyz/content/states/act.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/states/act.md?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 5873,
+          "sha256": "a453199676e54773bc394dfdb9ddacebf842dc4410992d6a4abf2a152beb168b",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.444696+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 65806,
+          "sha256": "64c968ebce4055e466a5d61df88c083cf752b012db063aede6e2b28dc800b629",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.598787+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-act-ginninderra-affiliation.md",
+          "url": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md",
+          "requestedUrl": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 1968,
+          "sha256": "0701250ccc6d8b6bdfd72da9a14e0db4e5609d0d2876b233d830b18c8d3083dd",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.695357+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://p4a.xyz/pages/states.html",
+          "requestedUrl": "https://p4a.xyz/pages/states.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 147764,
+          "sha256": "8e920c9adcf82f504b12017bce9dea3a4c1563b880a0cd548649aec87de1772c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.999166+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://p4a.xyz/sitemap.xml",
+          "requestedUrl": "https://p4a.xyz/sitemap.xml?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "96a66ab29820e30daf95d2af782c31994e438b97db3cd74657b1d98bd086f51a",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:32.986153+00:00"
+        },
+        {
+          "path": "states/act/constitution/index.html",
+          "url": "https://p4a.xyz/states/act/constitution/index.html",
+          "requestedUrl": "https://p4a.xyz/states/act/constitution/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/constitution/index.html?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 11735,
+          "sha256": "3ec427a4490fb927e3ea0bf3a3aca66f7cae0882eaf317ad26d07c7af26cbccb",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:33.225310+00:00"
+        },
+        {
+          "path": "states/act/electorates/districts/ginninderra/index.html",
+          "url": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html",
+          "requestedUrl": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 37924,
+          "sha256": "e61e6797c5adca2169aeba4e1cc1ba3c47983bdd30ce153721d59ff107132b2c",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:33.370898+00:00"
+        },
+        {
+          "path": "states/act/index.html",
+          "url": "https://p4a.xyz/states/act/index.html",
+          "requestedUrl": "https://p4a.xyz/states/act/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/index.html?release=a0c4a6e97e70",
+          "redirects": [],
+          "status": 200,
+          "bytes": 14086,
+          "sha256": "b454a47c1a9b9ce7fd4ad0fdd26bee7571c1c9440e5d4f273aeb430ae13d68a8",
+          "originKey": "custom-domain",
+          "observedAt": "2026-12-30T08:52:33.631886+00:00"
+        },
+        {
+          "path": "assets/state-data.js",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/assets/state-data.js?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/assets/state-data.js?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/assets/state-data.js?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/assets/state-data.js?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 176016,
+          "sha256": "b47d55bb928e3cf512e0873f8ff31af16b1cb83133897731fc655723ee8cf921",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:34.638556+00:00"
+        },
+        {
+          "path": "content/history/act.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/act.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/act.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/act.md?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/act.md?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/history/act.md?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/history/act.md?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 10995,
+          "sha256": "8dac4550cd451695517f5fc9807ee771c8da1ba41865de31622a57134304d07e",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:34.885581+00:00"
+        },
+        {
+          "path": "content/history/civic-page-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/history/civic-page-review-register-2026-10-17.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 72935,
+          "sha256": "96569bb61f97c60046eb698ab98523917ca26909d95a436870d16573bce0a237",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:34.954240+00:00"
+        },
+        {
+          "path": "content/history/national-place-review-register-2026-10-17.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/history/national-place-review-register-2026-10-17.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 1648744,
+          "sha256": "1bd472747b2dbb0d49af5dafb956746433e7fc56273f7eaf354eab2d5342dd7b",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:35.363658+00:00"
+        },
+        {
+          "path": "content/places/contracts/state-act-act18-pattern-contract.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/state-act-act18-pattern-contract.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/contracts/state-act-act18-pattern-contract.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 24267,
+          "sha256": "48074fac1919750add93a3a30d0cc5c3a2bdf3782b8d6d830211d98c861dcac2",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:35.315070+00:00"
+        },
+        {
+          "path": "content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 19937,
+          "sha256": "c33078c44b5e12cc9afd916f710c95d1c8244b1acc59999c512bf3d9e2bb75ed",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:35.647855+00:00"
+        },
+        {
+          "path": "content/places/qa/contract-set.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/qa/contract-set.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/qa/contract-set.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 375574,
+          "sha256": "fb89483b6dbbb2a5958d65d567e43d1dcad60dc4d91e7abba6294516f1cfeff7",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:35.748645+00:00"
+        },
+        {
+          "path": "content/places/qa/national-validation.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/qa/national-validation.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/qa/national-validation.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 846662,
+          "sha256": "76a3b601a66cb670a684e41bc531e269e728e27e5cdf21115a17b6c194f80fa4",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:36.022717+00:00"
+        },
+        {
+          "path": "content/places/qa/shared-contract-evidence.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/qa/shared-contract-evidence.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 1375,
+          "sha256": "63c597ef697751f712c16ba589e13974e54b499600d63afb445ccbcc13a804b0",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:36.081233+00:00"
+        },
+        {
+          "path": "content/places/sources/act-ginninderra-affiliation-20261230.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/act-ginninderra-affiliation-20261230.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/sources/act-ginninderra-affiliation-20261230.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 4135,
+          "sha256": "c13620866d4dc42d9975601cb22d9204a73a1ad752d765980e4a4fb45d653f00",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:36.396835+00:00"
+        },
+        {
+          "path": "content/places/state.json",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/state.json",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/state.json?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/places/state.json?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/places/state.json?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/places/state.json?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/places/state.json?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 3466816,
+          "sha256": "712708099d62afd41cb8db153e0adee1887dc7f9099399163c004483f7c2a630",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:36.728589+00:00"
+        },
+        {
+          "path": "content/refresh-log.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/refresh-log.md?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/refresh-log.md?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/refresh-log.md?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/refresh-log.md?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 214550,
+          "sha256": "afbdeae33b0e8d9244c7a02b1aa24f374aabbb569fbdf79ab9e0d030316b39b5",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:36.794617+00:00"
+        },
+        {
+          "path": "content/states/act.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/act.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/act.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/content/states/act.md?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/content/states/act.md?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/content/states/act.md?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/content/states/act.md?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 5873,
+          "sha256": "a453199676e54773bc394dfdb9ddacebf842dc4410992d6a4abf2a152beb168b",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:37.047285+00:00"
+        },
+        {
+          "path": "docs/releases/2026-10-17-page-and-rule-register.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-10-17-page-and-rule-register.md?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 65806,
+          "sha256": "64c968ebce4055e466a5d61df88c083cf752b012db063aede6e2b28dc800b629",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:38.234853+00:00"
+        },
+        {
+          "path": "docs/releases/2026-12-30-act-ginninderra-affiliation.md",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-act-ginninderra-affiliation.md",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/docs/releases/2026-12-30-act-ginninderra-affiliation.md?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 1968,
+          "sha256": "0701250ccc6d8b6bdfd72da9a14e0db4e5609d0d2876b233d830b18c8d3083dd",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:37.378489+00:00"
+        },
+        {
+          "path": "pages/states.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/pages/states.html?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/pages/states.html?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/pages/states.html?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/pages/states.html?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 147764,
+          "sha256": "8e920c9adcf82f504b12017bce9dea3a4c1563b880a0cd548649aec87de1772c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:37.721819+00:00"
+        },
+        {
+          "path": "sitemap.xml",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/sitemap.xml?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/sitemap.xml?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/sitemap.xml?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/sitemap.xml?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 309752,
+          "sha256": "96a66ab29820e30daf95d2af782c31994e438b97db3cd74657b1d98bd086f51a",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:38.081704+00:00"
+        },
+        {
+          "path": "states/act/constitution/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/constitution/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/constitution/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/constitution/index.html?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/constitution/index.html?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/states/act/constitution/index.html?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/states/act/constitution/index.html?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 11735,
+          "sha256": "3ec427a4490fb927e3ea0bf3a3aca66f7cae0882eaf317ad26d07c7af26cbccb",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:38.385475+00:00"
+        },
+        {
+          "path": "states/act/electorates/districts/ginninderra/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/electorates/districts/ginninderra/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/states/act/electorates/districts/ginninderra/index.html?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 37924,
+          "sha256": "e61e6797c5adca2169aeba4e1cc1ba3c47983bdd30ce153721d59ff107132b2c",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:38.604194+00:00"
+        },
+        {
+          "path": "states/act/index.html",
+          "url": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/index.html",
+          "requestedUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/index.html?release=a0c4a6e97e70",
+          "finalUrl": "https://p4a.xyz/states/act/index.html?release=a0c4a6e97e70",
+          "redirects": [
+            {
+              "status": 301,
+              "fromUrl": "https://auraofintelligence.github.io/p4a-xyz-cinema/states/act/index.html?release=a0c4a6e97e70",
+              "location": "https://p4a.xyz/states/act/index.html?release=a0c4a6e97e70",
+              "toUrl": "https://p4a.xyz/states/act/index.html?release=a0c4a6e97e70"
+            }
+          ],
+          "status": 200,
+          "bytes": 14086,
+          "sha256": "b454a47c1a9b9ce7fd4ad0fdd26bee7571c1c9440e5d4f273aeb430ae13d68a8",
+          "originKey": "github-pages",
+          "observedAt": "2026-12-30T08:52:38.697797+00:00"
+        }
+      ]
     }
   ]
 }
