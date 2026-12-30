@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-moree-plains-nomination-lodgement-20261230",
+  "sourceId": "election-review-moree-plains-nomination-lodgement-20261230",
+  "checked": "2026-12-30",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "4c73332e03b3641fbed8598c6a5f3df30023d8cf",
+  "scope": "Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027.",
+  "method": "Direct HTTPS reads of the Commission candidate page agreed on the venue and hours. The event timetable confirms the dates. The raw page hashes describe individual responses.",
+  "sources": [
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+      "title": "NSW Electoral Commission, Moree Plains nomination forms and lodgement office",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "printedUpdate": {
+        "date": "2026-12-30",
+        "time": "09:00",
+        "timezone": null
+      },
+      "retrievedUTC": "2026-12-30T07:20:22.1598892Z",
+      "sha256": "b844fbe79cc185e2fcf704d8d2c240944aa7181afebfd47573e052bfb50ef7bc",
+      "bytes": 135249,
+      "supports": "Nomination methods, eligibility, closing time, deposit, in-person lodgement, office hours and form list."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+      "title": "Moree Plains Shire Council by-election",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "printedUpdate": {
+        "date": "2026-12-30",
+        "time": "16:57",
+        "timezone": null
+      },
+      "retrievedUTC": "2026-12-30T07:18:08.3293709Z",
+      "sha256": "df144fc85399f381bebc7fc695522c757b11a56e88d04f98995b0b5dbcb8ee56",
+      "bytes": 115903,
+      "supports": "Nomination period, close of rolls and election date."
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-15300",
+    "eventId": "nsw-council-15300-vacancy-2026-11-25",
+    "nominationLodgement": {
+      "checked": "2026-12-30",
+      "sourceId": "election-review-moree-plains-nomination-lodgement-20261230",
+      "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+      "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+      "generalNominationsOpen": {
+        "date": "2027-01-04",
+        "time": null,
+        "timezone": null
+      },
+      "closes": {
+        "date": "2027-01-13",
+        "time": "12:00",
+        "timezone": null
+      },
+      "nominationMethods": [
+        "Registered political party",
+        "Two local electors"
+      ],
+      "enrolmentCutoff": {
+        "date": "2027-01-04",
+        "time": "18:00",
+        "timezone": null,
+        "appliesTo": "Candidates and nominating electors in Moree Plains"
+      },
+      "inPerson": {
+        "required": true,
+        "venueName": "Moree Plains Shire Council Returning Officer’s office",
+        "address": "Moree Showground Multi-purpose Pavilion, 25 McElhone Street, Moree NSW 2400",
+        "officeHours": {
+          "days": "Monday to Friday",
+          "opens": "09:00",
+          "closes": "17:00",
+          "timezone": null
+        },
+        "closingDayCutoff": "Nominations close at noon on 13 January 2027."
+      },
+      "deposit": {
+        "amount": 125,
+        "currency": "AUD",
+        "perCandidate": true,
+        "requiredBeforeClose": true,
+        "publishedPaymentMethods": [
+          "cash",
+          "bank cheque",
+          "credit union cheque",
+          "building society cheque"
+        ],
+        "chequePayee": "NSW Electoral Commission"
+      },
+      "formsListed": [
+        "LGBY.203",
+        "LGBY.202",
+        "LGBY.232",
+        "LG.231"
+      ],
+      "formsLinkTargetRead": false,
+      "printedTimezone": null,
+      "newOffsetClocksCreated": false,
+      "summary": "Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027. The Returning Officer’s office is in the multi-purpose pavilion. Office hours are 9 am to 5 pm on weekdays, with the noon nomination deadline on the last day. The $125 deposit per candidate is due before nominations close. Payment options are cash or a bank, credit union or building society cheque payable to the NSW Electoral Commission. Candidates and any nominating electors must be enrolled in Moree Plains by 6 pm on 4 January. The council briefings at 30 Heber Street are separate. The Commission gives no time zone. Checked 30 December 2026."
+    },
+    "newClocks": 0
+  },
+  "factsSha256": "85fb317614e85db9f6373630f62f770017af9c8d079a580474d40703e306e09a",
+  "limits": "The published weekday office hours do not establish a separate opening instant for nominations. The official form links were listed on the candidate page. The forms themselves were not reviewed. No nomination, candidate acceptance, withdrawal, ballot order or result was verified.",
+  "interpretation": "The earlier 22 December review and an older reader copy showed forms as forthcoming. The candidate page updated on 30 December lists them and specifies the lodgement venue. The council briefing venue is separate. The Commission spells the building type Pavillion.",
+  "rights": "Original source rights retained. Only attributed public facts are recorded."
+}
