@@ -253,3 +253,9 @@ This markdown file powers the generated P4A history page for Australian Capital 
 25 MLAs reconciled; summary10Labor/8Liberal/4Green/3independent; former Greens confidence-and-supply arrangement ended. June Kurrajong countback retained; formal declaration5June clarified. Redistribution suggestions close3Nov, comments4–17Nov; current geometry retained. Federal profiles inaccessible.
 
 This is a later current-civic research note; the historical-outline research date above is unchanged. See [the refresh report](../../docs/releases/2026-10-23-state-research-refresh.md) and retained prior overview snapshots.
+
+## 30 December 2026 - Ginninderra and the ACT Assembly
+
+Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra. The ACT Legislative Assembly has 10 Labor, 7 Liberal, 4 Green and 4 independent members.
+
+[Review](../../docs/releases/2026-12-30-act-ginninderra-affiliation.md).

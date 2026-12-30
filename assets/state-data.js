@@ -2215,7 +2215,7 @@ window.P4A_STATE_DATA = [
     "stateType": "Territory",
     "researchRun": "2026-10-23",
     "researchTimezone": "Australia/Brisbane",
-    "researchStatus": "Scoped review 23 October: 25 current MLAs reconciled; 10 Labor, 8 Liberal, 4 Green and 3 independents. September confidence-and-supply change confirmed. Redistribution suggestions close 3 November and comments run 4–17 November; current map remains in force. Federal profiles were inaccessible; no full federal refresh is claimed.",
+    "researchStatus": "Membership checked on 30 December 2026. Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra. The ACT Legislative Assembly has 10 Labor, 7 Liberal, 4 Green and 4 independent members. The other findings come from the 23 October review. September confidence-and-supply change confirmed. Redistribution suggestions close 3 November and comments run 4–17 November; current map remains in force. Federal profiles were inaccessible; no full federal refresh is claimed.",
     "government": {
       "leaderTitle": "Chief Minister",
       "leader": "Andrew Barr",
@@ -2266,7 +2266,7 @@ window.P4A_STATE_DATA = [
           {
             "party": "Canberra Liberals",
             "short": "LIB",
-            "seats": 8
+            "seats": 7
           },
           {
             "party": "ACT Greens",
@@ -2274,9 +2274,9 @@ window.P4A_STATE_DATA = [
             "seats": 4
           },
           {
-            "party": "Fiona Carrick, Thomas Emerson, Leanne Castley",
-            "short": "3 MLAs",
-            "seats": 3,
+            "party": "Fiona Carrick, Thomas Emerson, Leanne Castley, Peter Cain",
+            "short": "4 MLAs",
+            "seats": 4,
             "memberSource": "https://www.parliament.act.gov.au/members/current",
             "members": [
               {
@@ -2290,6 +2290,10 @@ window.P4A_STATE_DATA = [
               {
                 "name": "Leanne Castley",
                 "seat": "Yerrabi"
+              },
+              {
+                "name": "Peter Cain",
+                "seat": "Ginninderra"
               }
             ]
           }

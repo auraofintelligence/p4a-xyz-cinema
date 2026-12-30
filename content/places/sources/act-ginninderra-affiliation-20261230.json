@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-act-ginninderra-affiliation-20261230",
+  "sourceId": "election-review-act-ginninderra-affiliation-20261230",
+  "checked": "2026-12-30",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "84ffdfdadbdd6274bb17db427ec8e8be2fa7e07d",
+  "scope": "Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra.",
+  "method": "The Assembly dates the change. Its electorate list and December seating plan agree. All 25 names, electorates and affiliations were compared with the ACT records. The comparison groups Liberal and Liberals together and leaves the other 24 records unchanged.",
+  "sources": [
+    {
+      "url": "https://www.parliament.act.gov.au/members/current",
+      "title": "ACT Legislative Assembly, current members and affiliation changes",
+      "verified": "Official Assembly page via the public reader and a subsequent direct HTTPS check of the dated change and chamber totals.",
+      "checked": "2026-12-30",
+      "sha256": "38cdc3f40de5edc571be169d544c48c472742ef33db87f3c01fffe8e5e1c51d2",
+      "retrievedUTC": "2026-12-30T07:27:30.5869513Z"
+    },
+    {
+      "url": "https://www.parliament.act.gov.au/members/find",
+      "title": "ACT Legislative Assembly, representatives by electorate",
+      "verified": "The public reader lists Cain as an independent in Ginninderra. Native access returned HTTP 403.",
+      "checked": "2026-12-30"
+    },
+    {
+      "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/2628840/Eleventh-Assembly-seating-plan-November-2026-version.PDF",
+      "title": "ACT Legislative Assembly seating plan, December 2026",
+      "verified": "The PDF reader and page 1 image identify Cain as independent. The page dates the seating plan to December despite the November filename. Native access returned HTTP 403.",
+      "checked": "2026-12-30"
+    },
+    {
+      "url": "https://www.elections.act.gov.au/elections/our-electoral-system/current-members-of-the-legislative-assembly",
+      "title": "Elections ACT, member list",
+      "verified": "The public reader still lists Cain with the Canberra Liberals. The Assembly dates the change and records the new affiliation in its seating plan.",
+      "checked": "2026-12-30"
+    },
+    {
+      "url": "https://www.parliament.act.gov.au/members/current/cain",
+      "title": "ACT Legislative Assembly, Peter Cain MLA",
+      "verified": "The older public reader copy predates the change. A more recent indexed profile mentions 28 November. The dated Assembly roster and seating plan establish current affiliation.",
+      "checked": "2026-12-30"
+    }
+  ],
+  "facts": {
+    "placeId": "state-act-act18",
+    "change": {
+      "name": "Peter Cain",
+      "from": "Canberra Liberals",
+      "to": "Independent",
+      "effective": "2026-11-28",
+      "electorate": "Ginninderra"
+    },
+    "continuedRepresentation": true,
+    "chamberSeats": 25,
+    "composition": {
+      "Labor": 10,
+      "Liberal": 7,
+      "Green": 4,
+      "Independent": 4
+    },
+    "independents": [
+      {
+        "name": "Fiona Carrick",
+        "seat": "Murrumbidgee"
+      },
+      {
+        "name": "Thomas Emerson",
+        "seat": "Kurrajong"
+      },
+      {
+        "name": "Leanne Castley",
+        "seat": "Yerrabi"
+      },
+      {
+        "name": "Peter Cain",
+        "seat": "Ginninderra"
+      }
+    ]
+  },
+  "factsSha256": "7d26169a84a37f5339f058438e844429c71abc838f8257b44ae6f97de9bf244e",
+  "limits": [
+    "Elections ACT still lists Cain as a Liberal. The Assembly records his change of affiliation and shows him as independent on its December seating plan.",
+    "An initial request returned HTTP 403. Direct verification of the Assembly directory subsequently succeeded. The individual profile appeared in copies of different ages. Personal websites were outside this review.",
+    "This membership check leaves election dates, historical votes, boundaries and other review dates unchanged."
+  ],
+  "rights": "Publishers retain their rights. Only attributed public facts are recorded."
+}

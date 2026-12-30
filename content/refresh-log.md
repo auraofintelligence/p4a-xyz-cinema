@@ -1385,3 +1385,9 @@ Moree Plains nominations must be lodged in person at Moree Showground, 25 McElho
 Candidates must include a profile of up to 1,000 characters with their nomination. ECSA will publish profiles online by Tuesday 23 February 2027.
 
 [Review](../docs/releases/2026-12-30-sa-council-profiles.md) | [ECSA nomination notice](https://www.ecsa.sa.gov.au/lg-news/notices-10122026) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).
+
+## 30 December 2026 - Ginninderra and the ACT Assembly
+
+Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra. The ACT Legislative Assembly has 10 Labor, 7 Liberal, 4 Green and 4 independent members.
+
+[Review](../docs/releases/2026-12-30-act-ginninderra-affiliation.md).

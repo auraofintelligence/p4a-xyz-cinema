@@ -1,0 +1,9 @@
+# 30 December 2026 - Ginninderra and the ACT Assembly
+
+Peter Cain changed his affiliation from the Canberra Liberals to independent on 28 November 2026. He continues to represent Ginninderra. The ACT Legislative Assembly has 10 Labor, 7 Liberal, 4 Green and 4 independent members. All five Ginninderra members remain in office. The affiliation change created no vacancy.
+
+The [Assembly member register](https://www.parliament.act.gov.au/members/current) gives the date of the change. The [Ginninderra list](https://www.parliament.act.gov.au/members/find) and [December seating plan](https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/2628840/Eleventh-Assembly-seating-plan-November-2026-version.PDF) also identify Cain as independent. The [Elections ACT member list](https://www.elections.act.gov.au/elections/our-electoral-system/current-members-of-the-legislative-assembly) still shows the former affiliation. The dated Assembly record supplies the current position. The Assembly directory was also verified over HTTPS. A public reader provided the seating plan and suburb list.
+
+The Assembly dates the change. Its electorate list and December seating plan agree. All 25 names, electorates and affiliations were compared with the ACT records. The comparison groups Liberal and Liberals together and leaves the other 24 records unchanged. The 2024 ballot still lists Cain with the Canberra Liberals and records 5,782 first preferences. Election dates, boundaries, profile links and earlier review dates remain unchanged.
+
+[Ginninderra](../../states/act/electorates/districts/ginninderra/index.html) | [ACT chamber](../../states/act/index.html) | [ACT constitution](../../states/act/constitution/index.html) | [National state overview](../../pages/states.html) | [Evidence](../../content/places/sources/act-ginninderra-affiliation-20261230.json) | [Earlier snapshot](../../content/places/history/act-ginninderra-affiliation-20261230-before-2026-12-30.json)
