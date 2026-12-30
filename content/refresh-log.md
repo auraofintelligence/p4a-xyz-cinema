@@ -1367,3 +1367,9 @@ Six source releases passed checks and matched the deployed files. Cloud browser 
 On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.
 
 [Review](../docs/releases/2026-12-30-coffs-harbour-first-preferences.md).
+
+## 30 December 2026 - Hunters Hill South Ward final preference distribution
+
+The NSW Electoral Commission’s final distribution on 30 December lists Nick Yap as elected in Hunters Hill South Ward with 1,767 votes to Stephanie Timp’s 1,655. A further 212 votes were exhausted. The written declaration and start in office remain unverified.
+
+[Review](../docs/releases/2026-12-30-hunters-hill-first-preferences.md).

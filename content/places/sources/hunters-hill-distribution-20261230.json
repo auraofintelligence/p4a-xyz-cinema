@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-hunters-hill-distribution-20261230",
+  "sourceId": "election-review-hunters-hill-distribution-20261230",
+  "checked": "2026-12-30",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "6c88a07faf716d99fd778bfa9d4b8faf97700c2c",
+  "scope": "The NSW Electoral Commission’s final distribution on 30 December lists Nick Yap as elected in Hunters Hill South Ward with 1,767 votes to Stephanie Timp’s 1,655. A further 212 votes were exhausted. The written declaration and start in office remain unverified.",
+  "method": "Two direct HTTPS reads of the NSW Electoral Commission report agreed on all table rows. Venue and declaration subtotals, candidate votes, totals and percentages reconciled. The response digest refers to the later read.",
+  "sources": [
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward first preferences",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:16.7355058Z",
+      "sha256": "578471eb9d96b339b8ff8e897d36055dc7dc05ab5658a1389b1deb4cca8d03f8",
+      "bytes": 23075
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election",
+      "title": "By-election and voting deadlines",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:20.8009337Z",
+      "sha256": "f8282d1a61ab9c48f959ebee9439f40813a09ea14ac8013514ec3a3c6cc3cc97",
+      "bytes": 123642
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "title": "Count schedule and declaration procedure",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:22.3851768Z",
+      "sha256": "0580bb00100626e1a6a7e6195e00e9b751d4bcd5924a61219acf69c9f8540326",
+      "bytes": 105566
+    },
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward distribution of preferences",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:22.4668183Z",
+      "sha256": "d6d27cf37757f69c93c8fc3cd7fa70c7b00e3cb6dcd3569399d1d8cd9060b6e8",
+      "bytes": 10084
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-14100",
+    "eventId": "nsw-council-14100-by-election-2026-12-12",
+    "firstPreferencesComplete": true,
+    "declaredWinner": null,
+    "printedUpdate": {
+      "printed": "30/12/2026 10:12:22 AM",
+      "date": "2026-12-30",
+      "time": "10:12:22",
+      "timezone": null
+    },
+    "totals": {
+      "formal": 3634,
+      "informal": 55,
+      "totalBallotPapers": 3689
+    },
+    "candidates": [
+      {
+        "ballotOrder": 1,
+        "printedName": "JAMES Craig (IND)",
+        "firstPreferences": 432
+      },
+      {
+        "ballotOrder": 2,
+        "printedName": "MORGAN David Bruce (IND)",
+        "firstPreferences": 64
+      },
+      {
+        "ballotOrder": 3,
+        "printedName": "YAP Nick (LIB)",
+        "firstPreferences": 1671
+      },
+      {
+        "ballotOrder": 4,
+        "printedName": "TIMP Stephanie (IND)",
+        "firstPreferences": 1467
+      }
+    ],
+    "ordinaryPapers": 3243,
+    "declarationPapers": 446,
+    "postalPapersIncluded": 389,
+    "displayedVenueStatus": "First Preference Figures Complete",
+    "distributionReview": {
+      "checked": "2026-12-30",
+      "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+      "sourceId": "election-review-hunters-hill-distribution-20261230",
+      "reportUpdated": {
+        "printed": "30/12/2026 10:15:32 AM",
+        "date": "2026-12-30",
+        "time": "10:15:32",
+        "timezone": null
+      },
+      "elected": "YAP Nick",
+      "finalCount": 3,
+      "continuing": 3422,
+      "absoluteMajority": 1712,
+      "exhausted": 212,
+      "finalVotes": {
+        "YAP Nick": 1767,
+        "TIMP Stephanie": 1655
+      },
+      "declarationVerified": false,
+      "officeStartVerified": false
+    }
+  },
+  "factsSha256": "0e6b71819d5c5c79ec9e781f4bd9469df26d501738a58708ab377e2490aaac2d",
+  "limits": [
+    "The final count report shows 10:15:32 am without a time zone.",
+    "The declaration and commencement in office were not verified."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}
