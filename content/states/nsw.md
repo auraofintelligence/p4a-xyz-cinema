@@ -64,8 +64,8 @@
       "date": "2026-12-12T18:00:00+11:00",
       "kind": "Council by-election",
       "scope": "local-government",
-      "status": "Voting closed. Preliminary count in progress.",
-      "note": "On 29 December 2026, the NSW Electoral Commission reported 47,943 ballot papers for Coffs Harbour, including 45,026 formal votes and 2,917 informal votes. First preferences are provisional. No winner has been declared. The report shows 6:05:32 pm without a time zone. Voting closed at 6 pm AEDT on 12 December 2026. The deadline for postal votes to arrive was 6 pm AEDT on 29 December. The Commission scheduled preference distribution for 9 am on 30 December and a declaration for 31 December. The schedule can change.",
+      "status": "First preferences complete. Final result unverified.",
+      "note": "On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified. The first preference report shows 6:14:18 pm without a time zone. Voting closed at 6 pm AEDT on 12 December 2026. Postal votes had to arrive by 6 pm AEDT on 29 December. The Commission scheduled a declaration for 31 December 2026, subject to any recount.",
       "source": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
       "dayMetrics": {
         "displayDaysUntil": true,

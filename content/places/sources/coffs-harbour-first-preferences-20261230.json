@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-coffs-harbour-first-preferences-20261230",
+  "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+  "checked": "2026-12-30",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "40d756185767f838eace1571e9ccfe3e27a3ba2c",
+  "scope": "On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.",
+  "method": "Two direct HTTPS reads of the NSW Electoral Commission report agreed on all table rows. Venue and declaration subtotals, candidate votes, totals and percentages reconciled. The response digest refers to the later read.",
+  "sources": [
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+      "title": "NSW Electoral Commission, Coffs Harbour first preferences",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:14.8263694Z",
+      "sha256": "f3453f518cf509e8c09d55f7cf271af8e7449aafc72b79dba43f30622d47262c",
+      "bytes": 54014
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+      "title": "By-election and voting deadlines",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:15.2420258Z",
+      "sha256": "06e299209ed6533a1bedbb636d0d821b8d946e670d1766a26cc527890651f23f",
+      "bytes": 124915
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+      "title": "Count schedule and declaration procedure",
+      "checked": "2026-12-30",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-30T07:18:16.6341189Z",
+      "sha256": "1e35ce4c1ea2692d3ab7365128d2b222b1abb93e75fe8d02b5bd8ef012099002",
+      "bytes": 105548
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-11800",
+    "eventId": "nsw-council-11800-by-election-2026-12-12",
+    "firstPreferencesComplete": true,
+    "declaredWinner": null,
+    "printedUpdate": {
+      "printed": "30/12/2026 6:14:18 PM",
+      "date": "2026-12-30",
+      "time": "18:14:18",
+      "timezone": null
+    },
+    "totals": {
+      "formal": 45025,
+      "informal": 2918,
+      "totalBallotPapers": 47943
+    },
+    "candidates": [
+      {
+        "ballotOrder": 1,
+        "printedName": "ROSE Sarah (IND)",
+        "firstPreferences": 12977
+      },
+      {
+        "ballotOrder": 2,
+        "printedName": "JOHNSTON Sam (IND)",
+        "firstPreferences": 13798
+      },
+      {
+        "ballotOrder": 3,
+        "printedName": "FOX Rodney (IND)",
+        "firstPreferences": 6363
+      },
+      {
+        "ballotOrder": 4,
+        "printedName": "TOWELLS Kyal",
+        "firstPreferences": 6587
+      },
+      {
+        "ballotOrder": 5,
+        "printedName": "OBRIEN John (IND)",
+        "firstPreferences": 5300
+      }
+    ],
+    "ordinaryPapers": 43567,
+    "declarationPapers": 4376,
+    "postalPapersIncluded": 3729,
+    "displayedVenueStatus": "First Preference Figures Complete"
+  },
+  "factsSha256": "c8a5404fc96e1f4e5dbe1b184972f36d7c24614dea5522f3f8981ff5d58e3aec",
+  "limits": [
+    "The first preference report shows 6:14:18 pm without a time zone.",
+    "The declaration and commencement in office were not verified."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}

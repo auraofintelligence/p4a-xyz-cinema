@@ -1361,3 +1361,9 @@ Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each we
 ## 29 December 2026 - National election review
 
 Six source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-29-daily-election-review.md).
+
+## 30 December 2026 - Coffs Harbour completed first preference count
+
+On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.
+
+[Review](../docs/releases/2026-12-30-coffs-harbour-first-preferences.md).

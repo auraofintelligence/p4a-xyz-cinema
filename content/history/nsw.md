@@ -518,3 +518,9 @@ Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:
 Early voting in Kempsey starts at 8:30 am on Saturday 9 January 2027 and each weekday from 11 to 15 January. Both venues are closed on Sunday 10 January.
 
 [Review](../../docs/releases/2026-12-29-kempsey-early-voting-venues.md).
+
+## 30 December 2026 - Coffs Harbour completed first preference count
+
+On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified.
+
+[Review](../../docs/releases/2026-12-30-coffs-harbour-first-preferences.md).
