@@ -1379,3 +1379,9 @@ The NSW Electoral Commission’s final distribution on 30 December lists Nick Ya
 Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027.
 
 [Review](../docs/releases/2026-12-30-moree-plains-nomination-lodgement.md).
+
+## 30 December 2026 - South Australian council candidate profiles and nomination deadline
+
+Candidates must include a profile of up to 1,000 characters with their nomination. ECSA will publish profiles online by Tuesday 23 February 2027.
+
+[Review](../docs/releases/2026-12-30-sa-council-profiles.md) | [ECSA nomination notice](https://www.ecsa.sa.gov.au/lg-news/notices-10122026) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).

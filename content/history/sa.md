@@ -295,3 +295,9 @@ Enrolment for South Australian council elections closes at 5 pm on Monday 4 Janu
 For contested South Australian council elections, ECSA will draw the ballot order at 9 am on Wednesday 10 February 2027. Candidate profiles are due online by Tuesday 23 February 2027. Scrutiny and counting begin at 9 am on Saturday 10 April 2027.
 
 [Review](../../docs/releases/2026-12-29-sa-council-scrutiny.md) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).
+
+## 30 December 2026 - South Australian council candidate profiles and nomination deadline
+
+Candidates must include a profile of up to 1,000 characters with their nomination. ECSA will publish profiles online by Tuesday 23 February 2027.
+
+[Review](../../docs/releases/2026-12-30-sa-council-profiles.md) | [ECSA nomination notice](https://www.ecsa.sa.gov.au/lg-news/notices-10122026) | [ECSA timetable](https://ecsa.sa.gov.au/parties-and-candidates/council-elections).
