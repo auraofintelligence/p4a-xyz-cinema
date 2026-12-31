@@ -1431,3 +1431,7 @@ The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a counci
 Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully.
 
 [Review](../docs/releases/2026-12-31-knox-baird-ballot-delivery.md).
+
+## 31 December 2026 - National election review
+
+Six source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-31-daily-election-review.md).

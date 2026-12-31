@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-31",
+  "checkTimezone": "Australia/Brisbane",
+  "scope": "Nine commissions and selected vacancy, role and election notice checks. Reader coverage and direct access differ.",
+  "commissions": [
+    {
+      "jurisdiction": "federal",
+      "sourceUrls": [
+        "https://www.aec.gov.au/",
+        "https://www.aec.gov.au/Elections/supplementary_by_elections/",
+        "https://www.aec.gov.au/media/media-releases.htm",
+        "https://www.aec.gov.au/elections/",
+        "https://www.aph.gov.au/Senators_and_Members/Senators/Senate_composition",
+        "https://www.aph.gov.au/Senators_and_Members/Members/House_of_Representatives_Seating_Plan",
+        "https://www.aph.gov.au/Senators_and_Members/Members"
+      ],
+      "findings": [
+        "No new federal poll appeared on the AEC election, by-election or media pages."
+      ],
+      "gaps": [
+        "Parliamentary member pages returned HTTP 403. The federal vacancy check remains partial."
+      ]
+    },
+    {
+      "jurisdiction": "nsw",
+      "sourceUrls": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election/becoming-a-candidate",
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/moree-plains-shire-council-by-election",
+        "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-3",
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+        "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/DistributionOfPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+        "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+        "https://map.elections.nsw.gov.au/Text/PP/LB2701-060",
+        "https://map.elections.nsw.gov.au/Text/PR/LB2701-060",
+        "https://map.elections.nsw.gov.au/Text/PP/LB2701-116",
+        "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+        "https://map.elections.nsw.gov.au/Text/PR/LB2701-116",
+        "https://www.huntershill.nsw.gov.au/Council/Councillors",
+        "https://www.huntershill.nsw.gov.au/Council/Councillors/Deputy-Mayor-Tatyana-Virgara",
+        "https://www.huntershill.nsw.gov.au/Council/Councillors/Councillor-Julia-Prieston",
+        "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+        "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election"
+      ],
+      "findings": [
+        "The Coffs Harbour final distribution lists Sam Johnston as elected. The returning officer declared Nick Yap elected in Hunters Hill South Ward. The council names Tatyana Virgara as Deputy Mayor. The commission lists 15 Kempsey and two Walcha polling places for 16 January. Moree Plains nominations open on 4 January."
+      ],
+      "gaps": [
+        "The Coffs Harbour declaration and both new councillors’ commencement dates remain unverified. The Hunters Hill roster and Virgara profile were readable through the public reader after direct HTTP 403 responses. The Prieston profile was available as indexed council text."
+      ]
+    },
+    {
+      "jurisdiction": "vic",
+      "sourceUrls": [
+        "https://www.vec.vic.gov.au/voting/current-elections",
+        "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+        "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+        "https://www.vec.vic.gov.au/results/2026-results/district-election-page",
+        "https://www.vec.vic.gov.au/voting/current-elections/bunurong-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/western-port-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/west-ward-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/moorabool-shire-council-countback",
+        "https://www.vec.vic.gov.au/voting/current-elections/melbourne-city-council-countback"
+      ],
+      "findings": [
+        "The VEC lists five council countbacks for 18 January. Baird Ward postal packs go out from 18 January. The election office in Fairpark Reserve reopens for hand delivery from 1 to 5 February. Voting closes at 6 pm Melbourne time on 5 February."
+      ],
+      "gaps": [
+        "No countback winners were inferred. The Moorabool notice retains a date that conflicts with the December state results. The office schedule prints no separate time zone."
+      ]
+    },
+    {
+      "jurisdiction": "qld",
+      "sourceUrls": [
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-declared_candidates.json",
+        "https://www.redlandscoasttoday.com.au/2026/12/new-mayor-declared-for-redlands-coast/",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-summary.json",
+        "https://resultsdata.elections.qld.gov.au/RCCMayor2026-status.json",
+        "https://www.ecq.qld.gov.au/media/2026-media-statements",
+        "https://www.ecq.qld.gov.au/elections/election-events",
+        "https://www.redland.qld.gov.au/About-Council/Mayor-and-Councillors"
+      ],
+      "findings": [
+        "ECQ declared Julie Talty elected as Redland mayor on 24 December. The council said a Division 6 by-election would be needed."
+      ],
+      "gaps": [
+        "No exact swearing-in date or Division 6 timetable was verified. Access to some commission and council pages was limited."
+      ]
+    },
+    {
+      "jurisdiction": "wa",
+      "sourceUrls": [
+        "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+        "https://www.gingin.wa.gov.au/council-meetings/ordinary-meeting-of-council/ordinary-council-meeting-17-november-2026/279/documents/final-minutes-ocm-20261117.pdf",
+        "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+        "https://www.bridgetown.wa.gov.au/documents/1195/council-resolutions-register",
+        "https://www.ashburton.wa.gov.au/council/your-council/2027-extraordinary-election-onslow-ward/election-information.aspx"
+      ],
+      "findings": [
+        "Gingin’s 17 November minutes confirm the vacancy will remain until the 16 October 2027 ordinary election. Bridgetown-Greenbushes approved a postal election. WAEC confirms elections there, in Coorow and in Onslow Ward on 18 March 2027. Rolls close at 5 pm on 20 January. Nominations open on 26 January and close at 4 pm on 2 February."
+      ],
+      "gaps": [
+        "Only Onslow Ward has a verified postal receipt cutoff of 6 pm AWST. No other receipt times were inferred."
+      ]
+    },
+    {
+      "jurisdiction": "sa",
+      "sourceUrls": [
+        "https://www.ecsa.sa.gov.au/lg-news/notices-10122026",
+        "https://ecsa.sa.gov.au/parties-and-candidates/council-elections",
+        "https://www.ecsa.sa.gov.au/lg-news/lg-08072026",
+        "https://www.councilelections.sa.gov.au/about/key-dates",
+        "https://www.ecsa.sa.gov.au/lg-news/notices-03122026"
+      ],
+      "findings": [
+        "The council rolls close at 5 pm on 4 January. Nominations and accompanying profiles are due by noon on 9 February."
+      ],
+      "gaps": [
+        "The separate key dates page returned HTTP 403. The commission’s election notice was available."
+      ]
+    },
+    {
+      "jurisdiction": "tas",
+      "sourceUrls": [
+        "https://www.tec.tas.gov.au/local-government/vacancies.html",
+        "https://www.tec.tas.gov.au/legislative-council/",
+        "https://www.derwentvalley.tas.gov.au/council/elected-members/councillor-contacts"
+      ],
+      "findings": [
+        "TEC lists no current council vacancies. Derwent, Mersey and Windermere Legislative Council elections remain due in May 2027."
+      ],
+      "gaps": [
+        "No exact poll date was verified. Access to the Derwent Valley council contact page was limited."
+      ]
+    },
+    {
+      "jurisdiction": "act",
+      "sourceUrls": [
+        "https://www.parliament.act.gov.au/members/current",
+        "https://www.elections.act.gov.au/",
+        "https://www.elections.act.gov.au/elections/casual-vacancies/casual-vacancies-in-the-11th-legislative-assembly-2024-2028",
+        "https://www.elections.act.gov.au/elections/our-electoral-system/current-members-of-the-legislative-assembly",
+        "https://www.parliament.act.gov.au/members/current/cain"
+      ],
+      "findings": [
+        "The ACT Assembly lists 25 members. Peter Cain remains an independent member for Ginninderra. No new casual vacancy was identified."
+      ],
+      "gaps": [
+        "The Assembly and election listings still differ on party affiliation. The existing dated change remains in place."
+      ]
+    },
+    {
+      "jurisdiction": "nt",
+      "sourceUrls": [
+        "https://palmerston.nt.gov.au/your-council/elected-members",
+        "https://www.victoriadaly.nt.gov.au/milngin-ward-supplementary-by-election-result/",
+        "https://palmerston.nt.gov.au/council/media-releases/2026/resignation-councillor-yolanda-kanyai",
+        "https://ntec.nt.gov.au/about-us/media-and-publications/public-notices/2026/2026-victoria-daly-regional-council,-milngin-ward-by-election-declaration-of-results",
+        "https://ntec.nt.gov.au/elections/current-elections",
+        "https://parliament.nt.gov.au/members/by-name"
+      ],
+      "findings": [
+        "The NTEC declaration confirms John Bonson was elected in Milngin Ward. Palmerston lists seven elected members after the November resignation."
+      ],
+      "gaps": [
+        "No commencement date for Bonson or Palmerston by-election timetable was verified. Direct access to some commission and Assembly pages failed. The public reader supplied the official declaration."
+      ]
+    }
+  ],
+  "verifiedReleases": [
+    {
+      "release": "coffs-harbour-distribution-20261231",
+      "commit": "92b26f041efd095fdd5a71923e8fa7d42b8f79f1",
+      "verifiedAt": "2026-12-31T07:28:12.325286+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52923049398",
+      "review": "The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "hunters-hill-declaration-20261231",
+      "commit": "de944836b186f758c056afc2466306eddd3359c6",
+      "verifiedAt": "2026-12-31T07:45:48.988141+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52925377814",
+      "review": "The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11:04 am on 31 December 2026. The final count was 1,767 votes for Yap and 1,655 for Stephanie Timp, with 212 exhausted votes.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "kempsey-polling-places-20261231",
+      "commit": "24f12dc4674ae2566ebaa47fca299e1d2d009035",
+      "verifiedAt": "2026-12-31T08:03:36.277000+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52927593408",
+      "review": "Kempsey has 15 polling places open from 8 am to 6 pm on Saturday 16 January 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "walcha-polling-places-20261231",
+      "commit": "326e7968b9be423dd7c473f60b647de8f930b932",
+      "verifiedAt": "2026-12-31T08:23:06.381743+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52930157437",
+      "review": "Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "hunters-hill-deputy-mayor-20261231",
+      "commit": "1fa1d078d1a961e96ef28b1dfc391fb3b399d427",
+      "verifiedAt": "2026-12-31T08:41:01.465674+00:00",
+      "changedPaths": 12,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52932691674",
+      "review": "The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a councillor. Both represent South Ward.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    },
+    {
+      "release": "knox-baird-ballot-delivery-20261231",
+      "commit": "03c88693cd754ecc85bb8621b2377a169830aea8",
+      "verifiedAt": "2026-12-31T09:00:27.445787+00:00",
+      "changedPaths": 19,
+      "pagesRun": "https://github.com/auraofintelligence/p4a-xyz-cinema/actions/runs/52935048340",
+      "review": "Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully.",
+      "priorDiagnostics": 4250,
+      "currentDiagnostics": 4250,
+      "newDiagnostics": 0
+    }
+  ]
+}
