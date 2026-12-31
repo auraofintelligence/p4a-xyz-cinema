@@ -393,3 +393,9 @@ Scoped 26 December 2026 Moorabool Shire Council review: VEC confirms a councillo
 Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027.
 
 [Review](../../docs/releases/2026-12-29-vic-baird-postal-calendar.md) | [Official timetable](https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election).
+
+## 31 December 2026 - Baird Ward ballot hand delivery
+
+Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully.
+
+[Review](../../docs/releases/2026-12-31-knox-baird-ballot-delivery.md).

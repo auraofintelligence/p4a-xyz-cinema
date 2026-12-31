@@ -1425,3 +1425,9 @@ Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027
 The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a councillor. Both represent South Ward.
 
 [Review](../docs/releases/2026-12-31-hunters-hill-deputy-mayor.md).
+
+## 31 December 2026 - Baird Ward ballot hand delivery
+
+Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully.
+
+[Review](../docs/releases/2026-12-31-knox-baird-ballot-delivery.md).

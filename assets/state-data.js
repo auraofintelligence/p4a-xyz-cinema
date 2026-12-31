@@ -704,7 +704,7 @@ window.P4A_STATE_DATA = [
         "timezone": "Australia/Melbourne",
         "datePrecision": "instant",
         "milestoneLabel": "postal voting closes",
-        "note": "The VEC will mail ballot packs from Monday 18 January 2027. Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027. Election day is Saturday 6 February 2027.",
+        "note": "The VEC will mail ballot packs from Monday 18 January 2027. Baird Ward voters must post or hand deliver their ballot by 6 pm Melbourne time on Friday 5 February 2027. Election day is Saturday 6 February 2027. Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully. The election office opens at 9 am each day from Monday 1 to Friday 5 February 2027. It closes at 5 pm on Monday, Tuesday and Wednesday, at 8 pm on Thursday 4 February and at 6 pm on Friday 5 February. The VEC gives no time zone for the office hours. Checked 31 December 2026.",
         "source": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
         "dayMetrics": {
           "displayDaysUntil": true,

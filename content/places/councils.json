@@ -10445,6 +10445,17 @@
       "rawFile": "content/places/sources/hunters-hill-deputy-mayor-20261231.json",
       "sha256": "02de4d2e4c136143639a25f140319759651a3066990fb4f310cbbbc7129a243d",
       "bytes": 3135
+    },
+    {
+      "id": "election-review-knox-baird-ballot-delivery-20261231",
+      "title": "Victorian Electoral Commission, Knox City Council Baird Ward ballot delivery and election office hours",
+      "url": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+      "checked": "2026-12-31",
+      "verificationMethod": "Direct check of the VEC voting instructions, election office location and final week opening hours.",
+      "licence": "Original source rights retained. Only attributed public facts are recorded.",
+      "rawFile": "content/places/sources/knox-baird-ballot-delivery-20261231.json",
+      "sha256": "2f7829173afcbbecf6ead4d4f62f60e32db77d6d780bd3eddb4067faef863ac9",
+      "bytes": 3385
     }
   ],
   "layers": [
@@ -46846,7 +46857,8 @@
         "election-review-baird-voter-assistance-20261212",
         "election-review-baird-status-20261214",
         "election-review-baird-nominees-20261218",
-        "election-review-baird-ballot-20261222"
+        "election-review-baird-ballot-20261222",
+        "election-review-knox-baird-ballot-delivery-20261231"
       ],
       "boundaryEdition": "Vicmap current WFS snapshot 2026-10-02; property-aligned municipalities; wards edition 2024",
       "representatives": [
@@ -47361,6 +47373,49 @@
               "KELLY, Pat"
             ],
             "note": "Scoped 22 December 2026 Baird Ward ballot review: the fresh native VEC event and nominations pages explicitly confirm nominations are closed. The nominations page states that the three candidates are now listed in ballot paper order: HOLLAND, Tony; MASON, Rob; KELLY, Pat. This verifies the final three-name ballot roster and order, with no declared result or current-office transition. Kelly and Holland retain their original 18 December candidate observation dates and source IDs; their current ballot status and positions are verified in the separate 22 December candidate review. Rob Mason is observed in this current review without an inferred party, nomination receipt date or time. The earlier nomination receipt-order observations are archived. Original nomination and postal-voting instants, resignation evidence, other source checks and Victoria state-election records remain unchanged."
+          },
+          "timetableReview": {
+            "checked": "2026-12-31",
+            "sourceId": "election-review-knox-baird-ballot-delivery-20261231",
+            "sourceUrl": "https://www.vec.vic.gov.au/voting/current-elections/knox-city-council-baird-ward-by-election",
+            "venue": "Alice Johnson Children and Family Centre",
+            "address": "1A Park Boulevard, Ferntree Gully",
+            "location": "Fairpark Reserve",
+            "handDeliveryHours": [
+              {
+                "date": "2027-02-01",
+                "opens": "09:00",
+                "closes": "17:00",
+                "printedTimezone": null
+              },
+              {
+                "date": "2027-02-02",
+                "opens": "09:00",
+                "closes": "17:00",
+                "printedTimezone": null
+              },
+              {
+                "date": "2027-02-03",
+                "opens": "09:00",
+                "closes": "17:00",
+                "printedTimezone": null
+              },
+              {
+                "date": "2027-02-04",
+                "opens": "09:00",
+                "closes": "20:00",
+                "printedTimezone": null
+              },
+              {
+                "date": "2027-02-05",
+                "opens": "09:00",
+                "closes": "18:00",
+                "printedTimezone": null
+              }
+            ],
+            "printedTimezone": null,
+            "newOffsetClocksCreated": false,
+            "summary": "Baird Ward voters can hand deliver completed ballots to the election manager at the Alice Johnson Children and Family Centre in Fairpark Reserve, 1A Park Boulevard, Ferntree Gully. The election office opens at 9 am each day from Monday 1 to Friday 5 February 2027. It closes at 5 pm on Monday, Tuesday and Wednesday, at 8 pm on Thursday 4 February and at 6 pm on Friday 5 February. The VEC gives no time zone for the office hours. Checked 31 December 2026."
           }
         }
       ],
