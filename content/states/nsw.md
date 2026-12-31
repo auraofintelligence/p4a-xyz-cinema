@@ -64,9 +64,9 @@
       "date": "2026-12-12T18:00:00+11:00",
       "kind": "Council by-election",
       "scope": "local-government",
-      "status": "First preferences complete. Final result unverified.",
-      "note": "On 30 December the NSW Electoral Commission completed the first preference count for Coffs Harbour. Of 47,943 ballot papers, 45,025 were formal and 2,918 informal. No final distribution or declaration was verified. The first preference report shows 6:14:18 pm without a time zone. Voting closed at 6 pm AEDT on 12 December 2026. Postal votes had to arrive by 6 pm AEDT on 29 December. The Commission scheduled a declaration for 31 December 2026, subject to any recount.",
-      "source": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+      "status": "Final distribution published. Declaration unverified.",
+      "note": "The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check. The final count report was updated on 30 December 2026 at 6:20:20 pm without a time zone. The scheduled declaration date alone does not confirm the declaration or a start in office.",
+      "source": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/DistributionOfPreferencesReport.html",
       "dayMetrics": {
         "displayDaysUntil": true,
         "displayDaysSince": false,

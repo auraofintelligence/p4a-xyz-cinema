@@ -1395,3 +1395,9 @@ Peter Cain changed his affiliation from the Canberra Liberals to independent on 
 ## 30 December 2026 - National election review
 
 Five source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-30-daily-election-review.md).
+
+## 31 December 2026 - Coffs Harbour preference distribution
+
+The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.
+
+[Review](../docs/releases/2026-12-31-coffs-harbour-distribution.md).

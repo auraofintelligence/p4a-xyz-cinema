@@ -536,3 +536,9 @@ The NSW Electoral Commission’s final distribution on 30 December lists Nick Ya
 Moree Plains nominations must be lodged in person at Moree Showground, 25 McElhone Street, from Monday 4 January until noon on Wednesday 13 January 2027.
 
 [Review](../../docs/releases/2026-12-30-moree-plains-nomination-lodgement.md).
+
+## 31 December 2026 - Coffs Harbour preference distribution
+
+The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.
+
+[Review](../../docs/releases/2026-12-31-coffs-harbour-distribution.md).
