@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-walcha-polling-places-20261231",
+  "sourceId": "election-review-walcha-polling-places-20261231",
+  "checked": "2026-12-31",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "24f12dc4674ae2566ebaa47fca299e1d2d009035",
+  "scope": "Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027.",
+  "method": "Direct HTTPS checks. The venue table and mobile list agree. The digest covers extracted facts only.",
+  "facts": {
+    "placeId": "nsw-council-17850",
+    "eventId": "nsw-council-17850-vacancy-2026-10-23",
+    "pollingPlaceReview": {
+      "checked": "2026-12-31",
+      "sourceId": "election-review-walcha-polling-places-20261231",
+      "sourceUrl": "https://map.elections.nsw.gov.au/Text/PP/LB2701-116",
+      "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "noticeUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+      "date": "2027-01-16",
+      "opens": "08:00",
+      "closes": "18:00",
+      "printedTimezone": null,
+      "venues": [
+        {
+          "name": "Walcha Central School",
+          "address": "154E North Street, Walcha NSW 2354",
+          "accessibility": "Assisted access",
+          "accessNotes": [
+            "No designated accessible parking",
+            "No accessible toilet"
+          ]
+        },
+        {
+          "name": "Woolbrook Public School",
+          "address": "Church Street, Woolbrook NSW 2354",
+          "accessibility": "Assisted access",
+          "accessNotes": [
+            "No accessible toilet",
+            "Lips or steps at the building",
+            "No designated accessible parking"
+          ]
+        }
+      ],
+      "subjectToChange": true,
+      "summary": "Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027. The venues are Walcha Central School, 154E North Street, Walcha, and Woolbrook Public School, Church Street, Woolbrook. Both offer assisted access. Neither has a designated accessible parking space or an accessible toilet. Woolbrook also has lips or steps. The notice gives no time zone. Venues may change. Check the NSW Electoral Commission polling place list before travelling. Checked 31 December 2026.",
+      "newOffsetClocksCreated": false
+    },
+    "newClocks": 0
+  },
+  "factsSha256": "6dd2babaa07c6c0eae69d23fb107172f20849d366762d70ea88b697b81f6ab0c",
+  "sources": [
+    {
+      "url": "https://map.elections.nsw.gov.au/Text/PP/LB2701-116",
+      "title": "NSW Electoral Commission, Walcha Council election day polling places and access",
+      "checked": "2026-12-31",
+      "directStatus": 200,
+      "responseDate": "Thu, 31 Dec 2026 07:06:16 GMT",
+      "supports": "Election day venues, addresses, access details and warning that venues may change."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+      "title": "Walcha Council election notice 3",
+      "checked": "2026-12-31",
+      "directStatus": 200,
+      "responseDate": "Thu, 31 Dec 2026 07:06:19 GMT",
+      "supports": "Polling hours and the Sunday 10 January early voting closure."
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+      "title": "Walcha Council by-election",
+      "checked": "2026-12-31",
+      "directStatus": 200,
+      "responseDate": "Thu, 31 Dec 2026 07:05:33 GMT",
+      "supports": "Election date, polling hours and separate links to both venue lists."
+    },
+    {
+      "url": "https://map.elections.nsw.gov.au/Text/PR/LB2701-116",
+      "title": "Walcha Council early voting venues",
+      "checked": "2026-12-31",
+      "directStatus": 200,
+      "responseDate": "Thu, 31 Dec 2026 07:06:16 GMT",
+      "supports": "Cross-check of the separate early voting sites and dates."
+    }
+  ],
+  "previousTimetableReview": {
+    "checked": "2026-12-22",
+    "sourceId": "election-review-walcha-count-timetable-20261222",
+    "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election/vote-count-information",
+    "summary": "Scoped 22 December 2026 Walcha Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The Walcha count guide repeats Kempsey pre-poll and South West Rocks pre-poll venue names. Those pre-poll venue entries are unverified and excluded from this record. Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027. The broader early voting period runs from 8:30 am on 11 January to 6 pm on 15 January. Use the shorter hours above for the Chambers. Mobile voting at Nowendoc Memorial Hall, Brackendale Road, runs from 10 am to 2 pm on Saturday 9 January. The NSW Electoral Commission lists both venues as fully wheelchair accessible. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026."
+  },
+  "interpretation": "Walcha Council Chambers and Nowendoc Memorial Hall appear on the separate early voting list. The Chambers have weekday sessions from 11 to 15 January and the mobile session at Nowendoc is on 9 January. No election day session is listed at either early voting site.",
+  "limits": "The hours apply to election day. The Commission may change the locations. No time zone is printed and no new countdown was added.",
+  "rights": "Original source rights retained. Only attributed public facts are recorded."
+}

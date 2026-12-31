@@ -10423,6 +10423,17 @@
       "rawFile": "content/places/sources/kempsey-polling-places-20261231.json",
       "sha256": "86cf9996e8696c12f89349ede12f67e65df4ee2be9a4dc667ad5e16696025393",
       "bytes": 10672
+    },
+    {
+      "id": "election-review-walcha-polling-places-20261231",
+      "title": "NSW Electoral Commission, Walcha Council election day polling places and access",
+      "url": "https://map.elections.nsw.gov.au/Text/PP/LB2701-116",
+      "checked": "2026-12-31",
+      "verificationMethod": "NSW Electoral Commission polling place list checked against the event page and election notice 3.",
+      "licence": "Original source rights retained. Only attributed public facts are recorded.",
+      "rawFile": "content/places/sources/walcha-polling-places-20261231.json",
+      "sha256": "19b62d0245803dc2dc942af53fa95be7689f429d0fb1b82d524b8d3977b24b6c",
+      "bytes": 6382
     }
   ],
   "layers": [
@@ -164176,7 +164187,8 @@
         "election-review-walcha-nominees-20261216",
         "election-review-walcha-ballot-order-20261218",
         "election-review-walcha-count-timetable-20261222",
-        "election-review-walcha-early-voting-venues-20261229"
+        "election-review-walcha-early-voting-venues-20261229",
+        "election-review-walcha-polling-places-20261231"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -164667,7 +164679,7 @@
               "time": "09:00",
               "timezone": null
             },
-            "summary": "Scoped 22 December 2026 Walcha Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The Walcha count guide repeats Kempsey pre-poll and South West Rocks pre-poll venue names. Those pre-poll venue entries are unverified and excluded from this record. Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027. The broader early voting period runs from 8:30 am on 11 January to 6 pm on 15 January. Use the shorter hours above for the Chambers. Mobile voting at Nowendoc Memorial Hall, Brackendale Road, runs from 10 am to 2 pm on Saturday 9 January. The NSW Electoral Commission lists both venues as fully wheelchair accessible. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026.",
+            "summary": "Scoped 22 December 2026 Walcha Council count-guide review: the results website is scheduled for 16 January 2027 from 6 pm, with initial indicative results expected progressively from approximately 6:30 pm. The guide schedules a check count from 18 January to 1 February and a distribution of preferences at 9 am on 1 February. No counting is scheduled on the Sunday following election day. Postal receipt remains 29 January at 6 pm and the scheduled declaration remains 2 February; declaration depends on completed counting and any approved recount. Published hours have no printed timezone and remain literal, without new offset-bearing countdowns. These are future schedules, not completed counts, results or an office transition. Candidate, polling-date, nomination, prior voting and historical checks retain their original evidence. The Walcha count guide repeats Kempsey pre-poll and South West Rocks pre-poll venue names. Those pre-poll venue entries are unverified and excluded from this record. Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027. The broader early voting period runs from 8:30 am on 11 January to 6 pm on 15 January. Use the shorter hours above for the Chambers. Mobile voting at Nowendoc Memorial Hall, Brackendale Road, runs from 10 am to 2 pm on Saturday 9 January. The NSW Electoral Commission lists both venues as fully wheelchair accessible. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026. Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027. The venues are Walcha Central School, 154E North Street, Walcha, and Woolbrook Public School, Church Street, Woolbrook. Both offer assisted access. Neither has a designated accessible parking space or an accessible toilet. Woolbrook also has lips or steps. The notice gives no time zone. Venues may change. Check the NSW Electoral Commission polling place list before travelling. Checked 31 December 2026.",
             "scope": "Count guide and future publication/scrutiny schedule only",
             "countSchedule": [
               {
@@ -164965,6 +164977,41 @@
             ],
             "subjectToChange": true,
             "summary": "Early voting at Walcha Council Chambers, 2 Hamilton Street, runs from 9 am to 4:30 pm daily from Monday 11 to Friday 15 January 2027. The broader early voting period runs from 8:30 am on 11 January to 6 pm on 15 January. Use the shorter hours above for the Chambers. Mobile voting at Nowendoc Memorial Hall, Brackendale Road, runs from 10 am to 2 pm on Saturday 9 January. The NSW Electoral Commission lists both venues as fully wheelchair accessible. The venue list gives no time zone. Hours may change. Check the NSW Electoral Commission venue list before travelling. Checked 29 December 2026.",
+            "newOffsetClocksCreated": false
+          },
+          "pollingPlaceReview": {
+            "checked": "2026-12-31",
+            "sourceId": "election-review-walcha-polling-places-20261231",
+            "sourceUrl": "https://map.elections.nsw.gov.au/Text/PP/LB2701-116",
+            "eventSourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-walcha-council-by-election",
+            "noticeUrl": "https://elections.nsw.gov.au/bulletins/2027-walcha-council-by-election-election-notice-3",
+            "date": "2027-01-16",
+            "opens": "08:00",
+            "closes": "18:00",
+            "printedTimezone": null,
+            "venues": [
+              {
+                "name": "Walcha Central School",
+                "address": "154E North Street, Walcha NSW 2354",
+                "accessibility": "Assisted access",
+                "accessNotes": [
+                  "No designated accessible parking",
+                  "No accessible toilet"
+                ]
+              },
+              {
+                "name": "Woolbrook Public School",
+                "address": "Church Street, Woolbrook NSW 2354",
+                "accessibility": "Assisted access",
+                "accessNotes": [
+                  "No accessible toilet",
+                  "Lips or steps at the building",
+                  "No designated accessible parking"
+                ]
+              }
+            ],
+            "subjectToChange": true,
+            "summary": "Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027. The venues are Walcha Central School, 154E North Street, Walcha, and Woolbrook Public School, Church Street, Woolbrook. Both offer assisted access. Neither has a designated accessible parking space or an accessible toilet. Woolbrook also has lips or steps. The notice gives no time zone. Venues may change. Check the NSW Electoral Commission polling place list before travelling. Checked 31 December 2026.",
             "newOffsetClocksCreated": false
           }
         }

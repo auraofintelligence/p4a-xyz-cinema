@@ -554,3 +554,9 @@ The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11
 Kempsey has 15 polling places open from 8 am to 6 pm on Saturday 16 January 2027.
 
 [Review](../../docs/releases/2026-12-31-kempsey-polling-places.md).
+
+## 31 December 2026 - Walcha Council election day polling places
+
+Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027.
+
+[Review](../../docs/releases/2026-12-31-walcha-polling-places.md).
