@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-hunters-hill-deputy-mayor-20261231",
+  "sourceId": "election-review-hunters-hill-deputy-mayor-20261231",
+  "checked": "2026-12-31",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "326e7968b9be423dd7c473f60b647de8f930b932",
+  "scope": "The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a councillor. Both represent South Ward.",
+  "method": "The public web reader showed the official roster and its links to both profiles. The roster and the profile texts agree on the roles and ward. The digest covers extracted facts only.",
+  "sources": [
+    {
+      "url": "https://www.huntershill.nsw.gov.au/Council/Councillors",
+      "title": "Hunter's Hill Council, Mayor and Councillors",
+      "checked": "2026-12-31",
+      "directStatus": 403,
+      "access": "Official roster opened via the public reader.",
+      "supports": "Both South Ward roles, current council spellings and profile links."
+    },
+    {
+      "url": "https://www.huntershill.nsw.gov.au/Council/Councillors/Deputy-Mayor-Tatyana-Virgara",
+      "title": "Hunter's Hill Council, Deputy Mayor Tatyana Virgara",
+      "checked": "2026-12-31",
+      "directStatus": 403,
+      "access": "Council profile opened via the public reader.",
+      "supports": "South Ward councillor elected Deputy Mayor in 2026."
+    },
+    {
+      "url": "https://www.huntershill.nsw.gov.au/Council/Councillors/Councillor-Julia-Prieston",
+      "title": "Hunter's Hill Council, Councillor Julia Prieston",
+      "checked": "2026-12-31",
+      "directStatus": 403,
+      "access": "Council profile text indexed by the public reader.",
+      "supports": "South Ward councillor who served as Deputy Mayor from 2024 to 2026."
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-14100",
+    "representatives": [
+      {
+        "recordName": "Julia Prieston",
+        "councilName": "Julia Prieston",
+        "role": "Councillor",
+        "ward": "South Ward",
+        "profileUrl": "https://www.huntershill.nsw.gov.au/Council/Councillors/Councillor-Julia-Prieston"
+      },
+      {
+        "recordName": "Tayna (Tatyana) Virgara",
+        "councilName": "Tatyana Virgara",
+        "role": "Deputy Mayor",
+        "ward": "South Ward",
+        "profileUrl": "https://www.huntershill.nsw.gov.au/Council/Councillors/Deputy-Mayor-Tatyana-Virgara"
+      }
+    ],
+    "deputyMayorElectionYear": 2026,
+    "exactElectionDate": null,
+    "priorDeputyMayorYears": [
+      2024,
+      2026
+    ],
+    "councilOfficeStartForByElectionWinnerVerified": false
+  },
+  "factsSha256": "52c9f3c006e2659261e9e99144680ca8cf9fc1f668c35894b1454338c046a026",
+  "limits": [
+    "The records reviewed do not establish the exact date of the deputy mayor change. Whether Nick Yap has taken office remains unverified.",
+    "Direct HTTPS requests returned HTTP 403 for all three pages. The public reader opened the roster and the Virgara profile. The reader supplied the indexed council text for the Prieston profile, but a separate open failed."
+  ],
+  "rights": "Source rights retained. Only attributed public facts are recorded."
+}

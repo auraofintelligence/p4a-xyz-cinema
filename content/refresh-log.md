@@ -1419,3 +1419,9 @@ Kempsey has 15 polling places open from 8 am to 6 pm on Saturday 16 January 2027
 Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027.
 
 [Review](../docs/releases/2026-12-31-walcha-polling-places.md).
+
+## 31 December 2026 - Hunter's Hill Council deputy mayor
+
+The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a councillor. Both represent South Ward.
+
+[Review](../docs/releases/2026-12-31-hunters-hill-deputy-mayor.md).
