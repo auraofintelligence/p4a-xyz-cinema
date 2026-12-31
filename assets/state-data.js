@@ -78,9 +78,9 @@ window.P4A_STATE_DATA = [
         "date": "2026-12-12T18:00:00+11:00",
         "kind": "Council by-election",
         "scope": "local-government",
-        "status": "Final distribution published. Declaration unverified.",
-        "note": "The NSW Electoral Commission’s final distribution on 30 December lists Nick Yap as elected in Hunters Hill South Ward with 1,767 votes to Stephanie Timp’s 1,655. A further 212 votes were exhausted. The written declaration and start in office remain unverified. The final count report shows 10:15:32 am without a time zone. Voting closed at 6 pm AEDT on 12 December 2026. Postal votes had to arrive by 6 pm AEDT on 29 December. The Commission scheduled a declaration for 31 December 2026, subject to any recount.",
-        "source": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+        "status": "Nick Yap declared elected.",
+        "note": "The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11:04 am on 31 December 2026. The final count was 1,767 votes for Yap and 1,655 for Stephanie Timp, with 212 exhausted votes. The declaration notice gives no time zone. Council office commencement has not been verified.",
+        "source": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
         "dayMetrics": {
           "displayDaysUntil": true,
           "displayDaysSince": false,

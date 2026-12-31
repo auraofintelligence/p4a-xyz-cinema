@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-hunters-hill-declaration-20261231",
+  "sourceId": "election-review-hunters-hill-declaration-20261231",
+  "checked": "2026-12-31",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "92b26f041efd095fdd5a71923e8fa7d42b8f79f1",
+  "scope": "The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11:04 am on 31 December 2026. The final count was 1,767 votes for Yap and 1,655 for Stephanie Timp, with 212 exhausted votes.",
+  "method": "Two direct HTTPS checks of the official results agreed. The continuing and exhausted votes, transfers, majority and total ballot papers reconcile at every count.",
+  "sources": [
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/FirstPreferencesReport.html",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward first preferences",
+      "checked": "2026-12-31",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-31T07:06:04.9082721Z",
+      "sha256": "23973c319696d6a4bcdcd67eb794c44f2d52a50cb7001937dee7f05e37e85949",
+      "bytes": 23075
+    },
+    {
+      "url": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward final distribution",
+      "checked": "2026-12-31",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-31T07:06:06.2000918Z",
+      "sha256": "b14b4306f3a9880aa61b1a26eaf7d392df76df917df3cbfcfc93d05b6578044c",
+      "bytes": 10084
+    },
+    {
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "title": "NSW Electoral Commission, Hunters Hill South Ward vote count information",
+      "checked": "2026-12-31",
+      "httpStatus": 200,
+      "retrievedUTC": "2026-12-31T07:06:06.1209798Z",
+      "sha256": "f5f21abd9c5123b1124477e62f387deac23b73d917e07ba3fd59a92be427350b",
+      "bytes": 105251
+    }
+  ],
+  "facts": {
+    "placeId": "nsw-council-14100",
+    "eventId": "nsw-council-14100-by-election-2026-12-12",
+    "firstPreferences": {
+      "formal": 3634,
+      "informal": 55,
+      "totalBallotPapers": 3689
+    },
+    "distribution": {
+      "checked": "2026-12-30",
+      "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Hunters_Hill/Hunters_Hill_South/Councillor/DistributionOfPreferencesReport.html",
+      "sourceId": "election-review-hunters-hill-distribution-20261230",
+      "reportUpdated": {
+        "printed": "30/12/2026 10:15:32 AM",
+        "date": "2026-12-30",
+        "time": "10:15:32",
+        "timezone": null
+      },
+      "elected": "YAP Nick",
+      "finalCount": 3,
+      "continuing": 3422,
+      "absoluteMajority": 1712,
+      "exhausted": 212,
+      "finalVotes": {
+        "YAP Nick": 1767,
+        "TIMP Stephanie": 1655
+      },
+      "declarationVerified": true,
+      "officeStartVerified": false
+    },
+    "declaration": {
+      "checked": "2026-12-31",
+      "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/hunters-hill-council-south-ward-by-election/2026-vote-count-information",
+      "sourceId": "election-review-hunters-hill-declaration-20261231",
+      "date": "2026-12-31",
+      "time": "11:04:00",
+      "timezone": null,
+      "elected": "YAP Nick",
+      "officeStartVerified": false
+    },
+    "declarationVerified": true,
+    "currentOfficeTransitionVerified": false
+  },
+  "factsSha256": "f0ce093acea6151cb9233968a8582d81fdbee2057c70f87ff100fe8433502b06",
+  "limits": [
+    "The declaration notice gives no time zone. Council office commencement has not been verified."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}

@@ -1401,3 +1401,9 @@ Five source releases passed checks and matched the deployed files. Cloud browser
 The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.
 
 [Review](../docs/releases/2026-12-31-coffs-harbour-distribution.md).
+
+## 31 December 2026 - Hunters Hill South Ward declaration
+
+The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11:04 am on 31 December 2026. The final count was 1,767 votes for Yap and 1,655 for Stephanie Timp, with 212 exhausted votes.
+
+[Review](../docs/releases/2026-12-31-hunters-hill-declaration.md).
