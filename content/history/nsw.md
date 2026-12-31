@@ -548,3 +548,9 @@ The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam 
 The returning officer declared Nick Yap elected to Hunters Hill South Ward at 11:04 am on 31 December 2026. The final count was 1,767 votes for Yap and 1,655 for Stephanie Timp, with 212 exhausted votes.
 
 [Review](../../docs/releases/2026-12-31-hunters-hill-declaration.md).
+
+## 31 December 2026 - Kempsey Shire Council election day polling places
+
+Kempsey has 15 polling places open from 8 am to 6 pm on Saturday 16 January 2027.
+
+[Review](../../docs/releases/2026-12-31-kempsey-polling-places.md).
