@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-wa-ordinary-cue-murray-20270101",
+  "sourceId": "election-review-wa-ordinary-cue-murray-20270101",
+  "checked": "2027-01-01",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "1049dabd360a9fc3685a18b2d3cc91d50a5ca95a",
+  "scope": "Western Australia’s next ordinary council elections are on Saturday 16 October 2027.",
+  "method": "Matched the WA Government date to each council’s own election page. The council pages were checked on 1 January and have no verified publication date.",
+  "sources": [
+    {
+      "title": "WA Government, local government elections",
+      "url": "https://www.wa.gov.au/organisation/local-government/local-government-elections",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:18:45.7442931Z",
+      "sha256": "8602a536ae0e20a0a7c232d57a92f53e12f9e3b5e43640f7ef20cf77c1ae0c29",
+      "bytes": 115128,
+      "httpStatus": 200
+    },
+    {
+      "title": "Shire of Cue, ordinary election date",
+      "url": "https://www.cue.wa.gov.au/elections.aspx",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:18:45.3437713Z",
+      "sha256": "86ed89b551e63588e258cec1a08632e39e1e8ced8dcaba0f21ca1db6cbf78d58",
+      "bytes": 54050,
+      "httpStatus": 200
+    },
+    {
+      "title": "Shire of Murray, ordinary election timetable",
+      "url": "https://www.murray.wa.gov.au/your-shire/governance/elections.aspx",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:18:44.6429758Z",
+      "sha256": "5b4d43841c0b245b1857abaa9a692b6541e388636514219425eba54f415224ea",
+      "bytes": 150700,
+      "httpStatus": 200
+    }
+  ],
+  "facts": [
+    {
+      "id": "wa-council-52380-next-ordinary",
+      "label": "Next ordinary local government election",
+      "kind": "ordinary",
+      "status": "announced",
+      "date": "2027-10-16",
+      "dateBasis": "The Shire of Cue and the WA Government both give Saturday 16 October 2027 as the next ordinary election date. The clock marks the start of the day in Perth.",
+      "timezone": "Australia/Perth",
+      "sourceUrl": "https://www.cue.wa.gov.au/elections.aspx",
+      "candidates": [],
+      "datePrecision": "day",
+      "milestoneLabel": "start of the ordinary election date",
+      "timingStatus": "date-confirmed",
+      "checked": "2027-01-01",
+      "sourceId": "election-review-wa-ordinary-cue-murray-20270101"
+    },
+    {
+      "id": "wa-council-56230-next-ordinary",
+      "label": "Next ordinary local government election",
+      "kind": "ordinary",
+      "status": "announced",
+      "date": "2027-10-16",
+      "dateBasis": "The Shire of Murray and the WA Government both give Saturday 16 October 2027 as the next ordinary election date. The clock marks the start of the day in Perth.",
+      "timezone": "Australia/Perth",
+      "sourceUrl": "https://www.murray.wa.gov.au/your-shire/governance/elections.aspx",
+      "candidates": [],
+      "datePrecision": "day",
+      "milestoneLabel": "start of the ordinary election date",
+      "timingStatus": "date-confirmed",
+      "checked": "2027-01-01",
+      "sourceId": "election-review-wa-ordinary-cue-murray-20270101",
+      "votingMethod": "postal",
+      "timetableReview": {
+        "checked": "2027-01-01",
+        "sourceId": "election-review-wa-ordinary-cue-murray-20270101",
+        "sourceUrl": "https://www.murray.wa.gov.au/your-shire/governance/elections.aspx",
+        "publishedTimezone": null,
+        "publishedOffset": null,
+        "rollsClose": {
+          "date": "2027-08-20",
+          "datePrecision": "day"
+        },
+        "nominationsOpen": {
+          "date": "2027-08-26",
+          "datePrecision": "day",
+          "publishedOpeningTime": null
+        },
+        "nominationsClose": {
+          "publishedLocalDateTime": "2027-09-02T16:00:00",
+          "timezone": null,
+          "offset": null
+        },
+        "postalDropOff": {
+          "venue": "Shire Administration Office, 1915 Pinjarra Road, Pinjarra",
+          "date": "2027-10-16",
+          "before": "18:00"
+        },
+        "seats": {
+          "councillors": 4,
+          "shirePresident": 1,
+          "termYears": 4
+        },
+        "nominationsOpenVerified": true,
+        "postalReceiptHoursVerified": false,
+        "pollingHoursVerified": false,
+        "summary": "Murray will hold a postal election for four councillors and the Shire President, each for a four-year term. Enrolment closes on 20 August. Nominations open on 26 August and close at 4 pm on 2 September 2027. Voters can hand in completed packs at the Shire Administration Office, 1915 Pinjarra Road, Pinjarra, before 6 pm on election day."
+      }
+    }
+  ],
+  "factsSha256": "12315716a79a727edde5e0ccb0cde092a838d42d6125e909759095615b6807de",
+  "limits": [
+    "The countdown marks the start of the date in Perth. Voting arrangements and deadlines vary by council.",
+    "Murray’s local times are printed without an offset. No equivalent Cue voting method, poll hours, candidate lists or change of office have been inferred."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}

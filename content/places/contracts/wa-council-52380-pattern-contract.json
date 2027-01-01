@@ -32,7 +32,7 @@
     "choicesClass": "civic-choices",
     "minimumChoices": 2,
     "visibleDateValues": [
-      "2026-11-20"
+      "2027-01-01"
     ]
   },
   "routes": [
@@ -75,7 +75,8 @@
         "sources": [
           "council-abs-2026-lga",
           "council-wa-walga-2026-52380",
-          "refresh-wa-council-52380-september2026"
+          "refresh-wa-council-52380-september2026",
+          "election-review-wa-ordinary-cue-murray-20270101"
         ],
         "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)",
         "representatives": [
@@ -182,12 +183,17 @@
             "id": "wa-council-52380-next-ordinary",
             "label": "Next ordinary local government election",
             "kind": "ordinary",
-            "status": "date-not-verified",
-            "date": null,
-            "dateBasis": "Check the official timetable for this council. No inferred countdown date.",
+            "status": "announced",
+            "date": "2027-10-16",
+            "dateBasis": "The Shire of Cue and the WA Government both give Saturday 16 October 2027 as the next ordinary election date. The clock marks the start of the day in Perth.",
             "timezone": "Australia/Perth",
-            "sourceUrl": "https://www.elections.wa.gov.au/elections/local",
-            "candidates": []
+            "sourceUrl": "https://www.cue.wa.gov.au/elections.aspx",
+            "candidates": [],
+            "datePrecision": "day",
+            "milestoneLabel": "start of the ordinary election date",
+            "timingStatus": "date-confirmed",
+            "checked": "2027-01-01",
+            "sourceId": "election-review-wa-ordinary-cue-murray-20270101"
           },
           {
             "id": "wa-council-52380-extraordinary-2026-09-24",

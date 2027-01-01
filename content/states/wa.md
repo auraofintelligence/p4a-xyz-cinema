@@ -131,6 +131,25 @@
         "cycleKey": "wa-coorow-extraordinary-2027-03-18",
         "archiveNote": "Preserve this extraordinary election separately from the ordinary council-election cycle."
       }
+    },
+    {
+      "label": "2027 Western Australian ordinary local government elections",
+      "date": "2027-10-16",
+      "kind": "Ordinary council elections",
+      "scope": "local-government",
+      "status": "Election date confirmed",
+      "note": "Western Australia’s next ordinary council elections are on Saturday 16 October 2027. Cue and Murray confirm this date. The countdown marks the start of the date in Perth. Voting arrangements and deadlines vary by council.",
+      "source": "https://www.wa.gov.au/organisation/local-government/local-government-elections",
+      "timezone": "Australia/Perth",
+      "datePrecision": "day",
+      "timingStatus": "date-confirmed",
+      "dayMetrics": {
+        "displayDaysUntil": true,
+        "displayDaysSince": false,
+        "archiveDaysSince": true,
+        "cycleKey": "wa-ordinary-council-2027-10-16",
+        "archiveNote": "Keep this ordinary election separate from extraordinary elections."
+      }
     }
   ],
   "chambers": [
@@ -356,6 +375,18 @@
     {
       "label": "WA Electoral Commission, March 2027 postal election timetable, checked 1 January 2027",
       "url": "https://www.elections.wa.gov.au/sites/default/files/LGX2027-March-Election-Timetable-Postal.pdf"
+    },
+    {
+      "label": "WA Government, local government elections, checked 1 January 2027",
+      "url": "https://www.wa.gov.au/organisation/local-government/local-government-elections"
+    },
+    {
+      "label": "Shire of Cue, ordinary election date, checked 1 January 2027",
+      "url": "https://www.cue.wa.gov.au/elections.aspx"
+    },
+    {
+      "label": "Shire of Murray, ordinary election timetable, checked 1 January 2027",
+      "url": "https://www.murray.wa.gov.au/your-shire/governance/elections.aspx"
     }
   ],
   "previousResearchRun": "2026-11-14",

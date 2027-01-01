@@ -1447,3 +1447,9 @@ The returning officer declared Sam Johnston elected to the City of Coffs Harbour
 The Bridgetown-Greenbushes postal poll for one council seat closes at 6 pm AWST on Thursday 18 March 2027.
 
 [Review](../docs/releases/2027-01-01-bridgetown-poll-close.md).
+
+## 1 January 2027 - Western Australia ordinary council elections
+
+Western Australia’s next ordinary council elections are on Saturday 16 October 2027.
+
+[Review](../docs/releases/2027-01-01-wa-ordinary-election.md).
