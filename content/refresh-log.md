@@ -1453,3 +1453,7 @@ The Bridgetown-Greenbushes postal poll for one council seat closes at 6 pm AWST 
 Western Australia’s next ordinary council elections are on Saturday 16 October 2027.
 
 [Review](../docs/releases/2027-01-01-wa-ordinary-election.md).
+
+## 1 January 2027 - National election review
+
+Three source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2027-01-01-daily-election-review.md).
