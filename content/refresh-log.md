@@ -1435,3 +1435,9 @@ Baird Ward voters can hand deliver completed ballots to the election manager at 
 ## 31 December 2026 - National election review
 
 Six source releases passed checks and matched the deployed files. Cloud browser review remains outstanding. [Review, source gaps and deployment links](../docs/releases/2026-12-31-daily-election-review.md).
+
+## 1 January 2027 - Coffs Harbour declaration
+
+The returning officer declared Sam Johnston elected to the City of Coffs Harbour Council at 6:42 pm on 31 December 2026. The final count was 18,272 votes for Johnston and 16,255 for Sarah Rose, with 10,498 exhausted votes.
+
+[Review](../docs/releases/2027-01-01-coffs-harbour-declaration.md).

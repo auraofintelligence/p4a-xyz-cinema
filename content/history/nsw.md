@@ -566,3 +566,9 @@ Walcha has two polling places open from 8 am to 6 pm on Saturday 16 January 2027
 The council lists Tatyana Virgara as Deputy Mayor and Julia Prieston as a councillor. Both represent South Ward.
 
 [Review](../../docs/releases/2026-12-31-hunters-hill-deputy-mayor.md).
+
+## 1 January 2027 - Coffs Harbour declaration
+
+The returning officer declared Sam Johnston elected to the City of Coffs Harbour Council at 6:42 pm on 31 December 2026. The final count was 18,272 votes for Johnston and 16,255 for Sarah Rose, with 10,498 exhausted votes.
+
+[Review](../../docs/releases/2027-01-01-coffs-harbour-declaration.md).

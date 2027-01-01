@@ -10456,6 +10456,17 @@
       "rawFile": "content/places/sources/knox-baird-ballot-delivery-20261231.json",
       "sha256": "2f7829173afcbbecf6ead4d4f62f60e32db77d6d780bd3eddb4067faef863ac9",
       "bytes": 3385
+    },
+    {
+      "id": "election-review-coffs-harbour-declaration-20270101",
+      "title": "NSW Electoral Commission, Coffs Harbour vote count information",
+      "url": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+      "checked": "2027-01-01",
+      "verificationMethod": "Two reads of the NSW Electoral Commission count page confirmed the declaration. The separate results links returned a service notice on 1 January. The totals and transfers were reconciled against the reports saved on 31 December.",
+      "licence": "Source rights retained. Only attributed facts are recorded.",
+      "rawFile": "content/places/sources/coffs-harbour-declaration-20270101.json",
+      "sha256": "c9151b880056ae6022fcbec37101fa0f6bd53200960a005e5ab479c09de3cf1f",
+      "bytes": 3854
     }
   ],
   "layers": [
@@ -123809,7 +123820,8 @@
         "election-review-nsw-coffs-count-timetable-20261226",
         "election-review-coffs-harbour-first-preferences-20261229",
         "election-review-coffs-harbour-first-preferences-20261230",
-        "election-review-coffs-harbour-distribution-20261231"
+        "election-review-coffs-harbour-distribution-20261231",
+        "election-review-coffs-harbour-declaration-20270101"
       ],
       "boundaryEdition": "NSW Spatial Services current legal local government service snapshot17October2026",
       "representatives": [
@@ -124398,7 +124410,7 @@
           "id": "nsw-council-11800-by-election-2026-12-12",
           "label": "2026 Coffs Harbour Council by-election",
           "kind": "by-election",
-          "status": "Final distribution published. Declaration unverified.",
+          "status": "Sam Johnston declared elected.",
           "date": "2026-12-12",
           "dateBasis": "Voting closed at 6 pm AEDT on 12 December 2026.",
           "timezone": "Australia/Sydney",
@@ -124440,7 +124452,7 @@
               "ballotOrder": 2,
               "votes": 13798,
               "voteMeasure": "first preference votes",
-              "result": "Elected in the final distribution with 18,272 votes",
+              "result": "Declared elected on 31 December 2026 with 18,272 votes in the final count",
               "resultReview": {
                 "checked": "2026-12-30",
                 "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
@@ -124636,7 +124648,7 @@
             "timezone": null,
             "note": "Literal source dates and addresses only. No operational opening or venue-specific hours verified; earlier timetable and candidate checks retain their dates."
           },
-          "countStage": "distribution-published",
+          "countStage": "declared",
           "countReview": {
             "checked": "2026-12-30",
             "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
@@ -124667,11 +124679,11 @@
               "timezone": null,
               "occurred": true
             },
-            "declaredWinner": null,
+            "declaredWinner": "JOHNSTON Sam",
             "currentOfficeTransitionVerified": false,
             "limits": [
               "First preferences are recorded separately from the final distribution.",
-              "The final count report was updated on 30 December 2026 at 6:20:20 pm without a time zone. The scheduled declaration date alone does not confirm the declaration or a start in office."
+              "The declaration notice gives no time zone. The date Johnston took office has not been verified."
             ],
             "scope": "First preferences only. Earlier snapshots remain in the results history.",
             "nativeStatusCode": 200,
@@ -125387,6 +125399,214 @@
               "status": "First preferences complete. Final result unverified.",
               "countStage": "first-preferences-complete",
               "distributionReview": null
+            },
+            {
+              "archivedOn": "2027-01-01",
+              "countReview": {
+                "checked": "2026-12-30",
+                "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                "stage": "first-preferences-complete",
+                "provisional": false,
+                "reportUpdated": {
+                  "printed": "30/12/2026 6:14:18 PM",
+                  "date": "2026-12-30",
+                  "time": "18:14:18",
+                  "timezone": null
+                },
+                "totals": {
+                  "formal": 45025,
+                  "informal": 2918,
+                  "totalBallotPapers": 47943
+                },
+                "displayedVenueStatus": "First Preference Figures Complete",
+                "displayedVenueStatusMeaning": "All first preferences have been counted. A separate distribution determines the result.",
+                "countingProgram": {
+                  "sourceId": "election-review-coffs-harbour-count-20261213",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+                  "scheduleStatus": "published guide subject to change",
+                  "noCountingSundayFollowingElection": true,
+                  "resumesFrom": "2026-12-14",
+                  "preferenceDistributionScheduled": "2026-12-30",
+                  "declarationScheduled": "2026-12-31",
+                  "timezone": null,
+                  "occurred": true
+                },
+                "declaredWinner": null,
+                "currentOfficeTransitionVerified": false,
+                "limits": [
+                  "First preferences are recorded separately from the final distribution.",
+                  "The final count report was updated on 30 December 2026 at 6:20:20 pm without a time zone. The scheduled declaration date alone does not confirm the declaration or a start in office."
+                ],
+                "scope": "First preferences only. Earlier snapshots remain in the results history.",
+                "nativeStatusCode": 200,
+                "retrievedUTC": "2026-12-30T07:18:14.8263694Z",
+                "nativeFinalUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html"
+              },
+              "candidates": [
+                {
+                  "name": "ROSE Sarah",
+                  "party": "Independent",
+                  "status": "Nominated · ballot position 1",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+                  "sourceId": "election-review-coffs-harbour-ballot-20261113",
+                  "checked": "2026-11-13",
+                  "ballotOrder": 1,
+                  "votes": 12977,
+                  "voteMeasure": "first preference votes",
+                  "result": "16,255 votes in the final count",
+                  "resultReview": {
+                    "checked": "2026-12-30",
+                    "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                    "printedReportName": "ROSE Sarah",
+                    "reportUpdated": {
+                      "printed": "30/12/2026 6:14:18 PM",
+                      "date": "2026-12-30",
+                      "time": "18:14:18",
+                      "timezone": null
+                    },
+                    "provisional": false,
+                    "stage": "first-preferences-complete"
+                  }
+                },
+                {
+                  "name": "JOHNSTON Sam",
+                  "party": "Independent",
+                  "status": "Nominated · ballot position 2",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+                  "sourceId": "election-review-coffs-harbour-ballot-20261113",
+                  "checked": "2026-11-13",
+                  "ballotOrder": 2,
+                  "votes": 13798,
+                  "voteMeasure": "first preference votes",
+                  "result": "Elected in the final distribution with 18,272 votes",
+                  "resultReview": {
+                    "checked": "2026-12-30",
+                    "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                    "printedReportName": "JOHNSTON Sam",
+                    "reportUpdated": {
+                      "printed": "30/12/2026 6:14:18 PM",
+                      "date": "2026-12-30",
+                      "time": "18:14:18",
+                      "timezone": null
+                    },
+                    "provisional": false,
+                    "stage": "first-preferences-complete"
+                  }
+                },
+                {
+                  "name": "FOX Rodney",
+                  "party": "Independent",
+                  "status": "Nominated · ballot position 3",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+                  "sourceId": "election-review-coffs-harbour-ballot-20261113",
+                  "checked": "2026-11-13",
+                  "ballotOrder": 3,
+                  "votes": 6363,
+                  "voteMeasure": "first preference votes",
+                  "result": "Excluded at count 3",
+                  "resultReview": {
+                    "checked": "2026-12-30",
+                    "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                    "printedReportName": "FOX Rodney",
+                    "reportUpdated": {
+                      "printed": "30/12/2026 6:14:18 PM",
+                      "date": "2026-12-30",
+                      "time": "18:14:18",
+                      "timezone": null
+                    },
+                    "provisional": false,
+                    "stage": "first-preferences-complete"
+                  }
+                },
+                {
+                  "name": "TOWELLS Kyal",
+                  "party": null,
+                  "status": "Nominated · ballot position 4",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+                  "sourceId": "election-review-coffs-harbour-ballot-20261113",
+                  "checked": "2026-11-13",
+                  "ballotOrder": 4,
+                  "votes": 6587,
+                  "voteMeasure": "first preference votes",
+                  "result": "Excluded at count 4",
+                  "resultReview": {
+                    "checked": "2026-12-30",
+                    "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                    "printedReportName": "TOWELLS Kyal",
+                    "reportUpdated": {
+                      "printed": "30/12/2026 6:14:18 PM",
+                      "date": "2026-12-30",
+                      "time": "18:14:18",
+                      "timezone": null
+                    },
+                    "provisional": false,
+                    "stage": "first-preferences-complete"
+                  }
+                },
+                {
+                  "name": "O’BRIEN John",
+                  "party": "Independent",
+                  "status": "Nominated · ballot position 5",
+                  "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election",
+                  "sourceId": "election-review-coffs-harbour-ballot-20261113",
+                  "checked": "2026-11-13",
+                  "ballotOrder": 5,
+                  "votes": 5300,
+                  "voteMeasure": "first preference votes",
+                  "result": "Excluded at count 2",
+                  "resultReview": {
+                    "checked": "2026-12-30",
+                    "sourceId": "election-review-coffs-harbour-first-preferences-20261230",
+                    "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/FirstPreferencesReport.html",
+                    "printedReportName": "OBRIEN John",
+                    "reportUpdated": {
+                      "printed": "30/12/2026 6:14:18 PM",
+                      "date": "2026-12-30",
+                      "time": "18:14:18",
+                      "timezone": null
+                    },
+                    "provisional": false,
+                    "stage": "first-preferences-complete"
+                  }
+                }
+              ],
+              "resultDataReview": {
+                "checked": "2026-12-31",
+                "sourceId": "election-review-coffs-harbour-distribution-20261231",
+                "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/DistributionOfPreferencesReport.html",
+                "summary": "The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.",
+                "provisional": false,
+                "declarationVerified": false
+              },
+              "status": "Final distribution published. Declaration unverified.",
+              "countStage": "distribution-published",
+              "distributionReview": {
+                "checked": "2026-12-31",
+                "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/DistributionOfPreferencesReport.html",
+                "sourceId": "election-review-coffs-harbour-distribution-20261231",
+                "reportUpdated": {
+                  "printed": "30/12/2026 6:20:20 PM",
+                  "date": "2026-12-30",
+                  "time": "18:20:20",
+                  "timezone": null
+                },
+                "elected": "JOHNSTON Sam",
+                "finalCount": 4,
+                "continuing": 34527,
+                "absoluteMajority": 17264,
+                "exhausted": 10498,
+                "finalVotes": {
+                  "ROSE Sarah": 16255,
+                  "JOHNSTON Sam": 18272
+                },
+                "declarationVerified": false,
+                "officeStartVerified": false
+              }
             }
           ],
           "timetableReview": {
@@ -125400,7 +125620,7 @@
               "timezone": null
             },
             "scope": "Future postal scrutiny and conditional count6 only",
-            "summary": "The final count report was updated on 30 December 2026 at 6:20:20 pm without a time zone. The scheduled declaration date alone does not confirm the declaration or a start in office.",
+            "summary": "The declaration notice gives no time zone. The date Johnston took office has not been verified.",
             "postalScrutinyWindows": [
               {
                 "date": "2026-12-29",
@@ -125475,12 +125695,12 @@
             }
           },
           "resultDataReview": {
-            "checked": "2026-12-31",
-            "sourceId": "election-review-coffs-harbour-distribution-20261231",
-            "sourceUrl": "https://results.elections.nsw.gov.au/LB2615/Coffs_Harbour/Councillor/DistributionOfPreferencesReport.html",
-            "summary": "The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check.",
+            "checked": "2027-01-01",
+            "sourceId": "election-review-coffs-harbour-declaration-20270101",
+            "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+            "summary": "The returning officer declared Sam Johnston elected to the City of Coffs Harbour Council at 6:42 pm on 31 December 2026. The final count was 18,272 votes for Johnston and 16,255 for Sarah Rose, with 10,498 exhausted votes.",
             "provisional": false,
-            "declarationVerified": false
+            "declarationVerified": true
           },
           "distributionReview": {
             "checked": "2026-12-31",
@@ -125501,7 +125721,17 @@
               "ROSE Sarah": 16255,
               "JOHNSTON Sam": 18272
             },
-            "declarationVerified": false,
+            "declarationVerified": true,
+            "officeStartVerified": false
+          },
+          "declarationReview": {
+            "checked": "2027-01-01",
+            "sourceUrl": "https://elections.nsw.gov.au/elections/local-government-elections/2026-city-of-coffs-harbour-council-by-election/2026-vote-count-information",
+            "sourceId": "election-review-coffs-harbour-declaration-20270101",
+            "date": "2026-12-31",
+            "time": "18:42:00",
+            "timezone": null,
+            "elected": "JOHNSTON Sam",
             "officeStartVerified": false
           }
         }
@@ -125519,7 +125749,7 @@
           "boundaryEdition": "ABS ASGS Edition4 LGA2026 (statistical approximation)"
         }
       ],
-      "representationReview": "Paul Amos resigned effective 14 October 2026. The NSW Electoral Commission’s final distribution for Coffs Harbour lists Sam Johnston as elected with 18,272 votes to Sarah Rose’s 16,255. A further 10,498 votes were exhausted. The formal declaration was unverified at the 31 December check. The final count report was updated on 30 December 2026 at 6:20:20 pm without a time zone. The scheduled declaration date alone does not confirm the declaration or a start in office."
+      "representationReview": "Paul Amos resigned effective 14 October 2026. The returning officer declared Sam Johnston elected to the City of Coffs Harbour Council at 6:42 pm on 31 December 2026. The final count was 18,272 votes for Johnston and 16,255 for Sarah Rose, with 10,498 exhausted votes. The declaration notice gives no time zone. The date Johnston took office has not been verified."
     },
     {
       "id": "nsw-council-12000",
