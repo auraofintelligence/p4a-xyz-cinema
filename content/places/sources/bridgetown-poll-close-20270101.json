@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "election-review-bridgetown-poll-close-20270101",
+  "sourceId": "election-review-bridgetown-poll-close-20270101",
+  "checked": "2027-01-01",
+  "checkTimezone": "Australia/Brisbane",
+  "reviewBaselineCommit": "1b18690a93fbea2ba323f7fa8f04dc0292fc5fd2",
+  "scope": "The Bridgetown-Greenbushes postal poll for one council seat closes at 6 pm AWST on Thursday 18 March 2027.",
+  "method": "Matched the council resolution to the WA Electoral Commission’s March event page and linked postal timetable. Checked the local hour against WA standard time.",
+  "sources": [
+    {
+      "title": "WA Electoral Commission March postal timetable",
+      "url": "https://www.elections.wa.gov.au/sites/default/files/LGX2027-March-Election-Timetable-Postal.pdf",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:14:54.2402353Z",
+      "sha256": "760b7a6fd379ac5b4fbe9d821397e2a368e744600adf5a602c152563145be5b2",
+      "bytes": 129395,
+      "httpStatus": 200
+    },
+    {
+      "title": "WA Electoral Commission March extraordinary elections",
+      "url": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:13:37.8438244Z",
+      "sha256": "5ec2c7c16c1dc4095fe2c5780be786541e761d2580cdd8f38fc9206a56c52cfa",
+      "bytes": 59892,
+      "httpStatus": 200
+    },
+    {
+      "title": "Shire of Bridgetown-Greenbushes resolution SCM 182-26/27, page 5",
+      "url": "https://www.bridgetown.wa.gov.au/council-meetings/special-council-meeting/special-council-meeting-5-november-2026/10338/documents/scm-5-november-2026-minutes.pdf",
+      "checked": "2027-01-01",
+      "retrievedUTC": "2027-01-01T09:14:52.9931523Z",
+      "sha256": "512bf330138471a73b3532764335839a5ab0b816b9dbab4cea92b7871d71471e",
+      "bytes": 377791,
+      "httpStatus": 200
+    },
+    {
+      "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_2124.htm/%24FILE/Standard%20Time%20Act%202005%20-%20%5B00-a0-08%5D.html?OpenElement=",
+      "checked": "2027-01-01",
+      "title": "Standard Time Act 2005 (WA), section 4",
+      "method": "Official legislation page read online",
+      "supports": "WA standard time is UTC+8. The postal timetable prints no offset."
+    }
+  ],
+  "facts": {
+    "placeId": "wa-council-50840",
+    "eventId": "wa-council-50840-vacancy-2026-10-09",
+    "method": "postal",
+    "councilResolution": "SCM 182-26/27",
+    "pollClose": {
+      "publishedLocalDateTime": "2027-03-18T18:00:00",
+      "publishedOffset": null,
+      "timezone": "Australia/Perth",
+      "dateTime": "2027-03-18T18:00:00+08:00",
+      "offsetSource": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_2124.htm/%24FILE/Standard%20Time%20Act%202005%20-%20%5B00-a0-08%5D.html?OpenElement="
+    },
+    "plannedDispatchStart": "2027-02-16",
+    "plannedProcessingStart": "2027-03-02",
+    "datesSubjectToChange": true,
+    "rollsClose": {
+      "publishedLocalDateTime": "2027-01-20T17:00:00",
+      "timezone": null,
+      "offset": null
+    },
+    "nominationsOpen": {
+      "date": "2027-01-26",
+      "datePrecision": "day",
+      "publishedOpeningTime": null,
+      "timezone": null,
+      "offset": null,
+      "checked": "2026-12-26",
+      "sourceId": "election-review-wa-march-nominations-open-20261226",
+      "sourceUrl": "https://www.elections.wa.gov.au/2027-march-local-government-extraordinary-elections",
+      "summary": "Nominations open on 26 January 2027. The opening hour and timezone are not printed."
+    },
+    "nominationsClose": {
+      "publishedLocalDateTime": "2027-02-02T16:00:00",
+      "timezone": null,
+      "offset": null
+    }
+  },
+  "factsSha256": "690d3105d961acf1e56c9d04ac91d37877de201750fc7f9f9c081312ab21f12a",
+  "limits": [
+    "The timetable gives the close of poll. It does not specify a separate postal receipt deadline, a polling venue or a nomination opening hour."
+  ],
+  "rights": "Source rights retained. Only attributed facts are recorded."
+}

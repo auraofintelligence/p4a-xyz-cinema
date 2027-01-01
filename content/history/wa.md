@@ -381,3 +381,9 @@ The Shire of Coorow lists Colin Hassell as President, Durwin Melbin as Deputy Pr
 Onslow Ward is vacant. The Returning Officer must receive postal votes by 6 pm AWST on Thursday 18 March 2027. The elected councillor’s term ends on 16 October 2027.
 
 [Review](../../docs/releases/2026-12-28-ashburton-onslow.md).
+
+## 1 January 2027 - Bridgetown-Greenbushes close of poll
+
+The Bridgetown-Greenbushes postal poll for one council seat closes at 6 pm AWST on Thursday 18 March 2027.
+
+[Review](../../docs/releases/2027-01-01-bridgetown-poll-close.md).

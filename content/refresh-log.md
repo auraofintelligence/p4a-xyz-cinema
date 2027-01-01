@@ -1441,3 +1441,9 @@ Six source releases passed checks and matched the deployed files. Cloud browser 
 The returning officer declared Sam Johnston elected to the City of Coffs Harbour Council at 6:42 pm on 31 December 2026. The final count was 18,272 votes for Johnston and 16,255 for Sarah Rose, with 10,498 exhausted votes.
 
 [Review](../docs/releases/2027-01-01-coffs-harbour-declaration.md).
+
+## 1 January 2027 - Bridgetown-Greenbushes close of poll
+
+The Bridgetown-Greenbushes postal poll for one council seat closes at 6 pm AWST on Thursday 18 March 2027.
+
+[Review](../docs/releases/2027-01-01-bridgetown-poll-close.md).
